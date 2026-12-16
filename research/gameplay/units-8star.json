@@ -13,8 +13,8 @@
    "confirmed": 21,
    "single_source": 1,
    "no_card": 1,
-   "ar_confirmed": 4,
-   "ar_candidate": 4,
+   "ar_confirmed": 5,
+   "ar_candidate": 3,
    "ar_missing": 1
   },
   "speed_scale_warning": "سرعات الطيارات النفّاثة (6/12/20) على مقاس مختلف عن الأرضي (0.6–1.8) — متستخدمش في حساب حركة",
@@ -73,8 +73,8 @@
    "conf": "confirmed",
    "notes": "alt 191 (juxia 52337) — ت-١١، المستخدم 194",
    "ar_name": "لواء الزحافات",
-   "ar_name_status": "candidate_strong",
-   "ar_name_basis": "مطابقة بصرية: قبعة حمرا + حزام ذخيرة مايل + رشاش بحزام ذخيرة"
+   "ar_name_status": "confirmed",
+   "ar_name_basis": "نفس الموديل في الكارتين: قبعة حمرا + حزام ذخيرة مايل + رشاش بتغذية ذخيرة"
   },
   {
    "id": "artillery",
