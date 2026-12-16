@@ -110,3 +110,14 @@
 | http://web.archive.org/web/20121127085142/https://apps.facebook.com/nidaharb/ | ✅ | صفحة الكانفس ٢٠١٢ بتشاور على `warcity.osood.com` |
 | ملفات العميل (`RedAlert_AB_war2_*.txt`, `Thor.swf`, `Gameloader_f_*.swf`, `Combat_Handbook.v1.swf`) | ❌ 404 في الأرشيف | **مش محفوظة**. الدومين الأصلي مات، ودومين CloudFront مش موجود |
 | http://war.redalert.com/ | ❌ مفيش لقطات | دومين الخريطة |
+
+## المصدر الصيني (اكتشاف ٢٠٢٦-١٢-١٦)
+
+| المصدر | النتيجة | اللي أخدناه |
+|---|---|---|
+| https://www.newton.com.tw/wiki/紅警大戰 | ✅ | 红警大战 = Red Alert war، مطوّر 北京明宇天成، ناشر Tencent، إصدار ٢٠١٢-٠٣-٠١، وقائمة المباني والدفاعات |
+| https://www.juxia.com/news/2012-7-24/52337.html | ✅ | أرقام المشاة كاملة (أفراد/سرعة/حياة/مدى/ضرر/تكلفة/مقاومة) + أسماء الوحدات الصينية |
+| https://www.juxia.com/news/2012-11-8/66478.html | ✅ | سلّم ٨ نجوم لـ天启坦克: حياة/مدى/هجوم/تكلفة إنتاج/تكلفة بحث ووقت |
+| https://www.juxia.com/news/2012-7-23/52156.html | ✅ | بنية اللعب: موارد، بناء، دفاعات، نصائح توازن |
+| https://www.07073.com/hjdz/gonglue/624691.html | ✅ (صور) | كارتات مركبات 2012-07-24 محفوظة في `media/screenshots/cn-redalertwar-vehicle-cards_6647734.jpg` |
+| https://www.07073.com/hjdz/gonglue/629280.html | ⚠️ | الصفحة فتحت لكن المحتوى الأساسي صور مش نص |
