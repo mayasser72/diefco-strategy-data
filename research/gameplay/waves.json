@@ -1,0 +1,391 @@
+{
+ "meta": {
+  "title": "بنية الموجات — حدث الدفاع",
+  "generated": "2026-12-17",
+  "events": [
+   "elite_defense",
+   "kirov_event"
+  ],
+  "warnings": [
+   "عدد الموجات متعارض: ٣٠ (07073 2013-06-28) · ٣٤ (uc129) · ٥٠ (juxia 2013-04-23) — تعارض ت-٥ مفتوح",
+   "الفاصل الزمني بين الموجات: مفيش مصدر",
+   "count=null يعني المصدر ذكر الوحدة من غير عدد — مش صفر",
+   "الحدثين مختلفين: نفس رقم الموجة = تكوين مختلف"
+  ]
+ },
+ "air_curve": {
+  "1-19": "مفيش 黑鹰",
+  "20-25": "黑鹰 + كيروف",
+  "26-30": "الأرضي بيقل والجوي أساسي"
+ },
+ "enemy_behavior": [
+  {
+   "fact": "بيستهدفوا نقاط النيران الأول، مركز القيادة بعدها",
+   "src": "manmankan 72"
+  },
+  {
+   "fact": "من الموجة ١٠ بيضربوا أي حاجة وبيستهدفوا المخزن",
+   "src": "juxia 54515"
+  },
+  {
+   "fact": "تحديث ٢٠١٣ عطّل فايدة السور في الدفاع",
+   "src": "07073 713265"
+  },
+  {
+   "fact": "الموجة ما بتتحسبش متنجّحة غير لما كل أعدائها يموتوا",
+   "src": "uc129 9763"
+  }
+ ],
+ "elite_defense": [
+  {
+   "wave": 1,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "rifleman",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 2,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "rifleman",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "wave": 5,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "rifleman",
+     "count": null
+    },
+    {
+     "unit": "flamer",
+     "count": null
+    },
+    {
+     "unit": "sniper",
+     "count": null
+    }
+   ]
+  },
+  {
+   "wave": 6,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": [
+    "left",
+    "bottom"
+   ],
+   "groups": [
+    {
+     "unit": "rifleman",
+     "count": 20
+    },
+    {
+     "unit": "lighttrack",
+     "count": 5
+    },
+    {
+     "unit": "mg",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 7,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "rocketjeep",
+     "count": null
+    },
+    {
+     "unit": "lighttrack",
+     "count": null
+    },
+    {
+     "unit": "artillery",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "wave": 8,
+   "source": "manmankan 72 (2013-03-07)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "rocketjeep",
+     "count": 10
+    },
+    {
+     "unit": "grizzly",
+     "count": 5
+    },
+    {
+     "unit": "rifleman",
+     "count": null
+    },
+    {
+     "unit": "mg",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "wave": 9,
+   "source": "manmankan 72 + juxia 54515",
+   "directions": [
+    "9 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "rocketjeep",
+     "count": 10
+    },
+    {
+     "unit": "sniper",
+     "count": 10
+    },
+    {
+     "unit": "v3",
+     "count": 5
+    },
+    {
+     "unit": "grizzly",
+     "count": 5
+    },
+    {
+     "unit": "rhino",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 11,
+   "source": "juxia 57276 (2012-08-31)",
+   "directions": [
+    "top"
+   ],
+   "groups": [
+    {
+     "unit": "grizzly",
+     "count": 10
+    },
+    {
+     "unit": "v3",
+     "count": 5
+    },
+    {
+     "unit": "mg",
+     "count": 10
+    },
+    {
+     "unit": "grizzly",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 12,
+   "source": "juxia 57276 (2012-08-31)",
+   "directions": [
+    "top-left",
+    "left",
+    "bottom-left"
+   ],
+   "groups": [
+    {
+     "unit": "rhino",
+     "count": 10
+    },
+    {
+     "unit": "mg",
+     "count": 10
+    },
+    {
+     "unit": "wzhi",
+     "count": 10
+    },
+    {
+     "unit": "rhino",
+     "count": 10
+    },
+    {
+     "unit": "mg",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 13,
+   "source": "juxia 57276 (2012-08-31)",
+   "directions": [
+    "bottom-right",
+    "top-right",
+    "top"
+   ],
+   "groups": [
+    {
+     "unit": "v3",
+     "count": 20
+    },
+    {
+     "unit": "rhino",
+     "count": 10
+    },
+    {
+     "unit": "nighthawk",
+     "count": 5
+    },
+    {
+     "unit": "mg",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 14,
+   "source": "juxia 57276 (2012-08-31)",
+   "directions": [
+    "top-left",
+    "left",
+    "bottom-left"
+   ],
+   "groups": [
+    {
+     "unit": "killer",
+     "count": 10
+    },
+    {
+     "unit": "nighthawk",
+     "count": 10
+    },
+    {
+     "unit": "terrorist",
+     "count": 10
+    },
+    {
+     "unit": "mg",
+     "count": 20
+    },
+    {
+     "unit": "killer",
+     "count": 10
+    }
+   ]
+  }
+ ],
+ "kirov_event": [
+  {
+   "wave": 9,
+   "source": "juxia 54515 (2012-08-10)",
+   "directions": [
+    "9 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "rhino",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 11,
+   "source": "juxia 54519 (2012-08-10)",
+   "directions": [
+    "11 o'clock",
+    "1 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "rhino",
+     "count": 10
+    },
+    {
+     "unit": "v3",
+     "count": null
+    }
+   ]
+  },
+  {
+   "wave": 12,
+   "source": "juxia 54519 (2012-08-10)",
+   "directions": [
+    "11 o'clock",
+    "6 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "rhino",
+     "count": 10
+    },
+    {
+     "unit": "rhino",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 14,
+   "source": "juxia 54519 (2012-08-10)",
+   "directions": [
+    "11 o'clock",
+    "5 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "killer",
+     "count": 10
+    },
+    {
+     "unit": "killer",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 15,
+   "source": "juxia 54519 (2012-08-10)",
+   "directions": [
+    "11 o'clock",
+    "7 o'clock"
+   ],
+   "groups": [
+    {
+     "unit": "v3",
+     "count": null
+    },
+    {
+     "unit": "kirov",
+     "count": 1
+    },
+    {
+     "unit": "robot",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "wave": 20,
+   "source": "juxia 54642 (2012-08-11)",
+   "directions": null,
+   "groups": [
+    {
+     "unit": "kirov",
+     "count": 18
+    }
+   ]
+  }
+ ]
+}
