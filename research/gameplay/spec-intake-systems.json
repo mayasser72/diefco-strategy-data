@@ -1,0 +1,605 @@
+{
+ "progression": {
+  "version": 1,
+  "nodes": [
+   {
+    "defId": "command_center",
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [
+     "barracks",
+     "factory",
+     "airport",
+     "defense_tower",
+     "aa_tower",
+     "warehouse",
+     "oil_refinery",
+     "steel_mill"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+    "verified": false
+   },
+   {
+    "defId": "barracks",
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "infantry_units"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": "factory",
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "vehicle_units"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": "airport",
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "air_units"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": "steel_mill",
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "يرجّع حديد — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": "oil_refinery",
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "يرجّع نفط — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": "warehouse",
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "سقف تخزين + هدف نهب — 07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+    "verified": false
+   },
+   {
+    "defId": "defense_tower",
+    "kind": "defence",
+    "prerequisites": [
+     {
+      "requires": "power_plant",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html + 51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html",
+    "verified": false
+   },
+   {
+    "defId": "aa_tower",
+    "kind": "defence",
+    "prerequisites": [
+     {
+      "requires": "power_plant",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html + 51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "power"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html (发电厂)",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "infantry_upgrade"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html (步兵训练营 = «أكاديمية التدريب»/«المعسكر»)",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "vehicle_upgrade",
+     "research"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html (作战实验室 = «مركز التطوير»/«المصنع الحربي»)",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "factory",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [
+     "استرجاع جزء من تكلفة المركبة"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html (战车回收厂)",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "ألغام أرضية — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "سور/أكياس رمل — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html + guFFwZYZ-Wc ٠:٢٤ — media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "作战演习室 — الوظيفة غير موثّقة — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [
+     {
+      "requires": "command_center",
+      "minLevel": null,
+      "kind": "built"
+     }
+    ],
+    "unlocks": [],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "间谍卫星 — الوظيفة غير موثّقة — 40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "defId": null,
+    "kind": "building",
+    "prerequisites": [],
+    "unlocks": [
+     "buildingCountGate"
+    ],
+    "maxLevel": null,
+    "upgradeStages": [],
+    "source": "عدد المباني المسموح بيتحدد بمستوى القاعدة — مثال موثّق: 地雷工厂 ١ عند مستوى ٣ و٢ عند الأقصى — 07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+    "verified": false
+   }
+  ]
+ },
+ "economy-system": {
+  "version": 1,
+  "resources": [
+   {
+    "id": "iron",
+    "nameAr": "حديد/معدن",
+    "sources": [
+     {
+      "from": "steel_mill",
+      "ratePerHour": null,
+      "conditions": [
+       "طاقة كافية"
+      ],
+      "notes": "الطاقة الناقصة بتقلل الإنتاج — 51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+     }
+    ],
+    "consumers": [
+     {
+      "by": "كل بناء ووحدة",
+      "amount": null,
+      "notes": ""
+     }
+    ],
+    "storageCap": null,
+    "capNote": "سقف المخزن — الرقم لكل مستوى غير موثّق",
+    "growthLimiters": [
+     "سقف المخزن",
+     "الطاقة",
+     "عدد مبانٍ الإنتاج"
+    ],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "id": "oil",
+    "nameAr": "نفط",
+    "sources": [
+     {
+      "from": "oil_refinery",
+      "ratePerHour": null,
+      "conditions": [
+       "طاقة كافية"
+      ],
+      "notes": "الطاقة الناقصة بتقلل الإنتاج — 51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+     }
+    ],
+    "consumers": [
+     {
+      "by": "وحدات ومركبات",
+      "amount": null,
+      "notes": ""
+     }
+    ],
+    "storageCap": null,
+    "capNote": "غير موثّق",
+    "growthLimiters": [
+     "سقف المخزن",
+     "الطاقة"
+    ],
+    "source": "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "verified": false
+   },
+   {
+    "id": "gold",
+    "nameAr": "ذهب",
+    "sources": [],
+    "consumers": [],
+    "storageCap": null,
+    "capNote": "ظاهر كعدّاد في MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg — المصدر والاستخدام غير موثّقين",
+    "growthLimiters": [],
+    "source": "MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg",
+    "verified": false
+   },
+   {
+    "id": "food",
+    "nameAr": "طعام",
+    "sources": [],
+    "consumers": [],
+    "storageCap": null,
+    "capNote": "غير موثّق — مش ظاهر في أي فريم ولا مصدر",
+    "growthLimiters": [],
+    "source": "TODO",
+    "verified": false
+   }
+  ],
+  "sinks": [
+   {
+    "what": "بناء وترقية",
+    "consumes": {
+     "iron": "?",
+     "oil": "?"
+    },
+    "notes": "الأسعار غير موثّقة"
+   },
+   {
+    "what": "تدريب وحدات",
+    "consumes": {
+     "iron": "?",
+     "oil": "?"
+    },
+    "notes": "أسعار الوحدات موجودة في research/chinese-original/"
+   }
+  ],
+  "bottlenecks": [
+   "الطاقة: بتقلل ضرر الأبراج وإنتاج الآبار — 51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html",
+   "سقف المخزن: بيمنع تجميع ترقيات كبيرة — 07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+   "السكان: بيتحددوا بمستوى القاعدة — 07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+  ]
+ },
+ "combat-economy": {
+  "version": 1,
+  "outcomes": [
+   {
+    "id": "raid_base",
+    "targetKind": "base",
+    "gains": [
+     {
+      "resource": "oil",
+      "formula": "20% من إجمالي موارد الهدف",
+      "sharePct": 20
+     },
+     {
+      "resource": "iron",
+      "formula": "20% من إجمالي موارد الهدف",
+      "sharePct": 20
+     }
+    ],
+    "loserLoses": true,
+    "loserLosesWhat": [
+     "oil",
+     "iron"
+    ],
+    "recoveryStages": [],
+    "protection": {
+     "shield": null,
+     "shieldSeconds": null,
+     "cooldownSeconds": null,
+     "description": "غير موثّق — فيه إشارة مبهمة «40%就出保护» في مصدر 2012-05-07"
+    },
+    "source": "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+    "verified": false
+   },
+   {
+    "id": "raid_warehouse",
+    "targetKind": "building",
+    "gains": [
+     {
+      "resource": "oil",
+      "formula": "10% من الباقي بعد اللي اتاخد قبله (تراكمي)",
+      "sharePct": 10
+     },
+     {
+      "resource": "iron",
+      "formula": "10% من الباقي بعد اللي اتاخد قبله (تراكمي)",
+      "sharePct": 10
+     }
+    ],
+    "loserLoses": true,
+    "loserLosesWhat": [
+     "oil",
+     "iron"
+    ],
+    "recoveryStages": [],
+    "protection": {
+     "shield": null,
+     "shieldSeconds": null,
+     "cooldownSeconds": null,
+     "description": "غير موثّق"
+    },
+    "source": "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+    "verified": false
+   },
+   {
+    "id": "raid_resource_producer",
+    "targetKind": "building",
+    "gains": [
+     {
+      "resource": "oil",
+      "formula": "50% من الموارد المجمّعة جوه المبنى وقت التدمير",
+      "sharePct": 50
+     }
+    ],
+    "loserLoses": true,
+    "loserLosesWhat": [
+     "oil",
+     "iron"
+    ],
+    "recoveryStages": [],
+    "protection": {
+     "shield": null,
+     "shieldSeconds": null,
+     "cooldownSeconds": null,
+     "description": "غير موثّق"
+    },
+    "source": "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html (油井/金属冶炼厂)",
+    "verified": false
+   }
+  ]
+ },
+ "playstyles": {
+  "version": 1,
+  "styles": [
+   {
+    "id": "economy",
+    "nameAr": "اقتصاد بالنهب + بدون مخازن",
+    "definition": "تقليل الغنيمة المتاحة للخصم بالاحتفاظ بموارد قليلة، وتعويض ذلك بالنهب من الآخرين",
+    "conditions": [
+     {
+      "metric": "lootSharePct",
+      "comparator": ">=",
+      "value": 41.68,
+      "unit": "% من موارد الهدف في ضربة واحدة"
+     },
+     {
+      "metric": "storedResources",
+      "comparator": "<=",
+      "value": null,
+      "unit": "وحدة"
+     }
+    ],
+    "counters": [
+     "تحصين المخازن",
+     "دفاع فولاذي مستوى ٥٠ (يقلل النهب ٢٥٪)"
+    ],
+    "supports": [
+     "هجوم متكرر على قواعد ضعيفة"
+    ],
+    "keyUnits": [],
+    "source": "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html + 07073 · 2013-06-20 — https://www.07073.com/hjdz/gonglue/710976.html",
+    "verified": false
+   },
+   {
+    "id": "rush",
+    "nameAr": "تسلح سريع (侵略狂)",
+    "definition": "الاعتماد على النهب كمصدر موارد أساسي بعد المراحل الأولى",
+    "conditions": [
+     {
+      "metric": "lootSharePct",
+      "comparator": ">=",
+      "value": 41.68,
+      "unit": "%"
+     },
+     {
+      "metric": "vehicleCount",
+      "comparator": ">=",
+      "value": null,
+      "unit": "وحدة"
+     }
+    ],
+    "counters": [
+     "أبراج رشاش +爱国者",
+     "ألغام على الآبار"
+    ],
+    "supports": [
+     "فتح المركبات قبل الطائرات والمشاة"
+    ],
+    "keyUnits": [
+     "grizzly",
+     "rhino",
+     "mega_tank"
+    ],
+    "source": "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+    "verified": false
+   },
+   {
+    "id": "fortify",
+    "nameAr": "تحصين + طُعم",
+    "definition": "محطة كهرباء واحدة شغالة والباقي طُعم، والأبراج على القاعدة والمخازن بس، والألغام على الآبار والمحطة",
+    "conditions": [
+     {
+      "metric": "powerPlantsActive",
+      "comparator": "=",
+      "value": 1,
+      "unit": "محطة"
+     },
+     {
+      "metric": "towersAroundBase",
+      "comparator": ">=",
+      "value": null,
+      "unit": "برج"
+     }
+    ],
+    "counters": [
+     "مدفعية بعيدة المدى",
+     "V3"
+    ],
+    "supports": [
+     "دفاع فولاذي مستوى ٥٠"
+    ],
+    "keyUnits": [
+     "defense_tower",
+     "aa_tower"
+    ],
+    "source": "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html",
+    "verified": false
+   },
+   {
+    "id": "balanced",
+    "nameAr": "تطوير متوازن",
+    "definition": "القاعدة ثم التقنية (معمل ثم معسكر) ثم المخازن ثم الدفاعات؛ فتح الأصناف مركبات ← طائرات ← مشاة",
+    "conditions": [
+     {
+      "metric": "baseLevel",
+      "comparator": ">=",
+      "value": null,
+      "unit": "مستوى"
+     },
+     {
+      "metric": "warehouseCount",
+      "comparator": ">=",
+      "value": null,
+      "unit": "مخزن"
+     }
+    ],
+    "counters": [
+     "هجوم مبكر"
+    ],
+    "supports": [
+     "ترقيات كبيرة"
+    ],
+    "keyUnits": [],
+    "source": "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+    "verified": false
+   }
+  ]
+ }
+}

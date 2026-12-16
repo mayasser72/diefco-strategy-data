@@ -1,0 +1,645 @@
+{
+ "note": "خريطة منظومة — كل عقدة وكل رابط ليه دليل مكتوب. اللي مش متأكد منه مش هنا، في unknowns.md.",
+ "generatedAt": "2026-12-16",
+ "resources": [
+  {
+   "id": "metal",
+   "nameAr": "حديد/معدن",
+   "producedBy": [
+    "steel_mill",
+    "base"
+   ],
+   "consumers": [
+    "كل بناء ووحدة"
+   ],
+   "capFrom": "عدّاد معدن في الواجهة — MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "聚侠 · 2012-07-24 — https://www.juxia.com/news/2012-7-24/52337.html"
+   ],
+   "confidence": "مؤكد"
+  },
+  {
+   "id": "oil",
+   "nameAr": "نفط",
+   "producedBy": [
+    "oil_well"
+   ],
+   "consumers": [
+    "وحدات ومركبات"
+   ],
+   "capFrom": "عدّاد نفط في الواجهة — MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد"
+  },
+  {
+   "id": "gold",
+   "nameAr": "ذهب",
+   "producedBy": [
+    "غير موثّق"
+   ],
+   "consumers": [
+    "غير موثّق"
+   ],
+   "evidence": [
+    "MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg"
+   ],
+   "confidence": "العملة موجودة على الشاشة — مصادرها غير موثّقة"
+  },
+  {
+   "id": "power",
+   "nameAr": "طاقة/كهرباء",
+   "producedBy": [
+    "power_plant"
+   ],
+   "consumers": [
+    "الأبراج (ضررها بيقل لو الطاقة ناقصة)",
+    "الإنتاج (بيقل لو الطاقة ناقصة)"
+   ],
+   "evidence": [
+    "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+   ],
+   "confidence": "مؤكد من مصدر لاعبين ٢٠١٤"
+  },
+  {
+   "id": "population",
+   "nameAr": "سكان",
+   "producedBy": [
+    "base (المستوى)"
+   ],
+   "consumers": [
+    "الوحدات — كل وحدة ليها سكان"
+   ],
+   "evidence": [
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+    "聚侠 · 2012-07-24 — https://www.juxia.com/news/2012-7-24/52337.html"
+   ],
+   "confidence": "مؤكد: «基地是保证人口足够的基础» + عمود «人口» في جدول الوحدات"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "base",
+   "kind": "building",
+   "nameCn": "基地",
+   "nameAr": "غير موثّق (الفريم بيوري اسم القاعدة بس)",
+   "defId": "command_center",
+   "requires": [],
+   "unlocks": [
+    "population",
+    "tech_unlock",
+    "building_count_gate"
+   ],
+   "evidence": [
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ],
+   "confidence": "مؤكد في الصينية — وجوده في العربية مؤكد من الفريم"
+  },
+  {
+   "id": "power_plant",
+   "kind": "building",
+   "nameCn": "发电厂",
+   "nameAr": "غير موثّق",
+   "defId": "farm (؟)",
+   "requires": [],
+   "unlocks": [
+    "power"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "steel_mill",
+   "kind": "building",
+   "nameCn": "金属冶炼厂",
+   "nameAr": "غير موثّق",
+   "defId": "steel_mill",
+   "requires": [],
+   "unlocks": [
+    "metal"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "oil_well",
+   "kind": "building",
+   "nameCn": "油井",
+   "nameAr": "غير موثّق",
+   "defId": "oil_refinery (؟)",
+   "requires": [],
+   "unlocks": [
+    "oil"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "metal_warehouse",
+   "kind": "building",
+   "nameCn": "金属仓库",
+   "nameAr": "غير موثّق",
+   "defId": "warehouse",
+   "requires": [],
+   "unlocks": [
+    "سقف تخزين الحديد"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "oil_warehouse",
+   "kind": "building",
+   "nameCn": "石油仓库",
+   "nameAr": "غير موثّق",
+   "defId": "warehouse",
+   "requires": [],
+   "unlocks": [
+    "سقف تخزين النفط"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "barracks",
+   "kind": "building",
+   "nameCn": "兵营",
+   "nameAr": "غير موثّق",
+   "defId": "barracks",
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "infantry_units"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "infantry_camp",
+   "kind": "building",
+   "nameCn": "步兵训练营",
+   "nameAr": "«أكاديمية التدريب» (٢٠١٢) / «المعسكر» (٢٠١٣)",
+   "defId": "barracks",
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "infantry_upgrade",
+    "infantry_unlock"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "ui/confirmed-names.md"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "battle_lab",
+   "kind": "building",
+   "nameCn": "作战实验室",
+   "nameAr": "«مركز التطوير» (٢٠١٢) / «المصنع الحربي» (٢٠١٣)",
+   "defId": "factory (؟)",
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "tech",
+    "vehicle_upgrade"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "ui/confirmed-names.md"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "factory",
+   "kind": "building",
+   "nameCn": "战车工厂",
+   "nameAr": "غير موثّق",
+   "defId": "factory",
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "vehicle_units"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "vehicle_recycle",
+   "kind": "building",
+   "nameCn": "战车回收厂",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [
+    "factory"
+   ],
+   "unlocks": [
+    "استرجاع جزء من قيمة المركبة"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — الرقم وصف في قائمة موقع مش جدول"
+  },
+  {
+   "id": "airport",
+   "kind": "building",
+   "nameCn": "空指部",
+   "nameAr": "غير موثّق",
+   "defId": "airport",
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "air_units"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "exercise_room",
+   "kind": "building",
+   "nameCn": "作战演习室",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "غير موثّق"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "spy_satellite",
+   "kind": "building",
+   "nameCn": "间谍卫星",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "كشف/تجسس"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "mg_tower",
+   "kind": "building",
+   "nameCn": "机枪塔",
+   "nameAr": "غير موثّق",
+   "defId": "defense_tower / auto_mg_tower",
+   "requires": [
+    "power_plant"
+   ],
+   "unlocks": [
+    "دفاع أرض + جو"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "defenses/cn-defense-buildings.md"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "patriot",
+   "kind": "building",
+   "nameCn": "爱国者对地导弹",
+   "nameAr": "غير موثّق",
+   "defId": "aa_tower / patriot_ground",
+   "requires": [
+    "power_plant"
+   ],
+   "unlocks": [
+    "دفاع أرض بعيد المدى"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "defenses/cn-defense-buildings.md"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "bunker",
+   "kind": "building",
+   "nameCn": "机枪碉堡",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [
+    "power_plant"
+   ],
+   "unlocks": [
+    "دفاع + إيواء مشاة"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "mine_factory",
+   "kind": "building",
+   "nameCn": "地雷工厂",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [
+    "base"
+   ],
+   "unlocks": [
+    "ألغام أرضية"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  },
+  {
+   "id": "wall",
+   "kind": "building",
+   "nameCn": "围墙 / 沙袋",
+   "nameAr": "غير موثّق",
+   "defId": null,
+   "requires": [],
+   "unlocks": [
+    "سد المسار"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "guFFwZYZ-Wc ٠:٢٤ — media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg"
+   ],
+   "confidence": "مؤكد في الصينية — استنتاج في العربية"
+  }
+ ],
+ "units": [
+  {
+   "id": "infantry_units",
+   "producer": "barracks",
+   "count": 9,
+   "list": [
+    "步枪兵",
+    "医生",
+    "机枪兵",
+    "炮兵",
+    "喷火兵",
+    "恐怖分子",
+    "工程师",
+    "狙击手",
+    "恐怖机器人"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "聚侠 · 2012-07-24 — https://www.juxia.com/news/2012-7-24/52337.html"
+   ],
+   "nameArConfirmed": [
+    "لواء النار",
+    "لواء الرشاشات",
+    "لواء الصواريخ",
+    "الهندسي"
+   ]
+  },
+  {
+   "id": "vehicle_units",
+   "producer": "factory",
+   "count": 8,
+   "list": [
+    "轻型履带车",
+    "火箭越野车",
+    "防空车",
+    "灰熊坦克",
+    "V3火箭车",
+    "犀牛坦克",
+    "坦克杀手",
+    "天启坦克"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "nameArConfirmed": [
+    "الهمر",
+    "جيب الشرقية",
+    "مدرعة خلفية",
+    "دبابة ميجا",
+    "لاند",
+    "الحفار"
+   ]
+  },
+  {
+   "id": "air_units",
+   "producer": "airport",
+   "count": 5,
+   "list": [
+    "入侵者战机",
+    "武装直升机",
+    "夜鹰直升机",
+    "雷霆战机",
+    "黑鹰战机"
+   ],
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ],
+   "nameArConfirmed": []
+  }
+ ],
+ "edges": [
+  {
+   "from": "base",
+   "to": "population",
+   "type": "produces",
+   "evidence": [
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ]
+  },
+  {
+   "from": "base",
+   "to": "building_count_gate",
+   "type": "gates",
+   "detail": "مثال موثّق: 地雷工厂 = ١ عند مستوى ٣ و٢ عند أقصى مستوى للقاعدة",
+   "evidence": [
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ]
+  },
+  {
+   "from": "base",
+   "to": "tech",
+   "type": "requires",
+   "evidence": [
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ]
+  },
+  {
+   "from": "power_plant",
+   "to": "power",
+   "type": "produces",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+   ]
+  },
+  {
+   "from": "power",
+   "to": "mg_tower",
+   "type": "gates",
+   "detail": "الطاقة الناقصة بتقلل ضرر الأبراج",
+   "evidence": [
+    "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+   ]
+  },
+  {
+   "from": "power",
+   "to": "oil_well",
+   "type": "gates",
+   "detail": "الطاقة الناقصة بتقلل إنتاج الآبار",
+   "evidence": [
+    "51yue · 2014-10-03 — https://m.51yue.net/thread/20141003/2699652.html"
+   ]
+  },
+  {
+   "from": "steel_mill",
+   "to": "metal",
+   "type": "produces",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "oil_well",
+   "to": "oil",
+   "type": "produces",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "metal_warehouse",
+   "to": "metal",
+   "type": "caps",
+   "evidence": [
+    "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+    "聚侠 · 2012-07-30 — https://www.juxia.com/news/2012-7-30/53126.html"
+   ]
+  },
+  {
+   "from": "oil_warehouse",
+   "to": "oil",
+   "type": "caps",
+   "evidence": [
+    "07073 · 2013-05-29 — https://www.07073.com/hjdz/gonglue/706810.html",
+    "聚侠 · 2012-07-30 — https://www.juxia.com/news/2012-7-30/53126.html"
+   ]
+  },
+  {
+   "from": "barracks",
+   "to": "infantry_units",
+   "type": "unlocks",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "factory",
+   "to": "vehicle_units",
+   "type": "unlocks",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "airport",
+   "to": "air_units",
+   "type": "unlocks",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "infantry_camp",
+   "to": "infantry_upgrade",
+   "type": "unlocks",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ]
+  },
+  {
+   "from": "battle_lab",
+   "to": "vehicle_upgrade",
+   "type": "unlocks",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html",
+    "07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+   ]
+  },
+  {
+   "from": "base",
+   "to": "barracks",
+   "type": "requires",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "base",
+   "to": "factory",
+   "type": "requires",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "base",
+   "to": "airport",
+   "type": "requires",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  },
+  {
+   "from": "vehicle_recycle",
+   "to": "vehicle_units",
+   "type": "consumes",
+   "detail": "بترجّع جزء من التكلفة عند التخريد",
+   "evidence": [
+    "40407 · 2012-08-15 — https://www.40407.com/news/201208/132755.html"
+   ]
+  }
+ ],
+ "levels": {
+  "starLadder": "٨ نجوم لكل وحدة/مبنى — سلّم 天启坦克 كامل في research/chinese-original/",
+  "playerLevel": "شارة مستوى ١٤ على شاشة القاعدة — MlUPZrKSN9E ٠:٦٠ — media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg",
+  "baseLevel": "مستوى القاعدة = بوّابة السكان والتقنية وعدد المباني — 07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html",
+  "unlockOrder": "مركبات > طائرات > مشاة — 07073 · 2013-09-03 — https://www.07073.com/hjdz/gonglue/732534.html"
+ }
+}
