@@ -12,9 +12,12 @@
    "units": 23,
    "confirmed": 21,
    "single_source": 1,
-   "no_card": 1
+   "no_card": 1,
+   "ar_confirmed": 4,
+   "ar_candidate": 4
   },
-  "speed_scale_warning": "سرعات الطيارات النفّاثة (6/12/20) على مقاس مختلف عن الأرضي (0.6–1.8) — متستخدمش في حساب حركة"
+  "speed_scale_warning": "سرعات الطيارات النفّاثة (6/12/20) على مقاس مختلف عن الأرضي (0.6–1.8) — متستخدمش في حساب حركة",
+  "arabic_names_note": "الاسم العربي مؤكد ≠ الربط بالوحدة الصينية مؤكد. الحالات: confirmed / candidate_strong / candidate_weak / unknown. التفاصيل في names-glossary.md"
  },
  "units": [
   {
@@ -39,7 +42,10 @@
    },
    "card": "src_8star_inf_rifleman_juxia_20120629.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "المشاة",
+   "ar_name_status": "confirmed",
+   "ar_name_basis": "فريم أكاديمية عربي + صورة جندي بندقية"
   },
   {
    "id": "mg",
@@ -64,7 +70,10 @@
    "card": "src_8star_inf_mg_juxia_20120629.jpg",
    "src": 2,
    "conf": "confirmed",
-   "notes": "alt 191 (juxia 52337) — ت-١١، المستخدم 194"
+   "notes": "alt 191 (juxia 52337) — ت-١١، المستخدم 194",
+   "ar_name": "لواء الزحافات",
+   "ar_name_status": "candidate_weak",
+   "ar_name_basis": "جندي بحزام ذخيرة — مرشّح مزدوج مع 恐怖分子؛ الخانة التاسعة غير مقروءة"
   },
   {
    "id": "artillery",
@@ -88,7 +97,10 @@
    },
    "card": "src_8star_inf_artillery_juxia_20120629.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "لواء الصواريخ",
+   "ar_name_status": "candidate_strong",
+   "ar_name_basis": "قاذف على الكتف"
   },
   {
    "id": "flamer",
@@ -112,7 +124,10 @@
    },
    "card": "src_8star_inf_flamer_juxia_20120629.jpg",
    "src": 2,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "لواء النار",
+   "ar_name_status": "candidate_strong",
+   "ar_name_basis": "بدلة حماية بخرطوم وشنطة"
   },
   {
    "id": "terrorist",
@@ -137,7 +152,10 @@
    "card": "src_8star_inf_terrorist_juxia_20120629.jpg",
    "src": 3,
    "conf": "confirmed",
-   "notes": "10000 = ضربة واحدة مش /ث — مصدر صريح"
+   "notes": "10000 = ضربة واحدة مش /ث — مصدر صريح",
+   "ar_name": "قناص الدبابة",
+   "ar_name_status": "candidate_strong",
+   "ar_name_basis": "تعريب وظيفي — بيوصف الوظيفة (٨٠٪ ضد دبابات) مش الشخصية"
   },
   {
    "id": "sniper",
@@ -161,7 +179,10 @@
    },
    "card": "src_8star_sniper_juxia_20120705.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "قناص",
+   "ar_name_status": "confirmed",
+   "ar_name_basis": "بندقية قنص بمنظار"
   },
   {
    "id": "robot",
@@ -186,7 +207,10 @@
    "card": "src_8star_robot_juxia_20120629.jpg",
    "src": 3,
    "conf": "confirmed",
-   "notes": "المضاعف ضد المباني ٦٠٪ (تصحيح من ٢٠٪) — الوحيد اللي بيضرب طيران ١٠٠٪"
+   "notes": "المضاعف ضد المباني ٦٠٪ (تصحيح من ٢٠٪) — الوحيد اللي بيضرب طيران ١٠٠٪",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "مش في أكاديمية المشاة"
   },
   {
    "id": "medic",
@@ -205,7 +229,10 @@
    "counters": null,
    "card": "src_8star_inf_medic_juxia_20120629.jpg",
    "src": 2,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "الملكة",
+   "ar_name_status": "confirmed",
+   "ar_name_basis": "الوحيدة ست في التسعة"
   },
   {
    "id": "engineer",
@@ -224,7 +251,10 @@
    "counters": null,
    "card": "src_8star_inf_engineer_juxia_20120629.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": "البشمهندس",
+   "ar_name_status": "confirmed",
+   "ar_name_basis": "خوذة صفرا + مفتاح إنجليزي في الفريم العربي"
   },
   {
    "id": "lighttrack",
@@ -248,7 +278,10 @@
    },
    "card": "src_8star_lighttrack_juxia_20120629.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "rocketjeep",
@@ -273,7 +306,10 @@
    "card": "src_8star_rocketjeep_juxia_20120629.jpg",
    "src": 2,
    "conf": "confirmed",
-   "notes": "أسرع وحدة في اللعبة (1.8)"
+   "notes": "أسرع وحدة في اللعبة (1.8)",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "antiair",
@@ -298,7 +334,10 @@
    "card": "src_8star_antiair_juxia_20120629.jpg",
    "src": 4,
    "conf": "confirmed",
-   "notes": "من الوحدتين اللي بيضربوا طيران"
+   "notes": "من الوحدتين اللي بيضربوا طيران",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "grizzly",
@@ -322,7 +361,10 @@
    },
    "card": "src_8star_grizzly_juxia_20120629.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "v3",
@@ -347,7 +389,10 @@
    "card": "src_8star_v3_juxia_20120629.jpg",
    "src": 3,
    "conf": "confirmed",
-   "notes": "بيتغلب على المكنجي (399 > 345)"
+   "notes": "بيتغلب على المكنجي (399 > 345)",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "rhino",
@@ -372,7 +417,10 @@
    "card": "src_8star_rhino_juxia_20120629.jpg",
    "src": 3,
    "conf": "confirmed",
-   "notes": "3906 في كارتين — «3904» كان قراءة غلط"
+   "notes": "3906 في كارتين — «3904» كان قراءة غلط",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "killer",
@@ -396,7 +444,10 @@
    },
    "card": "src_8star_killer_manmankan_20130307.jpg",
    "src": 2,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "tianqi",
@@ -421,7 +472,10 @@
    "card": "src_8star_tianqi_manmankan_20130307.jpg",
    "src": 3,
    "conf": "confirmed",
-   "notes": "بناء 02س48د من الكارت الصيني؛ البانل العربي 02س12د (سؤال مفتوح)"
+   "notes": "بناء 02س48د من الكارت الصيني؛ البانل العربي 02س12د (سؤال مفتوح)",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "intruder",
@@ -445,7 +499,10 @@
    },
    "card": "src_8star_intruder_manmankan_20130307.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "wzhi",
@@ -469,7 +526,10 @@
    },
    "card": "src_8star_wzhi_manmankan_20130307.jpg",
    "src": 1,
-   "conf": "single_source"
+   "conf": "single_source",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "nighthawk",
@@ -493,7 +553,10 @@
    },
    "card": "src_8star_nighthawk_07073_20120928.jpg",
    "src": 4,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "thunder",
@@ -518,7 +581,10 @@
    "card": null,
    "src": 1,
    "conf": "no_card",
-   "notes": "أرقام من نص 5068 (2012-04-17) فقط — مفيش كارت"
+   "notes": "أرقام من نص 5068 (2012-04-17) فقط — مفيش كارت",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "blackhawk",
@@ -542,7 +608,10 @@
    },
    "card": "src_8star_blackhawk_manmankan_20130307.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   },
   {
    "id": "tiger",
@@ -566,7 +635,10 @@
    },
    "card": "src_8star_tiger_07073_20121128.jpg",
    "src": 3,
-   "conf": "confirmed"
+   "conf": "confirmed",
+   "ar_name": null,
+   "ar_name_status": "unknown",
+   "ar_name_basis": "الأكاديمية بتخص المشاة بس"
   }
  ]
 }
