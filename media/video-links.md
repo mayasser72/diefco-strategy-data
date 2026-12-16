@@ -35,3 +35,19 @@
 - https://www.youtube.com/watch?v=Xtg0NokWlr0
 - https://www.youtube.com/watch?v=khz2ySmteV4
 - https://apps.facebook.com/nidaharb/ (رجع 400 — تطبيق ٢٠١٢ اتقفل)
+
+## فيديوهات ٢٠١٢–٢٠١٣ اتفحصت جودتها برمجيًا (٢٠٢٦-١٢-١٦)
+
+فحصت `ytInitialPlayerResponse.adaptiveFormats` لكل فيديو، فالأرقام دي مؤكدة:
+
+| الفيديو | المدة | أقصى جودة | النتيجة |
+|---|---|---|---|
+| https://www.youtube.com/watch?v=J6zHRw5y1lM «طريقة هكر المدى» | ٧:١٧ | **٧٢٠p** | تسجيل شاشة، اللعبة في نافذة صغيرة → الأسماء مش مقروءة |
+| https://www.youtube.com/watch?v=T2LDFcnZ5-Y «هكر زيادة مدى دبابة الميجا» | ١٠:٢٥ | **٧٢٠p** | نفس المشكلة |
+| https://www.youtube.com/watch?v=2ipgS69ms18 «انزال ٦٠ دبابة ميغا» | ٣:٠٦ | **٧٢٠p** | فيه لقطة لوحة مركز التطوير (فريم محفوظ) |
+| https://www.youtube.com/watch?v=-c6CVj6Vu0E «زيادة مساحة الجيش» | ٢:٥٣ | **٧٢٠p** | — |
+| https://www.youtube.com/watch?v=mbSEfzOYqM0 «شلل دفاعات قاعدة العدو» | ٧:٢٨ | **٧٢٠p** | محتوى فيسبوك أكتر من اللعبة |
+| https://www.youtube.com/watch?v=QMEvVDQvKE8 (الأساسي) | ٢:٢٦ | **٤٨٠p فقط** | تأكيد إن مفيش نسخة أعلى |
+
+كمان لقيت مجموعة فيديوهات ٢٠١٣ للعبة الأصلية (هكر/شروحات) بالعناوين دي:
+`-c6CVj6Vu0E`, `1_5dqwN3wIk`, `BPwc9Of5VFU`, `CAn4qMh6Gmk`, `J6zHRw5y1lM`, `LzRr4bZ1R4k`, `MXvLpLNF0Ms`, `T2LDFcnZ5-Y`, `Zv-0AAlX8h0`, `euV-FRnbYtk`, `iCnGT4qzrhM`, `mbSEfzOYqM0`, `sVkKyefiQA0`, `yqYVlAjQiOo`, `2ipgS69ms18`.
