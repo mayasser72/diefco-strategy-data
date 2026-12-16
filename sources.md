@@ -99,3 +99,14 @@
 | https://qassimy.com/vb/node/479924 | ✅ اتقرأ | منشور بتاريخ **21-09-12 06:51 م**: «تم اطلاق النسخة التجريبية لنداء الحرب» + «200 قطعة ذهبية مجانا لفترة محدودة» + رابط apps.facebook.com/nidaharb + فيديو مدمج Xtg0NokWlr0 (الفيديو ده دلوقتي **Not Found**) |
 | https://fmisr.com/showthread.php?t=445638 | ❌ 403 | مفيش قراءة مباشرة. ادعاء «جهاز تجسس من خانة المباني» و«زر انسحاب» لسه من ملخص البحث بس |
 | https://apps.facebook.com/nidaharb/ | ❌ 400 | التطبيق الأصلي مقفول |
+
+## اكتشاف أرشيفي: عميل اللعبة (٢٠٢٦-١٢-١٦)
+
+| المصدر | النتيجة | اللي أخدناه |
+|---|---|---|
+| http://web.archive.org/web/20120926015008/http://warcity.osood.com/ | ✅ لقطة شغالة | دومين الاستضافة ٢٠١٢ + `Thor.swf` + `Gameloader_f_0925.swf` + `RedAlert_AB_war2_092103.txt` + `locale=zh_CN` + `mapURL=war.redalert.com` |
+| http://web.archive.org/web/20130116111734/http://warcity.osood.com/ | ✅ | نسخة يناير ٢٠١٣: `Gameloader_f_010702.swf` + `RedAlert_AB_war2_123101.txt` |
+| http://web.archive.org/web/20130524170936/http://warcity.osood.com/ | ✅ | نسخة مايو ٢٠١٣: أصول على CloudFront + `Gameloader_f_5-22-15.swf` + `RedAlert_AB_war2_13041101.txt` + `gameURL=apps.facebook.com/nedaharb` |
+| http://web.archive.org/web/20121127085142/https://apps.facebook.com/nidaharb/ | ✅ | صفحة الكانفس ٢٠١٢ بتشاور على `warcity.osood.com` |
+| ملفات العميل (`RedAlert_AB_war2_*.txt`, `Thor.swf`, `Gameloader_f_*.swf`, `Combat_Handbook.v1.swf`) | ❌ 404 في الأرشيف | **مش محفوظة**. الدومين الأصلي مات، ودومين CloudFront مش موجود |
+| http://war.redalert.com/ | ❌ مفيش لقطات | دومين الخريطة |
