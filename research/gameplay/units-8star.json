@@ -14,7 +14,8 @@
    "single_source": 1,
    "no_card": 1,
    "ar_confirmed": 4,
-   "ar_candidate": 4
+   "ar_candidate": 4,
+   "ar_missing": 1
   },
   "speed_scale_warning": "سرعات الطيارات النفّاثة (6/12/20) على مقاس مختلف عن الأرضي (0.6–1.8) — متستخدمش في حساب حركة",
   "arabic_names_note": "الاسم العربي مؤكد ≠ الربط بالوحدة الصينية مؤكد. الحالات: confirmed / candidate_strong / candidate_weak / unknown. التفاصيل في names-glossary.md"
@@ -72,8 +73,8 @@
    "conf": "confirmed",
    "notes": "alt 191 (juxia 52337) — ت-١١، المستخدم 194",
    "ar_name": "لواء الزحافات",
-   "ar_name_status": "candidate_weak",
-   "ar_name_basis": "جندي بحزام ذخيرة — مرشّح مزدوج مع 恐怖分子؛ الخانة التاسعة غير مقروءة"
+   "ar_name_status": "candidate_strong",
+   "ar_name_basis": "مطابقة بصرية: قبعة حمرا + حزام ذخيرة مايل + رشاش بحزام ذخيرة"
   },
   {
    "id": "artillery",
@@ -209,8 +210,8 @@
    "conf": "confirmed",
    "notes": "المضاعف ضد المباني ٦٠٪ (تصحيح من ٢٠٪) — الوحيد اللي بيضرب طيران ١٠٠٪",
    "ar_name": null,
-   "ar_name_status": "unknown",
-   "ar_name_basis": "مش في أكاديمية المشاة"
+   "ar_name_status": "name_missing_elimination",
+   "ar_name_basis": "الخانة التاسعة مقفولة واسمها غير مقروء — التعيين بالاستبعاد مش قراءة"
   },
   {
    "id": "medic",
