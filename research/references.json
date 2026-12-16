@@ -1,0 +1,274 @@
+{
+  "collection": "نداء الحرب | فيسبوك",
+  "date": "2026-12-16",
+  "scope": "مرجع بصري وبحثي. اللقطات ليست ملفات نماذج أو حزمة رسوم جاهزة لإعادة الاستخدام.",
+  "references": [
+    {
+      "id": "base",
+      "file": "Images/01-base.jpg",
+      "source": "https://www.arabmmo.com/gamelistar/screenshots/0/images_subdomain/076023edc9187cf1ac1f1163470e479a.jpg",
+      "caption": "القاعدة والإرشاد",
+      "notes": "أرض عشبية زيتونية ومنظور علوي مائل. وحدات صغيرة بالمقارنة مع المباني وتباين واضح بين الأرض والمعدن."
+    },
+    {
+      "id": "battle",
+      "file": "Images/02-battle.jpg",
+      "source": "https://www.arabmmo.com/gamelistar/screenshots/8/images_subdomain/88a199611ac2b85bd3f76e8ee7e55650.jpg",
+      "caption": "ساحة اللعب",
+      "notes": "أشجار متفرقة ومساحات مفتوحة ومؤشرات بصرية صغيرة وألوان للتمييز بين الفرق."
+    },
+    {
+      "id": "resources",
+      "file": "Images/03-resources.jpg",
+      "source": "https://www.arabmmo.com/www/2012/09/27/images_subdomain/nidaharb7.jpg",
+      "caption": "دليل الموارد",
+      "notes": "مرجع لنوعَي المورد وطريقة الجمع. هذه صورة تعليمية وليست شاشة لعب كاملة."
+    }
+  ],
+  "observations": {
+    "player": "تتغير الأرض حسب الفصل حسب ذاكرة اللاعب. يفضل أرضًا متصلة دون طرق بين المباني. لا يعتمد التصور المولّد في المحادثة.",
+    "verified": "أرض عشبية في تسجيلات 2012 وأرض رمادية ثلجية في تسجيلات 2013.",
+    "unknown": "عدد الفصول ومواعيد التبديل، المحرك واللغة، طريقة إنتاج الرسوم والأصوات الأصلية."
+  },
+  "videos": [
+    {
+      "id": "Xs93D_RTRxM",
+      "title": "رد الهجوم",
+      "date": "20 أكتوبر 2012",
+      "notes": [
+        {
+          "seconds": 3,
+          "description": "أرض عشبية متدرجة، بنايات معدنية متقاربة وأحجام صغيرة للأفراد.",
+          "url": "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=3s"
+        },
+        {
+          "seconds": 93,
+          "description": "دوائر تحديد خضراء وأشرطة حالة مجزأة ومجموعات مرقمة.",
+          "url": "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=93s"
+        },
+        {
+          "seconds": 214,
+          "description": "دخان فوق المباني وآثار باقية على الأرض.",
+          "url": "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=214s"
+        }
+      ]
+    },
+    {
+      "id": "QMEvVDQvKE8",
+      "title": "مشهد أطراف الخريطة",
+      "date": "26 نوفمبر 2012",
+      "notes": [
+        {
+          "seconds": 89,
+          "description": "أشجار متناثرة، قوس برتقالي، وبطاقات جانبية. وظيفة القوس غير محسومة.",
+          "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8&t=89s"
+        }
+      ]
+    },
+    {
+      "id": "Dmr16VB9Axc",
+      "title": "معركة داخل قاعدة",
+      "date": "13 ديسمبر 2012",
+      "notes": [
+        {
+          "seconds": 96,
+          "description": "أرض عشبية وآثار ضرر وأعمدة دخان ولهب موضعي ومؤشرات علوية.",
+          "url": "https://www.youtube.com/watch?v=Dmr16VB9Axc&t=96s"
+        }
+      ]
+    },
+    {
+      "id": "f4hzgzIMB5c",
+      "title": "نداء الحرب",
+      "date": "30 ديسمبر 2012",
+      "notes": [
+        {
+          "seconds": 11,
+          "description": "تقرير فوز وقيمتان لغنائم الموارد وخيار عودة.",
+          "url": "https://www.youtube.com/watch?v=f4hzgzIMB5c&t=11s"
+        },
+        {
+          "seconds": 107,
+          "description": "قاعدة مزدحمة، قائمة أعمال على الجانب وتحذير طاقة.",
+          "url": "https://www.youtube.com/watch?v=f4hzgzIMB5c&t=107s"
+        }
+      ]
+    },
+    {
+      "id": "KUdxNTXJ34w",
+      "title": "طريقة لعب نداء الحرب",
+      "date": "19 أغسطس 2013",
+      "notes": [
+        {
+          "seconds": 6,
+          "description": "تقديم القصة عبر مرشدة وحوار عن استرداد القاعدة.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=6s"
+        },
+        {
+          "seconds": 42,
+          "description": "مؤشر تفاعلي على أرض رمادية ذات حواف ثلجية.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=42s"
+        },
+        {
+          "seconds": 83,
+          "description": "طلب إعادة برمجة مركز القيادة.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=83s"
+        },
+        {
+          "seconds": 165,
+          "description": "تعليمات سحب المشهد وتعيين مجموعات التحكم بالأرقام.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=165s"
+        },
+        {
+          "seconds": 247,
+          "description": "عودة إلى القاعدة مع مهام جانبية وشريط موارد.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=247s"
+        },
+        {
+          "seconds": 329,
+          "description": "عرض لتسريع التطوير بعملة.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=329s"
+        },
+        {
+          "seconds": 370,
+          "description": "خيارات مرتبطة بمبنى الطاقة.",
+          "url": "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=370s"
+        }
+      ]
+    },
+    {
+      "id": "S1H_wRb2pZU",
+      "title": "شرح كيفية اللعب على فيسبوك",
+      "date": "1 نوفمبر 2013",
+      "notes": [
+        {
+          "seconds": 26,
+          "description": "قائمة المعسكر وطابور تدريب ومؤشر للسعة.",
+          "url": "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=26s"
+        },
+        {
+          "seconds": 38,
+          "description": "تحذير بانخفاض الطاقة فوق القاعدة.",
+          "url": "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=38s"
+        },
+        {
+          "seconds": 53,
+          "description": "اختلاف مواقع المباني داخل المشهد عند تحريك العرض.",
+          "url": "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=53s"
+        },
+        {
+          "seconds": 89,
+          "description": "شريط الأصدقاء وزر الزيارة.",
+          "url": "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=89s"
+        },
+        {
+          "seconds": 142,
+          "description": "تقرير نهاية هجمة لم تنجح والعودة للرئيسية.",
+          "url": "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=142s"
+        }
+      ]
+    },
+    {
+      "id": "b6RK9OtHDJo",
+      "title": "تصوير القواعد",
+      "date": "تسجيل مجتمعي",
+      "notes": [
+        {
+          "seconds": 34,
+          "description": "جزء من قاعدة كثيفة خلف قائمة النظام. يصلح لتأكيد شكل عام فقط.",
+          "url": "https://www.youtube.com/watch?v=b6RK9OtHDJo&t=34s"
+        }
+      ]
+    },
+    {
+      "id": "4HgNPxPprqU",
+      "title": "الدرس الأول",
+      "date": "تسجيل مجتمعي",
+      "notes": [
+        {
+          "seconds": 83,
+          "description": "تحديد مجموعة على الخريطة الثلجية.",
+          "url": "https://www.youtube.com/watch?v=4HgNPxPprqU&t=83s"
+        },
+        {
+          "seconds": 198,
+          "description": "ظهور مساحات بيضاء أسفل بعض المباني. لا أجزم بسببها.",
+          "url": "https://www.youtube.com/watch?v=4HgNPxPprqU&t=198s"
+        }
+      ]
+    }
+  ],
+  "links": [
+    "https://www.arabmmo.com/content/2012-09-27/20120927010518451.html",
+    "https://www.arabmmo.com/gamelist_subdomain/g/nidaharb.html",
+    "https://www.arabmmo.com/www/2012/09/27/images_subdomain/nidaharb7.jpg",
+    "https://www.arabmmo.com/gamelistar/screenshots/0/images_subdomain/076023edc9187cf1ac1f1163470e479a.jpg",
+    "https://www.arabmmo.com/gamelistar/screenshots/8/images_subdomain/88a199611ac2b85bd3f76e8ee7e55650.jpg",
+    "https://wahatalarab.blogspot.com/2013/08/nidaa-al-harb.html?m=1",
+    "https://bramej.own0.com/f44-فديوهات-لعبة-نداء-الحرب-على-فيس-بوك",
+    "https://www.pocketgamer.biz/saudi-arabia-uae-and-iraq-are-key-markets-says-mena-specialist-babil/",
+    "https://www.stillfront.com/en/stillfront-group-ab-babil-games-launches-nida-harb-3-empire-of-steel-2/",
+    "https://www.globenewswire.com/news-release/2018/08/28/1557272/0/en/Stillfront-Babil-Games-announces-global-version-of-Nida-Harb-III.html",
+    "https://www.stillfront.com/en/wp-content/uploads/sites/2/2020/04/stillfront-kixeye-and-babil-games-part-of-stillfront-group-announces-the-launch-of-war-storm-200429.pdf",
+    "https://gamesbeat.com/kixeyes-war-commander-brings-real-time-strategy-to-facebook-gaming/",
+    "https://www.chuapp.com/?a=index&c=Article&id=32499",
+    "https://www.gamespress.com/KIXEYE-LAUNCHES-WAR-COMMANDER-PUBLIC-BETA-FOR-FACEBOOK",
+    "https://www.wipo.int/wipolex/ar/legislation/details/22066",
+    "https://babilgames.com/contact-us/",
+    "https://vercel.com/docs/git",
+    "https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository",
+    "https://vercel.com/changelog/protect-production-deployments-for-free-on-every-plan",
+    "https://vercel.com/docs/functions/websockets",
+    "https://vercel.com/docs/plans/hobby",
+    "https://vercel.com/changelog/higher-defaults-and-limits-for-vercel-functions-running-fluid-compute",
+    "https://docs.phaser.io/phaser/getting-started/what-is-phaser",
+    "https://docs.colyseus.io/",
+    "https://docs.colyseus.io/scalability",
+    "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+    "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=3s",
+    "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=93s",
+    "https://www.youtube.com/watch?v=Xs93D_RTRxM&t=214s",
+    "https://www.youtube.com/watch?v=QMEvVDQvKE8&t=89s",
+    "https://www.youtube.com/watch?v=Dmr16VB9Axc&t=96s",
+    "https://www.youtube.com/watch?v=f4hzgzIMB5c&t=11s",
+    "https://www.youtube.com/watch?v=f4hzgzIMB5c&t=107s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=6s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=42s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=83s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=165s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=247s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=329s",
+    "https://www.youtube.com/watch?v=KUdxNTXJ34w&t=370s",
+    "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=26s",
+    "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=38s",
+    "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=53s",
+    "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=89s",
+    "https://www.youtube.com/watch?v=S1H_wRb2pZU&t=142s",
+    "https://www.youtube.com/watch?v=b6RK9OtHDJo&t=34s",
+    "https://www.youtube.com/watch?v=4HgNPxPprqU&t=83s",
+    "https://www.youtube.com/watch?v=4HgNPxPprqU&t=198s",
+    "https://www.youtube.com/watch?v=AP6HivUSgX8&t=78s",
+    "https://www.youtube.com/watch?v=DvEcteyafKQ&t=62s",
+    "https://www.youtube.com/watch?v=Xtg0NokWlr0&t=0s",
+    "https://www.youtube.com/watch?v=khz2ySmteV4&t=0s",
+    "https://www.youtube.com/watch?v=O-SSmMkGGE0",
+    "https://www.youtube.com/watch?v=g3ZHY5SUOa0&t=3s",
+    "https://www.youtube.com/watch?v=g3ZHY5SUOa0&t=94s",
+    "https://www.youtube.com/watch?v=xxs6Pgr7I5M",
+    "https://www.arabmmo.com/content/2012-11-27/20121127024835366.html",
+    "https://www.equitynet.com/c/babil-games",
+    "https://www.youtube.com/watch?v=WwnVGmBcIG0",
+    "https://www.youtube.com/watch?v=yn1vRnob3eE",
+    "https://www.youtube.com/watch?v=IihQTe0yFc8",
+    "https://www.youtube.com/watch?v=mDABAoQKyK4",
+    "https://www.prnewswire.com/news-releases/war-commander-launches-live-battles-to-conquer-competitive-multiplayer-games-for-browser-174759801.html",
+    "https://qccdata.qichacha.com/ReportData/PDF/e9b294b711b56efa230aa0b79c27a666.pdf#page=130",
+    "https://www.copyright.gov/help/faq/faq-fairuse.html",
+    "https://vercel.com/changelog/websocket-support-is-now-generally-available",
+    "https://vercel.com/kb/guide/real-time-chat-websockets",
+    "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+    "https://apps.facebook.com/nidaharb/"
+  ]
+}
