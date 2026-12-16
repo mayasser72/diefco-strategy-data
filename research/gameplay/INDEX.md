@@ -65,3 +65,20 @@
 - درجة الثقة: مقروء من الفريم / استنتاج
 - إزاي تتحول لكود: <خطوة تنفيذ محددة>
 ```
+
+## ٦) الربط بسكيما المهندس (`src/data/spec/`)
+
+اتقريت الملفات الخمسة و`docs/analysis-intake.md`. كل ملاحظة من هنا ورايح بتتكتب مربوطة بمفتاح من السكيما.
+
+**الملف الجاهز للدمج:** `research/gameplay/spec-intake.json` — فيه سطور حقيقية للخمس ملفات:
+- `ui-states`: ٣ شاشات (`base_view_2012` **verified: true** لأنها اتشافت في ٣ فريمات مستقلة · `academy_2012` · `development_2012`).
+- `terrain`: `green` · `ice` · `road` + سيزون `winter` بـ`kindOverrides: {green: ice}`.
+- `sounds`: ٧ مفاتيح (tower_fire · tower_aa_fire · building_damage · building_collapse · unit_engine_move · ui_panel_open · ui_button_click) — الوصف `TODO` لحد ما يوصل الصوت.
+- `destruction`: ٤ بروفايلات (building / turret / infantry / vehicle) بمرحلة واحدة مؤكدة بس.
+- `animations`: ٤ كليبات بمفاتيح `defId` الحقيقية من `economy.json` و`balance.json` — كل الأرقام `null` لحد ما نعمل عدّ الفريمات.
+
+**حقول ناقصة في السكيما (محتاجة إضافة من المهندس):**
+1. `terrain.json`: مفيش حقل لمقاس البلاطة بالبكسل ولا نسبة الإسقاط الأيزومتري. عندي قياس: **الخانة ≈ ٢٧–٢٨px عند ١٢٧٦×٧٢٠**. محتاج `tilePx` و`isoRatio`.
+2. `ui-states.json`: عنصر الواجهة مالوش هندسة (`anchor` نص بس). عشان التخطيط يتعاد بالظبط محتاج `rect` أو `sizePct` + `offset`.
+3. `destruction.json`: مفيش حقل للبقع المحروقة اللي بتفضل على الأرض بعد القصف (شفتها في فريم الهجوم). محتاج `groundDecal`.
+4. `sounds.json`: مفيش حقل لطبقات الصوت (ضربة + ذيل + صدى) ولا عددها. محتاج `layers`.

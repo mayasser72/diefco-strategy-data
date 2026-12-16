@@ -1,0 +1,555 @@
+{
+ "note": "تحليل جاهز للدمج في src/data/spec/. كل سطر فيه source، وverified=false إلا لو اتشاف في فريمين مستقلين. الحقول غير المتحققة null أو TODO. المعرّفات من src/data/economy.json و src/data/balance.json.",
+ "generatedFrom": [
+  "docs/analysis-intake.md",
+  "src/data/spec/*.json"
+ ],
+ "animations": {
+  "clips": [
+   {
+    "id": "defense_tower_attack",
+    "target": "defense_tower",
+    "targetKind": "turret",
+    "state": "attack",
+    "frames": null,
+    "fps": null,
+    "loop": false,
+    "directions": null,
+    "sheet": null,
+    "frameSize": null,
+    "events": [],
+    "source": "TODO: محتاج فريمات كل ٠٫١ث على برج وهو بيضرب — guFFwZYZ-Wc ٠:٢١ (`media/frames/gp_measure_guFFwZYZ-Wc_021s_grid.png`)",
+    "verified": false
+   },
+   {
+    "id": "auto_mg_tower_attack",
+    "target": "auto_mg_tower",
+    "targetKind": "turret",
+    "state": "attack",
+    "frames": null,
+    "fps": null,
+    "loop": false,
+    "directions": null,
+    "sheet": null,
+    "frameSize": null,
+    "events": [],
+    "source": "TODO — نفس الشيء",
+    "verified": false
+   },
+   {
+    "id": "rifleman_move",
+    "target": "rifleman",
+    "targetKind": "unit",
+    "state": "move",
+    "frames": null,
+    "fps": null,
+    "loop": true,
+    "directions": null,
+    "sheet": null,
+    "frameSize": null,
+    "events": [],
+    "source": "TODO: محتاج فريمات جندي بيمشي",
+    "verified": false
+   },
+   {
+    "id": "grizzly_move",
+    "target": "grizzly",
+    "targetKind": "unit",
+    "state": "move",
+    "frames": null,
+    "fps": null,
+    "loop": true,
+    "directions": null,
+    "sheet": null,
+    "frameSize": null,
+    "events": [],
+    "source": "TODO",
+    "verified": false
+   }
+  ]
+ },
+ "sounds": {
+  "events": [
+   {
+    "key": "tower_fire",
+    "group": "combat",
+    "description": "TODO: محتاج مسار صوت — شوف research/gameplay/audio-catalog.md",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "linear",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "animation:defense_tower_attack:muzzle"
+    ],
+    "source": "guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "tower_aa_fire",
+    "group": "combat",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "linear",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "animation:auto_mg_tower_attack:muzzle"
+    ],
+    "source": "guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "building_damage",
+    "group": "destruction",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "linear",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "destruction:building_default:stage"
+    ],
+    "source": "guFFwZYZ-Wc ٠:٤٩ (`media/frames/gp_attack-base2_guFFwZYZ-Wc_049s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "building_collapse",
+    "group": "destruction",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "linear",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "destruction:building_default:final"
+    ],
+    "source": "guFFwZYZ-Wc ٠:٤٩ (`media/frames/gp_attack-base2_guFFwZYZ-Wc_049s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "unit_engine_move",
+    "group": "movement",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "linear",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": true,
+    "durationMs": null,
+    "triggers": [
+     "state:move"
+    ],
+    "source": "guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "ui_panel_open",
+    "group": "ui",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "none",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "ui:build_menu:open"
+    ],
+    "source": "MlUPZrKSN9E ٠:٦٠ (`media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg`)",
+    "verified": false
+   },
+   {
+    "key": "ui_button_click",
+    "group": "ui",
+    "description": "TODO",
+    "variants": 1,
+    "gainDb": null,
+    "attenuation": {
+     "model": "none",
+     "refDistance": null,
+     "maxDistance": null,
+     "rolloff": null
+    },
+    "loop": false,
+    "durationMs": null,
+    "triggers": [
+     "ui:any_button:click"
+    ],
+    "source": "MlUPZrKSN9E ٠:٦٠ (`media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg`)",
+    "verified": false
+   }
+  ]
+ },
+ "destruction": {
+  "profiles": [
+   {
+    "id": "building_default",
+    "targetKind": "building",
+    "appliesTo": [],
+    "stages": [
+     {
+      "order": 1,
+      "hpFraction": 1.0,
+      "visual": "سليم — المبنى كامل بدون بقع",
+      "debris": null,
+      "smoke": null,
+      "fire": null,
+      "particles": [],
+      "sound": null,
+      "animation": null
+     }
+    ],
+    "finalState": {
+     "rubble": null,
+     "staysOnMap": null,
+     "blocksFootprint": null
+    },
+    "source": "مرحلة واحدة مؤكدة بس — الباقي محتاج فريمات كل ٠٫٥ث. guFFwZYZ-Wc ٠:٤٩ (`media/frames/gp_attack-base2_guFFwZYZ-Wc_049s.jpg`)",
+    "verified": false
+   },
+   {
+    "id": "turret_default",
+    "targetKind": "turret",
+    "appliesTo": [
+     "defense_tower",
+     "aa_tower",
+     "auto_mg_tower",
+     "patriot_ground"
+    ],
+    "stages": [
+     {
+      "order": 1,
+      "hpFraction": 1.0,
+      "visual": "سليم — القبة/الماسورة كاملة",
+      "debris": null,
+      "smoke": null,
+      "fire": null,
+      "particles": [],
+      "sound": null,
+      "animation": null
+     }
+    ],
+    "finalState": {
+     "rubble": null,
+     "staysOnMap": null,
+     "blocksFootprint": null
+    },
+    "source": "TODO — الأبراج في الفريمات سليمة وبتضرب. guFFwZYZ-Wc ٠:٢١ (`media/frames/gp_measure_guFFwZYZ-Wc_021s_grid.png`)",
+    "verified": false
+   },
+   {
+    "id": "infantry_default",
+    "targetKind": "infantry",
+    "appliesTo": [],
+    "stages": [
+     {
+      "order": 1,
+      "hpFraction": 1.0,
+      "visual": "سليم",
+      "debris": null,
+      "smoke": null,
+      "fire": null,
+      "particles": [],
+      "sound": null,
+      "animation": null
+     }
+    ],
+    "finalState": {
+     "rubble": null,
+     "staysOnMap": null,
+     "blocksFootprint": null
+    },
+    "source": "TODO: مفيش فريم موت مشاة لسه",
+    "verified": false
+   },
+   {
+    "id": "vehicle_default",
+    "targetKind": "vehicle",
+    "appliesTo": [],
+    "stages": [
+     {
+      "order": 1,
+      "hpFraction": 1.0,
+      "visual": "سليم",
+      "debris": null,
+      "smoke": null,
+      "fire": null,
+      "particles": [],
+      "sound": null,
+      "animation": null
+     }
+    ],
+    "finalState": {
+     "rubble": null,
+     "staysOnMap": null,
+     "blocksFootprint": null
+    },
+    "source": "TODO",
+    "verified": false
+   }
+  ]
+ },
+ "terrain": {
+  "kinds": [
+   {
+    "id": "green",
+    "nameAr": "أرض خضراء",
+    "passable": true,
+    "buildable": true,
+    "speedFactor": null,
+    "tiles": {
+     "summer": "TODO"
+    },
+    "blendEdges": true,
+    "decals": [],
+    "source": "guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   },
+   {
+    "id": "ice",
+    "nameAr": "منطقة جليدية",
+    "passable": true,
+    "buildable": null,
+    "speedFactor": null,
+    "tiles": {
+     "winter": "TODO"
+    },
+    "blendEdges": true,
+    "decals": [],
+    "source": "MlUPZrKSN9E ٠:٦٠ (`media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg`)",
+    "verified": false
+   },
+   {
+    "id": "road",
+    "nameAr": "طريق أسفلت",
+    "passable": true,
+    "buildable": null,
+    "speedFactor": null,
+    "tiles": {},
+    "blendEdges": true,
+    "decals": [],
+    "source": "guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   }
+  ],
+  "seasons": [
+   {
+    "id": "winter",
+    "nameAr": "الشتا",
+    "kindOverrides": {
+     "green": "ice"
+    },
+    "ambientSound": null,
+    "particles": [],
+    "source": "كلام محمد ٢٠٢٦-١٢-١٦ («في منطقة جليدية وفي منطقة خضراء حسب السيزون») + أرض جليدية في MlUPZrKSN9E ٠:٦٠ (`media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg`) مقابل خضراء في guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`)",
+    "verified": false
+   }
+  ]
+ },
+ "ui-states": {
+  "screens": [
+   {
+    "id": "base_view_2012",
+    "titleAr": null,
+    "titleSource": "مفيش عنوان على الشاشة",
+    "layout": {
+     "grid": null,
+     "cardAspect": null,
+     "panelAspect": null,
+     "tabs": [],
+     "detailPanel": false
+    },
+    "elements": [
+     {
+      "id": "player_card",
+      "kind": "portrait",
+      "anchor": "top-left",
+      "order": 1,
+      "visibleWhen": null
+     },
+     {
+      "id": "resources",
+      "kind": "label",
+      "anchor": "below-player-card",
+      "order": 2,
+      "visibleWhen": null
+     },
+     {
+      "id": "hq_progress",
+      "kind": "bar",
+      "anchor": "below-resources",
+      "order": 3,
+      "visibleWhen": null
+     },
+     {
+      "id": "enemy_card",
+      "kind": "portrait",
+      "anchor": "right-of-resources",
+      "order": 4,
+      "visibleWhen": null
+     },
+     {
+      "id": "build_menu",
+      "kind": "button",
+      "anchor": "right-edge",
+      "order": 5,
+      "visibleWhen": null
+     },
+     {
+      "id": "unit_roster",
+      "kind": "grid",
+      "anchor": "left-edge",
+      "order": 6,
+      "visibleWhen": "battle"
+     },
+     {
+      "id": "chat_log",
+      "kind": "label",
+      "anchor": "bottom-left",
+      "order": 7,
+      "visibleWhen": null
+     },
+     {
+      "id": "bottom_right_panel",
+      "kind": "bar",
+      "anchor": "bottom-right",
+      "order": 8,
+      "visibleWhen": null
+     }
+    ],
+    "states": [
+     {
+      "id": "selected",
+      "visual": "حلقة خضراء بيضاوية تحت الوحدة المختارة"
+     }
+    ],
+    "source": "MlUPZrKSN9E ٠:٦٠ (`media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg`) · guFFwZYZ-Wc ٠:٢٤ (`media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg`) · guFFwZYZ-Wc ٠:٢١ (`media/frames/gp_measure_guFFwZYZ-Wc_021s_grid.png`) (٣ فريمات مستقلة)",
+    "verified": true
+   },
+   {
+    "id": "academy_2012",
+    "titleAr": "أكاديمية التدريب",
+    "titleSource": "`media/frames/academy-2012-panel_QMEvVDQvKE8_107s_zoom.png`",
+    "layout": {
+     "grid": {
+      "cols": 4,
+      "rows": null
+     },
+     "cardAspect": null,
+     "panelAspect": null,
+     "tabs": [],
+     "detailPanel": false
+    },
+    "elements": [
+     {
+      "id": "unit_name",
+      "kind": "label",
+      "anchor": "above-card",
+      "order": 1,
+      "visibleWhen": null
+     },
+     {
+      "id": "portrait",
+      "kind": "portrait",
+      "anchor": "card",
+      "order": 2,
+      "visibleWhen": null
+     },
+     {
+      "id": "stars",
+      "kind": "stars",
+      "anchor": "under-card",
+      "order": 3,
+      "visibleWhen": null
+     }
+    ],
+    "states": [
+     {
+      "id": "locked",
+      "visual": "سيلويت رمادي بدون تفاصيل + الاسم مقروء"
+     },
+     {
+      "id": "selected",
+      "visual": "TODO"
+     }
+    ],
+    "source": "`academy-2012-names_QMEvVDQvKE8_107s_zoom.png` — عدد الصفوف غير محسوم (conflicts #٢)",
+    "verified": false
+   },
+   {
+    "id": "development_2012",
+    "titleAr": "مركز التطوير",
+    "titleSource": "`media/frames/development-center-2012-panel_zoom.png`",
+    "layout": {
+     "grid": {
+      "cols": 4,
+      "rows": null
+     },
+     "cardAspect": null,
+     "panelAspect": null,
+     "tabs": [
+      "قوات جوّية",
+      "قوات بريّة"
+     ],
+     "detailPanel": false
+    },
+    "elements": [
+     {
+      "id": "unit_name",
+      "kind": "label",
+      "anchor": "above-card",
+      "order": 1,
+      "visibleWhen": null
+     },
+     {
+      "id": "portrait",
+      "kind": "portrait",
+      "anchor": "card",
+      "order": 2,
+      "visibleWhen": null
+     }
+    ],
+    "states": [
+     {
+      "id": "locked",
+      "visual": "سيلويت رمادي"
+     }
+    ],
+    "source": "`development-center-2012-names_zoom.png`",
+    "verified": false
+   }
+  ]
+ }
+}
