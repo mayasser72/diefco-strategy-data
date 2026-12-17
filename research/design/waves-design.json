@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "توزيع الطيران على موجات الحدث — تصميم مقترح",
+  "generated": "2026-12-17",
+  "rules": [
+   "التكوين الموثّق في waves.json ما اتغيّرش",
+   "أي طيران مضاف هنا تصميم مقترح إلا اللي معلّم موثّق"
+  ]
+ },
+ "documented_air": [
+  {
+   "event": "elite_defense",
+   "wave": 13,
+   "unit": "nighthawk",
+   "zh": "夜鹰直升机",
+   "count": 5,
+   "source": "juxia 57276 (2012-08-31)",
+   "conf": "موثّق"
+  },
+  {
+   "event": "elite_defense",
+   "wave": 14,
+   "unit": "nighthawk",
+   "zh": "夜鹰直升机",
+   "count": null,
+   "source": "juxia 57276 (2012-08-31)",
+   "conf": "موثّق"
+  },
+  {
+   "event": "kirov_event",
+   "wave": 15,
+   "unit": "kirov",
+   "zh": "基洛夫",
+   "count": null,
+   "source": "manmankan · juxia",
+   "conf": "موثّق"
+  },
+  {
+   "event": "kirov_event",
+   "wave": 20,
+   "unit": "kirov",
+   "zh": "基洛夫",
+   "count": null,
+   "source": "manmankan · juxia",
+   "conf": "موثّق"
+  }
+ ],
+ "air_curve": {
+  "1-19": "مفيش 黑鹰",
+  "20-25": "黑鹰 + كيروف",
+  "26-30": "الأرضي بيقل والجوي أساسي",
+  "source": "manmankan 72"
+ },
+ "design_distribution": [
+  {
+   "wave": 8,
+   "unit": "nighthawk",
+   "count": 2,
+   "why": "أول ظهور عند تلت الحدث تقريبًا",
+   "conf": "تصميم مقترح"
+  },
+  {
+   "wave": 9,
+   "unit": "nighthawk",
+   "count": 3,
+   "why": "تصعيد",
+   "conf": "تصميم مقترح"
+  },
+  {
+   "wave": 11,
+   "unit": "nighthawk",
+   "count": 5,
+   "why": "تصعيد",
+   "conf": "تصميم مقترح"
+  },
+  {
+   "wave": 12,
+   "unit": "nighthawk",
+   "count": 5,
+   "why": "تصعيد",
+   "conf": "تصميم مقترح"
+  },
+  {
+   "wave": 13,
+   "unit": "nighthawk",
+   "count": 5,
+   "why": "زي الموثّق",
+   "conf": "موثّق"
+  },
+  {
+   "wave": 14,
+   "unit": "nighthawk",
+   "count": 5,
+   "why": "زي الموثّق",
+   "conf": "موثّق"
+  }
+ ],
+ "air_defense": [
+  {
+   "tower": "برج الرشاش",
+   "zh": "机枪塔",
+   "targets": "أرض وجو من المستوى الأول",
+   "range": "300-345",
+   "dps": 2820,
+   "source": "5068 19415 · 07073 684032 · 07073 598248",
+   "conf": "موثّق"
+  },
+  {
+   "tower": "باتريوت",
+   "zh": "爱国者",
+   "targets": "أرض بس لحد 10★، وبعدها جو",
+   "range": 498,
+   "dps": 765,
+   "dps_vs_air_after_lvl10": 2250,
+   "source": "5068 22618 · 5068 85945 · 07073 598248",
+   "conf": "موثّق"
+  }
+ ]
+}
