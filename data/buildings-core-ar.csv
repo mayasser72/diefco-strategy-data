@@ -1,0 +1,53 @@
+id,zh,ar,ar_source,class
+1,金属冶炼厂,مصهر المعادن,official_2017,Building1
+2,油井,آبار النفط,official_2017,Building2
+3,金属仓库,مستودع المعادن,official_2017,Building3
+4,石油仓库,مستودع النفط,official_2017,Building4
+5,地雷工厂,مصنع الألغام,official_2017,Building5
+6,发电厂,محطة الكهرباء,official_2017,Building6
+9,战车回收站,عربة سلة المحذوفات,official_2017,Building9
+10,Blueprints,مخططات,internal,Building10
+11,间谍卫星,قمر التجسس,official_2017,Building11
+13,空指部,مركز التحكم,official_2017,Building13
+14,指挥中心,مركز القيادة,official_2017,Building14
+17,围墙,جدران,official_2017,Building17
+18,空位,وقت الفراغ,official_2017,Building18
+19,作战演习室,غرفة المكافحة,official_2017,Building19
+20,爱国者对地导弹,صواريخ أرض-أرض,internal,Building20
+21,机枪塔,برج المدفع,official_2017,Building21
+22,机枪碉堡,مخبئ المدفع,official_2017,Building22
+23,Laser Cannon,مدفع ليزر,internal,Building23
+24,地雷,منجم,official_2017,Building24
+25,Tesla Coil,ملف تسلا,internal,Building25
+26,步兵训练营,معسكر تدريب المشاة,official_2017,Building26
+27,Outpost Command Center,مركز قيادة موقع متقدم,internal,Building27
+28,无线电接收器,جهاز إستقبال,official_2017,Building28
+29,兵营,ثكنة,official_2017,Building29
+30,战车工厂,مصنع الحرب,official_2017,Building30
+31,作战实验室,مختبر المعركة,official_2017,Building31
+33,Long Range Strike,ضربة بعيدة المدى,internal,Building33
+40,报废汽车,سيارات خردة,internal,Building40
+41,VIP机枪塔,برج رشاش VIP,internal,Building41
+42,配件中心,مركز الملحقات,internal,Building42
+43,佯攻对地导弹,صواريخ أرض-أرض وهمية,internal,Building43
+44,佯攻机枪塔,برج رشاش وهمي,internal,Building44
+45,战俘营,معسكر الأسرى,internal,Building45
+46,集团军营,ثكنة الجماعة,internal,Building46
+47,比萨斜塔,برج بيزا المائل,internal,Building47
+48,埃菲尔铁塔,برج إيفل,internal,Building48
+49,大本钟,بيغ بن,internal,Building49
+50,女神像,تمثال الحرية,internal,Building50
+51,红场,الساحة الحمراء,internal,Building51
+52,帝国大厦,مبنى إمباير ستيت,internal,Building52
+53,光棱塔,برج الليزر,internal,Building53
+54,VIP导弹塔,برج صواريخ VIP,internal,Building54
+55,战车控制器,وحدة تحكم المركبات,internal,Building55
+56,英雄中心,مركز الأبطال,internal,Building56
+57,万磁陀螺,الجيروسكوب المغناطيسي,internal,Building57
+58,英雄徽章雕塑,تمثال شعار الأبطال,internal,Building58
+59,战争学院,كلية الحرب,internal,Building59
+60,法国巨炮,المدفع الفرنسي العملاق,internal,Building60
+61,陷阱制造厂,مصنع الفخاخ,internal,Building61
+64,军备研究所,معهد التسليح,internal,Building64
+65,公会建筑,مبنى النقابة,internal,Building65
+66,实景树,شجرة ديكور,internal,Building66
