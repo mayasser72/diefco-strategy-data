@@ -17,12 +17,13 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **780** | **70,514** | `4b054ca00778686edef8a96c6018cf56d0d97b81e829cec77ceafbd1ee19e531` | أقسام ٢٤–٤٢ · مالك الملف وكيل الداتا · المدة = السيرفر |
+| `docs/verification-log.md` | **815** | **73,936** | `939e80e8113d62d659f43245c4b19ca89379b91f8fe0d77ba74bcbcd812b3f9e` | أقسام ٢٤–٤٣ · مالك الملف وكيل الداتا · المدة = السيرفر · maxCount=3 |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
 | `evidence/model-4c-enclosing-method.txt` | **110** | **3,152** | `426d626ccab49da05bce0ee902913ce56ea36d6699f4d0b5bd784f4c5a75c968` | توقيع `_-4VJ` (local2=param2) + مسار الـ`min` لـ`best_tf` + `NPC_TOTAL_AMOUNT` |
 | `evidence/model-6-panel-args-and-timer.txt` | **71** | **2,930** | `47f984cf3d1cf3f1bf557cf71e15164b8df63fd3369fa75e3b4fb24614f5b019` | `timer:int` · `count_tf = maxCount − _-3eG` · `leftTime_tf` = `param1:String` · `activityData` = `_-0gI` |
+| `evidence/model-7-maxcount-and-locale.txt` | **53** | **2,343** | `e0509b93457ef0214436748da734718143ff722d82e67248add589d4e89a25a1` | `maxCount=3`/`reqLevel=12` ×٨٣٥ · مفيش تكلفة · 403 على ملف اللغة |
 
 | # | الملف | ليه |
 |---|---|---|
