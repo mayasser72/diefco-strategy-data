@@ -1,0 +1,203 @@
+key,zh,line,ar_ours,en_ours,note
+building1_name,金属冶炼厂,675,مصهر المعادن,Metal Smelter,
+building2_name,油井,680,بئر نفط,Oil Well,
+building3_name,金属仓库,685,مستودع معادن,Metal Storage,
+building4_name,石油仓库,693,مستودع نفط,Oil Storage,
+building5_name,地雷工厂,700,مصنع الألغام,Mine Factory,
+building6_name,发电厂,707,محطة كهرباء,Power Plant,
+building7_name,地雷,714,لغم أرضي,Land Mine,
+building8_name,SPARE,722,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building9_name,战车回收站,729,ساحة تفكيك المركبات,Vehicle Junkyard,
+building10_name,Blueprints,739,مخططات,Blueprints,قيمة إنجليزية داخل الملف الصيني
+building11_name,间谍卫星,747,قمر تجسس,Spy Satellite,
+building12_name,SPARE,755,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building13_name,空指部,762,قيادة القوات الجوية,Air Command,
+building14_name,指挥中心,772,مركز القيادة,Command Center,
+building15_name,SPARE,777,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building16_name,SPARE,780,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building17_name,围墙,672,سور,Wall,
+building18_name,空位,674,مكان فارغ,Empty Slot,خانة غير مبنية
+building19_name,作战演习室,681,غرفة المناورات,War Games Room,
+building20_name,爱国者对地导弹,692,صواريخ أرض-أرض,Surface-to-Surface Missiles,اسم تجاري (باتريوت) في الأصل؛ ترجمنا الوصف لا العلامة
+building21_name,机枪塔,702,برج رشاش,Machine Gun Tower,
+building22_name,机枪碉堡,713,دشمة رشاشات,Machine Gun Bunker,
+building23_name,Laser Cannon,724,مدفع ليزر,Laser Cannon,قيمة إنجليزية داخل الملف الصيني
+building24_name,地雷,734,لغم أرضي,Land Mine,
+building25_name,Tesla Coil,742,ملف تسلا,Tesla Coil,قيمة إنجليزية داخل الملف الصيني
+building26_name,步兵训练营,750,معسكر تدريب المشاة,Infantry Training Camp,
+building27_name,Outpost Command Center,758,مركز قيادة موقع متقدم,Outpost Command Center,قيمة إنجليزية داخل الملف الصيني
+building28_name,无线电接收器,765,جهاز استقبال لاسلكي,Radio Receiver,
+building29_name,兵营,774,ثكنة,Barracks,
+building30_name,战车工厂,779,مصنع المركبات,War Factory,
+building31_name,作战实验室,788,مختبر العمليات,Battle Lab,
+building32_name,SPARE,676,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building33_name,Long Range Strike,684,ضربة بعيدة المدى,Long Range Strike,قيمة إنجليزية داخل الملف الصيني
+building34_name,Repair Shop,695,ورشة إصلاح,Repair Shop,قيمة إنجليزية داخل الملف الصيني
+building35_name,SPARE,705,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building36_name,SPARE,716,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building37_name,SPARE,727,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building38_name,SPARE,736,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building39_name,SPARE,744,(غير مستخدم),(spare),صف احتياطي غير مستخدم
+building40_name,报废汽车,752,سيارات خردة,Scrap Cars,
+building41_name,VIP机枪塔,768,برج رشاش VIP,VIP Machine Gun Tower,
+building42_name,配件中心,766,مركز الملحقات,Parts Center,
+building43_name,佯攻对地导弹,770,صواريخ أرض-أرض وهمية,Feint Surface Missiles,طُعم
+building44_name,佯攻机枪塔,785,برج رشاش وهمي,Feint MG Tower,طُعم
+building45_name,战俘营,790,معسكر الأسرى,POW Camp,
+building46_name,集团军营,793,ثكنة الجماعة,Group Camp,
+building47_name,比萨斜塔,686,برج بيزا المائل,Leaning Tower of Pisa,
+building48_name,埃菲尔铁塔,697,برج إيفل,Eiffel Tower,
+building49_name,大本钟,708,بيغ بن,Big Ben,
+building50_name,女神像,719,تمثال الحرية,Statue of Liberty,
+building51_name,红场,730,الساحة الحمراء,Red Square,
+building52_name,帝国大厦,737,مبنى إمباير ستيت,Empire State Building,
+building53_name,光棱塔,799,برج الليزر,Prism Tower,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_polishflag#)
+building54_name,VIP导弹塔,795,برج صواريخ VIP,VIP Missile Tower,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_swedishflag#)
+building55_name,战车控制器,797,وحدة تحكم المركبات,Vehicle Controller,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_turkishflag#)
+building56_name,英雄中心,668,مركز الأبطال,Heroes Center,
+building57_name,万磁陀螺,670,الجيروسكوب المغناطيسي,Magnetic Gyro,
+building58_name,英雄徽章雕塑,783,تمثال شعار الأبطال,Hero Emblem Statue,
+building59_name,战争学院,781,كلية الحرب,War College,
+building60_name,法国巨炮,679,المدفع الفرنسي العملاق,French Grand Cannon,
+building61_name,陷阱制造厂,801,مصنع الفخاخ,Trap Factory,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_austrianflag#)
+building62_name,静止陷阱,803,فخ التجميد,Freeze Trap,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_pirateflag#)
+building63_name,爆炸陷阱,805,فخ التفجير,Blast Trap,المفتاح متكرر؛ اتاخدت آخر قيمة (#b_peaceflag#)
+building64_name,军备研究所,807,معهد التسليح,Armament Institute,
+building65_name,公会建筑,809,مبنى النقابة,Guild Building,
+building66_name,实景树,811,شجرة ديكور,Decor Tree,
+unit2_name,步枪兵,815,حامل بندقية,Rifleman,
+unit3_name,机枪兵,817,رشاش,Machine Gunner,
+unit4_name,炮兵,819,مدفعي,Artilleryman,
+unit5_name,喷火兵,821,قاذف لهب,Flame Thrower,
+unit6_name,狙击手,823,قناص,Sniper,
+unit7_name,爆破兵,825,مفرقع,Demolition Man,
+unit8_name,工程师,827,مهندس,Engineer,
+unit9_name,医生,829,طبيب,Medic,
+unit10_name,轻型履带车,831,مركبة مجنزرة خفيفة,Light Tracked Vehicle,
+unit11_name,火箭越野车,833,عربة صواريخ,Rocket Buggy,
+unit12_name,防空车,835,مركبة دفاع جوي,Anti-Air Vehicle,
+unit13_name,V3火箭车,837,عربة صواريخ V3,V3 Rocket Launcher,
+unit14_name,灰熊坦克,839,دبابة غريزلي,Grizzly Tank,
+unit15_name,犀牛坦克,841,دبابة وحيد القرن,Rhino Tank,
+unit16_name,坦克杀手,843,قاتل الدبابات,Tank Buster,
+unit17_name,超级光棱坦克,845,دبابة الليزر الخارقة,Super Prism Tank,
+unit18_name,防空炮,847,مدفع دفاع جوي,Anti-Air Gun,
+unit19_name,干扰发射机,849,جهاز تشويش,Jammer,
+unit20_name,拦截机,851,طائرة اعتراضية,Interceptor,
+unit21_name,天启坦克,853,دبابة القيامة,Apocalypse Tank,
+unit22_name,入侵者战机,855,مقاتلة اقتحام,Intruder Jet,
+unit23_name,武装直升机,857,هليكوبتر مسلحة,Armed Helicopter,
+unit24_name,夜鹰直升机,859,هليكوبتر النسر الليلي,Night Hawk,
+unit25_name,UH-60黑鹰直升机,861,هليكوبتر UH-60 بلاك هوك,UH-60 Black Hawk,
+unit26_name,雷霆战机,863,مقاتلة الصاعقة,Thunderbolt Jet,
+unit27_name,黑鹰战机,865,مقاتلة النسر الأسود,Black Hawk Jet,
+unit28_name,恐怖机器人,867,روبوت مرعب,Terror Drone,
+unit29_name,虎式攻击机,869,طائرة هجومية نمر,Tiger Attack Craft,
+unit30_name,基洛夫飞艇,871,منطاد كيروف,Kirov Airship,
+unit31_name,扫雷战车,873,مركبة كاسحة ألغام,Mine Sweeper,
+unit32_name,黄金天启坦克,875,دبابة القيامة الذهبية,Golden Apocalypse,
+unit33_name,谭雅特种兵,877,تانيا,Tanya,اسم شخصية
+unit34_name,磁暴坦克,879,دبابة تسلا,Tesla Tank,
+unit35_name,黄金磁暴坦克,881,دبابة تسلا الذهبية,Golden Tesla Tank,
+unit36_name,年兽,883,وحش العام,New Year Beast,
+unit37_name,年兽,885,وحش العام,New Year Beast,
+unit38_name,中国对空特种兵,887,قوات خاصة صينية مضادة للجو,Chinese AA Commando,
+unit42_name,末日天启坦克,889,دبابة القيامة النهائية,Doomsday Apocalypse,
+unit43_name,雷神机甲,891,روبوت ثور,Thor Mech,
+unit44_name,空中堡垒,893,حصن جوي,Flying Fortress,
+unit45_name,猛犸坦克,912,دبابة الماموث,Mammoth Tank,
+unit46_name,黄金灰熊坦克,896,دبابة غريزلي الذهبية,Golden Grizzly,
+unit47_name,黄金犀牛坦克,898,دبابة وحيد القرن الذهبية,Golden Rhino,
+unit48_name,黄金坦克杀手,900,قاتل الدبابات الذهبي,Golden Tank Buster,
+unit49_name,黄金猛犸坦克,902,دبابة الماموث الذهبية,Golden Mammoth,
+unit50_name,不死工程师,904,المهندس الخالد,Undying Engineer,
+unit51_name,圣诞猛犸坦克,906,دبابة الماموث الكريسماسية,Christmas Mammoth,
+unit52_name,冰霜坦克,908,دبابة الصقيع,Frost Tank,
+unit53_name,冷冻军团兵,910,جندي التجميد,Cryo Legionnaire,
+unit54_name,帝王坦克,916,دبابة الإمبراطور,Emperor Tank,
+unit55_name,黄金帝王坦克,914,دبابة الإمبراطور الذهبية,Golden Emperor,
+unit56_name,末日帝王坦克,915,دبابة الإمبراطور النهائية,Doomsday Emperor,
+unit79_name,T-90主战坦克,918,دبابة T-90 القتالية,T-90 MBT,
+unit80_name,赤焰坦克,920,دبابة اللهب الأحمر,Crimson Flame Tank,
+unit90_name,T-99主战坦克,921,دبابة T-99 القتالية,T-99 MBT,
+unit91_name,黄金T99,923,دبابة T-99 ذهبية,Golden T-99,
+unit92_name,末日T99,925,دبابة T-99 النهائية,Doomsday T-99,
+unit93_name,超级年兽,927,وحش العام الخارق,Super New Year Beast,
+unit94_name,圣诞T99,929,دبابة T-99 كريسماس,Christmas T-99,
+unit95_name,牛年限定T99,931,دبابة T-99 إصدار عام الثور,Year of Ox T-99,
+unit96_name,荣耀T99,933,دبابة T-99 الشرف,Glory T-99,
+unit97_name,利维坦天启坦克,935,دبابة القيامة ليفياثان,Leviathan Apocalypse,
+unit98_name,黄金利维坦,937,ليفياثان ذهبي,Golden Leviathan,
+unit99_name,末日利维坦,939,ليفياثان نهائي,Doomsday Leviathan,
+unit100_name,光荣利维坦,941,ليفياثان المجد,Glory Leviathan,
+unit101_name,圣诞利维坦,943,ليفياثان كريسماس,Christmas Leviathan,
+unit102_name,虎力全开利维坦,945,ليفياثان قوة النمر,Tiger Power Leviathan,
+unit103_name,无畏利维坦,947,ليفياثان بلا خوف,Fearless Leviathan,
+unit104_name,荣耀十年利维坦,949,ليفياثان عشر سنوات المجيد,Ten-Year Glory Leviathan,
+unit105_name,黄金荣耀十年利维坦,951,ليفياثان عشر سنوات الذهبي,Golden Ten-Year Leviathan,
+unit106_name,荣耀十年末日利维坦,953,ليفياثان عشر سنوات النهائي,Ten-Year Doomsday Leviathan,
+unit107_name,兔飞猛进利维坦,955,ليفياثان قفزة الأرنب,Leaping Rabbit Leviathan,
+unit108_name,十周年圣诞利维坦,957,ليفياثان كريسماس العشرية,10th Anniversary Christmas Leviathan,
+unit109_name,烈焰年兽,959,وحش العام الملتهب,Blazing New Year Beast,
+unit110_name,荣耀达人天启坦克,961,دبابة القيامة المجيدة,Glory Master Apocalypse,
+unit111_name,天启要塞坦克,963,دبابة حصن القيامة,Apocalypse Fortress Tank,
+unit112_name,圣诞黄金天启要塞,966,حصن القيامة الذهبي الكريسماسي,Christmas Golden Apocalypse Fortress,
+unit113_name,圣诞末日天启要塞,968,حصن القيامة النهائي الكريسماسي,Christmas Doomsday Apocalypse Fortress,
+unit114_name,黄金神龙天启要塞,970,حصن القيامة التنين الذهبي,Golden Dragon Apocalypse Fortress,
+unit115_name,末日神龙天启要塞,972,حصن القيامة التنين النهائي,Doomsday Dragon Apocalypse Fortress,
+unit116_name,黄金天启要塞,974,حصن القيامة الذهبي,Golden Apocalypse Fortress,
+unit117_name,末日天启要塞,976,حصن القيامة النهائي,Doomsday Apocalypse Fortress,
+unit118_name,2024圣诞黄金天启要塞,978,حصن القيامة الذهبي كريسماس 2024,2024 Christmas Golden Apocalypse Fortress,
+unit119_name,2024圣诞末日天启要塞,980,حصن القيامة النهائي كريسماس 2024,2024 Christmas Doomsday Apocalypse Fortress,
+unit120_name,蛇年限定黄金坦克,982,دبابة ذهبية إصدار عام الأفعى,Year of Snake Golden Tank,
+unit121_name,蛇年限定末日坦克,984,دبابة نهائية إصدار عام الأفعى,Year of Snake Doomsday Tank,
+unit138_name,2025圣诞黄金天启要塞,986,حصن القيامة الذهبي كريسماس 2025,2025 Christmas Golden Apocalypse Fortress,
+unit139_name,2025圣诞末日天启要塞,988,حصن القيامة النهائي كريسماس 2025,2025 Christmas Doomsday Apocalypse Fortress,
+unit140_name,马年限定黄金要塞,990,حصن ذهبي إصدار عام الحصان,Year of Horse Golden Fortress,
+unit141_name,马年限定末日要塞,992,حصن نهائي إصدار عام الحصان,Year of Horse Doomsday Fortress,
+unit142_name,荣耀达人天启坦克,994,دبابة القيامة المجيدة,Glory Master Apocalypse,
+unit143_name,剑齿虎坦克,996,دبابة سيف النمر,Sabertooth Tank,
+unit144_name,黄金剑齿虎,998,سيف النمر الذهبي,Golden Sabertooth,
+unit145_name,末日剑齿虎,1000,سيف النمر النهائي,Doomsday Sabertooth,
+unit1100_name,撒旦之子,1002,ابن الشيطان,Son of Satan,
+unit1101_name,惊天破,1003,كاسر السماء,Sky Breaker,ترجمة تقديرية لاسم غير واضح
+unit1102_name,尤里X,1004,يوري X,Yuri X,اسم شخصية
+unit1103_name,黑玫瑰,1005,الوردة السوداء,Black Rose,
+unit1104_name,大地守护者,1006,حامي الأرض,Earth Guardian,
+unit1105_name,赤色梦魇,1007,الكابوس القرمزي,Crimson Nightmare,
+unit1106_name,雷霆之子,1008,ابن الرعد,Son of Thunder,
+unit1107_name,风暴女神,1009,إلهة العاصفة,Storm Goddess,
+unit1108_name,毁灭之星,1010,نجم الدمار,Star of Destruction,
+unit1109_name,金飞虫,1011,الخنفساء الذهبية,Golden Beetle,
+unit1110_name,撒旦之子,1012,ابن الشيطان,Son of Satan,
+unit1111_name,惊天破,1013,كاسر السماء,Sky Breaker,ترجمة تقديرية لاسم غير واضح
+unit1112_name,尤里X,1014,يوري X,Yuri X,اسم شخصية
+unit1113_name,黑玫瑰,1015,الوردة السوداء,Black Rose,
+unit1114_name,大地守护者,1016,حامي الأرض,Earth Guardian,
+unit1115_name,赤色梦魇,1017,الكابوس القرمزي,Crimson Nightmare,
+unit1116_name,雷霆之子,1018,ابن الرعد,Son of Thunder,
+unit1117_name,风暴女神,1019,إلهة العاصفة,Storm Goddess,
+unit1118_name,毁灭之星,1020,نجم الدمار,Star of Destruction,
+unit1119_name,金飞虫,1021,الخنفساء الذهبية,Golden Beetle,
+unit1120_name,撒旦之子,1022,ابن الشيطان,Son of Satan,
+unit1121_name,惊天破,1023,كاسر السماء,Sky Breaker,ترجمة تقديرية لاسم غير واضح
+unit1122_name,尤里X,1024,يوري X,Yuri X,اسم شخصية
+unit1123_name,黑玫瑰,1025,الوردة السوداء,Black Rose,
+unit1124_name,大地守护者,1026,حامي الأرض,Earth Guardian,
+unit1125_name,赤色梦魇,1027,الكابوس القرمزي,Crimson Nightmare,
+unit1126_name,雷霆之子,1028,ابن الرعد,Son of Thunder,
+unit1127_name,风暴女神,1029,إلهة العاصفة,Storm Goddess,
+unit1128_name,毁灭之星,1030,نجم الدمار,Star of Destruction,
+unit1129_name,金飞虫,1031,الخنفساء الذهبية,Golden Beetle,
+unit1130_name,伽马巨人,1032,العملاق غاما,Gamma Giant,
+unit1131_name,伽马巨人,1033,العملاق غاما,Gamma Giant,
+unit1132_name,伽马巨人,1034,العملاق غاما,Gamma Giant,
+unit1133_name,怪侠托尼,1035,توني الغريب,Weird Hero Tony,
+unit1134_name,怪侠托尼,1036,توني الغريب,Weird Hero Tony,
+unit1135_name,怪侠托尼,1037,توني الغريب,Weird Hero Tony,
+unit1136_name,惊天柱,1038,العمود السماوي,Sky Pillar,ترجمة تقديرية لاسم غير واضح
+unit1137_name,惊天柱,1039,العمود السماوي,Sky Pillar,ترجمة تقديرية لاسم غير واضح
+unit1138_name,惊天柱,1040,العمود السماوي,Sky Pillar,ترجمة تقديرية لاسم غير واضح
+unit1139_name,艾森哈特,1041,أيزنهارت,Eisenhart,اسم شخصية
+unit1140_name,艾森哈特,1042,أيزنهارت,Eisenhart,اسم شخصية
+unit1141_name,艾森哈特,1043,أيزنهارت,Eisenhart,اسم شخصية
