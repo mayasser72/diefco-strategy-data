@@ -229,8 +229,8 @@ docs/diff-vs-swf.md,MD,—,—,جدول الفروق: شغلنا الحالي م
 docs/file-index.csv,CSV,1429,6,path · bytes · what · raw_source · analyzed_in · status,,187498
 docs/nidaa-units-tree-v7.csv,CSV,605,8,﻿category · entity · field · value · dependency · source · status · note,,207331
 docs/nidaa-units-tree-v7.json,JSON,14,8,title · note · row_count · status_counts · videos · rows · version · corrections,,293149
-docs/origin-ledger.csv,CSV,132,6,الأصل مقابل اللي مننا — ١٣٢ صف × ٦ أعمدة (آخرهم synced_at/synced_commit),,126708
-docs/origin-ledger.md,MD,314,—,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),,122228
+docs/origin-ledger.csv,CSV,132,6,الأصل مقابل اللي مننا — ١٣٢ صف × ٦ أعمدة (آخرهم synced_at/synced_commit),,128367
+docs/origin-ledger.md,MD,315,—,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),,123858
 docs/origin-measurements.json,JSON,4,4,note · frames · measurements · gaps,,6371
 docs/origin-measurements.md,MD,—,—,قياسات الأصل — بالبكسل من الفريم,,4599
 docs/server-tables.md,MD,—,—,جداول/موديولات بيطلبها العميل من السيرفر (165 مدخل),,15851

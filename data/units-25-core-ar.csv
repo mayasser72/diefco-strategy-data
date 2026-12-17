@@ -1,26 +1,26 @@
 class,id,zh,ar,ar_source,domain,note
-rifleman,2,步枪兵,حامل بندقية,official_2017,ground,Rifleman · 步枪兵
-mg,3,机枪兵,جندي رشاش,official_2017_corrected,ground,Heavy Gunner · 机枪兵
-artillery,4,炮兵,المدفعية,official_2017,ground,Rocket Launcher · 炮兵
-flamer,5,喷火兵,قاذف اللهب,official_2017,ground,Flamethrower · 喷火兵
-sniper,6,狙击手,قناص,official_2017,ground,Sniper · 狙击手
-terrorist,7,爆破兵,مفخّخ انتحاري,official_2017_corrected,ground,Suicide Bomber · 爆破兵
-engineer,8,工程师,مهندس,official_2017,ground,Tech · 工程师
-medic,9,医生,طبيب,official_2017,ground,Medic · 医生
-lighttrack,10,轻型履带车,مركبة مجنزرة خفيفة,official_2017,ground,Jackrabbit · 轻型履带车
-rocketjeep,11,火箭越野车,مركبة الصاروخ,official_2017,ground,Rocket Buggy · 火箭越野车
-antiair,12,防空车,مركبة الدفاع الجوي,official_2017,ground,Humvee · 防空车
-v3,13,V3火箭车,السيارة الصاروخية V3,official_2017,ground,Razorback · V3火箭车
-grizzly,14,灰熊坦克,دبابة غريزلي,official_2017_corrected,ground,Rhino · 灰熊坦克
-rhino,15,犀牛坦克,دبابة وحيد القرن,official_2017,ground,Paladin · 犀牛坦克
-killer,16,坦克杀手,مدمّرة الدبابات,official_2017_corrected,ground,Challenger · 坦克杀手
-laser_tank,17,超级光棱坦克,دبابة الليزر الخارقة,internal,ground,Laser Tank · 超级光棱坦克
-tianqi,21,天启坦克,دبابة نهاية العالم,official_2017,ground,Mega Tank · 天启坦克
-magnet,34,磁暴坦克,دبابة العاصفة المغناطيسية,internal,ground,Magnet · 磁暴坦克
-robot,28,恐怖机器人,روبوت مرعب,official_2017_corrected,ground,Hercules · 恐怖机器人
-tanya,33,谭雅特种兵,تانيا,internal,ground,Tanya · 谭雅特种兵
-intruder,22,入侵者战机,مقاتلة اقتحام,internal,air,Wing Drones · 入侵者飞机
-wzhi,23,武装直升机,هليكوبتر حربية,official_2017,air,Copter Drones · 武装直升机
-nighthawk,24,夜鹰直升机,هليوكوبتر صقر الليل,official_2017_corrected,air,Cobra · 夜莺直升机
-thunder,26,雷霆战机,مقاتلة الرعد,official_2017,air,Thunderbolt · 雷霆战机
-blackhawk,27,黑鹰战机,مقاتلة بلاك هوك,official_2017,air,Raptor · 黑鹰战机
+rifleman,2,步枪兵,حامل بندقية,official_2017,ground,
+mg,3,机枪兵,مشاة البحرية,official_2017,ground,الرسمي الحرفي: «مشاة البحرية» · تصحيح مقترح: «جندي رشاش» — الصيني 机枪兵 = رشاش، و«مشاة البحرية» معناها Marines
+artillery,4,炮兵,المدفعية,official_2017,ground,
+flamer,5,喷火兵,قاذف اللهب,official_2017,ground,
+sniper,6,狙击手,قناص,official_2017,ground,
+terrorist,7,爆破兵,مفخّخ انتحاري,internal,ground,الصيني في ٢٠١٧ «恐怖分子» مختلف عن صيني ٢٠٢٦ «爆破兵» — العربي الرسمي بتاعه «إرهابي» مش متاخد عشان بيوصف مبنى/وحدة تانية
+engineer,8,工程师,مهندس,official_2017,ground,
+medic,9,医生,طبيب,official_2017,ground,
+lighttrack,10,轻型履带车,مركبة مجنزرة خفيفة,official_2017,ground,
+rocketjeep,11,火箭越野车,مركبة الصاروخ,official_2017,ground,
+antiair,12,防空车,مركبة الدفاع الجوي,official_2017,ground,
+v3,13,V3火箭车,السيارة الصاروخية V3,official_2017,ground,
+grizzly,14,灰熊坦克,دبابات الدب,official_2017,ground,الرسمي الحرفي: «دبابات الدب» · تصحيح مقترح: «دبابة غريزلي» — «دبابات الدب» جمع ومبهمة؛ 灰熊 = دب غريزلي
+rhino,15,犀牛坦克,دبابة وحيد القرن,official_2017,ground,
+killer,16,坦克杀手,قاتل الدبابة,official_2017,ground,الرسمي الحرفي: «قاتل الدبابة» · تصحيح مقترح: «مدمّرة الدبابات» — «قاتل الدبابة» مفرد وركيك؛ 坦克杀手 = مدمّرة دبابات
+laser_tank,17,超级光棱坦克,دبابة الليزر الخارقة,internal,ground,خانة العربي في ٢٠١٧ فاضية
+tianqi,21,天启坦克,دبابة نهاية العالم,official_2017,ground,
+magnet,34,磁暴坦克,دبابة العاصفة المغناطيسية,internal,ground,خانة العربي في ٢٠١٧ فيها إنجليزي: «Elite Sniper»
+robot,28,恐怖机器人,طائرات بدون طيار,official_2017,ground,الرسمي الحرفي: «طائرات بدون طيار» · تصحيح مقترح: «روبوت مرعب» — الصيني 恐怖机器人 = روبوت؛ «طائرات بدون طيار» نوع تاني خالص
+tanya,33,谭雅特种兵,تانيا,internal,ground,خانة العربي في ٢٠١٧ فيها إنجليزي: «Elite Flame Thrower»
+intruder,22,入侵者战机,مقاتلة اقتحام,internal,air,الصيني في ٢٠١٧ «基诺夫飞艇» مختلف عن صيني ٢٠٢٦ «入侵者战机» — العربي الرسمي بتاعه «منطاد جونوفو» مش متاخد عشان بيوصف مبنى/وحدة تانية
+wzhi,23,武装直升机,هليكوبتر حربية,official_2017,air,
+nighthawk,24,夜鹰直升机,هليكوبتر البومة,official_2017,air,الرسمي الحرفي: «هليكوبتر البومة» · تصحيح مقترح: «هليوكوبتر صقر الليل» — 夜鹰 = صقر الليل مش بومة
+thunder,26,雷霆战机,مقاتلة الرعد,official_2017,air,
+blackhawk,27,黑鹰战机,مقاتلة بلاك هوك,official_2017,air,
