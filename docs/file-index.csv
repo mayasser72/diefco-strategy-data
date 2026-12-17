@@ -1366,3 +1366,8 @@ docs/analysis/pve-structure.md,3598,بنية PvE,شغل المشروع (محلل
 data/pve-missions.csv,549973,مهام PvE,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/pve-placements.csv,8330,توزيعات PvE,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/pve-army-position.csv,147372,مواضع جيوش PvE,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
+source/air/rus/redwar_rus_1.0.1.apk,39502087,باكدج AIR روسي كامل (٣٩.٥MB) للفحص,https://d.apkpure.net/b/APK/air.com.sincetimes.redwar.rus.lianyun?version=latest,docs/analysis/README.md,خام · sha256=56c7a2af2769c2bbf3dfe6dde2f526e47c7251abc0746adfc8cff116ca07ba30
+source/air/rus/main.swf,29341966,SWF اللعبة من البناء الروسي (٢٩.٣MB) — FWS,مستخرج من APK: assets/swf/rus_android_1.0.1/main.swf,docs/analysis/README.md,خام · sha256=855f6ece551ca3d8a7d48efbe0026414a8e237dd0e00c42505ff7c68ce69b61d
+source/air/rus/application.xml,16978,application.xml من META-INF/AIR,مستخرج من APK,docs/analysis/README.md,خام · sha256=c5fe390b20940e6e9570d8663da2cb4bcab8e05bf38b63504cea8f65ca48c083
+data/air-hosts.csv,1807,الهوستات الـ٢٤ اللي في البناء الروسي,source/air/rus/main.swf,docs/analysis/README.md,خام · sha256=12d25240d3252fdccee0c3a6a6285bc267e84389d390542458c8be02f80382e1
+data/air-manifest.csv,17181,مانيفست الـ٢٥٩ مدخل في APK الروسي,source/air/rus/redwar_rus_1.0.1.apk,docs/analysis/README.md,خام · sha256=7571e7c679934dd85e17d2905d52749068e1e1e276eaac6ba7a5196d396c6d81

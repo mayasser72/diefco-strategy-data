@@ -175,3 +175,21 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 | `data/pve-army-position.csv` | 147,372 | مواضع جيوش PvE |
 
 **ملاحظة:** `docs/analysis/id-links.md` اترفع بالنسخة المكمّلة (١٠٬٩٣٣ بايت) وبتحل محل النسخة الأولى (٩٬٠٣٥ بايت).
+
+## بناء AIR الروسي — مصدر جديد (٢٠٢٦-١٢-١٧)
+
+**تحذير:** ده **بناء روسي** للفحص فقط. **مش الأصل العربي** ولا بديل عنه. الهدف كان معرفة شكل البناء (`{لغة}_{منصة}_{نسخة}`) والهوستات.
+
+| المسار | بايت | إيه هو |
+|---|---|---|
+| `source/air/rus/redwar_rus_1.0.1.apk` | 39,502,087 |  |
+| `source/air/rus/main.swf` | 29,341,966 |  |
+| `source/air/rus/application.xml` | 16,978 |  |
+| `data/air-hosts.csv` | 1,807 |  |
+| `data/air-manifest.csv` | 17,181 |  |
+
+**نتايج الفحص:** `ar_SA` = **٠** جوه البناء الروسي · `ru` = **٥٤٣** · `en_US` = **١** · `zh_CN` = **١**. مجلد الـSWF اسمه `rus_android_1.0.1`.
+
+**٤ هوستات جديدة لم تظهر قبل كده:** `s0.redstormgame.com` · `s1.redstormgames.com` · `redwarfare.sincetimes.com` · `mobilegame.sincetimes.com`.
+
+**تنبيه خلط:** «نداء الحرب ٢» (`com.lvmax.ar.google.redfire`) **مش لعبتنا** — دي من **Babil Games LLC** (آخر تحديث مارس ٢٠١٥). لعبتنا العربية هي «نداء الحرب» على فيسبوك، اتطلقت تجريبيًا **٢٧ سبتمبر ٢٠١٢** (مصدر: https://www.arabmmo.com/content/2012-09-27/20120927010518451.html).
