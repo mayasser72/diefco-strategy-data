@@ -1447,8 +1447,8 @@ evidence/sprite-direction-and-flip.txt,8279,دليل كود: معادلة الا
 evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=اتجاهات (للنشر),art/units/manifest.json,docs/analysis/numbers-ledger.md,دليل
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
-docs/README.md,4617,ابدأ من هنا — الترتيب: DATA-MAP للنموذج · ledger للأرقام,docs/DATA-MAP.md,README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
 docs/origin-ledger.csv,4330,35 صف × 4 أعمدة — الأصل مقابل اللي مننا (نسخة الباني 162001a),الباني,docs/origin-ledger.md,متحلل
 docs/origin-ledger.md,5206,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (19 أصلي · 8 مش متأكد · 8 مننا),docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
+docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
