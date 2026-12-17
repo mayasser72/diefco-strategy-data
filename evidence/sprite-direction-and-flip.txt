@@ -1,0 +1,149 @@
+# ?_-2ID?/?_-7WD?.pcode — direction computation + frame lookup + loopLength
+# 2400-2450 = direction = int(_-05h(angle-45) * loopLength / 360)
+# 2486-2500 = _-4tM[0][animation-1][direction-1]
+# 315-335   = loopLength <- manifest.loopLength
+=== 2400-2450 ===
+                                             setlocal 8
+                                             pushbyte 1
+                                             getlocal 11
+                                             iftrue ofs01d5
+                                             getlex QName(PackageNamespace("com.sincetimes.redwar.game"),"GLOBAL")
+                                             getlocal 8
+                                             getlocal 10
+                                             dup
+                                             iftrue ofs019c
+                                             pop
+                                             getlocal2
+                                             convert_b
+                                    ofs019c:
+                                             iffalse ofs01a3
+                                             pushbyte 45
+                                             subtract
+                                    ofs01a3:
+                                             callproperty QName(PackageNamespace(""),"_-05h"), 1
+                                             getlocal 11
+                                             dup
+                                             iffalse ofs01b2
+                                             pop
+                                             getlocal3
+                                             convert_b
+                                    ofs01b2:
+                                             iftrue ofs01cf
+                                             getlocal0
+                                             getproperty QName(PackageNamespace(""),"_-550")
+                                             getlocal 11
+                                             iftrue ofs01d2
+                                             multiply
+                                             getlocal 11
+                                             dup
+                                             iffalse ofs01cb
+                                             pop
+                                             getlocal0
+                                             convert_b
+                                    ofs01cb:
+                                             iftrue ofs01d3
+                                    ofs01cf:
+                                             pushshort 360
+                                    ofs01d2:
+                                             divide
+                                    ofs01d3:
+                                             add
+                                             convert_i
+                                    ofs01d5:
+                                             setlocal 9
+                                             getlocal 10
+                                             dup
+                                             iftrue ofs01e1
+
+=== 2486-2500 ===
+                                             iftrue ofs0285
+                                             getlocal0
+                                             getproperty QName(PrivateNamespace("*","647"),"_-4tM")
+                                             pushbyte 0
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             getlocal2
+                                             decrement
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             getlocal 9
+                                             decrement
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             returnvalue
+                                             getlocal 11
+                                             iftrue ofs0247
+                                    ofs0247:
+
+=== 315-335 ===
+                  getlocal0
+                  getlocal2
+                  getproperty Multiname("shadowURL",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_shadowURL")
+                  getlocal 4
+                  iftrue ofs010a
+         ofs00bc:
+                  getlocal0
+                  getlocal2
+                  getproperty Multiname("loopLength",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_-550")
+                  getlocal 5
+                  dup
+                  iftrue ofs00cf
+                  pop
+                  getlocal3
+                  convert_b
+         ofs00cf:
+                  iffalse ofs02a1
+                  getlocal0
+                  getlocal2
+
+# ?_-4cq?/?_-00C?.pcode 636-646 : if loopLength == 0 then loopLength = cols ( _-1EN )
+=== 636-646 ===
+                        getproperty QName(PackageNamespace(""),"_-550")
+               ofs009e:
+                        pushbyte 0
+               ofs00a0:
+                        ifne ofs00b2
+                        getlocal 4
+                        iffalse ofs00b8
+                        getlocal0
+                        getlocal0
+                        getproperty QName(PackageNamespace(""),"_-1EN")
+                        initproperty QName(PackageNamespace(""),"_-550")
+
+# ?_-2ID?/?_-6XM?.pcode 2285-2320 : scaleX is set to the SAME positive value as scaleY (no flip)
+=== 2285-2320 ===
+                  iffalse ofs0d81
+                  getlocal0
+                  getproperty QName(PackageNamespace(""),"_-3um")
+                  getlocal0
+                  getproperty QName(PackageNamespace(""),"_-3um")
+                  pushdouble 0.92
+                  dup
+                  setlocal 16
+                  setproperty QName(PackageNamespace(""),"scaleY")
+                  getlocal 16
+                  kill 16
+                  setproperty QName(PackageNamespace(""),"scaleX")
+         ofs0d81:
+                  getlex QName(PackageNamespace("com.sincetimes.redwar.game"),"GLOBAL")
+                  getproperty QName(PackageNamespace(""),"_mode")
+                  pushstring "pveFight"
+                  ifne ofs0db7
+                  getlocal 12
+                  pushtrue
+                  setproperty QName(PackageNamespace(""),"smoothing")
+                  getlocal0
+                  getproperty QName(PackageNamespace(""),"_-3um")
+                  getlocal0
+                  getproperty QName(PackageNamespace(""),"_-3um")
+                  pushdouble 0.75
+                  dup
+                  setlocal 16
+                  setproperty QName(PackageNamespace(""),"scaleY")
+                  getlocal 16
+                  kill 16
+                  setproperty QName(PackageNamespace(""),"scaleX")
+                  getlocal 17
+                  dup
+                  iffalse ofs0db3
+                  pop
+                  getlocal0

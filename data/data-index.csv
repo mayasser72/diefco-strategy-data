@@ -247,6 +247,8 @@ economy/oil.md,MD,—,—,«النفط»,,5621
 economy/protection.md,MD,—,—,«الحماية» / «الحماية اليومية»,,4980
 economy/resources.md,MD,—,—,الموارد | Resources,,2044
 economy/speedup.md,MD,—,—,تسريع / إنهاء فوري,,3681
+evidence/sprite-direction-and-flip.txt,TXT,—,—,دليل كود: معادلة الاتجاه + loopLength←cols + scaleX,دليل,8279
+evidence/sprite-direction-summary.md,MD,—,—,الخلاصة: ١٩ وحدة · cols=اتجاهات · rows=فريمات (للنشر),دليل,2827
 evidence/sprite-frame-index-from-names.txt,TXT,—,—,دليل كود: رقم الفريم من الاسم (?_-7WD?:365-400 · 1350-1360 · 1440-1460 · 2480-2510),دليل,7328
 evidence/sprite-sheets.md,MD,—,—,ملخّص بنية شيتات الوحدات — الصفوف مش اتجاهات,دليل,4069
 evidence/target-selection-FindUintTargets.txt,TXT,—,—,دليل كود: FindUintTargets — اختيار الهدف (?_-17q?:1521-1560 · 1645-1665),دليل,3220

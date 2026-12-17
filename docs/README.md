@@ -30,3 +30,5 @@
 | `evidence/units-list-fill-and-remove.txt` | `_units` — التعريف · التهيئة · `push` عند التوليد · `splice` عند الموت | `?_-3Oi?` **٤٥٥ · ١٥٢٥–١٥٤٠ · ١٦٦٤٠–١٦٦٦٠ · ٢٢٠١٠–٢٢٠٢٢ · ١٦٤٩٢** |
 | `evidence/sprite-frame-index-from-names.txt` | إزاي رقم الفريم بيتحسب من الاسم | `?_-7WD?` **٣٦٥–٤٠٠ · ١٣٥٠–١٣٦٠ · ١٤٤٠–١٤٦٠ · ٢٤٨٠–٢٥١٠** |
 | `evidence/sprite-sheets.md` | بنية شيتات الوحدات: **الصفوف مش اتجاهات** | ملخّص |
+| `evidence/sprite-direction-and-flip.txt` | معادلة الاتجاه + البحث + مفاتيح المانيفست + `loopLength ← cols` + `scaleX` | `?_-7WD?` **٢٤٠٠–٢٤٥٠ · ٢٤٨٦–٢٥٠٠ · ٣١٥–٣٣٥** · `?_-00C?` **٦٣٦–٦٤٦** · `?_-6XM?` **٢٢٨٥–٢٣٢٠** |
+| `evidence/sprite-direction-summary.md` | الخلاصة: **١٩ وحدة** (`cols` = اتجاهات · `rows` = فريمات) — **للنشر مش للتحقق** | — |
