@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 70 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 170 صف).
+**العدد: 71 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 171 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 170 صف = 177 اسم ميزة = 177 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 177 ميزة يبقى بيعدّ صح، وأي حد يقول «177 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 171 صف = 178 اسم ميزة = 178 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 178 ميزة يبقى بيعدّ صح، وأي حد يقول «178 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 7ce501f` · `synced_at = 2026-12-17T15:00:30Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = bc6989a` · `synced_at = 2026-12-17T15:06:55Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (70)
+## ✅ أصلي — من اللعبة (71)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -74,6 +74,7 @@
 | `speed_display_scale` | maxSpeed اللي بيتعرض = maxSpeed الخام ÷ 100 · أمثلة من الجدول المخبوز: 240→2.4 · 150→1.5 · 100→1.0 · 90→0.9 · 80→0.8 · يعني «دبابة ميجا 0.8» = 80 خام (الفرضية القديمة اتأكدت) | client.swf · jadyzem/Sokavimi.as (عمود maxSpeed) مقابل data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 12 最大速度(maxSpeed) · 36 زوج مطابق على النسبة ÷100 · صفر استثناء |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
+| `strengths_category_order` | ترتيب فئات strengths (٤ قيم) — مؤكد من ثوابت مسمّاة في الكود: [0] = مشاة (HeroSkillInfoData.SKILL_TO_ARMY) · [1] = مركبات (SKILL_TO_TANK) · [2] = جو (SKILL_TO_AIR، بييجي من case 2/3 fall-through) · [3] = مبانى (SKILL_TO_BUILDING) · **و strengths بتخص مسار الانفجار بس، مش مسار الضرر العادي**: بتتقرا مرة واحدة في Midic.as:9300 جوه dozeg()، اللي بتتنادى من zohig() (نداءها في 23494 جوه فرع `if(unitData.suicide)`) تحت شرط `d &lt;= splash` · **صيغة ضرر الانفجار**: _loc5_ = int(Math.max(1, sqrt(score² × (1 − d/splash)))) ثم `_loc1_.Damage(_loc5_,true,this)` (8819–8822) · يعني strengths بتدخل في الانفجار كوزن للفئة، **ومش مضروبة في qoq** (qoq كلها جوه cesuqetu في ٧ مواضع) | client.swf · jadyzem/Midic.as:9048-9215 (سويتش تعيين _loc4_ بثوابت HeroSkillInfoData) · 9300 (this._unitData.strengths[_loc4_]) · 9308 (Zomu.zeb باف فوقها) · 8809 (نداء dozeg) · 8819-8822 (صيغة الانحدار + Damage) · 23483-23494 (فرع suicide → zohig) · **تنبيه**: strengths مش مصفوفة ضرر عامة — اللي بيستخدمها ضرر الانفجار بس |
 | `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
 | `tower_max_levels` | 7 MINE 1 · 20 Mortar 45 · 21 Gun Turret 45 · 22 Bunker 5 · 23 Laser Cannon 10 · 25 Tesla Coil 10 · 41 Yellow_Gnu 20 · 43 Mortar 1 · 44 Gun Turret 1 · 53 LaserTower 12 · 54 Mortar 20 · 60 French Cannon 12 · special: 28 Radio Tower 1 · 47 Tower of Pisa 12 | data/building_data.json عمود max_level (مفكوك من RedWar_buildingData_zh_CN.tsv) · كل صف نوعه tower + الاثنين special · سقف ٥ موجود فعلًا (Bunker 22) فملاحظة «مفيش برج سقفه ٥» كانت غلط |
 | `tower_range_by_level` | مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠) | data/building-stats.csv (181 صف × 8 أعمدة) |
@@ -255,4 +256,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (170 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (171 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
