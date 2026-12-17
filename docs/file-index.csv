@@ -1377,3 +1377,4 @@ docs/analysis/foreign-keys.md,5226,المفاتيح الأجنبية بين ال
 data/foreign-keys.csv,1581,جدول المفاتيح الأجنبية,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=19ec84819bd60c5f510177a2f03208af20d0b044f029550737c1a0a99fda63a9
 docs/analysis/heroes.md,4470,الأبطال/الجنرالات,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=fae18ed6d0a47d155cd0c58287f28b29ebc2c71de49ac47823bcb2356715ada8
 docs/analysis/pve-structure.md,6867,بنية PvE (نسخة محدّثة ٦٬٨٦٧ — تحل محل السابقة),شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=b893f47a6923d566c332769b0c7313601aa1443bcbfecf72e2a4a40c070db727
+docs/analysis/language-search.md,6426,حصيلة البحث عن ملف/بناء اللغة العربية (١٬٧٦٣ مسار · صفر نتيجة),شغل المشروع (فحص CDN + بناء AIR روسي),docs/analysis/language-search.md,متحلل · sha256=17cfcd8a95b0ac830372faa77981a31be6a673edca541d2e0595b07db9713a0d
