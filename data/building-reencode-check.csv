@@ -1,0 +1,12 @@
+building,file,w,h,repo_bytes,site_bytes,repo_mode,site_mode,pixels_equal,sha256_repo,sha256_site
+HeroesCenter,top.1.png,260,260,49981,50469,RGBA,RGBA,نعم,a071798747200caf,d93a5484cbac1d9e
+HeroesCenter,top.1.damaged.png,260,260,45224,45753,RGBA,RGBA,نعم,4037b7adcf87a007,b69d66c63d040af1
+HeroesCenter,top.1.destroyed.png,260,260,37013,37467,RGBA,RGBA,نعم,28e3eab99d336c69,42ffc52047f99077
+WarCollege,top.1.png,200,200,50185,50640,RGBA,RGBA,نعم,f399090ce5345d33,fea5f1db15b9edf1
+WarCollege,top.1.damaged.png,200,200,42880,43255,RGBA,RGBA,نعم,969d32acf15b3966,7a75d44ca8bbc8a6
+WarCollege,top.1.destroyed.png,200,200,38587,38856,RGBA,RGBA,نعم,6d8aa23bd2d0c4f3,b8e3cf115cfde945
+SlaveRoom,top.1.png,220,150,14451,45810,P,RGBA,نعم,09233b0898f0e8a2,60e7e43f3ee53497
+SlaveRoom,top.1.damaged.png,220,150,13616,44852,P,RGBA,نعم,3f0ade1914b088d2,bb5c96db70a58ac9
+SlaveRoom,top.1.destroyed.png,220,150,11619,39685,P,RGBA,نعم,6cb1f371bb4f0770,c444e4fc0680d8cf
+SlaveRoom,donghua.1.png,6720,200,62970,156366,P,RGBA,نعم,500d6ce669734a1a,c7030bcc42c15147
+Trap,top.1.png,89,79,12861,12890,RGBA,RGBA,نعم,bc1188f4475d1cb5,786cc3b7b1761e08
