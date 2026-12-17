@@ -15,11 +15,11 @@ barracks,29,兵营,ثكنة,official_2017,Barracks · 兵营
 trap,55,战车控制器,وحدة تحكم المركبات,internal,Trap · 战车控制器
 factory,30,战车工厂,مصنع الحرب,official_2017,War Factory · 战车工厂
 tech_center,31,作战实验室,مختبر المعركة,official_2017,Tech Center · 作战实验室
-bunker,22,机枪碉堡,مخبئ المدفع,official_2017,Bunker · 机枪碉堡
+bunker,22,机枪碉堡,دشمة رشاش,official_2017_corrected,Bunker · 机枪碉堡 · مصحّح: الرسمي «مخبئ المدفع» غلط دلاليًا
 airport,13,空指部,مركز التحكم,official_2017,Airfield · 空指部
 mine_factory,5,地雷工厂,مصنع الألغام,official_2017,Mine Factory · 地雷工厂
 junkyard,9,战车回收站,ساحة خردة الدبابات,official_2017_corrected,战车回收站 · Junkyard · مصحّح: الرسمي «عربة سلة المحذوفات» ترجمة آلية رديئة
-go_go_bar,19,作战演习室,غرفة المكافحة,official_2017,Go-Go Bar · 作战演习室
+go_go_bar,19,作战演习室,غرفة التدريب القتالي,official_2017_corrected,Go-Go Bar · 作战演习室 · مصحّح: الرسمي «غرفة المكافحة» مش واضحة
 slave_room,45,战俘营,معسكر الأسرى,internal,SlaveRoom · 战俘营
 trap_factory,61,陷阱制造厂,مصنع الفخاخ,internal,Trap Factory · 陷阱制造厂
 heroes_center,56,英雄中心,مركز الأبطال,internal,Heroes Center · 英雄中心
