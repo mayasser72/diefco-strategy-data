@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "created": "2026-12-17",
+    "scope": "واجهة اللعبة العربية في نسخة الفيسبوك (متصفح) ٢٠١٢/٢٠١٣ — المرجع اللي محمد حدده",
+    "rule": "مفيش تخمين: كل صف ليه فيديو + توقيت + صورة قص. اللي مش مقروء مكتوب «غير مقروء».",
+    "out_of_scope": "نداء الحرب ٣ (موبايل) خارج النطاق — أسماءها وأرقامها مش داخلة القاموس.",
+    "warning": "راجع warnings: W-01 (الكارت العربي سليم) وW-03 (قاعدة التكبير ٤–٥× قبل تسجيل أي نص)."
+  },
+  "sources": [
+    {
+      "video_id": "QMEvVDQvKE8",
+      "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+      "title": "اسهل طريقه لمهاجمة العدو وبدون خسائر (نداء الحرب)",
+      "res": "640x480",
+      "age": "~14y"
+    },
+    {
+      "video_id": "2ipgS69ms18",
+      "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+      "title": "نداء الحرب  طريقة انزال 60 دبابة ميغا",
+      "res": "1280x720 (720p)",
+      "age": "~13y"
+    },
+    {
+      "video_id": "y2ffMGLzff4",
+      "url": "https://www.youtube.com/watch?v=y2ffMGLzff4",
+      "title": "طريقه زياده رتبه الجنود في لعبه نداء الحرب علي الفيسبوك",
+      "res": "960x720",
+      "age": "~13y"
+    },
+    {
+      "video_id": "QHf0TMbD8bo",
+      "url": "https://www.youtube.com/watch?v=QHf0TMbD8bo",
+      "title": "نداء الحرب المصنع الحربي يرد على اي هجوم",
+      "res": "1280x720 (720p)",
+      "age": "~13y",
+      "note": "فيه لقطات قاعدة كاملة بجودة عالية + كارتهات مباني مقروءة؛ مفيش لسه بانل «المصنع الحربي» بأسماء الوحدات."
+    }
+  ],
+  "air_units_frame": {
+    "what": "فريم واحد فيه أسماء الوحدات الجوية الخمسة مربوطة بأجسامها (أيقونة فوق، اسم تحت) داخل بانل «مركز الطائرات» > تاب «قوات جوية»",
+    "video_id": "QMEvVDQvKE8",
+    "timestamp_s": 136,
+    "image": "evidence/fb2012_air_units_136s.png",
+    "limit": "الفيديو ٦٤٠×٤٨٠، ارتفاع الحروف ~٧ بكسل؛ الأسماء مقروءة لكن حرف أو اتنين فيهم شك."
+  },
+  "entries": [
+    {
+      "arabic": "رعد الصقر",
+      "category": "وحدة جوية",
+      "bound_to": "أيقونة طائرة كبيرة بمروحيات في تاب «قوات جوية» (بدون نجوم/مقفولة)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": "رعد الفضاء؟ (غير محسوم)",
+      "note": "الحرف الثاني في الكلمة التانية مقروء «ق» ثم «ر»؛ احتمال ضعيف إنها «رعد الصبر». محتاج نسخة أوضح للتأكيد."
+    },
+    {
+      "arabic": "طائرات الكوبرا",
+      "category": "وحدة جوية",
+      "bound_to": "أيقونة مروحية هجومية (٢ نجمة)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مرجّح",
+      "project_slot_guess": "الليل؟ (غير محسوم)",
+      "note": "الواو في «الكوبرا» رفيعة جدًا في ٤٨٠p؛ ممكن تُقرأ «الكبرا»."
+    },
+    {
+      "arabic": "الهليكوبتر الآلي",
+      "category": "وحدة جوية",
+      "bound_to": "أيقونة مروحية بدون طيّار (١ نجمة)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": "الهليكوبتر المسلحة؟ (غير محسوم)",
+      "note": ""
+    },
+    {
+      "arabic": "الصقر",
+      "category": "وحدة جوية",
+      "bound_to": "أيقونة طائرة مروحية الشكل (بدون نجوم)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": "المغير؟ (غير محسوم)",
+      "note": ""
+    },
+    {
+      "arabic": "الأسراب",
+      "category": "وحدة جوية (الخامسة، مقفولة)",
+      "bound_to": "ظل طائرة نقل + قفل، الخانة الخامسة",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": "البلاك هوك؟ (غير محسوم)",
+      "note": "الجسم ظل (locked) فمفيش تفاصيل شكل."
+    },
+    {
+      "arabic": "مدمرة",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة دبابة/مدمرة ثقيلة (٤ نجوم) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "المدرع",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة عربة مدرعة بعجلات (٥ نجوم) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "جيب مصفح",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة جيب بمدفع رشاش (٥ نجوم) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "جرافة ثقيلة",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة جرافة بمدفع (٤ نجوم) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "مدفع صاروخ",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة قاذف صواريخ متعدد (٢ نجمة) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "الجندي",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة جندي (مقفول) (مقفول) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "القناص",
+      "category": "وحدة أرضية",
+      "bound_to": "أيقونة قناص (مقفول) (مقفول) في تاب «قوات أرضية»",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "— (غير مقروء)",
+      "category": "وحدة أرضية",
+      "bound_to": "الخانة الثامنة (أسفل يمين) مقفولة والاسم غير مقروء",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "غير مقروء",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "المصنع الحربي",
+      "category": "مبنى / عنوان بانل",
+      "bound_to": "عنوان البانل اللي بيعرض الوحدات (تاب الوحدات)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "مركز الطائرات",
+      "category": "مبنى / عنوان بانل",
+      "bound_to": "لافتة المبنى على الخريطة + عنوان بانل الوحدات الجوية",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "اكاديمية التدريب",
+      "category": "مبنى",
+      "bound_to": "لافتة المبنى على الخريطة",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_building_labels_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "المبنى ...",
+      "category": "مبنى",
+      "bound_to": "لافتة مبنى مقصوصة في اللقطة («المبنى» + كلمة غير ظاهرة)",
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_building_labels_85s.png",
+      "confidence": "غير مقروء",
+      "project_slot_guess": null,
+      "note": "الكلمة التانية مقصوصة؛ مرجّح «المبنى الرئيسي» لكن مش مقروءة."
+    },
+    {
+      "arabic": "دبابة ميجا",
+      "category": "وحدة (بطاقة)",
+      "bound_to": "اسم الوحدة فوق أيقونتها في «المصنع الحربي»، ١٠ نجوم",
+      "original_name_visible": "天启坦克 (مطابقة أرقام: حياة 17188 · مدى 375 · ضرر 4185)",
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة + مطابقة أرقام",
+      "project_slot_guess": "دبابة القيامة (أبوكاليبس) — مؤكد بمطابقة الأرقام",
+      "note": ""
+    },
+    {
+      "arabic": "قوات أرضية",
+      "category": "تاب في بانل الوحدات",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 132
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "قوات جوية",
+      "category": "تاب في بانل الوحدات",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 136
+      },
+      "evidence_image": "evidence/fb2012_air_units_136s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "سعة القوات الأرضية",
+      "category": "عنوان شريط سعة الجيش",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "سرعة",
+      "category": "اسم خاصية في بطاقة الوحدة",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "حياة",
+      "category": "اسم خاصية",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "الضرر",
+      "category": "اسم خاصية",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "الخبرة",
+      "category": "اسم خاصية",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "وقت",
+      "category": "اسم خاصية (وقت البناء)",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "2ipgS69ms18",
+        "url": "https://www.youtube.com/watch?v=2ipgS69ms18",
+        "timestamp_s": 85
+      },
+      "evidence_image": "evidence/fb2012_factory_unit_card_85s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "شراء الدراهم الذهبية",
+      "category": "زر/شريط في الهيدر",
+      "bound_to": null,
+      "original_name_visible": null,
+      "source": {
+        "video_id": "QMEvVDQvKE8",
+        "url": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+        "timestamp_s": 130
+      },
+      "evidence_image": "evidence/fb2012_ground_units_132s.png",
+      "confidence": "مقروء من الشاشة مباشرة",
+      "project_slot_guess": null,
+      "note": ""
+    },
+    {
+      "arabic": "المشاة",
+      "category": "مشاة",
+      "bound_to": "جندي ببندقية، ★★★★",
+      "project_name": "جندي البندقية",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "لواء الرشاشات",
+      "category": "مشاة",
+      "bound_to": "جندي برشاش، ★★★★★★★★",
+      "project_name": "جندي الرشاش",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "لواء الصواريخ",
+      "category": "مشاة",
+      "bound_to": "جندي بقاذف صواريخ، ★★★★★★★★",
+      "project_name": "المدفعي (مرجّح)",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "الاسم مقروء؛ الربط بـ«المدفعي» مرجّح مش مؤكد",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "لواء اللهب",
+      "category": "مشاة",
+      "bound_to": "جندي بقاذف لهب، ★★★★★★★",
+      "project_name": "الجندي اللاهب",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "القتيل البشري",
+      "category": "روبوت/مشاة",
+      "bound_to": "روبوت أزرق مدرع، ★★★ — وصف الكارت: «مدججين بجميع أنواع المتفجرات، القنابل البشرية… تفجير أنفسهم»",
+      "project_name": "المفجّر الانتحاري",
+      "panel": "اكاديمية التدريب + كارت الوحدة",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة (مأكد على قص ٤× عند ٤٤ث)",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "الطبيبة",
+      "category": "مشاة",
+      "bound_to": "ممرضة/طبيبة، ★★",
+      "project_name": "الطبيب",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "المهندس",
+      "category": "مشاة",
+      "bound_to": "ظل + قفل، مقفول",
+      "project_name": "المهندس",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مقروء من الشاشة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "المنس",
+      "category": "مشاة",
+      "bound_to": "ظل جندي ببندقية طويلة + قفل",
+      "project_name": "القناص (احتمال)",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "مرجّح — الحروف مش مستقرة",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "دزل",
+      "category": "وحدة مقفولة",
+      "bound_to": "ظل مدفع/آلة كبيرة + قفل",
+      "project_name": "غير محدد",
+      "panel": "اكاديمية التدريب",
+      "video_id": "y2ffMGLzff4",
+      "timestamp_s": 15,
+      "image": "ev_academy_15s_wide.png",
+      "confidence": "غير مقروء",
+      "verified_zoom": "٤×"
+    },
+    {
+      "arabic": "برج المكيدة",
+      "category": "مبنى",
+      "bound_to": "برج دفاعي، ★★★★، البناء 1700/1700",
+      "project_name": "غير محدد",
+      "panel": "كارت مبنى في القاعدة",
+      "video_id": "QHf0TMbD8bo",
+      "timestamp_s": 150,
+      "image": "ev_factory_card_150s.png",
+      "confidence": "مقروء من الشاشة (فريم ١٢٨٠×٧٢٠)",
+      "verified_zoom": "—"
+    }
+  ],
+  "open_questions": [
+    "تأكيد «رعد الصقر» و«طائرات الكوبرا» من مصدر بدقة أعلى (مفيش لحد دلوقتي فيديو HD لنسخة الفيسبوك ببانل مركز الطائرات).",
+    "ربط كل اسم عربي بخانته في المشروع: الأيقونة هي الدليل، والأسماء المترجمة من الكروت الصينية مش مطابقة حرفيًا لأسماء الواجهة.",
+    "قايمة الـ١٨ وحدة الأرضية في المشروع مش متاحة ليّا (مفيش وصول للريبو)، فالمطابقة الأرضية محتاجة القايمة من وكيل البناء.",
+    "بانل «المصنع الحربي»/«مركز الطائرات» بأسماء عربيات لوحدات الدبابات (مدمرة/المدرع/جيب مصفح/جرافة ثقيلة/مدفع صاروخ) لسه محتاج فريم 720p واضح — ده اللي بيقفل مطابقة الـ١٨ وحدة."
+  ],
+  "warnings": [
+    {
+      "id": "W-01",
+      "title": "الكارت العربي سليم — الأسماء والأرقام من الواجهة العربية",
+      "evidence": "كارت «دبابة ميجا» (2ipgS69ms18، ٨٥ث) مقروء على تكبير ٥×: السرعة 0.8 · الحياة 17188 · المدى 375 · الضرر 4185 — مطابق للويكي الصيني (天启坦克).",
+      "conclusion": "مفيش تبديل في أسماء الخانات. الاسم والرقم يتاخدوا من الواجهة العربية.",
+      "status": "صحّح تحذيرًا سابقًا كان غلط (قراءة على مقاس صغير قلبت «المدى» لـ«الضرر» و«الضرر» لـ«الخبرة»)."
+    },
+    {
+      "id": "W-02",
+      "title": "مصطلح مشروع ↔ واجهة: دبابة ميجا",
+      "evidence": "«دبابة ميجا» = 天启坦克 = «دبابة القيامة (أبوكاليبس)» في المشروع (مطابقة الأرقام: حياة 17188 · مدى 375 · ضرر 4185).",
+      "conclusion": "الاسم العربي الصح في المشروع: «دبابة ميجا»."
+    },
+    {
+      "id": "W-03",
+      "title": "قاعدة إلزامية: قراءة النص العربي من فريم صغير بتقلب الحروف",
+      "evidence": "«المدى» اتقرأت «الضرر» و«الضرر» اتقرأت «الخبرة» على مقاس صغير، والتصحيح جه على تكبير ٥×.",
+      "conclusion": "أي اسم أو رقم من فيديو ٦٤٠×٤٨٠ لازم يتأكد على قصّة مكبّرة ٤–٥× قبل ما يتسجل. الاسم اللي مش متأكد على التكبير يتسجل «مرجّح» أو «غير مقروء»."
+    }
+  ],
+  "academy_frame": {
+    "what": "بانل «اكاديمية التدريب» — كل الوحدات المشاة بأسمائها ونجومها في فريم واحد",
+    "video_id": "y2ffMGLzff4",
+    "timestamp_s": 15,
+    "image": "ev_academy_15s_wide.png",
+    "limit": "٩ خانات مقروءة من ٩ ظاهرة؛ «المنس» و«دزل» عليهم شك في الحروف."
+  }
+}

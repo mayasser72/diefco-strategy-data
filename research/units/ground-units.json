@@ -1,0 +1,998 @@
+{
+  "meta": {
+    "game": "红警大战 (QQ 红警大战 / 名宇天成 + 腾讯) — «نداء الحرب»",
+    "scope": "الوحدات الأرضية فقط (٩ مشاة + ٩ مركبات = ١٨). الطيران خارج النطاق.",
+    "data_basis": "كل الأرقام عند أقصى عدد نجوم (满星) لأن هذا ما تنشره المصادر؛ ليست قيم المستوى الأول.",
+    "currency_note": "اللعبة تستخدم موردين فقط: 金属 (معدن) و 石油 (نفط). لا يوجد ذهب منفصل؛ المصادر تختصر 金属 إلى «金».",
+    "damage_rule": "dps = الرقم مكتوب عليه 每秒伤害 (ضرر/ثانية). per_strike = بدون الختم، أي ضرر في الضربة الواحدة. لم يُحوَّل أي رقم من نوع لآخر.",
+    "counter_scale": "أفضل=100% · قوي=80% · جيد=60% · متوسط=40% · ضعيف=20% · معدوم=0% (من جدول 2013-01-02)",
+    "versions_used": [
+      "2012 (يونيو–نوفمبر)",
+      "2013 (مارس–نوفمبر)"
+    ],
+    "version_rule": "كل وحدة مأخوذة من إصدار واحد كامل لأرقامها؛ لا خلط بين 2012 و2013 داخل الوحدة.",
+    "collected_at": "2026-12-17",
+    "unit_count": 18
+  },
+  "units": [
+    {
+      "id": "rifleman",
+      "name_ar": "جندي البندقية",
+      "name_original": "步枪兵",
+      "branch": "步兵营",
+      "hp": 518,
+      "attack": {
+        "value": 78,
+        "unit": "dps",
+        "raw": "攻击力 78 [每秒伤害]"
+      },
+      "range": 288,
+      "speed": 1.0,
+      "cost": {
+        "metal": 358,
+        "oil": 717
+      },
+      "build_time": "٠٦ ثانية",
+      "pop": 10,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "ضعيف",
+        "air": "ضعيف",
+        "building": "ضعيف"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-7-24/52337.html",
+          "date": "2012-07-24",
+          "what": "نص: تكلفة/سكان/سرعة"
+        },
+        {
+          "url": "http://www.manmankan.com/hjdz/201303/73.shtml",
+          "date": "2013-03-07",
+          "what": "تأكيد: زمن البناء ٨ ثوان (تعارض)"
+        }
+      ]
+    },
+    {
+      "id": "machine_gunner",
+      "name_ar": "جندي الرشاش",
+      "name_original": "机枪兵",
+      "branch": "步兵营",
+      "hp": 634,
+      "attack": {
+        "value": 194,
+        "unit": "dps",
+        "raw": "攻击力 194 [每秒伤害]"
+      },
+      "range": 238,
+      "speed": 0.9,
+      "cost": {
+        "metal": 2196,
+        "oil": 3765
+      },
+      "build_time": "٥٧ ثانية",
+      "pop": 20,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "متوسط",
+        "air": "متوسط",
+        "building": "متوسط"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644538.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق: 194/ث"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-7-24/52337.html",
+          "date": "2012-07-24",
+          "what": "نص: 191/ث (تعارض)"
+        }
+      ]
+    },
+    {
+      "id": "artillery",
+      "name_ar": "المدفعي",
+      "name_original": "炮兵",
+      "branch": "步兵营",
+      "hp": 432,
+      "attack": {
+        "value": 171,
+        "unit": "dps",
+        "raw": "攻击力 171 [每秒伤害]"
+      },
+      "range": 265,
+      "speed": 0.8,
+      "cost": {
+        "metal": 1612,
+        "oil": 2867
+      },
+      "build_time": "٠٤ دقائق",
+      "pop": 25,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "قوي",
+        "air": "معدوم",
+        "building": "قوي"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644545.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "flamethrower",
+      "name_ar": "الجندي اللاهب",
+      "name_original": "喷火兵",
+      "branch": "步兵营",
+      "hp": 691,
+      "attack": {
+        "value": 1266,
+        "unit": "dps",
+        "raw": "攻击力 1266 [每秒伤害]"
+      },
+      "range": 140,
+      "speed": 1.5,
+      "cost": {
+        "metal": 2350,
+        "oil": 7166
+      },
+      "build_time": "٠٤ دقائق ٤٨ ثانية",
+      "pop": 30,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "جيد",
+        "air": "معدوم",
+        "building": "جيد"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644553.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "terrorist",
+      "name_ar": "المفجّر الانتحاري",
+      "name_original": "恐怖分子",
+      "branch": "步兵营",
+      "hp": 1152,
+      "attack": {
+        "value": 10000,
+        "unit": "per_strike",
+        "raw": "攻击力 10000 (بدون ختم 每秒伤害)"
+      },
+      "range": 40,
+      "speed": 1.7,
+      "cost": {
+        "metal": 17916,
+        "oil": 28665
+      },
+      "build_time": "١٦ دقيقة",
+      "pop": 20,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "قوي",
+        "air": "معدوم",
+        "building": "جيد"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة) — بلا ختم 每秒伤害"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-7-24/52337.html",
+          "date": "2012-07-24",
+          "what": "نص صريح: 10000 وليس لكل ثانية"
+        }
+      ]
+    },
+    {
+      "id": "medic",
+      "name_ar": "الطبيب",
+      "name_original": "医生",
+      "branch": "步兵营",
+      "hp": 622,
+      "attack": null,
+      "heal": {
+        "value": 38,
+        "unit": "per_second",
+        "raw": "治愈力 38 [每秒治愈]"
+      },
+      "range": 50,
+      "speed": 1.2,
+      "cost": {
+        "metal": 17916,
+        "oil": 28665
+      },
+      "build_time": "٢٠ دقيقة",
+      "pop": 120,
+      "max_stars": 8,
+      "counters": null,
+      "counters_version": null,
+      "version": "2012",
+      "status": "موثّق",
+      "notes": "وحدة دعم: تعالج المشاة. لا ضرر ولا جدول كراهية.",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644601.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "engineer",
+      "name_ar": "المهندس",
+      "name_original": "工程师",
+      "branch": "步兵营",
+      "hp": 691,
+      "attack": null,
+      "heal": {
+        "value": 76,
+        "unit": "per_second",
+        "raw": "治愈力 76 [每秒治愈]"
+      },
+      "range": 50,
+      "speed": 1.2,
+      "cost": {
+        "metal": 17916,
+        "oil": 28665
+      },
+      "build_time": "٠١ ساعة ٣٦ دقيقة",
+      "pop": 120,
+      "max_stars": 8,
+      "counters": null,
+      "counters_version": null,
+      "version": "2012",
+      "status": "موثّق",
+      "notes": "وحدة دعم: تصلح المدرعات. لا ضرر ولا جدول كراهية.",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644604.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "sniper",
+      "name_ar": "القناص",
+      "name_original": "狙击手",
+      "branch": "步兵营",
+      "hp": 518,
+      "attack": {
+        "value": 214,
+        "unit": "dps",
+        "raw": "攻击力 214 [每秒伤害]"
+      },
+      "range": 400,
+      "speed": 0.6,
+      "cost": {
+        "metal": 5020,
+        "oil": 7166
+      },
+      "build_time": null,
+      "pop": 80,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "ضعيف",
+        "air": "معدوم",
+        "building": "ضعيف"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644611.html",
+          "date": "2012-09-27",
+          "what": "نص: سرعة/صحة/مدى/ضرر"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-7-24/52337.html",
+          "date": "2012-07-24",
+          "what": "نص: تكلفة/سكان"
+        },
+        {
+          "url": "http://mxx.5068.com/hjdz/zl/19420.html",
+          "date": "2012-04-09",
+          "what": "تأكيد مطابق"
+        }
+      ]
+    },
+    {
+      "id": "terror_robot",
+      "name_ar": "الروبوت المرعب",
+      "name_original": "恐怖机器人",
+      "branch": "步兵营",
+      "hp": 2880,
+      "attack": {
+        "value": 440,
+        "unit": "dps",
+        "raw": "攻击力 440 [每秒伤害]"
+      },
+      "range": 315,
+      "speed": 1.0,
+      "cost": {
+        "metal": 28700,
+        "oil": 62900
+      },
+      "build_time": "٠١ ساعة ١٢ دقيقة",
+      "pop": 80,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "جيد",
+        "air": "أفضل",
+        "building": "ضعيف"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48997.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644618.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "light_tracked_vehicle",
+      "name_ar": "مركبة مجنزرة خفيفة",
+      "name_original": "轻型履带车",
+      "branch": "مصنع المركبات",
+      "hp": 648,
+      "attack": {
+        "value": 229,
+        "unit": "dps",
+        "raw": "攻击力 229 [每秒伤害]"
+      },
+      "range": 230,
+      "speed": 1.1,
+      "cost": {
+        "metal": 4392,
+        "oil": 7530
+      },
+      "build_time": "٠٧ دقائق",
+      "pop": 30,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "متوسط",
+        "air": "معدوم",
+        "building": "ضعيف"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48997.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644623.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "rocket_buggy",
+      "name_ar": "سيارة صاروخية صحراوية",
+      "name_original": "火箭越野车",
+      "branch": "مصنع المركبات",
+      "hp": 576,
+      "attack": {
+        "value": 259,
+        "unit": "dps",
+        "raw": "攻击力 259 [每秒伤害]"
+      },
+      "range": 327,
+      "speed": 1.8,
+      "cost": {
+        "metal": 1612,
+        "oil": 6538
+      },
+      "build_time": "٠٥ دقائق ٣٦ ثانية",
+      "pop": 40,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/48997.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644673.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "aa_vehicle",
+      "name_ar": "مركبة مضادة للطيران",
+      "name_original": "防空车",
+      "branch": "مصنع المركبات",
+      "hp": 1440,
+      "attack": {
+        "value": 226,
+        "unit": "dps",
+        "raw": "攻击力 226 [每秒伤害]"
+      },
+      "range": 310,
+      "speed": 1.2,
+      "cost": {
+        "metal": 5020,
+        "oil": 13075
+      },
+      "build_time": "١٤ دقيقة",
+      "pop": 60,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "أفضل",
+        "tank": "جيد",
+        "air": "جيد",
+        "building": "جيد"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/49000.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644676.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "grizzly_tank",
+      "name_ar": "دبابة غريزلي",
+      "name_original": "灰熊坦克",
+      "branch": "مصنع المركبات",
+      "hp": 2736,
+      "attack": {
+        "value": 501,
+        "unit": "dps",
+        "raw": "攻击力 501 [每秒伤害]"
+      },
+      "range": 339,
+      "speed": 1.0,
+      "cost": {
+        "metal": 12550,
+        "oil": 20430
+      },
+      "build_time": "٢٢ دقيقة ٣٠ ثانية",
+      "pop": 80,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/49000.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644692.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "v3_launcher",
+      "name_ar": "منصة صواريخ V3",
+      "name_original": "V3火箭车",
+      "branch": "مصنع المركبات",
+      "hp": 1368,
+      "attack": {
+        "value": 342,
+        "unit": "dps",
+        "raw": "攻击力 342 [每秒伤害]"
+      },
+      "range": 399,
+      "speed": 0.85,
+      "cost": {
+        "metal": 5375,
+        "oil": 16344
+      },
+      "build_time": "٢١ دقيقة",
+      "pop": 65,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/49000.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644694.html",
+          "date": "2012-09-27",
+          "what": "نص مطابق"
+        }
+      ]
+    },
+    {
+      "id": "rhino_tank",
+      "name_ar": "دبابة وحيد القرن",
+      "name_original": "犀牛坦克",
+      "branch": "مصنع المركبات",
+      "hp": 3906,
+      "attack": {
+        "value": 1194,
+        "unit": "dps",
+        "raw": "攻击力 1194 [每秒伤害]"
+      },
+      "range": 351,
+      "speed": 0.9,
+      "cost": {
+        "metal": 25099,
+        "oil": 40861
+      },
+      "build_time": "٤٢ دقيقة",
+      "pop": 100,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-6-29/49000.html",
+          "date": "2012-06-29",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-8-2/53571.html",
+          "date": "2012-08-02",
+          "what": "نص: 3904 صحة (تعارض)"
+        }
+      ]
+    },
+    {
+      "id": "tank_killer",
+      "name_ar": "قاتلة الدبابات",
+      "name_original": "坦克杀手",
+      "branch": "مصنع المركبات",
+      "hp": 5469,
+      "attack": {
+        "value": 2038,
+        "unit": "dps",
+        "raw": "攻击力 2038 [每秒伤害]"
+      },
+      "range": 363,
+      "speed": 0.8,
+      "cost": null,
+      "build_time": null,
+      "pop": 120,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "sources": [
+        {
+          "url": "https://www.07073.com/hjdz/gonglue/644703.html",
+          "date": "2012-09-27",
+          "what": "نص: سرعة/صحة/مدى/ضرر"
+        },
+        {
+          "url": "http://www.manmankan.com/hjdz/201303/88.shtml",
+          "date": "2013-03-07",
+          "what": "تأكيد مطابق (المدى مكتوب 36. خطأ مطبعي)"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-8-2/53571.html",
+          "date": "2012-08-02",
+          "what": "نص: ضرر 2838 (تعارض)"
+        }
+      ]
+    },
+    {
+      "id": "apocalypse_tank",
+      "name_ar": "دبابة القيامة (أبوكاليبس)",
+      "name_original": "天启坦克",
+      "branch": "مصنع المركبات",
+      "hp": 17188,
+      "attack": {
+        "value": 4185,
+        "unit": "dps",
+        "raw": "攻击力 4185 [每秒伤害]"
+      },
+      "range": 375,
+      "speed": 0.8,
+      "cost": {
+        "metal": 470700,
+        "oil": 627500
+      },
+      "build_time": "٠٢ ساعة ٤٨ دقيقة",
+      "pop": 250,
+      "max_stars": 8,
+      "counters": {
+        "infantry": "ضعيف",
+        "tank": "أفضل",
+        "air": "معدوم",
+        "building": "أفضل"
+      },
+      "counters_version": "2013-01-02",
+      "version": "2012",
+      "status": "موثّق",
+      "notes": "جدول ١–٨ نجوم متاح في المصدر: ١ نجمة = صحة 11000 / مدى 310 / ضرر 2142 / تكلفة 75000 معدن و100000 نفط.",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2012-8-26/56460.html",
+          "date": "2012-08-26",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.juxia.com/news/2012-11-8/66478.html",
+          "date": "2012-11-08",
+          "what": "جدول ١–٨ نجوم"
+        },
+        {
+          "url": "http://www.manmankan.com/hjdz/201303/89.shtml",
+          "date": "2013-03-07",
+          "what": "تأكيد مطابق"
+        }
+      ]
+    },
+    {
+      "id": "mammoth_tank",
+      "name_ar": "دبابة الماموث",
+      "name_original": "猛犸坦克",
+      "branch": "مصنع المركبات",
+      "hp": 14800,
+      "attack": {
+        "value": 3782,
+        "unit": "dps",
+        "raw": "攻击力 3782 [每秒伤害]"
+      },
+      "range": 330,
+      "speed": 0.8,
+      "cost": {
+        "metal": 150000,
+        "oil": 200000
+      },
+      "build_time": "٠٥ ساعات ٠٦ دقائق",
+      "pop": 250,
+      "max_stars": 10,
+      "counters": null,
+      "counters_version": null,
+      "version": "2013",
+      "status": "موثّق",
+      "notes": "لوحة الوحدة تعرض ١٠ نجوم و«战斗力 24014». غير موجودة في جدول الكراهية 2013-01-02. مقال 2014-02-17 يصفها كوحدة تستطيع ضرب الجو وتعطي أولوية للأهداف الجوية (وصف نوعي بلا أرقام).",
+      "sources": [
+        {
+          "url": "https://www.juxia.com/news/2013-11-4/101607.html",
+          "date": "2013-11-04",
+          "what": "لوحة إحصائيات الوحدة (صورة)"
+        },
+        {
+          "url": "https://www.juxia.com/news/2014-2-17/112251.html",
+          "date": "2014-02-17",
+          "what": "وصف نوعي: قادرة على ضرب الجو"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C1",
+      "unit": "machine_gunner",
+      "field": "attack_dps",
+      "values": [
+        {
+          "value": 191,
+          "source": "https://www.juxia.com/news/2012-7-24/52337.html",
+          "date": "2012-07-24"
+        },
+        {
+          "value": 194,
+          "source": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29"
+        },
+        {
+          "value": 194,
+          "source": "https://www.07073.com/hjdz/gonglue/644538.html",
+          "date": "2012-09-27"
+        },
+        {
+          "value": 194,
+          "source": "http://www.manmankan.com/hjdz/201301/29.shtml",
+          "date": "2013-01-21"
+        }
+      ],
+      "note": "الأغلبية ولوحة اللعبة تقول 194؛ الرقم 191 ظهر في مقال نصي واحد. مسجّل لا مُرجَّح."
+    },
+    {
+      "id": "C2",
+      "unit": "rhino_tank",
+      "field": "hp",
+      "values": [
+        {
+          "value": 3904,
+          "source": "https://www.juxia.com/news/2012-8-2/53571.html",
+          "date": "2012-08-02"
+        },
+        {
+          "value": 3906,
+          "source": "https://www.juxia.com/news/2012-6-29/49000.html",
+          "date": "2012-06-29"
+        },
+        {
+          "value": 3906,
+          "source": "https://www.07073.com/hjdz/gonglue/644698.html",
+          "date": "2012-09-27"
+        }
+      ],
+      "note": "فرق نانومتر واحد: 3904 مقابل 3906."
+    },
+    {
+      "id": "C3",
+      "unit": "tank_killer",
+      "field": "attack_dps",
+      "values": [
+        {
+          "value": 2838,
+          "source": "https://www.juxia.com/news/2012-8-2/53571.html",
+          "date": "2012-08-02"
+        },
+        {
+          "value": 2038,
+          "source": "https://www.07073.com/hjdz/gonglue/644703.html",
+          "date": "2012-09-27"
+        },
+        {
+          "value": 2038,
+          "source": "http://www.manmankan.com/hjdz/201303/88.shtml",
+          "date": "2013-03-07"
+        },
+        {
+          "value": 2038,
+          "source": "http://www.manmankan.com/hjdz/201304/442.shtml",
+          "date": "2013-04-09"
+        }
+      ],
+      "note": "فرق كبير (800). استخدمنا 2038 لأنها في ثلاث مصادر مستقلة. لم يُرجَّح الرقم بالمتوسط."
+    },
+    {
+      "id": "C4",
+      "unit": "rifleman",
+      "field": "build_time",
+      "values": [
+        {
+          "value": "06 ثانية",
+          "source": "https://www.juxia.com/news/2012-6-29/48995.html",
+          "date": "2012-06-29"
+        },
+        {
+          "value": "8 ثانية لكل جندي",
+          "source": "http://www.manmankan.com/hjdz/201303/73.shtml",
+          "date": "2013-03-07"
+        }
+      ],
+      "note": "احتمال أن ٦ ثوان هي زمن الإنتاج الأساسي و٨ بعد ترقية؛ غير محسوم."
+    },
+    {
+      "id": "C5",
+      "unit": "tank_killer",
+      "field": "range",
+      "values": [
+        {
+          "value": "36.",
+          "source": "http://www.manmankan.com/hjdz/201303/88.shtml",
+          "date": "2013-03-07"
+        },
+        {
+          "value": 363,
+          "source": "https://www.07073.com/hjdz/gonglue/644703.html",
+          "date": "2012-09-27"
+        },
+        {
+          "value": 363,
+          "source": "http://www.manmankan.com/hjdz/201304/442.shtml",
+          "date": "2013-04-09"
+        }
+      ],
+      "note": "«36.» خطأ مطبعي واضح؛ 363 مؤكدة من مصدرين."
+    },
+    {
+      "id": "C6",
+      "unit": "apocalypse_tank",
+      "field": "max_star_stats",
+      "values": [
+        {
+          "value": "صحة 17188 / مدى 375 / ضرر 4185 (ث)",
+          "source": "https://www.juxia.com/news/2012-8-26/56460.html",
+          "date": "2012-08-26"
+        },
+        {
+          "value": "صحة ~17000 / مدى 370 / ضرر ~3400",
+          "source": "https://www.222l.cn/a/79201.html",
+          "date": "2023-07-25"
+        }
+      ],
+      "note": "مدونة غير رسمية بأرقام تقريبية؛ لوحة اللعبة أدق. مسجّل فقط."
+    },
+    {
+      "id": "C7",
+      "unit": "gold_apocalypse (خارج النطاق)",
+      "field": "speed",
+      "values": [
+        {
+          "value": 2.0,
+          "source": "http://www.manmankan.com/hjdz/201301/38.shtml",
+          "date": "2013-01-24"
+        },
+        {
+          "value": 0,
+          "source": "https://www.222l.cn/a/79201.html",
+          "date": "2023-07-25"
+        }
+      ],
+      "note": "نسخة ذهبية، ليست ضمن الـ١٨؛ مذكورة للعلم فقط."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "unit": "tank_killer",
+      "missing": [
+        "cost.metal",
+        "cost.oil",
+        "build_time"
+      ],
+      "why": "لوحة الإحصائيات الوحيدة لهذه الوحدة كانت على نطاق صور ميت (slide.manmankan.com بلا DNS)، وكل المقالات النصية تذكر الصحة/المدى/الضرر فقط."
+    },
+    {
+      "id": "G2",
+      "unit": "sniper",
+      "missing": [
+        "build_time"
+      ],
+      "why": "لا مقال ولا لوحة تعرض زمن بناء القناص؛ التكلفة متوفرة من مقال 2012-07-24."
+    },
+    {
+      "id": "G3",
+      "unit": "mammoth_tank",
+      "missing": [
+        "counters (جدول الكراهية)"
+      ],
+      "why": "الوحدة أُضيفت بعد جدول الكراهية المنشور 2013-01-02؛ الوصف النوعي فقط من مقال 2014-02-17."
+    },
+    {
+      "id": "G4",
+      "unit": "medic / engineer",
+      "missing": [
+        "counters"
+      ],
+      "why": "وحدات دعم بلا هجوم، فلا جدول كراهية لها بطبيعتها."
+    },
+    {
+      "id": "G5",
+      "unit": null,
+      "missing": [
+        "نسخة 2015"
+      ],
+      "why": "لم نجد أي صفحة إحصائية لوحدات أرضية بإصدار 2015 على المصادر المتاحة؛ كل الداتا من 2012 و2013."
+    },
+    {
+      "id": "G6",
+      "unit": null,
+      "missing": [
+        "منحنى الترقية لكل وحدة"
+      ],
+      "why": "جداول ١–٨ نجوم متوفرة فقط لـ犀牛 (07073 2013-05-20) و天启 (juxia 2012-11-08) و猛犸 (5068 2014-07-08 جزئي)."
+    }
+  ]
+}
