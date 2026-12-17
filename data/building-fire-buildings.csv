@@ -1,0 +1,12 @@
+building_id,name,L1_damage,L1_rate,L1_range,L1_splash,L1_speed,levels,class_file,fire_line
+20,Mortar Tower,350,80,350,100,5,45,Building20,942
+21,Gun Turret,40,2,300,0,10,45,Building21,337
+22,Bunker,,,300,,,5,Building22,3833
+23,Laser Cannon,120,80,160,50,0,10,Building23,180
+25,Tesla Coil,10,40,250,0,10,10,Building25,602
+41,Yellow_Gnu,40,2,300,0,10,20,Building41,709
+43,Mortar Tower,0,80,410,120,5,1,Building43,663
+44,Gun Turret,0,2,320,0,10,1,Building44,342
+53,LaserTower,569,30,320,0,5,12,Building53,801
+54,Mortar Tower,350,80,350,100,5,20,Building54,674
+60,French Cannon,1750,40,351,200,10,12,Building60,1178
