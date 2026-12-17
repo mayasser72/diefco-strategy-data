@@ -1,0 +1,64 @@
+sprite_base,frames,unit_type,unit_zh,building_ids,building_zh,status
+Rifleman,49,2,步枪兵,,,confirmed_unit
+Rocket Launcher,49,4,炮兵,,,confirmed_unit
+Sniper,49,6,狙击手,,,confirmed_unit
+Tanya,48,33,谭雅特种兵,,,confirmed_unit
+Flamethrower,41,5,喷火兵,,,confirmed_unit
+Heavy Gunner,41,3,机枪兵,,,confirmed_unit
+Hercules,41,28,恐怖机器人,,,confirmed_unit
+Medic.v2,41,9,医生,,,confirmed_unit
+Suicide Bomber,41,7,爆破兵,,,confirmed_unit
+Tech.v2,41,"50,8",不死工程师;工程师,,,confirmed_unit
+Air_Mortar Tower-donghua,32,,,,,unmatched
+Gun Turret-donghua,32,,,"21,44",Gun Turret;Gun Turret,confirmed_building
+Mortar Tower-donghua,32,,,"20,43,54",Mortar Tower;Mortar Tower;Mortar Tower,confirmed_building
+Challenger,17,16,坦克杀手,,,confirmed_unit
+Humvee,17,12,防空车,,,confirmed_unit
+Jackrabbit,17,10,轻型履带车,,,confirmed_unit
+Mega Tank,17,21,天启坦克,,,confirmed_unit
+Paladin,17,15,犀牛坦克,,,confirmed_unit
+Razorback,17,13,V3火箭车,,,confirmed_unit
+Rhino,17,14,灰熊坦克,,,confirmed_unit
+Rocket Buggy,17,11,火箭越野车,,,confirmed_unit
+GoldMegaTank,16,32,黄金天启坦克,,,confirmed_unit
+Worker,16,1,装饰工程车,,,confirmed_unit
+Metal Factory-donghua,13,,,1,Metal Factory,confirmed_building
+Scrap Metal-donghua,9,,,40,Scrap Metal,confirmed_building
+Wall-top,9,,,17,Wall,confirmed_building
+Oil Pump-donghua,8,,,2,Oil Pump,confirmed_building
+Command Center-top,7,,,14,Command Center,confirmed_building
+Light Mine-top,5,,,24,Light Mine,confirmed_building
+selected,4,,,,,unmatched
+Academy-top,3,,,26,Academy,confirmed_building
+Air_Mortar Tower-top,3,,,,,unmatched
+Airfield-top,3,,,13,Airfield,confirmed_building
+Barracks-top,3,,,29,Barracks,confirmed_building
+Bunker-top,3,,,22,Bunker,confirmed_building
+Go-Go Bar-top,3,,,19,Go-Go Bar,confirmed_building
+Gun Turret-top,3,,,"21,44",Gun Turret;Gun Turret,confirmed_building
+Junkyard-top,3,,,9,Junkyard,confirmed_building
+Metal Factory-top,3,,,1,Metal Factory,confirmed_building
+Metal Storage-top,3,,,3,Metal Storage,confirmed_building
+Mine Factory-top,3,,,5,Mine Factory,confirmed_building
+Mortar Tower-top,3,,,"20,43,54",Mortar Tower;Mortar Tower;Mortar Tower,confirmed_building
+Oil Storage-top,3,,,4,Oil Storage,confirmed_building
+Power Plant-top,3,,,6,Power Plant,confirmed_building
+Tech Center-top,3,,,31,Tech Center,confirmed_building
+War Factory-top,3,,,30,War Factory,confirmed_building
+War Room-top,3,,,"11,42",War Room;War Room,confirmed_building
+WeaponCenter-top,3,,,,,unmatched
+Light Mine-donghua,2,,,24,Light Mine,confirmed_building
+Oil Pump-top,2,,,2,Oil Pump,confirmed_building
+buildingFootprint160x160,2,,,,,unmatched
+buildingFootprint190x160,2,,,,,unmatched
+buildingFootprint220x220,2,,,,,unmatched
+movingArrowGreen,2,,,,,unmatched
+movingArrowRed,2,,,,,unmatched
+cancel,1,,,,,unmatched
+full_icon,1,,,,,unmatched
+icon_halt,1,,,,,unmatched
+icon_powerlow_small,1,,,,,unmatched
+mapTile,1,,,,,unmatched
+ok,1,,,,,unmatched
+okBtn_disabled,1,,,,,unmatched
+orderCursor,1,,,,,unmatched
