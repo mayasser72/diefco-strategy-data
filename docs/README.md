@@ -17,6 +17,6 @@
 | ١١ | `research/gameplay/units-star-curves.md` | كروت اللعبة من الشاشة — **مفيش بديل في الداتا** |
 | ١٢ | `docs/analysis/language-search.md` | البحث عن النسخة العربية اتقفل (١٬٧٦٣ مسار · صفر نتيجة) |
 
-**وكمان:** `docs/analysis/tutorial-and-starting-base.md` (**القاعدة الابتدائية ٢٦ عنصر + أعلام `blockattackingbuildings` و`nurfenemy`**) · `docs/analysis/building-combat.md` (تسلسل الطلق · مؤشر المدى بيضاوي · Tesla بالصوت) · `docs/analysis/ai-and-waves.md` (الذكاء الاصطناعي + الحركة خط مستقيم · صفر A*) · `docs/analysis/game-states.md` · `data/class-coverage.csv` (٥٨٣ صف · تغطية الكلاسات).
+**وكمان:** `data/battle-engine-api.csv` (٦٠ دالة محرك المعركة بأرقام سطورها) · `docs/analysis/tutorial-and-starting-base.md` (**القاعدة الابتدائية ٢٦ عنصر + أعلام `blockattackingbuildings` و`nurfenemy`**) · `docs/analysis/building-combat.md` (تسلسل الطلق · مؤشر المدى بيضاوي · Tesla بالصوت) · `docs/analysis/ai-and-waves.md` (الذكاء الاصطناعي + الحركة خط مستقيم · صفر A*) · `docs/analysis/game-states.md` · `data/class-coverage.csv` (٥٨٣ صف · تغطية الكلاسات).
 
 **بعدهم:** `docs/analysis/md-audit.md` — إيه حالي وإيه مرجعي وإيه متجاوَز في الـ٣١٨ ملف.

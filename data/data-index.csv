@@ -47,6 +47,7 @@ conflicts-resolution-2026-12-16.md,MD,—,—,حسم التعارضات المف
 conflicts.md,MD,—,—,التعارضات بين المصادر,,8960
 data/air-units.json,JSON,13,8,_file · _version · _supersedes · _source · units · sixthAirUnit · unmappedAirRows · airMultCheck,,25047
 data/asset-symbols.csv,CSV,700,3,character_id · symbol_name · category,,23200
+data/battle-engine-api.csv,CSV,60,4,pcode_line · name · returns · signature,,5296
 data/building-art-gap.csv,CSV,66,9,data_id · name · type · art_folder · art_files · art_state · spare · has_base · states_complete,,4030
 data/building-costs.csv,CSV,569,8,building_id · name · level · metal_r1 · oil_r2 · items_r3 · time_sec · req_re,,31610
 data/building-damage-audit.csv,CSV,19,12,path · base_size · has_damaged · has_destroyed · damaged_size · damaged_dims_match · damaged_diff · damaged_bbox · destroyed_size · destroyed_dims_match,,2533

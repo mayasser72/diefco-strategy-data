@@ -1,0 +1,61 @@
+pcode_line,name,returns,signature
+1806,,SecNum,public static function get _-75a() : SecNum
+1873,_-0k1,void,public static function _-0k1(param1:uint) : void
+1946,Data,void,public static function Data(param1:Array) : void
+2367,GetProperty,,"public static function GetProperty(param1:int, param2:String, param3:int = 0, param4:Boolean = false, param5:int = 0, param6:Boolean = true, param7:Array = null, param8:int = -1, param9"
+3721,_-6sP,Number,"public static function _-6sP(param1:Number, param2:String, param3:int, param4:Boolean, param5:int, param6:int, param7:Boolean = true, param8:Array = null, param9:int = 0) : Number"
+7280,_-0fB,void,"public static function _-0fB(param1:String, param2:* = null, param3:* = null) : void"
+7547,_-18S,Number,"public static function _-18S(param1:int, param2:String) : Number"
+7706,_-7Q5,Object,public static function _-7Q5(param1:int) : Object
+8125,Setup,void,public static function Setup() : void
+16492,_-3mR,,"public static function _-3mR(param1:Number, param2:Number, param3:int, param4:int, param5:Boolean = false, param6:Point = null, param7:Boolean = false, param8:int = 0, param9:int = -1,"
+17176,_-GV,_-,"public static function _-GV(param1:int, param2:Number, param3:Number, param4:int, param5:int, param6:int, param7:int, param8:int, param9:Boolean, param10:Boolean, param11:int = 1) : _-"
+18288,FindTargets,_-6iu,"public static function FindTargets(param1:int, param2:Boolean, param3:Boolean, param4:int, param5:int, param6:int, param7:Boolean, param8:int = 0, param9:_-6XM = null) : _-6iu"
+20101,_-1WS,_-3qS,"public static function _-1WS(param1:_-6XM, param2:int) : _-3qS"
+20412,_-0La,_-6XM,"public static function _-0La(param1:int, param2:Building22) : _-6XM"
+20587,_-4TP,void,public static function _-4TP() : void
+21552,Tick,void,public static function Tick(param1:Event = null) : void
+23836,_-71L,void,public static function _-71L(param1:int) : void
+24011,Select,void,"public static function Select(param1:_-6XM, param2:Boolean = false) : void"
+24439,_-73b,void,"public static function _-73b(param1:int, param2:int, param3:int, param4:int, param5:Boolean = false) : void"
+24895,_-7YK,void,public static function _-7YK(param1:int) : void
+25057,Deselect,void,public static function Deselect() : void
+25209,Order,Boolean,"public static function Order(param1:_-3qS = null, param2:_-6XM = null, param3:Point = null, param4:Function = null) : Boolean"
+25676,_-6i7,Boolean,"public static function _-6i7(param1:_-3qS, param2:Function) : Boolean"
+26181,_-0Fg,Object,public static function _-0Fg() : Object
+26375,_-0rb,Boolean,public static function _-0rb(param1:_-3qS) : Boolean
+26675,_-1qO,Point,"public static function _-1qO(param1:int, param2:int, param3:int) : Point"
+26967,_-6nk,void,public static function _-6nk(param1:int) : void
+27070,Export,Array,"public static function Export(param1:Boolean, param2:Boolean = false) : Array"
+27662,_-Ni,Array,public static function _-Ni(param1:Boolean) : Array
+27829,_-3qg,Boolean,public static function _-3qg(param1:Boolean) : Boolean
+28024,_-7B7,Boolean,"public static function _-7B7(param1:Boolean, param2:int) : Boolean"
+28163,_-73t,int,"public static function _-73t(param1:Boolean, param2:int) : int"
+28290,_-2m3,Array,"public static function _-2m3(param1:Boolean, param2:Array) : Array"
+28435,_-5ax,int,"public static function _-5ax(param1:Boolean, param2:int) : int"
+28635,_-3Ay,int,public static function _-3Ay(param1:Boolean) : int
+28788,_-6AQ,void,"public static function _-6AQ(param1:int, param2:int, param3:int, param4:int, param5:Boolean = true, param6:Boolean = false) : void"
+28936,_-5KM,void,public static function _-5KM() : void
+29046,_-3HS,void,public static function _-3HS() : void
+29156,_-6Sj,void,public static function _-6Sj() : void
+29209,Clear,void,public static function Clear(param1:Boolean = true) : void
+29446,Check,String,public static function Check() : String
+29609,_-4ds,void,public static function _-4ds() : void
+29863,_-4JS,void,public static function _-4JS(param1:Boolean) : void
+29939,_-0S6,Boolean,public static function _-0S6(param1:int) : Boolean
+30037,_-28-,int,"public static function _-28-(param1:int, param2:int = 0, param3:Boolean = true, param4:int = 0, param5:_-06V = null) : int"
+30283,_-24r,int,"public static function _-24r(param1:int, param2:int) : int"
+30418,_-4Bi,String,public static function _-4Bi(param1:int) : String
+30566,_-4g3,void,public static function _-4g3() : void
+30920,_-524,void,public static function _-524(param1:uint) : void
+31359,_-30k,void,public static function _-30k(param1:uint) : void
+31538,_-FD,void,public static function _-FD() : void
+31614,_-5HU,Boolean,public static function _-5HU(param1:_-6XM) : Boolean
+31791,_-2kX,void,public static function _-2kX(param1:_-6XM) : void
+31907,_-4jk,_-6XM,"public static function _-4jk(param1:int, param2:Boolean = true, param3:int = -1) : _-6XM"
+32550,_-35g,_-4Th,public static function _-35g(param1:TeamArtilleryData) : _-4Th
+32727,_-5bp,Array,public static function _-5bp() : Array
+32930,_-0ZN,void,public static function _-0ZN() : void
+33044,,void,public static function set _-0Ny(param1:Boolean) : void
+33093,,Boolean,public static function get _-0Ny() : Boolean
+33118,_-06Q,void,public static function _-06Q(param1:int) : void

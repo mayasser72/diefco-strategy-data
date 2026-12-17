@@ -1438,6 +1438,7 @@ data/building-fire-buildings.csv,624,المبانى الـ11 اللي بتضرب
 docs/analysis/building-combat.md,4380,قتال المبانى — Fire→fire2→super.Fire · فوهة +35,+35 · الضرر في نظام المقذوفات · مؤشر المدى بيضاوي (×2 · ÷0.707),كود AS3 (pcode) + data/building-stats.csv,data/building-fire-buildings.csv,متحلل
 data/tutorial-base-layout.csv,928,القاعدة الابتدائية — 26×10 · 6 مبانى + 20 حيط · إحداثيات و rally,TUTORIAL.pcode:665,docs/analysis/tutorial-and-starting-base.md,متحلل
 docs/analysis/tutorial-and-starting-base.md,4046,القاعدة الابتدائية + التعليم + أعلام blockattackingbuildings/nurfenemy + سقف 80 موجة,TUTORIAL.pcode,data/tutorial-base-layout.csv,متحلل
-docs/README.md,2169,ابدأ من هنا,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
 docs/analysis/numbers-ledger.md,12190,سجل الأرقام + قاعدة نسخة البناء + الاصطلاحات + القاعدة الابتدائية + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
-data/data-index.csv,84354,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
+data/battle-engine-api.csv,5296,خريطة محرك المعركة — 60 دالة عامة برقم سطرها وتوقيعها (?_-3Oi? · 33,326 سطر),كود AS3 (pcode),docs/analysis/ai-and-waves.md,متحلل
+docs/README.md,2267,ابدأ من هنا,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
+data/data-index.csv,84440,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
