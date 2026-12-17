@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 50 أصلي · 10 مش متأكدين · 14 من محمد · 4 مش في إيدينا · 21 مننا** (المجموع 99 صف).
+**العدد: 52 أصلي · 11 مش متأكدين · 14 من محمد · 5 مش في إيدينا · 21 مننا** (المجموع 103 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 99 صف = 106 اسم ميزة = 106 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 106 ميزة يبقى بيعدّ صح، وأي حد يقول «106 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 103 صف = 110 اسم ميزة = 110 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 110 ميزة يبقى بيعدّ صح، وأي حد يقول «110 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = bcc72ff` · `synced_at = 2026-12-17T12:03:47Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = b095b0f` · `synced_at = 2026-12-17T12:05:51Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (50)
+## ✅ أصلي — من اللعبة (52)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -39,6 +39,7 @@
 | `engine_fire_rate_conversion` | إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7) | ?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
+| `isometric_k` | k = 0.55 (أيزومترك ٢:١) | تحقق مستقل: ميل خطوط شبكة البلاطات في zA_cGaxirAU @104s = 0.515 · 0.536 · 0.588 |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
@@ -50,6 +51,7 @@
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `protection_circle` | ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist &lt;= القطر÷٢ | ?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347 |
+| `protection_circle_diameter` | القطر = ١٫٦٠ × عرض مساحة اللعب — نسبة مش قيمة مطلقة | مقاس: ٤ نقاط على القوس البرتقالي MlUPZrKSN9E @100s · حل ٣ معادلات لـ٣ مجاهيل لكل k · k=0.55 (باقي +0.009) · المركز cx=195 cy=408 على فريم 885×502 |
 | `region_city_data` | RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون) | data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢ |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `roster_unit_stats` | أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧ | مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula) |
@@ -72,7 +74,7 @@
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
-## ⚠️ أصلي بس محتاج تأكيد (10)
+## ⚠️ أصلي بس محتاج تأكيد (11)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -81,6 +83,7 @@
 | `building_stats_table` | غير موثّق | data/building-stats.csv (181 rows) not yet compared against our figures |
 | `camera_edge_scroll` | غير موثّق | no line in the client cited yet |
 | `npc_wave_data` | غير موثّق | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
+| `protection_circle_scaling` | هل الدايرة ثابتة أم تكبر مع مستوى القاعدة | مفتوح — محمد يجيب |
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
 | `unit_direction_count_unconfirmed` | Razorback 24, Tanya 52 | the measured signal is not clean for these two; cols used and marked unconfirmed |
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
@@ -106,13 +109,14 @@
 | `primary_mode_attack` | الوضع الأساسي هجوم على قاعدة عدو (MATERIALPLUNDERING=16) مش دفاع من موجات | محمد · رسالة 2026-12-17 13:58 · تليجرام 160775959 (٨ خطوات للهجوم + «مش فاكر إن كان في موجات خالص») |
 | `pvp_offline_rule / attack_while_offline` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · صوتية 13:35 · جروب 4294969794 · alias: attack_while_offline |
 
-## 🚫 مش في إيدينا — مش في اللعبة (4)
+## 🚫 مش في إيدينا — مش في اللعبة (5)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `enemy_base_layout` | تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600) | pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة |
 | `mission_content` | محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف | CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة» |
 | `npc_faction_army_mapping` | مفيش ربط عددي بين الفصائل والجيوش | npcDefArmy ٧ أعمدة (id · npc · enemyId · count · x · y · time) مفيش نوع/فصيل · npc ids متواصلة ٢٠٠١→٢٠٨٠ (٨٠ قيمة) |
+| `protection_circle_absolute_units` | مفيش تحويل لوحدات مطلقة — النسبة هي اللي بتنتقل | جدول المقاسات متناقض (size ضد rect لنفس المبنى) ⇒ التحويل يدخّل خطأ غير مقيس · مطابقة دايرة كاملة فشلت بانحراف ٨٣ بكسل على نصف قطر ٢٨٨ (فرق طريقة) |
 | `protection_circle_value` | قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين | string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر |
 
 ## 🔧 مننا — إضافة (21)
@@ -144,4 +148,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (99 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (103 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
