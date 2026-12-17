@@ -1,0 +1,14 @@
+unit_type,zh,en,sheet_name,atlas_sprite_base,frames,status
+22,入侵者飞机,Firefly,WingDrones,Wing Drones,8,confirmed_planes_atlas
+23,武装直升机,Osprey,CopterDrones,Copter Drones,32,confirmed_planes_atlas
+24,夜莺直升机,Locust,Cobra,Cobra,32,confirmed_planes_atlas
+25,无效,Dragonfly,UH60Chopper,,0,sheet_name_only
+26,雷霆战机,Thunderbolt,Thunderbolt,Thunderbolt,8,confirmed_planes_atlas
+27,黑鹰战机,Nightstalker,Raptor,Raptor,16,confirmed_planes_atlas
+29,虎式攻击机,Tiger,Comanche,,0,sheet_name_only
+30,基洛夫飞艇,Air,Airship,,0,sheet_name_only
+44,空中堡垒,B25Fly,B52,,0,sheet_name_only
+63,精英黑鹰战机,RaptorS,,,0,no_sprite_ref
+64,精英基洛夫飞艇,Kirov AirshipS,,,0,no_sprite_ref
+70,超级黑鹰战机,RaptorSuper,,,0,no_sprite_ref
+71,超级基洛夫飞艇,Kirov AirshipSuper,,,0,no_sprite_ref
