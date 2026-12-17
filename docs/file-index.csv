@@ -1421,3 +1421,4 @@ docs/nidaa-units-tree-v7.csv,207331,الملف المرجعي v7 — ٦٠٥ صف
 docs/nidaa-units-tree-v7.json,293149,الملف المرجعي v7 (JSON),CDN / شغل المشروع,docs/analysis/building-art-gap.md,متحلل · sha256=4e361699fb8de4a7cccb84ceb1d630e0a50ce63d32b10ac2797af34237e381c8
 art/buildings/TrapFactory/top.png,34689,فن مبنى أصلي (مسطّح على الـCDN — كان ناقص),CDN / شغل المشروع,docs/analysis/building-art-gap.md,متحلل · sha256=d692dd2c5d10e113631c7d0185d52f1b90599e1494299572115488a59415f8a6
 data/air-units.json,25047,٥ وحدات طيران v3 — صفر null,CDN / شغل المشروع,docs/analysis/building-art-gap.md,متحلل · sha256=59d338ee85a72c4d1a169f91ee7d52c711010e1caa4bdebb4ed789a64a717113
+data/building-sprite-status.csv,3809,حالة كل سبرايت مبنى: spritePath · source · httpStatus (٢٧ منشور كلهم ٢٠٠ · صفر ٤٠٤),ريبو الموقع + ريبو الداتا,docs/analysis/building-art-gap.md,متحلل · sha256=b7e39572f4178cfe558c4ca8881c9679b9c03807cb37a8e152906b2b133dc7a9

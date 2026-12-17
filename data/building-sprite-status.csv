@@ -1,0 +1,67 @@
+id,name_en,spritePath,source,httpStatus
+1,Metal Factory,/assets/buildings/buildings/MetalFactory/lv1/top.1.png,ريبو الموقع,200
+2,Oil Pump,/assets/buildings/buildings/OilPump/lv1/top.1.png,ريبو الموقع,200
+3,Metal Storage,/assets/buildings/buildings/MetalStorage/lv1/top.1.png,ريبو الموقع,200
+4,Oil Storage,art/buildings/OilStorage/lv1/top.1.png,ريبو الداتا,مش منشور
+5,Mine Factory,/assets/buildings/buildings/MineFactory/lv1/top.png,ريبو الموقع,200
+6,Power Plant,/assets/buildings/buildings/PowerPlant/lv1/top.1.png,ريبو الموقع,200
+7,MINE,,مفقود,—
+8,SPARE,,مفقود,—
+9,Junkyard,/assets/buildings/buildings/Junkyard/lv1/top.1.png,ريبو الموقع,200
+10,Blueprints,,مفقود,—
+11,War Room,/assets/buildings/buildings/WarRoom/lv1/top.1.png,ريبو الموقع,200
+12,SPARE,,مفقود,—
+13,Airfield,/assets/buildings/buildings/Airfield/lv1/top.1.png,ريبو الموقع,200
+14,Command Center,/assets/buildings/buildings/CommandCenter/lv1/top.1.png,ريبو الموقع,200
+15,SPARE,,مفقود,—
+16,SPARE,,مفقود,—
+17,Wall,/assets/buildings/buildings/Wall/lv1/top.1.png,ريبو الموقع,200
+18,SPARE,,مفقود,—
+19,Go-Go Bar,/assets/buildings/buildings/GoGoBar/lv1/top.1.png,ريبو الموقع,200
+20,Mortar Tower,/assets/buildings/buildings/MortarTower/lv1/top.1.png,ريبو الموقع,200
+21,Gun Turret,/assets/buildings/buildings/GunTurret/lv1/top.1.png,ريبو الموقع,200
+22,Bunker,/assets/buildings/buildings/Bunker/lv1/top.1.png,ريبو الموقع,200
+23,Laser Cannon,,مفقود,—
+24,Light Mine,art/buildings/LightMine/lv1/top.1.png,ريبو الداتا,مش منشور
+25,Tesla Coil,,مفقود,—
+26,Academy,/assets/buildings/buildings/Academy/lv1/top.1.png,ريبو الموقع,200
+27,Outpost Command Center,,مفقود,—
+28,Radio Tower,/assets/buildings/buildings/RadioTower/lv1/top.1.png,ريبو الموقع,200
+29,Barracks,/assets/buildings/buildings/Barracks/lv1/top.1.png,ريبو الموقع,200
+30,War Factory,/assets/buildings/buildings/WarFactory/lv1/top.1.png,ريبو الموقع,200
+31,Tech Center,/assets/buildings/buildings/TechCenter/lv1/top.1.png,ريبو الموقع,200
+32,,,مفقود,—
+33,,,مفقود,—
+34,,,مفقود,—
+35,,,مفقود,—
+36,,,مفقود,—
+37,,,مفقود,—
+38,,,مفقود,—
+39,,,مفقود,—
+40,Scrap Metal,,مفقود,—
+41,Yellow_Gnu,,مفقود,—
+42,War Room,/assets/buildings/buildings/WarRoom/lv1/top.1.png,ريبو الموقع,200
+43,Mortar Tower,/assets/buildings/buildings/MortarTower/lv1/top.1.png,ريبو الموقع,200
+44,Gun Turret,/assets/buildings/buildings/GunTurret/lv1/top.1.png,ريبو الموقع,200
+45,SlaveRoom,/assets/buildings/buildings/SlaveRoom/top.1.png,ريبو الموقع,200
+46,Group camp,,مفقود,—
+47,Tower of Pisa,,مفقود,—
+48,Eiffel,,مفقود,—
+49,BigBen,,مفقود,—
+50,Liberty,,مفقود,—
+51,RedSquare,,مفقود,—
+52,StateBuilding,,مفقود,—
+53,LaserTower,,مفقود,—
+54,Mortar Tower,/assets/buildings/buildings/MortarTower/lv1/top.1.png,ريبو الموقع,200
+55,Trap,/assets/buildings/buildings/Trap/top.1.png,ريبو الموقع,200
+56,Heroes Center,/assets/buildings/buildings/HeroesCenter/top.1.png,ريبو الموقع,200
+57,RedSquare,,مفقود,—
+58,StateBuilding,,مفقود,—
+59,War College,/assets/buildings/buildings/WarCollege/top.1.png,ريبو الموقع,200
+60,French Cannon,,مفقود,—
+61,Trap Factory,art/buildings/TrapFactory/top.png,ريبو الداتا,مش منشور
+62,Standstill Trap,,مفقود,—
+63,Blast Trap,,مفقود,—
+64,Arms Center,,مفقود,—
+65,Guild,,مفقود,—
+66,The tree,,مفقود,—
