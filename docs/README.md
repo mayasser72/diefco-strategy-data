@@ -20,7 +20,7 @@
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
 | `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
-| `docs/verification-log-npcdef.md` | **809** | **81,704** | `5ae31ace441069d953ee2aa40238a47542f0665f2d6094a11af9581f7d15d22f` | **الجزء ٢ — الأقسام ٢١→٥٠** |
+| `docs/verification-log-npcdef.md` | **883** | **89,241** | `c46578bfef0e788075cdbff7cf91ec4ea3875764927da29535378356ba3b075c` | **الجزء ٢ — الأقسام ٢١→٥١** (منها §٥١ تناقضات الجدول مع البناء) |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
@@ -81,6 +81,6 @@
 
 | الملف | إيه اللي فيه |
 |---|---|
-| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **٨٢ صف = ٨٩ اسم ميزة**: ٤٥ أصلي · ١٠ مش متأكدين · ٦ من محمد · ٤ مش في إيدينا · ١٧ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
+| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **٨٣ صف = ٩٠ اسم ميزة**: ٤٥ أصلي · ١٠ مش متأكدين · ٦ من محمد · ٤ مش في إيدينا · ١٨ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
 | `docs/unit-directions-report.md` | اتجاهات الشيتات — طريقة القياس (FFT على مركز ثقل البكسل) + الاستثناءات |
 | `docs/unit-sheets-direction-count.csv` | ٢٦ شيت × ٧ أعمدة: `cols · rows · frames · frame px · دورات · اتجاهات · حكم` |

@@ -1397,7 +1397,7 @@ art/buildings/RedSquare/top.1.damaged.png,53556,فن مبنى أصلي (حالا
 art/buildings/RedSquare/top.1.destroyed.png,44440,فن مبنى أصلي (حالات فقط — مفيش أصل على الـCDN),CDN res/20120522/buildings/RedSquare/,docs/analysis/building-art-gap.md,خام · sha256=6bf0dc801c600ecd0f38609128cad2649ada6e94da4944832f7fb582f4e145e9 · footprintStatus=OWN
 art/buildings/StateBuilding/top.1.damaged.png,53556,فن مبنى أصلي (حالات فقط — مفيش أصل على الـCDN),CDN res/20120522/buildings/StateBuilding/,docs/analysis/building-art-gap.md,خام · sha256=7aa729d2d5471ab91ccbb7b7c332ef9d4a6fbf2cd79635feff9fdc1644ad0612 · footprintStatus=OWN
 art/buildings/StateBuilding/top.1.destroyed.png,44440,فن مبنى أصلي (حالات فقط — مفيش أصل على الـCDN),CDN res/20120522/buildings/StateBuilding/,docs/analysis/building-art-gap.md,خام · sha256=6bf0dc801c600ecd0f38609128cad2649ada6e94da4944832f7fb582f4e145e9 · footprintStatus=OWN
-docs/analysis/combat-formula.md,6473,معادلة القتال — max(1,ceil(damage_base × armorTypeN)),شغل المشروع (محلل الشجرة),docs/analysis/combat-formula.md,متحلل · sha256=b9352f8a3fe49c6287334f74ee411cc7000f0e13bad017d1c4cab04b1817e355
+docs/analysis/combat-formula.md,12864,معادلة الضرر — max(1,ceil(damage×armorTypeN)) + معادلتا الـDPS (كارت/محرك),ceil(damage_base × armorTypeN)),شغل المشروع (محلل الشجرة),docs/analysis/combat-formula.md,متحلل · sha256=b9352f8a3fe49c6287334f74ee411cc7000f0e13bad017d1c4cab04b1817e355
 docs/analysis/building-footprint.md,5806,مقاس الأرض لكل مبنى من الكود (٦٧ id فريد · ٧ مكرر),شغل المشروع (محلل الشجرة),docs/analysis/building-footprint.md,متحلل · sha256=4375e585dadaaa62487c1e526ac4439c8a686c186428778d4586475665a93eac
 docs/analysis/pve-map-source.md,3429,مصدر خرائط PvE,شغل المشروع (محلل الشجرة),docs/analysis/pve-map-source.md,متحلل · sha256=f1db3df4f096981afb59667675d52dd6d1ca9364d2e227aa9ec345d095326b73
 data/projectile-data-code.csv,1689,٥٣ مقذوف × ١٢ عمود (armorType1..4),شغل المشروع (محلل الشجرة),docs/analysis/combat-formula.md,متحلل · sha256=11f2b1f42f3e3301582d3b4c1f44bdd066460a8f52ca88c6e8519bb1490a343a
@@ -1446,8 +1446,8 @@ evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,18237,82 صف × 6 أعمدة — المرجع الوحيد (89 اسم ميزة · مختوم synced_at/synced_commit),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,18226,المرجع الوحيد للـledger — 82 صف = 89 اسم ميزة (45/10/6/4/17),docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,18718,83 صف × 6 أعمدة — المرجع الوحيد (90 اسم ميزة · مختوم),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,18674,المرجع الوحيد للـledger — 83 صف = 90 اسم ميزة (45/10/6/4/18),docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
@@ -1460,7 +1460,7 @@ evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + tim
 evidence/model-7-maxcount-and-locale.txt,2343,maxCount=3 و reqLevel=12 في ٨٣٥ صف · مفيش تكلفة محاولة · ملف اللغة 403,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,docs/verification-log.md,دليل
 data/lang/zh_CN_2026102901.txt,1113051,ملف اللغة الكامل (١٠٬١٣٤ مفتاح) من redwar-cdn.sincetimes.com — مصدر نصوص اللعبة,https://redwar-cdn.sincetimes.com/100616028/res/20120522/zh_CN_2026102901.txt,docs/verification-log.md,خام
 data/lang-npcdef-keys.csv,3574,٣٨ مفتاح npcDef بنصوصهم الكاملة,data/lang/zh_CN_2026102901.txt,docs/verification-log.md,مستخرج
-docs/verification-log-npcdef.md,81704,الجزء ٢ — الأقسام ٢١→٥٠ (منها الفصائل الستة ومودور),docs/verification-log.md,docs/README.md,متحلل
+docs/verification-log-npcdef.md,89241,الجزء ٢ — الأقسام ٢١→٥١ (فصائل + تناقضات الجدول مع البناء),docs/verification-log.md,docs/README.md,متحلل
 evidence/model-8-speed-and-damage.txt,3727,معادلات السرعة والضرر والطلق بأرقام سطورها + حساب DPS,client-42f5b7f9.swf,docs/verification-log-npcdef.md,دليل
 docs/analysis/roster-vs-engine.md,6272,الروستر مقابل المحرك — ١٧ وحدة · DPS للاتنين والفرق مرتب تنازليًا + تحذير أسماء armyData,data/roster-vs-engine.csv,docs/README.md,تحليل
 data/roster-vs-engine.csv,1503,١٧ صف × ١٤ عمود — DPS المحرك والروستر والفرق والمعامل,RedWar_armyData_zh_CN.tsv + units-8star.json,docs/analysis/roster-vs-engine.md,مستخرج

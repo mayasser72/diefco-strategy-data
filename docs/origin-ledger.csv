@@ -1,83 +1,84 @@
 feature,value,status,source,synced_at,synced_commit
-start_layout,26 objects: 6 buildings + 20 walls,ORIGINAL,TUTORIAL.pcode:665 (coordinates),2026-12-17T11:47:47Z,bcd4680
-start_layout_offset,+13 cells on both axes,OUR_ADDITION,so every source coordinate lands positive on a 24x24 map,2026-12-17T11:47:47Z,bcd4680
-wall_spacing,6 west / 4 corner / 7 south / 3 east,ORIGINAL-UNCONFIRMED,"TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented",2026-12-17T11:47:47Z,bcd4680
-barracks_rally,"[187,193]",ORIGINAL-UNCONFIRMED,TUTORIAL.pcode:665; read but not yet wired to spawn placement,2026-12-17T11:47:47Z,bcd4680
-unit_direction_count,"the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols",ORIGINAL,src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447),2026-12-17T11:47:47Z,bcd4680
-unit_direction_count_unconfirmed,"Razorback 24, Tanya 52",ORIGINAL-UNCONFIRMED,the measured signal is not clean for these two; cols used and marked unconfirmed,2026-12-17T11:47:47Z,bcd4680
-unit_frame_index,frame * cols + direction,ORIGINAL-UNCONFIRMED,"?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping",2026-12-17T11:47:47Z,bcd4680
-unit_facing_source,"the intended step, not a rendered delta",ORIGINAL,?_-6XM?:5553-5582 (straight-line move toward the order),2026-12-17T11:47:47Z,bcd4680
-unit_facing_angle,"plain screen angle, no second 1.414214 / -45",ORIGINAL,"dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7])",2026-12-17T11:47:47Z,bcd4680
-horizontal_flip,none,ORIGINAL,"110 scaleX writes in 3122 pcode files, none negative",2026-12-17T11:47:47Z,bcd4680
-target_choice,first match in list order inside range x 1.2,ORIGINAL,"FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts",2026-12-17T11:47:47Z,bcd4680
-target_filters,"alive, not self, opposing side",ORIGINAL-UNCONFIRMED,canTargetAir/canTargetLand columns are missing from our data,2026-12-17T11:47:47Z,bcd4680
-unit_move,straight line to the target,ORIGINAL,?_-6XM?:5553-5582,2026-12-17T11:47:47Z,bcd4680
-pathfinding,"A* on a 32x32 grid, only when the straight line is blocked",OUR_ADDITION,the original has no pathfinding; its collision behaviour is unreadable from the code,2026-12-17T11:47:47Z,bcd4680
-metal_factory_L1_rate,from produce and cycle_time,ORIGINAL,data/building_data.json produce + cycle_time (x60x60 proven in the client),2026-12-17T11:47:47Z,bcd4680
-oil_pump_L1_rate,from produce and cycle_time,ORIGINAL,data/building_data.json produce + cycle_time,2026-12-17T11:47:47Z,bcd4680
-production_by_level,scales with the level row,ORIGINAL,data/derived/building_levels.csv,2026-12-17T11:47:47Z,bcd4680
-building_cost_and_time,level 1 row per building,ORIGINAL,"data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27)",2026-12-17T11:47:47Z,bcd4680
-building_footprint,round(rect px / 64),ORIGINAL,data/building-footprint-code.csv rect (size is not authoritative),2026-12-17T11:47:47Z,bcd4680
-building_art_scale,renderScale = tiles x 64 / alpha width,ORIGINAL,art/buildings/<Folder>/lv1/top.1.png alpha box,2026-12-17T11:47:47Z,bcd4680
-building_description,shown untranslated,ORIGINAL,data/lang-buildings.csv building<ID>_description (66 rows),2026-12-17T11:47:47Z,bcd4680
-unit_cost_time_hp_damage,per level,ORIGINAL,data/derived/units_levels.csv (1484 rows),2026-12-17T11:47:47Z,bcd4680
-unit_range_speed,per level,ORIGINAL,armyData columns 14 and 12,2026-12-17T11:47:47Z,bcd4680
-unit_fire_rate,40 Hz frame counters with overshoot carried,ORIGINAL,the client's own fire cycle,2026-12-17T11:47:47Z,bcd4680
-wave_count,80,ORIGINAL,"npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json",2026-12-17T11:47:47Z,bcd4680
-wave_schedule,each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s),ORIGINAL,npcDefArmy_zh_CN.tsv time column,2026-12-17T11:47:47Z,bcd4680
-wave_gold,150 per cleared wave,OUR_ADDITION,no reward column read yet,2026-12-17T11:47:47Z,bcd4680
-start_balance,"10,000 iron / 10,000 oil",OUR_ADDITION,the server held the opening balance,2026-12-17T11:47:47Z,bcd4680
-storage_start,"12,000",OUR_ADDITION,the server held it,2026-12-17T11:47:47Z,bcd4680
-food_from_warehouse,36/min,OUR_ADDITION,no food production row exists in the data,2026-12-17T11:47:47Z,bcd4680
-war_college_gate,blocks unit level-up until built,OUR_ADDITION,"the sourced role is a 6-strategy research tree, not a building",2026-12-17T11:47:47Z,bcd4680
-hud_click_guard,HUD clicks never reach the map,OUR_ADDITION,the bug was ours; the original has no HTML HUD,2026-12-17T11:47:47Z,bcd4680
-camera_edge_scroll,غير موثّق,ORIGINAL-UNCONFIRMED,no line in the client cited yet,2026-12-17T11:47:47Z,bcd4680
-building_stats_table,غير موثّق,ORIGINAL-UNCONFIRMED,data/building-stats.csv (181 rows) not yet compared against our figures,2026-12-17T11:47:47Z,bcd4680
-npc_wave_data,غير موثّق,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV",2026-12-17T11:47:47Z,bcd4680
-defense_mode_rules / defence_control_lock,لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر,ORIGINAL,نص اللعبة: «ممنوع تحرّك وحدات، أو تطوّر مباني، أو تنتج وحدات» أثناء الدفاع — npcDefAdWindowDescContent (بند ٢) · alias عند الباني: defence_control_lock,2026-12-17T11:47:47Z,bcd4680
-defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع,2026-12-17T11:47:47Z,bcd4680
-npc_defense_req_level,مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء,ORIGINAL,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥,2026-12-17T11:47:47Z,bcd4680
-roster_unit_stats,أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧,ORIGINAL,مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula),2026-12-17T11:47:47Z,bcd4680
-unit_speed_interpretation / unit_speed_scale,maxSpeed بكسل/ثانية (÷64 لتايل/ث) — الكود بيضرب في ١ كل فريم على ٤٠ فريم فالرقم الخام ٤٠٠٠ بكسل/ث بيعدّي الخريطة في ثانية,OUR_ADDITION,evidence/move-call-sites-and-target-finder.txt · SecNum تشويش · _-33h كود ميت · الخريطة scale 1.0 · alias: unit_speed_scale,2026-12-17T11:47:47Z,bcd4680
-ai_retarget_rate,باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩,ORIGINAL,?_-6XM?:7451 · 689–697,2026-12-17T11:47:47Z,bcd4680
-engine_periodic_check,الفحص الدوري للمحرك ٤ هرتز (_frame % 10),ORIGINAL,?_-3Oi?:22870–22874,2026-12-17T11:47:47Z,bcd4680
-map_dimensions,مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠),ORIGINAL,?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0,2026-12-17T11:47:47Z,bcd4680
-map_tiles,مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل,ORIGINAL,grep tile|grid|cellSize على MAP.pcode = صفر,2026-12-17T11:47:47Z,bcd4680
-our_map_size,خريطتنا ٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل — أصغر ٢٫٦× من الأصل في العرض,OUR_ADDITION,المقارنة مع map_dimensions — والسرعة اتصححت بالمعايرة بدل ما الخريطة تتكبّر,2026-12-17T11:47:47Z,bcd4680
-retreat_button,زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4,ORIGINAL,?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386,2026-12-17T11:47:47Z,bcd4680
-battle_duration,مدة المعركة ٣٠٠ ثانية (٥ دقايق),FROM_USER,محمد · رسالة نصية 2026-12-17 13:35 · خاص `160530670`,2026-12-17T11:47:47Z,bcd4680
-pvp_offline_rule / attack_while_offline,وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم,FROM_USER,محمد · صوتية 13:35 · جروب 4294969794 · alias: attack_while_offline,2026-12-17T11:47:47Z,bcd4680
-base_repair_timer / repair_starts_on_login,الإصلاح بيبدأ أول ما أفتح اللعبة مش عند نهاية الهجوم · قاعدة سايبها ٣-٤ أيام مش بتتصين · الأثر: سقف الأفراد بيقل مش إنتاج متوقف,FROM_USER,محمد · صوتية 13:35 · جروب 4294969794 · alias: repair_starts_on_login,2026-12-17T11:47:47Z,bcd4680
-storage_cap_source,سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي,ORIGINAL,buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des,2026-12-17T11:47:47Z,bcd4680
-enemy_army_composition,pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات,ORIGINAL,data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,2026-12-17T11:47:47Z,bcd4680
-enemy_stat_bonuses / wave_difficulty_columns,١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition وpvpNpcArenaArmy — صعوبة الموجات من هنا · ومولّد الموجات لسه مش بيقراها,ORIGINAL,الأعمدة ٧–٢٤ · alias: wave_difficulty_columns,2026-12-17T11:47:47Z,bcd4680
-arena_army_table,pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز,ORIGINAL,data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,2026-12-17T11:47:47Z,bcd4680
-drone_building_assignment / drone_targeting,الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز,ORIGINAL,?_-3Oi?:20587 · 20751–20945 · 22853–22863 · alias: drone_targeting,2026-12-17T11:47:47Z,bcd4680
-unit_targeting / unit_targeting_precision,FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن),ORIGINAL,?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision,2026-12-17T11:47:47Z,bcd4680
-mission_table_exists,١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة,ORIGINAL,RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml,2026-12-17T11:47:47Z,bcd4680
-mission_content,محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف,NOT_AVAILABLE,CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة»,2026-12-17T11:47:47Z,bcd4680
-enemy_base_layout,"تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600)",NOT_AVAILABLE,pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة,2026-12-17T11:47:47Z,bcd4680
-client_class_coverage,٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب,ORIGINAL,data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq?,2026-12-17T11:47:47Z,bcd4680
-protection_circle,ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist <= القطر÷٢,ORIGINAL,?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347,2026-12-17T11:47:47Z,bcd4680
-tower_range_is_radius,مدى البرج نصف قطر من مركز المبنى مش من حرفه,ORIGINAL,?_-1il?:5154–5200 — width = range×2 · height = range÷0.707,2026-12-17T11:47:47Z,bcd4680
-tower_range_by_level,مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠),ORIGINAL,data/building-stats.csv (181 صف × 8 أعمدة),2026-12-17T11:47:47Z,bcd4680
-enemy_base_layout_generated,تخطيط قاعدة العدو اللي هنعمله — بديل عن تخطيط السيرفر غير المتاح,OUR_ADDITION,مفيش مصدر أصلي (enemy_base_layout = NOT_AVAILABLE) فالتخطيط ده اختيارنا,2026-12-17T11:47:47Z,bcd4680
-protection_circle_value,قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين,NOT_AVAILABLE,string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر,2026-12-17T11:47:47Z,bcd4680
-card_dps_formula,dps = int((damage × clipSize × 40) ÷ (fireRate × clipSize + reloadTime)) — fireRate/reloadTime خام، صفر تحويل,ORIGINAL,?-6uc?/?_-57K?.pcode:8341–8455 (clipSize :8352 · fireRate :8368 · reloadTime :8397 · المعادلة :8443–8455) · evidence/dps-formula-card-vs-engine.txt,2026-12-17T11:47:47Z,bcd4680
-protection_circle_value_ours,"قطر ١٤٠٠ بكسل · المركز (−900, 600) — مؤقتة تتقاس من فيديوهات محمد",OUR_ADDITION,القطر من السيرفر · المركز = نقطة السباون الوحيدة في npcDefArmy · لازم > ٢×٥٢٣ · tests/tower-range.test.ts,2026-12-17T11:47:47Z,bcd4680
-destroyed_base_effect,سقف الأفراد بيقل أثناء الإصلاح — والثكنة مقفولة مفيش تدريب,FROM_USER,كلام محمد (صوتية 13:34–13:36) + اتأكد من الداتا: السقف على Command Center (14) وGroup camp (46) بس,2026-12-17T11:47:47Z,bcd4680
-wall_render_scale,٠٫٦ من تايل واحد (~٣٨×٣٤ بكسل),OUR_ADDITION,محمد 13:17: الحيطة مش متناسبة مع المبانى وطلب تصغيرها,2026-12-17T11:47:47Z,bcd4680
-building_cost_and_time_all_24,كل الـ٢٤ مبنى عندهم صفوف مستويات,ORIGINAL,data/building-costs.csv,2026-12-17T11:47:47Z,bcd4680
-attack_mode_control,الأوامر والبناء والتدريب مسموحين بره المعركة,ORIGINAL-UNCONFIRMED,وضع الهجوم حقيقي بس قواعده لسه متقرأتش,2026-12-17T11:47:47Z,bcd4680
-wave_unit_mapping,enemyId → صف armyData · الأسماء من ملف اللغة,ORIGINAL-UNCONFIRMED,١١ من ١٧ اسم إنجليزي في armyData مش مطابق لملف اللغة,2026-12-17T11:47:47Z,bcd4680
-drones,الطائرات مش متنفذة في البناء ده,OUR_ADDITION,ممر الطائرات وأصواته والوحدات نفسها مش موجودة,2026-12-17T11:47:47Z,bcd4680
-base_protection_radius,دائرة حماية للقاعدة — مفيش وحدة تتحط جواها,FROM_USER,محمد · صوتية 13:41 (تليجرام 160597018) — مش متنفذة,2026-12-17T11:47:47Z,bcd4680
-deployment_choice,تشكيلة جاهزة أو اللاعب يختار ويحط لحد deployCap,FROM_USER,محمد · صوتية 13:40 — مش متنفذة,2026-12-17T11:47:47Z,bcd4680
-offline_attack_simulation,محاكاة الهجوم أثناء الغياب مش متنفذة,OUR_ADDITION,الأصل بيشغّلها على السيرفر فمش في أي ملف عميل,2026-12-17T11:47:47Z,bcd4680
-engine_fire_rate_conversion,إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7),ORIGINAL,?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt,2026-12-17T11:47:47Z,bcd4680
-second_to_frame_rule,ثانية → فريم = int(v × 10÷7) — قاعدة عامة على المحرك كله,ORIGINAL,الثابت ٧: ?-3Oi?:1806 · :1859–1863 · الحقل :427 · نفس التحويل على _animSkip :9028–9038 · :9457–9467,2026-12-17T11:47:47Z,bcd4680
-npc_faction_names,٦ أسماء: npc0 地狱犬 · npc1 铁血部落 · npc2 魔多军团 · npc3 黑寡妇 · npc4 游牧民族 · npc5 神圣十字军,ORIGINAL,data/lang/zh_CN_2026102901.txt:530–535 (npc0_name…npc5_name) — متجاورة في بلوك واحد,2026-12-17T11:47:47Z,bcd4680
-npc_faction_army_mapping,مفيش ربط عددي بين الفصائل والجيوش,NOT_AVAILABLE,npcDefArmy ٧ أعمدة (id · npc · enemyId · count · x · y · time) مفيش نوع/فصيل · npc ids متواصلة ٢٠٠١→٢٠٨٠ (٨٠ قيمة),2026-12-17T11:47:47Z,bcd4680
-faction_army_mapping_generated,الربط بين الفصائل والجيوش بيتولّد عندنا,OUR_ADDITION,مفيش مصدر أصلي (npc_faction_army_mapping = NOT_AVAILABLE),2026-12-17T11:47:47Z,bcd4680
-mordor_reinforcement_system,تعزيزات مودور: كارت من متجر الأوسمة · ١٠٠٠ معنوية و٦٠ دقيقة للكارت · سقف ٩٩٬٠٠٠ · أقصى ٩٩ كارت · معسكر مودور مينفعش يتحتل · الدعم مش باين غير لصاحبه,ORIGINAL,countryNPC_desc (٧ بنود) · countryNPC_* = ١٥ مفتاح · q2_hint بيشاور على قاعدة فيلق مودور,2026-12-17T11:47:47Z,bcd4680
-region_city_data,RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون),ORIGINAL,data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢,2026-12-17T11:47:47Z,bcd4680
+start_layout,26 objects: 6 buildings + 20 walls,ORIGINAL,TUTORIAL.pcode:665 (coordinates),2026-12-17T11:50:04Z,76d42d8
+start_layout_offset,+13 cells on both axes,OUR_ADDITION,so every source coordinate lands positive on a 24x24 map,2026-12-17T11:50:04Z,76d42d8
+wall_spacing,6 west / 4 corner / 7 south / 3 east,ORIGINAL-UNCONFIRMED,"TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented",2026-12-17T11:50:04Z,76d42d8
+barracks_rally,"[187,193]",ORIGINAL-UNCONFIRMED,TUTORIAL.pcode:665; read but not yet wired to spawn placement,2026-12-17T11:50:04Z,76d42d8
+unit_direction_count,"the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols",ORIGINAL,src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447),2026-12-17T11:50:04Z,76d42d8
+unit_direction_count_unconfirmed,"Razorback 24, Tanya 52",ORIGINAL-UNCONFIRMED,the measured signal is not clean for these two; cols used and marked unconfirmed,2026-12-17T11:50:04Z,76d42d8
+unit_frame_index,frame * cols + direction,ORIGINAL-UNCONFIRMED,"?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping",2026-12-17T11:50:04Z,76d42d8
+unit_facing_source,"the intended step, not a rendered delta",ORIGINAL,?_-6XM?:5553-5582 (straight-line move toward the order),2026-12-17T11:50:04Z,76d42d8
+unit_facing_angle,"plain screen angle, no second 1.414214 / -45",ORIGINAL,"dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7])",2026-12-17T11:50:04Z,76d42d8
+horizontal_flip,none,ORIGINAL,"110 scaleX writes in 3122 pcode files, none negative",2026-12-17T11:50:04Z,76d42d8
+target_choice,first match in list order inside range x 1.2,ORIGINAL,"FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts",2026-12-17T11:50:04Z,76d42d8
+target_filters,"alive, not self, opposing side",ORIGINAL-UNCONFIRMED,canTargetAir/canTargetLand columns are missing from our data,2026-12-17T11:50:04Z,76d42d8
+unit_move,straight line to the target,ORIGINAL,?_-6XM?:5553-5582,2026-12-17T11:50:04Z,76d42d8
+pathfinding,"A* on a 32x32 grid, only when the straight line is blocked",OUR_ADDITION,the original has no pathfinding; its collision behaviour is unreadable from the code,2026-12-17T11:50:04Z,76d42d8
+metal_factory_L1_rate,from produce and cycle_time,ORIGINAL,data/building_data.json produce + cycle_time (x60x60 proven in the client),2026-12-17T11:50:04Z,76d42d8
+oil_pump_L1_rate,from produce and cycle_time,ORIGINAL,data/building_data.json produce + cycle_time,2026-12-17T11:50:04Z,76d42d8
+production_by_level,scales with the level row,ORIGINAL,data/derived/building_levels.csv,2026-12-17T11:50:04Z,76d42d8
+building_cost_and_time,level 1 row per building,ORIGINAL,"data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27)",2026-12-17T11:50:04Z,76d42d8
+building_footprint,round(rect px / 64),ORIGINAL,data/building-footprint-code.csv rect (size is not authoritative),2026-12-17T11:50:04Z,76d42d8
+building_art_scale,renderScale = tiles x 64 / alpha width,ORIGINAL,art/buildings/<Folder>/lv1/top.1.png alpha box,2026-12-17T11:50:04Z,76d42d8
+building_description,shown untranslated,ORIGINAL,data/lang-buildings.csv building<ID>_description (66 rows),2026-12-17T11:50:04Z,76d42d8
+unit_cost_time_hp_damage,per level,ORIGINAL,data/derived/units_levels.csv (1484 rows),2026-12-17T11:50:04Z,76d42d8
+unit_range_speed,per level,ORIGINAL,armyData columns 14 and 12,2026-12-17T11:50:04Z,76d42d8
+unit_fire_rate,40 Hz frame counters with overshoot carried,ORIGINAL,the client's own fire cycle,2026-12-17T11:50:04Z,76d42d8
+wave_count,80,ORIGINAL,"npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json",2026-12-17T11:50:04Z,76d42d8
+wave_schedule,each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s),ORIGINAL,npcDefArmy_zh_CN.tsv time column,2026-12-17T11:50:04Z,76d42d8
+wave_gold,150 per cleared wave,OUR_ADDITION,no reward column read yet,2026-12-17T11:50:04Z,76d42d8
+start_balance,"10,000 iron / 10,000 oil",OUR_ADDITION,the server held the opening balance,2026-12-17T11:50:04Z,76d42d8
+storage_start,"12,000",OUR_ADDITION,the server held it,2026-12-17T11:50:04Z,76d42d8
+food_from_warehouse,36/min,OUR_ADDITION,no food production row exists in the data,2026-12-17T11:50:04Z,76d42d8
+war_college_gate,blocks unit level-up until built,OUR_ADDITION,"the sourced role is a 6-strategy research tree, not a building",2026-12-17T11:50:04Z,76d42d8
+hud_click_guard,HUD clicks never reach the map,OUR_ADDITION,the bug was ours; the original has no HTML HUD,2026-12-17T11:50:04Z,76d42d8
+camera_edge_scroll,غير موثّق,ORIGINAL-UNCONFIRMED,no line in the client cited yet,2026-12-17T11:50:04Z,76d42d8
+building_stats_table,غير موثّق,ORIGINAL-UNCONFIRMED,data/building-stats.csv (181 rows) not yet compared against our figures,2026-12-17T11:50:04Z,76d42d8
+npc_wave_data,غير موثّق,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV",2026-12-17T11:50:04Z,76d42d8
+defense_mode_rules / defence_control_lock,لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر,ORIGINAL,نص اللعبة: «ممنوع تحرّك وحدات، أو تطوّر مباني، أو تنتج وحدات» أثناء الدفاع — npcDefAdWindowDescContent (بند ٢) · alias عند الباني: defence_control_lock,2026-12-17T11:50:04Z,76d42d8
+defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع,2026-12-17T11:50:04Z,76d42d8
+npc_defense_req_level,مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء,ORIGINAL,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥,2026-12-17T11:50:04Z,76d42d8
+roster_unit_stats,أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧,ORIGINAL,مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula),2026-12-17T11:50:04Z,76d42d8
+unit_speed_interpretation / unit_speed_scale,maxSpeed بكسل/ثانية (÷64 لتايل/ث) — الكود بيضرب في ١ كل فريم على ٤٠ فريم فالرقم الخام ٤٠٠٠ بكسل/ث بيعدّي الخريطة في ثانية,OUR_ADDITION,evidence/move-call-sites-and-target-finder.txt · SecNum تشويش · _-33h كود ميت · الخريطة scale 1.0 · alias: unit_speed_scale,2026-12-17T11:50:04Z,76d42d8
+ai_retarget_rate,باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩,ORIGINAL,?_-6XM?:7451 · 689–697,2026-12-17T11:50:04Z,76d42d8
+engine_periodic_check,الفحص الدوري للمحرك ٤ هرتز (_frame % 10),ORIGINAL,?_-3Oi?:22870–22874,2026-12-17T11:50:04Z,76d42d8
+map_dimensions,مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠),ORIGINAL,?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0,2026-12-17T11:50:04Z,76d42d8
+map_tiles,مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل,ORIGINAL,grep tile|grid|cellSize على MAP.pcode = صفر,2026-12-17T11:50:04Z,76d42d8
+our_map_size,خريطتنا ٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل — أصغر ٢٫٦× من الأصل في العرض,OUR_ADDITION,المقارنة مع map_dimensions — والسرعة اتصححت بالمعايرة بدل ما الخريطة تتكبّر,2026-12-17T11:50:04Z,76d42d8
+retreat_button,زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4,ORIGINAL,?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386,2026-12-17T11:50:04Z,76d42d8
+battle_duration,مدة المعركة ٣٠٠ ثانية (٥ دقايق),FROM_USER,محمد · رسالة نصية 2026-12-17 13:35 · خاص `160530670`,2026-12-17T11:50:04Z,76d42d8
+pvp_offline_rule / attack_while_offline,وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم,FROM_USER,محمد · صوتية 13:35 · جروب 4294969794 · alias: attack_while_offline,2026-12-17T11:50:04Z,76d42d8
+base_repair_timer / repair_starts_on_login,الإصلاح بيبدأ أول ما أفتح اللعبة مش عند نهاية الهجوم · قاعدة سايبها ٣-٤ أيام مش بتتصين · الأثر: سقف الأفراد بيقل مش إنتاج متوقف,FROM_USER,محمد · صوتية 13:35 · جروب 4294969794 · alias: repair_starts_on_login,2026-12-17T11:50:04Z,76d42d8
+storage_cap_source,سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي,ORIGINAL,buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des,2026-12-17T11:50:04Z,76d42d8
+enemy_army_composition,pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات,ORIGINAL,data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,2026-12-17T11:50:04Z,76d42d8
+enemy_stat_bonuses / wave_difficulty_columns,١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition وpvpNpcArenaArmy — صعوبة الموجات من هنا · ومولّد الموجات لسه مش بيقراها,ORIGINAL,الأعمدة ٧–٢٤ · alias: wave_difficulty_columns,2026-12-17T11:50:04Z,76d42d8
+arena_army_table,pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز,ORIGINAL,data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,2026-12-17T11:50:04Z,76d42d8
+drone_building_assignment / drone_targeting,الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز,ORIGINAL,?_-3Oi?:20587 · 20751–20945 · 22853–22863 · alias: drone_targeting,2026-12-17T11:50:04Z,76d42d8
+unit_targeting / unit_targeting_precision,FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن),ORIGINAL,?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision,2026-12-17T11:50:04Z,76d42d8
+mission_table_exists,١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة,ORIGINAL,RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml,2026-12-17T11:50:04Z,76d42d8
+mission_content,محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف,NOT_AVAILABLE,CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة»,2026-12-17T11:50:04Z,76d42d8
+enemy_base_layout,"تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600)",NOT_AVAILABLE,pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة,2026-12-17T11:50:04Z,76d42d8
+client_class_coverage,٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب,ORIGINAL,data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq?,2026-12-17T11:50:04Z,76d42d8
+protection_circle,ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist <= القطر÷٢,ORIGINAL,?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347,2026-12-17T11:50:04Z,76d42d8
+tower_range_is_radius,مدى البرج نصف قطر من مركز المبنى مش من حرفه,ORIGINAL,?_-1il?:5154–5200 — width = range×2 · height = range÷0.707,2026-12-17T11:50:04Z,76d42d8
+tower_range_by_level,مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠),ORIGINAL,data/building-stats.csv (181 صف × 8 أعمدة),2026-12-17T11:50:04Z,76d42d8
+enemy_base_layout_generated,تخطيط قاعدة العدو اللي هنعمله — بديل عن تخطيط السيرفر غير المتاح,OUR_ADDITION,مفيش مصدر أصلي (enemy_base_layout = NOT_AVAILABLE) فالتخطيط ده اختيارنا,2026-12-17T11:50:04Z,76d42d8
+protection_circle_value,قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين,NOT_AVAILABLE,string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر,2026-12-17T11:50:04Z,76d42d8
+card_dps_formula,dps = int((damage × clipSize × 40) ÷ (fireRate × clipSize + reloadTime)) — fireRate/reloadTime خام، صفر تحويل,ORIGINAL,?-6uc?/?_-57K?.pcode:8341–8455 (clipSize :8352 · fireRate :8368 · reloadTime :8397 · المعادلة :8443–8455) · evidence/dps-formula-card-vs-engine.txt,2026-12-17T11:50:04Z,76d42d8
+protection_circle_value_ours,"قطر ١٤٠٠ بكسل · المركز (−900, 600) — مؤقتة تتقاس من فيديوهات محمد",OUR_ADDITION,القطر من السيرفر · المركز = نقطة السباون الوحيدة في npcDefArmy · لازم > ٢×٥٢٣ · tests/tower-range.test.ts,2026-12-17T11:50:04Z,76d42d8
+destroyed_base_effect,سقف الأفراد بيقل أثناء الإصلاح — والثكنة مقفولة مفيش تدريب,FROM_USER,كلام محمد (صوتية 13:34–13:36) + اتأكد من الداتا: السقف على Command Center (14) وGroup camp (46) بس,2026-12-17T11:50:04Z,76d42d8
+wall_render_scale,٠٫٦ من تايل واحد (~٣٨×٣٤ بكسل),OUR_ADDITION,محمد 13:17: الحيطة مش متناسبة مع المبانى وطلب تصغيرها,2026-12-17T11:50:04Z,76d42d8
+building_cost_and_time_all_24,كل الـ٢٤ مبنى عندهم صفوف مستويات,ORIGINAL,data/building-costs.csv,2026-12-17T11:50:04Z,76d42d8
+attack_mode_control,الأوامر والبناء والتدريب مسموحين بره المعركة,ORIGINAL-UNCONFIRMED,وضع الهجوم حقيقي بس قواعده لسه متقرأتش,2026-12-17T11:50:04Z,76d42d8
+wave_unit_mapping,enemyId → صف armyData · الأسماء من ملف اللغة,ORIGINAL-UNCONFIRMED,١١ من ١٧ اسم إنجليزي في armyData مش مطابق لملف اللغة,2026-12-17T11:50:04Z,76d42d8
+drones,الطائرات مش متنفذة في البناء ده,OUR_ADDITION,ممر الطائرات وأصواته والوحدات نفسها مش موجودة,2026-12-17T11:50:04Z,76d42d8
+base_protection_radius,دائرة حماية للقاعدة — مفيش وحدة تتحط جواها,FROM_USER,محمد · صوتية 13:41 (تليجرام 160597018) — مش متنفذة,2026-12-17T11:50:04Z,76d42d8
+deployment_choice,تشكيلة جاهزة أو اللاعب يختار ويحط لحد deployCap,FROM_USER,محمد · صوتية 13:40 — مش متنفذة,2026-12-17T11:50:04Z,76d42d8
+offline_attack_simulation,محاكاة الهجوم أثناء الغياب مش متنفذة,OUR_ADDITION,الأصل بيشغّلها على السيرفر فمش في أي ملف عميل,2026-12-17T11:50:04Z,76d42d8
+engine_fire_rate_conversion,إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7),ORIGINAL,?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt,2026-12-17T11:50:04Z,76d42d8
+second_to_frame_rule,ثانية → فريم = int(v × 10÷7) — قاعدة عامة على المحرك كله,ORIGINAL,الثابت ٧: ?-3Oi?:1806 · :1859–1863 · الحقل :427 · نفس التحويل على _animSkip :9028–9038 · :9457–9467,2026-12-17T11:50:04Z,76d42d8
+npc_faction_names,٦ أسماء: npc0 地狱犬 · npc1 铁血部落 · npc2 魔多军团 · npc3 黑寡妇 · npc4 游牧民族 · npc5 神圣十字军,ORIGINAL,data/lang/zh_CN_2026102901.txt:530–535 (npc0_name…npc5_name) — متجاورة في بلوك واحد,2026-12-17T11:50:04Z,76d42d8
+npc_faction_army_mapping,مفيش ربط عددي بين الفصائل والجيوش,NOT_AVAILABLE,npcDefArmy ٧ أعمدة (id · npc · enemyId · count · x · y · time) مفيش نوع/فصيل · npc ids متواصلة ٢٠٠١→٢٠٨٠ (٨٠ قيمة),2026-12-17T11:50:04Z,76d42d8
+faction_army_mapping_generated,الربط بين الفصائل والجيوش بيتولّد عندنا,OUR_ADDITION,مفيش مصدر أصلي (npc_faction_army_mapping = NOT_AVAILABLE),2026-12-17T11:50:04Z,76d42d8
+mordor_reinforcement_system,تعزيزات مودور: كارت من متجر الأوسمة · ١٠٠٠ معنوية و٦٠ دقيقة للكارت · سقف ٩٩٬٠٠٠ · أقصى ٩٩ كارت · معسكر مودور مينفعش يتحتل · الدعم مش باين غير لصاحبه,ORIGINAL,countryNPC_desc (٧ بنود) · countryNPC_* = ١٥ مفتاح · q2_hint بيشاور على قاعدة فيلق مودور,2026-12-17T11:50:04Z,76d42d8
+region_city_data,RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون),ORIGINAL,data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢,2026-12-17T11:50:04Z,76d42d8
+waves_demo_running,اللي بيتلعب فعلًا: ٣ موجات ديمو · baseHp ١٠٠٠ · leakDamage ١٥٠ · hp العدو ١٢٬٠٠٠ · firstWaveDelay ١٠٠ · spawnEvery ٦٠ · betweenWaves ٢٠٠ — والعداد في الواجهة بيقرا ٨٠ من npcDefArmy,OUR_ADDITION,assets/main-BXxZx2Fu.js: علَم demoOnly مع حارس dr() بيرمي · شاشة النتيجة بتقول «الأرقام مؤقتة» · §٥١.١,2026-12-17T11:50:04Z,76d42d8

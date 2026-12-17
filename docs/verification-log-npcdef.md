@@ -807,3 +807,77 @@ public function _-4VJ(param1:String, param2:int, param3:int, param4:int, param5:
 > **وملاحظة:** الـ٣ دول **دول لاعبين** (سوفييت/حلفاء/حصون)، مش الفصائل الستة. متخلطهمش: `RegionCityData` = خريطة عالم · `npc0..5_name` = فصائل الـNPC.
 
 **الحالة:** `npc_faction_names` = **ORIGINAL** · `mordor_reinforcement_system` = **ORIGINAL** · `region_city_data` = **ORIGINAL** · `npc_faction_army_mapping` = **NOT_AVAILABLE** · `faction_army_mapping_generated` = **OUR_ADDITION**.
+
+---
+
+## ٥١) تناقضات الجدول مع البناء — **ميزات شغالة وحالتها في الـledger مش `ORIGINAL`** (2026-12-17 · 13:5x)
+
+> **السؤال:** فيه ميزة شغالة في اللعبة بس حالتها في `docs/origin-ledger.csv` = `ORIGINAL-UNCONFIRMED` أو `NOT_AVAILABLE`؟
+> **الفحص:** الـbundle الحقيقي `assets/main-BXxZx2Fu.js` (١٬٩٣٠٬٧٥٧ بايت) مش الذاكرة ولا الجدول. كل سطر تحت مصدره من الـbundle نفسه.
+
+### ٥١.١) 🔴 أخطر واحدة: عداد الموجات بيقول ٨٠ واللي بيتلعب **٣ موجات**
+
+| البند | اللي في البناء |
+|---|---|
+| اللي بيتلعب فعلًا | `waves:[{spawns:[{kind:'ground',count:2,hp:12000}]}]` — **٣ موجات** · `baseHp:1000` · `leakDamage:150` · `firstWaveDelayTicks:100` · `spawnEveryTicks:60` · `betweenWavesTicks:200` |
+| حارس في الكود | `function dr(){if(!ur.demoOnly)throw Error('waves.demo.json must stay demoOnly until the data lands')}` — **بيرمي لو العلَم اتشال** |
+| علَم الكود | `demoOnly:!0` · `_owner:'presentation'` · `_note:'أرقام موجات مؤقتة… كل رقم هنا محتاج مصدر ويتحذف أول ما المصدر يوصل'` |
+| **العداد في الواجهة** | `el = cc.waveCount` = **٨٠** · `waveCounterEl.textContent = n + ' / ' + el` ⇒ **اللاعب بيشوف «١ / ٨٠» وهو بيلعب ٣ موجات** |
+| الداتا الأصلية | `cc = {source:'…RedWar_npcDefArmy_zh_CN.tsv (291 rows, 80 distinct NPCs)', waveCount:80, waves:{…}}` — **مشحونة كداتا، ومش هي اللي بتشغّل الحلقة** |
+| شاشة النتيجة | نصّها: **«كل الموجات اتصدّت. الأرقام مؤقتة (demoOnly) لحد ما جدول البحث يوصل.»** |
+
+**⇒ تناقض حقيقي بين اللي اللاعب بيشوفه (٨٠) واللي بيحصل (٣).** الحارس بيمنع تصدير أرقام ديمو كنهائية، **لكنه مش بيمنع إن العداد يعدّ لـ٨٠ على ٣ موجات.**
+
+### ٥١.٢) `building_stats_table` — الحالة `ORIGINAL-UNCONFIRMED` والبناء بيستخدمها فعليًا
+
+الـbundle بيوصّف الجدول: `columns:'id · name · level · damage · rate · range · splash · speed'`، و**`rate` نفسه معلّم `rateNote:'INFERENCE — مش من الكود: rate = عدد إطارات بين الطلقات'`**.
+**⇒ معدل طلق الأبراج مبني على استنتاج، والصف لسه `UNCONFIRMED`.** (١٨١ صف في `data/building-stats.csv`.)
+
+### ٥١.٣) `wall_spacing` — الحالة `ORIGINAL-UNCONFIRMED` والبناء بيوزّع ٢٠ حيطة بيها
+
+`startLayoutNote` في الـbundle: **«The 20 walls sit on the four lines the source gives (west X=-140 six, corner Y=-220 four, south Y=175 seven, east X=340 three); the spacing along each line …»** — يعني **٦/٤/٧/٣ هي اللي بتحط الـ٢٠ حيطة على الأرض**، والتباعد جوه كل خط **مخترع** بكلام الـbundle نفسه.
+**⇒ موقع ٢٠ حيطة في القاعدة الابتدائية (أول حاجة اللاعب بيشوفها) مبني على رقم مخترع.**
+
+### ٥١.٤) `unit_direction_count_unconfirmed` و`unit_frame_index` — الاتنين مستخدمين
+
+- `Razorback:{cols:24,rows:3,frames:72}` · `Tanya:{cols:52,rows:5,frames:260}` ⇒ **الأرقام «غير المؤكدة» هي اللي بترسم سبرايت اللاعب.**
+- كود الشيت: `var x = b % h.cols, S = Math.floor(b / h.cols)` ⇒ **معادلة `frame = frame*cols + direction` متنفذة حرفيًا.**
+
+### ٥١.٥) `target_filters` — سبب الصف **بقى قديم**: الأعمدة موجودة في البناء
+
+الـbundle فيه لكل وحدة: `canTargetAir` · `canTargetLand` · `canTargetMissiles` (١٨٨ صف · عدد الـ١ = **٥٦ / ١٨٥ / ١**)، ومكتوب فيه: *«Column indices are 0-based here and 1-based in the coordinator's notes: canTargetAir = index 31 (1-based 32)…»*.
+**⇒ الصف بيقول «الأعمدة ناقصة من داتانا» — وهي مش ناقصة، هي في البناء.** الحالة تفضل `UNCONFIRMED` لحد المقارنة بالأصل، **بس السبب لازم يتصحّح.**
+
+### ٥١.٦) `wave_unit_mapping` — الربط شغال فعلًا
+
+`enemyId 3` → وحدة `"3"` = **Heavy Gunner** · `enemyId 4` → **Rocket Launcher**. **اللي لسه مش متأكد هو الأسماء (١١/١٧ mismatch) مش الربط.**
+
+### ٥١.٧) اللي **مش** تناقض — البناء مش متنفّذ أصلًا، والحالة سليمة
+
+| الميزة | الحالة | الدليل في البناء |
+|---|---|---|
+| `camera_edge_scroll` | `UNCONFIRMED` | مفيش `edgeScroll` · الكاميرا بتتحرك بالسحب (`dragging` + `pointermove`) |
+| `barracks_rally` | `UNCONFIRMED` | `rally` = **صفر** |
+| `attack_mode_control` | `UNCONFIRMED` | زر الهجوم بيرد نص جاهز: **«الهجوم مش في النسخة دي»** (`attackMissing`) |
+| `mission_content` | `NOT_AVAILABLE` | نفس الحالة: **«المهام مش في النسخة دي»** (`missionsMissing`) |
+| `enemy_base_layout` | `NOT_AVAILABLE` | مفيش `enemyBase`/`baseLayout`/`enemyBuildings` |
+| `protection_circle_value` | `NOT_AVAILABLE` | `protection` = **صفر** |
+| `npc_faction_army_mapping` | `NOT_AVAILABLE` | `faction` = **صفر** · `Mordor` = صفر |
+
+### ٥١.٨) ملاحظة على `OUR_ADDITION` (بره السؤال، بس لازم تتسجل)
+
+٣ صفوف `OUR_ADDITION` بتقول إننا ضفنا حاجة **مش لاقيها في البناء**: `protection_circle_value_ours` (١٤٠٠) · `enemy_base_layout_generated` · `faction_army_mapping_generated`.
+**الحكم الأمين: مش لاقيهم بالأسماء دي (`protection` · `faction` · `enemyBase` · `baseLayout` = صفر).** ده **حكم على البحث بالأسماء دي**، مش إثبات إنهم مش موجودين بشكل تاني — واللي عنده دليل يضيفه.
+
+### ٥١.٩) تعارضات مفتوحة في بنية الموجات (من الـbundle نفسه)
+
+`or.meta.warnings`:
+- **عدد الموجات متعارض: ٣٠ (مصدر 2013-06-28) · ٣٤ (مصدر) · ٥٠ (مصدر 2013-04-23)** — تعارض مفتوح.
+- **الفاصل الزمني بين الموجات: مفيش مصدر.**
+- `count=null` معناه إن المصدر ذكر الوحدة من غير عدد — **مش صفر**.
+- الحدثين مختلفين: نفس رقم الموجة = تكوين مختلف (`elite_defense` ≠ `kirov_event`).
+- من الأدلة: بيستهدفوا نقاط النيران الأول ومركز القيادة بعدها · من الموجة ١٠ بيضربوا أي حاجة · تحديث ٢٠١٣ عطّل فايدة السور · الموجة ما بتتحسبش ناجحة غير لما كل أعدائها يموتوا.
+
+**⇒ «٨٠ موجة» في الجدول = عدد صفوف `npc` في `npcDefArmy`، ومش عدد موجات الحدث الدفاعي (٣٠/٣٤/٥٠ متعارضة، ومفيش مصدر للفاصل).**
+
+**الحالة:** ٧ تناقضات مسجّلة (٥١.١ → ٥١.٦ + ٥١.٨) · ٧ ميزات سليمة (٥١.٧) · ١ تعارض مفتوح في الأصل (٥١.٩).
