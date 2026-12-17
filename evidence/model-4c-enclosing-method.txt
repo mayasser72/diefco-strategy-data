@@ -1,0 +1,110 @@
+==================================================================
+MODEL EVIDENCE [4c] — the enclosing method of 1460-1520
+?_-3BT?/NPCDefActivePanel.pcode
+
+FINDING: local2 is a PARAMETER (param2:int).
+         => count_tf shows a caller-supplied int, NOT Math.min(...)
+         The Math.min(_-1rw(), maxWave) result goes to local6,
+         which feeds local4 -> best_tf (locale 'npcDefBestMission'),
+         clamped by NPCDefArmyData.NPC_TOTAL_AMOUNT.
+==================================================================
+
+--- method signature at line 1406 ---
+  1406  public function _-4VJ(param1:String, param2:int, param3:int, param4:int, param5:int) : void
+   -> param1:String  param2:int  param3:int  param4:int  param5:int  : void
+   -> AVM2: local1=param1  local2=param2  local3=param3  local4=param4  local5=param5
+   -> localcount 9 (locals 0..8); local6/7/8 are method locals
+
+--- lines 1497-1516 (requested) ---
+  1497  getlocal 7
+  1498  dup
+  1499  iftrue ofs00ac
+  1500  pop
+  1501  getlocal0
+  1502  convert_b
+  1503  ofs00ac:
+  1504  iffalse ofs00ee
+  1505  ifngt ofs00d3
+  1506  ofs00b4:
+  1507  getlocal 6
+  1508  getlocal 7
+  1509  jump ofs00c6
+  1510  declocal_i 4
+  1511  inclocal 4
+  1512  instanceof
+  1513  declocal 3
+  1514  declocal_i 6
+  1515  instanceof
+  1516  ofs00c6:
+
+--- lines 1517-1570 (what local4 becomes) ---
+  1517  iffalse ofs0107
+  1518  convert_i
+  1519  setlocal 4
+  1520  getlocal 7
+  1521  iffalse ofs0118
+  1522  ofs00d3:
+  1523  jump ofs0118
+  1524  ofs00d7:
+  1525  getlocal 4
+  1526  getlocal 8
+  1527  dup
+  1528  iffalse ofs00e3
+  1529  pop
+  1530  getlocal3
+  1531  convert_b
+  1532  ofs00e3:
+  1533  iftrue ofs0108
+  1534  getlex NPCDefArmyData
+  1535  getproperty NPC_TOTAL_AMOUNT
+  1536  ofs00ee:
+  1537  ifngt ofs0118
+  1538  getlocal 7
+  1539  dup
+  1540  iftrue ofs00fc
+  1541  pop
+  1542  getlocal0
+  1543  convert_b
+  1544  ofs00fc:
+  1545  iffalse ofs014d
+  1546  getlex NPCDefArmyData
+  1547  getproperty NPC_TOTAL_AMOUNT
+  1548  ofs0107:
+  1549  convert_i
+  1550  ofs0108:
+  1551  setlocal 4
+  1552  getlocal 8
+  1553  dup
+  1554  iffalse ofs0114
+  1555  pop
+  1556  getlocal2
+  1557  convert_b
+  1558  ofs0114:
+  1559  iftrue ofs0186
+  1560  ofs0118:
+  1561  getlex _mc
+  1562  getproperty battlePanel
+  1563  getproperty best_tf
+  1564  getlex Locales
+  1565  pushstring "npcDefBestMission"
+  1566  pushstring "v1"
+  1567  getlocal 4
+  1568  newobject 1
+  1569  callproperty Get, 2
+  1570  setproperty htmlText
+
+--- NPC_TOTAL_AMOUNT ---
+?_-0yv?/NPCDefArmyData.pcode:8   public static var NPC_TOTAL_AMOUNT:int;
+used at ?_-3BT?/NPCDefActivePanel.pcode:1535 and :1547
+
+--- the only 5-arg caller ---
+?_-md?/?_-4xm?.pcode:5673   callpropvoid _-4VJ, 5
+   arg5 = getlex 513,"timer"   (line 5671)  -> a timer object is passed in
+   activityData._-6Ga is read at 5651-5653 while building the args
+
+--- conclusion ---
+_-1rw() (=60 / 70 / 80) is an UPPER BOUND on the best-mission number,
+used as Math.min(_-1rw(), maxWave) and then clamped again by
+NPCDefArmyData.NPC_TOTAL_AMOUNT before being shown in best_tf
+(locale key 'npcDefBestMission').
+It is NOT a duration. It is NOT what feeds count_tf.
