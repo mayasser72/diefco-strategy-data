@@ -1,67 +1,67 @@
-data_id,name,type,art_folder,art_files,art_state,reason
-1,Metal Factory,resource,MetalFactory,7,فن كامل,
-2,Oil Pump,resource,OilPump,7,فن كامل,
-3,Metal Storage,storage,MetalStorage,7,فن كامل,
-4,Oil Storage,storage,OilStorage,6,فن كامل,
-5,Mine Factory,special,MineFactory,6,فن كامل,
-6,Power Plant,special,PowerPlant,7,فن كامل,
-7,MINE,tower,LightMine,15,فن كامل,
-8,SPARE,special,,0,مفيش فن,SPARE
-9,Junkyard,special,Junkyard,7,فن كامل,
-10,Blueprints,special,,0,مفيش فن,baseurl بدون فن
-11,War Room,special,WarRoom,6,فن كامل,
-12,SPARE,special,,0,مفيش فن,SPARE
-13,Airfield,production-air,Airfield,6,فن كامل,
-14,Command Center,storage,CommandCenter,30,فن كامل,
-15,SPARE,special,,0,مفيش فن,SPARE
-16,SPARE,special,,0,مفيش فن,SPARE
-17,Wall,wall,Wall,18,فن كامل,
-18,SPARE,wall,,0,مفيش فن,SPARE
-19,Go-Go Bar,special,GoGoBar,7,فن كامل,
-20,Mortar Tower,tower,MortarTower,7,فن كامل,
-21,Gun Turret,tower,GunTurret,4,فن كامل,
-22,Bunker,tower,Bunker,5,فن كامل,
-23,Laser Cannon,tower,,0,مفيش فن,baseurl بدون فن
-24,Light Mine,trap,LightMine,15,فن كامل,
-25,Tesla Coil,tower,,0,مفيش فن,baseurl بدون فن
-26,Academy,special,Academy,7,فن كامل,
-27,Outpost Command Center,special,CommandCenter,30,فن كامل,
-28,Radio Tower,special,RadioTower,6,فن كامل,
-29,Barracks,production-land,Barracks,6,فن كامل,
-30,War Factory,production-land,WarFactory,7,فن كامل,
-31,Tech Center,special,TechCenter,7,فن كامل,
-32,,special,,0,مفيش فن,اسم فاضي
-33,,special,,0,مفيش فن,اسم فاضي
-34,,special,,0,مفيش فن,اسم فاضي
-35,,special,,0,مفيش فن,اسم فاضي
-36,,special,,0,مفيش فن,اسم فاضي
-37,,special,,0,مفيش فن,اسم فاضي
-38,,special,,0,مفيش فن,اسم فاضي
-39,,special,,0,مفيش فن,اسم فاضي
-40,Scrap Metal,loot,doo,1,فن جزئي,
-41,Yellow_Gnu,tower,,0,مفيش فن,برج/فخ
-42,War Room,special,WarRoom,6,فن كامل,
-43,Mortar Tower,tower,MortarTower,7,فن كامل,
-44,Gun Turret,tower,GunTurret,4,فن كامل,
-45,SlaveRoom,special,SlaveRoom,4,فن كامل,
-46,Group camp,special,,0,مفيش فن,تاني
-47,Tower of Pisa,special,,0,مفيش فن,زينة/مدن
-48,Eiffel,special,,0,مفيش فن,زينة/مدن
-49,BigBen,special,,0,مفيش فن,زينة/مدن
-50,Liberty,special,,0,مفيش فن,زينة/مدن
-51,RedSquare,special,RedSquare,2,فن جزئي,
-52,StateBuilding,special,StateBuilding,2,فن جزئي,
-53,LaserTower,tower,,0,مفيش فن,برج/فخ
-54,Mortar Tower,tower,MortarTower,7,فن كامل,
-55,Trap,trap,Trap,1,فن كامل,
-56,Heroes Center,special,HeroesCenter,3,فن كامل,
-57,RedSquare,special,RedSquare,2,فن جزئي,
-58,StateBuilding,special,StateBuilding,2,فن جزئي,
-59,War College,special,WarCollege,3,فن كامل,
-60,French Cannon,tower,,0,مفيش فن,برج/فخ
-61,Trap Factory,special,Trap,1,فن كامل,
-62,Standstill Trap,trap,Trap,1,فن كامل,
-63,Blast Trap,trap,Trap,1,فن كامل,
-64,Arms Center,special,,0,مفيش فن,تاني
-65,Guild,,,0,مفيش فن,زينة/مدن
-66,The tree,,,0,مفيش فن,زينة/مدن
+data_id,name,type,art_folder,art_files,art_state,spare
+1,Metal Factory,resource,MetalFactory,7,فن كامل,لا
+2,Oil Pump,resource,OilPump,7,فن كامل,لا
+3,Metal Storage,storage,MetalStorage,7,فن كامل,لا
+4,Oil Storage,storage,OilStorage,6,فن كامل,لا
+5,Mine Factory,special,MineFactory,6,فن كامل,لا
+6,Power Plant,special,PowerPlant,7,فن كامل,لا
+7,MINE,tower,,0,مفيش فن,لا
+8,SPARE,special,,0,مفيش فن,نعم
+9,Junkyard,special,Junkyard,7,فن كامل,لا
+10,Blueprints,special,,0,مفيش فن,لا
+11,War Room,special,WarRoom,6,فن كامل,لا
+12,SPARE,special,,0,مفيش فن,نعم
+13,Airfield,production-air,Airfield,6,فن كامل,لا
+14,Command Center,storage,CommandCenter,30,فن كامل,لا
+15,SPARE,special,,0,مفيش فن,نعم
+16,SPARE,special,,0,مفيش فن,نعم
+17,Wall,wall,Wall,18,فن كامل,لا
+18,SPARE,wall,,0,مفيش فن,نعم
+19,Go-Go Bar,special,GoGoBar,7,فن كامل,لا
+20,Mortar Tower,tower,MortarTower,7,فن كامل,لا
+21,Gun Turret,tower,GunTurret,4,فن كامل,لا
+22,Bunker,tower,Bunker,5,فن كامل,لا
+23,Laser Cannon,tower,,0,مفيش فن,لا
+24,Light Mine,trap,LightMine,15,فن كامل,لا
+25,Tesla Coil,tower,,0,مفيش فن,لا
+26,Academy,special,Academy,7,فن كامل,لا
+27,Outpost Command Center,special,,0,مفيش فن,لا
+28,Radio Tower,special,RadioTower,6,فن كامل,لا
+29,Barracks,production-land,Barracks,6,فن كامل,لا
+30,War Factory,production-land,WarFactory,7,فن كامل,لا
+31,Tech Center,special,TechCenter,7,فن كامل,لا
+32,,special,,0,مفيش فن,نعم
+33,,special,,0,مفيش فن,لا
+34,,special,,0,مفيش فن,لا
+35,,special,,0,مفيش فن,نعم
+36,,special,,0,مفيش فن,نعم
+37,,special,,0,مفيش فن,نعم
+38,,special,,0,مفيش فن,نعم
+39,,special,,0,مفيش فن,نعم
+40,Scrap Metal,loot,doo,1,فن جزئي,لا
+41,Yellow_Gnu,tower,,0,مفيش فن,لا
+42,War Room,special,WarRoom,6,فن كامل,لا
+43,Mortar Tower,tower,MortarTower,7,فن كامل,لا
+44,Gun Turret,tower,GunTurret,4,فن كامل,لا
+45,SlaveRoom,special,SlaveRoom,4,فن كامل,لا
+46,Group camp,special,,0,مفيش فن,لا
+47,Tower of Pisa,special,,0,مفيش فن,لا
+48,Eiffel,special,,0,مفيش فن,لا
+49,BigBen,special,,0,مفيش فن,لا
+50,Liberty,special,,0,مفيش فن,لا
+51,RedSquare,special,RedSquare,2,فن جزئي,لا
+52,StateBuilding,special,StateBuilding,2,فن جزئي,لا
+53,LaserTower,tower,,0,مفيش فن,لا
+54,Mortar Tower,tower,MortarTower,7,فن كامل,لا
+55,Trap,trap,Trap,1,فن كامل,لا
+56,Heroes Center,special,HeroesCenter,3,فن كامل,لا
+57,RedSquare,special,RedSquare,2,فن جزئي,لا
+58,StateBuilding,special,StateBuilding,2,فن جزئي,لا
+59,War College,special,WarCollege,3,فن كامل,لا
+60,French Cannon,tower,,0,مفيش فن,لا
+61,Trap Factory,special,,0,مفيش فن,لا
+62,Standstill Trap,trap,,0,مفيش فن,لا
+63,Blast Trap,trap,,0,مفيش فن,لا
+64,Arms Center,special,,0,مفيش فن,لا
+65,Guild,,,0,مفيش فن,لا
+66,The tree,,TheTree,0,مفيش فن,لا
