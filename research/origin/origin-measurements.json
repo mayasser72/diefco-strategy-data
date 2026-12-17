@@ -1,0 +1,228 @@
+{
+ "note": "كل مقاس هنا اتقاس على الفريم الأصلي بالبكسل. اللي مش متقاس مكتوب صريح «مش متقاس» — مفيش تقدير.",
+ "frames": [
+  {
+   "file": "origin-frames/fb2012_ground_units_QMEvVDQvKE8_132s.png",
+   "source": "YouTube QMEvVDQvKE8 @132s",
+   "shows": "بانل «مركز الطائرات» — تاب قوات برية، ٨ كروت",
+   "size": [
+    1155,
+    675
+   ]
+  },
+  {
+   "file": "origin-frames/fb2012_air_units_QMEvVDQvKE8_136s.png",
+   "source": "YouTube QMEvVDQvKE8 @136s",
+   "shows": "نفس البانل — تاب قوات جوية",
+   "size": [
+    1155,
+    675
+   ]
+  },
+  {
+   "file": "origin-frames/fb_academy_y2ffMGLzff4_15s.png",
+   "source": "YouTube y2ffMGLzff4 @15s",
+   "shows": "اكاديمية التدريب — ٩ خانات",
+   "size": [
+    1387,
+    975
+   ]
+  },
+  {
+   "file": "origin-frames/fb_academy_card_y2ffMGLzff4_44s_4x.png",
+   "source": "YouTube y2ffMGLzff4 @44s (تكبير ٤×)",
+   "shows": "كارت «القتيل البشري» بالأرقام",
+   "size": [
+    1160,
+    960
+   ]
+  },
+  {
+   "file": "origin-frames/fb_factory_card_2ipgS69ms18_85s.png",
+   "source": "YouTube 2ipgS69ms18 @85s",
+   "shows": "كارت وحدة من المصنع الحربي",
+   "size": [
+    720,
+    640
+   ]
+  },
+  {
+   "file": "origin-frames/fb_building_panel_BEfAW5FUmoY_110s.png",
+   "source": "YouTube BEfAW5FUmoY @110s",
+   "shows": "بانل المباني وقائمة الأسماء",
+   "size": [
+    562,
+    1440
+   ]
+  },
+  {
+   "file": "origin-frames/fb_hud_top_pO1WKBHbIBk_22s_2x.png",
+   "source": "YouTube pO1WKBHbIBk @22s (تكبير ٢×)",
+   "shows": "شريط الموارد العلوي",
+   "size": [
+    2560,
+    300
+   ]
+  },
+  {
+   "file": "origin-frames/fb_defense_cards_KUdxNTXJ34w_290s_2x.png",
+   "source": "YouTube KUdxNTXJ34w @290s (تكبير ٢×)",
+   "shows": "كروت الدفاعات",
+   "size": [
+    1220,
+    680
+   ]
+  },
+  {
+   "file": "origin-frames/fb_mega_card_2ipgS69ms18_2x.png",
+   "source": "YouTube 2ipgS69ms18 (تكبير ٢×)",
+   "shows": "كارت «دبابة ميجا»",
+   "size": [
+    1120,
+    860
+   ]
+  }
+ ],
+ "measurements": [
+  {
+   "element": "شبكة الكروت — عدد الأعمدة",
+   "value": 4,
+   "unit": "عمود",
+   "frame": "fb2012_ground_units_QMEvVDQvKE8_132s.png",
+   "method": "تعريف خلفية الكارت 596464# على الفريم"
+  },
+  {
+   "element": "عمود ١ — بداية/نهاية/عرض",
+   "value": [
+    63,
+    313,
+    251
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "نفس الطريقة"
+  },
+  {
+   "element": "عمود ٢ — بداية/نهاية/عرض",
+   "value": [
+    323,
+    574,
+    252
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "نفس الطريقة"
+  },
+  {
+   "element": "عمود ٣ — بداية/نهاية/عرض",
+   "value": [
+    583,
+    833,
+    251
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "نفس الطريقة"
+  },
+  {
+   "element": "عمود ٤ — بداية/نهاية/عرض",
+   "value": [
+    840,
+    1091,
+    252
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "نفس الطريقة"
+  },
+  {
+   "element": "الفراغ بين الأعمدة",
+   "value": [
+    10,
+    9,
+    7
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "طرح حدود الأعمدة"
+  },
+  {
+   "element": "عرض محتوى البانل (٤ أعمدة + الفراغات)",
+   "value": 1028,
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "1091 − 63"
+  },
+  {
+   "element": "المسافة الرأسية بين صف كروت وصف (pitch)",
+   "value": 237,
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "مركز شريط نجوم الصف الأول ٣٤٧ ← الصف الثاني ٥٨٤"
+  },
+  {
+   "element": "شريط النجوم — عدد الخانات",
+   "value": 8,
+   "unit": "خانة",
+   "frame": "ground_132s",
+   "method": "عدّ بقع النجوم في شريط الكارت"
+  },
+  {
+   "element": "شريط النجوم — المسافة بين مركزين",
+   "value": 21.7,
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "متوسط ٧ مسافات: ٢٢ · ٢١ · ٢٢ · ٢١٫٥ · ٢٣ · ٢١٫٥ · ٢١"
+  },
+  {
+   "element": "النجمة — العرض المرئي",
+   "value": [
+    8,
+    10
+   ],
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "عرض كل بقعة نجمة"
+  },
+  {
+   "element": "أول نجمة — مركزها من يسار الكارت",
+   "value": 77.5,
+   "unit": "px",
+   "frame": "ground_132s",
+   "method": "مركز ١٤٠٫٥ − حد الكارت ٦٣"
+  },
+  {
+   "element": "شريط النجوم — ارتفاعه",
+   "value": "مش متقاس بدقة",
+   "unit": "—",
+   "frame": "ground_132s",
+   "method": "حافة الشريط مش حادة في الفريم ٦٤٠×٤٨٠"
+  },
+  {
+   "element": "ارتفاع الكارت الصافي",
+   "value": "مش متقاس",
+   "unit": "—",
+   "frame": "ground_132s",
+   "method": "الحد العلوي والسفلي للكارت مش حادّين في الفريم — محتاج فريم ١٠٨٠p أو قصّة أنضف"
+  },
+  {
+   "element": "مقاس أيقونات الذهب/المعدن/النفط",
+   "value": "مش متقاس",
+   "unit": "—",
+   "frame": "—",
+   "method": "مفيش قصّة نظيفة للأيقونات الثلاثة على أرضية محايدة؛ اللي عندنا لقطات HUD مكبّرة فيها تدخّل من ضغط الفيديو"
+  },
+  {
+   "element": "مقاس زر البناء / أزرار الهيدر",
+   "value": "مش متقاس",
+   "unit": "—",
+   "frame": "—",
+   "method": "محتاج فريم فيه الزر في حالته الطبيعية مش مضغوط"
+  }
+ ],
+ "gaps": [
+  "مفيش فريم أصلي للشاشة الرئيسية كاملة بشريط الموارد كله — اللي عندنا شريط علوي مكبّر من pO1WKBHbIBk@22s، مش شاشة كاملة.",
+  "مفيش فريم ١٠٨٠p لبانل «مركز الطائرات» — كله ٦٤٠×٤٨٠، فحدود الكارت مش حادة.",
+  "مقاسات أيقونات الموارد وأزرار الهيدر محتاجة قصّة من فريم ١٠٨٠p."
+ ]
+}
