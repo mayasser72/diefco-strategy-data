@@ -1,0 +1,228 @@
+_-4TP() -- WHAT RUNS EVERY 10 FRAMES IN THE BATTLE ENGINE
+source: client-42f5b7f9.swf (decompressed)
+pcode tree: /tmp/pcode/scripts/
+
+ANSWER: _-4TP() is the DRONE TARGET-ASSIGNMENT pass, not normal-unit AI.
+  ?-3Oi?._-4TP()   public static function   ?-2ID?/?_-3Oi?.pcode:20587   (965 lines)
+  called from      ?-3Oi?.Tick()            :22853-22863   when (_frame % 10 == 0)
+  _frame++         :22870-22874             -> runs 4 times per second (40 fps / 10)
+
+  For every drone in ?-3Oi?._-5Pc:
+    pass 1  scans BASE._-5Ug   (20751-20754)
+    pass 2  scans BASE._-74    (21275-21278)
+    for each candidate building that passes the _-1Ki flag test:
+        dist = _-73m._6DJ(drone._x, drone._y, building._position.x, building._position.y)  (20872-20883)
+        push { drone: unit, building: b, dist: int }                                      (20889-20897)
+    then  sortOn("dist", Array.NUMERIC)                                                   (20912-20916)
+    and take [0] -> THE NEAREST BUILDING                                                  (20918-20923)
+    assign:  drone._-5Z3 = index      (20926-20928)
+             drone._-7p  = building   (20943-20945)
+             building._-4SU(drone)    (20937-20942)
+    sound:   SOUNDS.Play("ui_drone_2", 0.2)                    (20969-20972)
+             SOUNDS.Play("ui_drone_move", 0.4, 0, drone._id)   (20974-20980)
+             SOUNDS.Play("ui_drone", 0.2) on the second pass   (21218-21221)
+
+  ASYMMETRY for the remake:
+    this path sorts by distance and picks the NEAREST.
+    FindUintTargets (normal unit targeting, ?_-17q?:1521) does NOT sort -- first match wins.
+
+
+==============================================================================
+1) the only call site: _frame % 10 == 0
+  ?-2ID?/?_-3Oi?.pcode:22853-22874
+------------------------------------------------------------------------------
+ 22853  getlex _frame
+ 22854  pushbyte 10
+ 22855  getlocal 24
+ 22856  iftrue ofs0cd9
+ 22857  modulo
+ 22858  getlocal 25
+ 22859  iffalse ofs0cf8
+ 22860  pushbyte 0
+ 22861  ifne ofs09e4
+ 22862  findpropstrict _-4TP
+ 22863  callpropvoid _-4TP, 0
+ 22865  findproperty _selected
+ 22866  pushfalse
+ 22867  setproperty _selected
+ 22868  getlocal 24
+ 22869  iftrue ofs0a0c
+ 22870  findproperty _frame
+ 22871  getlex _frame
+ 22872  pushbyte 1
+ 22873  add
+ 22874  setproperty _frame
+ 22875  getlocal 25
+
+==============================================================================
+2) _-4TP is a static method of the battle engine
+  ?-2ID?/?_-3Oi?.pcode:20587
+------------------------------------------------------------------------------
+ 20587  public static function §_-4TP§() : void
+ 20588  {
+
+==============================================================================
+3) pass 1 over BASE._-5Ug : candidate test + distance + {drone,building,dist} push
+  ?-2ID?/?_-3Oi?.pcode:20751-20897
+------------------------------------------------------------------------------
+ 20751  getlex BASE
+ 20752  getproperty _-5Ug
+ 20753  coerce_a
+ 20754  setlocal 8
+ 20755  jump ofs04e3
+...
+ 20868  iffalse ofs023d
+ 20869  getlocal 11
+ 20870  iftrue ofs0228
+ 20872  getlex _-73m
+ 20873  getlocal3
+ 20874  getproperty _x
+ 20875  getlocal3
+ 20876  getproperty _y
+ 20877  getlocal2
+ 20878  getproperty _position
+ 20879  getproperty x
+ 20880  getlocal2
+ 20881  getproperty _position
+ 20882  getproperty y
+ 20883  callproperty _-6DJ, 4
+ 20884  convert_i
+ 20885  setlocal 4
+ 20886  getlocal 11
+ 20887  iftrue ofs023d
+ 20889  getlocal 5
+ 20890  pushstring "drone"
+ 20891  getlocal3
+ 20892  pushstring "building"
+ 20893  getlocal2
+ 20894  pushstring "dist"
+ 20895  getlocal 4
+ 20896  newobject 3
+ 20897  callpropvoid push, 1
+ 20899  hasnext2 10, 9
+ 20900  iftrue ofs01ac
+
+==============================================================================
+4) sort by dist, take the NEAREST, assign it
+  ?-2ID?/?_-3Oi?.pcode:20906-20945
+------------------------------------------------------------------------------
+ 20906  getlocal 5
+ 20907  getproperty length
+ 20908  pushbyte 0
+ 20909  ifngt ofs02f2
+ 20910  getlocal 12
+ 20911  iffalse ofs026c
+ 20912  getlocal 5
+ 20913  pushstring "dist"
+ 20914  getlex Array
+ 20915  getproperty NUMERIC
+ 20916  callpropvoid sortOn, 2
+ 20918  getlocal 5
+ 20919  pushbyte 0
+ 20920  getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","
+ 20921  getproperty drone
+ 20922  coerce _-6XM
+ 20923  setlocal3
+ 20924  getlocal 11
+ 20925  iftrue ofs02f2
+ 20926  getlocal3
+ 20927  getlocal1
+ 20928  setproperty _-5Z3
+ 20929  getlocal 11
+ 20930  dup
+ 20931  iffalse ofs0291
+ 20932  pop
+ 20933  getlocal2
+ 20934  convert_b
+ 20936  iftrue ofs02d2
+ 20937  getlocal3
+ 20938  findpropstrict _-1WS
+ 20939  getlocal3
+ 20940  getlocal1
+ 20941  callproperty _-1WS, 2
+ 20942  callpropvoid _-4SU, 1
+ 20943  getlocal3
+ 20944  getlocal2
+ 20945  setproperty _-7p
+ 20946  getlocal 11
+
+==============================================================================
+5) drone sounds
+  ?-2ID?/?_-3Oi?.pcode:20969-20980 and 21218-21231
+------------------------------------------------------------------------------
+ 20969  getlex SOUNDS
+ 20970  pushstring "ui_drone_2"
+ 20971  pushdouble 0.2
+ 20972  callpropvoid Play, 2
+ 20974  getlex SOUNDS
+ 20975  pushstring "ui_drone_move"
+ 20976  pushdouble 0.4
+ 20977  pushbyte 0
+ 20978  getlocal3
+ 20979  getproperty _id
+ 20980  callpropvoid Play, 4
+...
+ 21218  getlex SOUNDS
+ 21219  pushstring "ui_drone"
+ 21220  pushdouble 0.2
+ 21221  callpropvoid Play, 2
+ 21222  getlocal 11
+ 21223  iftrue ofs04da
+ 21225  getlex SOUNDS
+ 21226  pushstring "ui_drone_move"
+ 21227  pushdouble 0.4
+ 21228  pushbyte 0
+ 21229  getlocal3
+ 21230  getproperty _id
+ 21231  callpropvoid Play, 4
+
+==============================================================================
+6) pass 2 over BASE._-74 (second building collection), same nearest-dist logic
+  ?-2ID?/?_-3Oi?.pcode:21275-21278, 21446-21471
+------------------------------------------------------------------------------
+ 21275  getlex BASE
+ 21276  getproperty _-74
+ 21277  coerce_a
+ 21278  setlocal 8
+ 21279  jump ofs0727
+...
+ 21446  getlocal 5
+ 21447  pushstring "dist"
+ 21448  getlex Array
+ 21449  getproperty NUMERIC
+ 21450  callpropvoid sortOn, 2
+ 21452  getlocal 5
+ 21453  pushbyte 0
+ 21454  getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","
+ 21455  getproperty drone
+ 21456  coerce _-6XM
+ 21457  setlocal3
+ 21458  getlocal 12
+ 21459  dup
+ 21460  iftrue ofs0697
+ 21461  pop
+ 21462  getlocal0
+ 21463  convert_b
+ 21465  iffalse ofs06fd
+ 21466  getlocal3
+ 21467  getlocal 5
+ 21468  pushbyte 0
+ 21469  getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","
+ 21470  getproperty building
+ 21471  callpropvoid _-4SU, 1
+ 21472  getlocal 12
+
+==============================================================================
+7) the two collections are plain Object dictionaries, reset at BASE reset
+  BASE.pcode:266, :284, :1509-1511, :1565-1567
+------------------------------------------------------------------------------
+   266  public static var §_-5Ug§:Object;   284  public static var §_-74§:Object;
+...
+  1508  setproperty _-3MT
+  1509  findproperty _-5Ug
+  1510  newobject 0
+  1511  setproperty _-5Ug
+  1512  findproperty _-e4  1564  iffalse ofs039e
+  1565  findproperty _-74
+  1566  newobject 0
+  1567  setproperty _-74

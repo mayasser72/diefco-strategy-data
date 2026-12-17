@@ -11,7 +11,7 @@
 
 | السطور | البايت | sha256 | الكوميت |
 |---|---|---|---|
-| **365** | **47,191** | `1dcf23fc4a497703d180680053f88bf7d9bb4835e1e6ed732cd64aa253d81ce3` | نسخة الباني `cf1655f6` + §8.18 (وكيل الداتا) + تعليم المتجاوَز |
+| **398** | **51,208** | `f5729cbbccd97ce1c4b342cf903d1d5adca9d821f00b2e63dc42a1eaf6f1a6e0` | ٣٩٨ سطر · §8.1–§8.20 (§8.18–§8.20 بقلم وكيل الداتا) |
 
 **لو السطور قلت أو الـsha256 اتغير من غير ما حد يقول — يبقى فيه حاجة اتشالت.**
 
@@ -34,6 +34,8 @@
 | `docs/analysis/map-dimensions.md` | **42** | **2,075** | `e48e2520e123717ffd1d26d8e90126b3d3ac60d44d8b2276d8b3b11133575b6b` | الخريطة: مفيش تايلات · ٤٠٠٠×٢٣٢٠ · ١٠٠ بكسل = مبنى |
 | `docs/analysis/retreat-button.md` | **41** | **2,381** | `0dad3bd878328c3b65d57a633acf82b652d2b4323540cfec2afb98e4ec21722d` | `btn_retreat` (نوع وحدة · type=4) ≠ `npcDefActivePanelEndBtn` (إنهاء الوضع) |
 | `evidence/map-dimensions-and-retreat-button.txt` | **265** | **8,177** | `d9562d2e820632ec3954397d0e74a9c9aabf6a631024bb5c3482d5cc2b525085` | مفيش تايلات · ٤٠٠٠×٢٣٢٠ · زر الانسحاب type=4 |
+| `docs/analysis/missions-and-army-tables.md` | **90** | **5,209** | `24c59152d5825764bc14ba8a0bbfd4283bd0ea4d3a16c7b4e4aa5f70f1fd2f23` | المهمات (غير متاحة) + جداول جيش العدو |
+| `evidence/drone-pass-4tp.txt` | **228** | **7,370** | `db9a31b51f3e8aedee57ecaed005f89729833e2017777dba4c706fe9bda9fc91` | `_-4TP()` توزيع الطائرات — أقرب مبنى · ٤ هرتز |
 | `data/lang/zh_CN_2026102901.txt` | **١٠٬١٣٤ مفتاح** | **1,113,051** | `078bfe85c84d6abdcd34aa9dbebd4abe204d9503d69f21f02382d23bc047f78f` | ملف اللغة الكامل من `redwar-cdn.sincetimes.com` — هو اللي حسم النموذج (§٤٤) |
 | `docs/analysis/tick-and-time-scale.md` | **160** | **11,264** | `058e8a9fcc3ec0d82ea258fa1259371d08f21f71bd545e740c03c6085ab1683a` | محرّك الزمن: ٤٠ fps · Tick ٢٥ms · معدلات ٤٠/١٠/٤ |
 

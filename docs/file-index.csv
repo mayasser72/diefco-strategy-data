@@ -1446,14 +1446,14 @@ evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,7771,49 صف × 4 أعمدة — بحالة FROM_USER,الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,9252,الأصل مقابل اللي مننا — 49 صف (26/8/3/12),docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,9252,56 صف × 4 أعمدة,الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,10261,الأصل مقابل اللي مننا — 56 صف (33/8/3/12),docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-4b-count-tf.txt,2797,سطور ١٤٤٠–١٥٣٠ — كتابة count_tf/leftTime_tf بـhtmlText · Math.min(_-1rw(),maxWave) → setlocal 6,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-constants.txt,9090,٨ أقسام ثوابت مسماة بقيمها وأسطر تعريفها — أنواع المعارك · _-1rw · فئات الوحدات · مبانى · وقت · مانيفست · ٦٠ ثابت وحدة · قاعدة الكتابة,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/DATA-MAP.md,47191,خريطة الداتا — ٣٦٥ سطر · §8.1–§8.18 (منها §8.18 بقلم وكيل الداتا),docs/analysis/map-dimensions.md,docs/README.md,متحلل
+docs/DATA-MAP.md,51208,خريطة الداتا — ٣٩٨ سطر · §8.1–§8.20,docs/analysis/missions-and-army-tables.md,docs/README.md,متحلل
 evidence/model-4c-enclosing-method.txt,3152,توقيع _-4VJ @1406 (local2=param2) + مسار min→local6→local4→best_tf + NPC_TOTAL_AMOUNT + أرجومنت timer,client-42f5b7f9.swf,docs/verification-log.md,دليل
 docs/verification-log.md,27475,الجزء ١ من سجل التحقق — الأقسام ١→٢٠ (الأساسيات والقواعد) · مالك الملف وكيل الداتا,docs/verification-log-npcdef.md,docs/README.md,متحلل
 evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + timer:int + count_tf=maxCount−_-3eG + المدة من السيرفر,client-42f5b7f9.swf,docs/verification-log.md,دليل
@@ -1471,3 +1471,5 @@ evidence/tick-driver-and-frame-rate.txt,8351,١٢ مقطع خام — Tick · Mo
 evidence/map-dimensions-and-retreat-button.txt,8177,الخريطة بلا تايلات + زر الانسحاب,client-42f5b7f9.swf,docs/verification-log-npcdef.md,دليل
 docs/analysis/map-dimensions.md,2075,الخريطة — مفيش تايلات · ٤٠٠٠×٢٣٢٠ · ١٠٠ بكسل = مبنى,evidence/map-dimensions-and-retreat-button.txt,docs/DATA-MAP.md,متحلل
 docs/analysis/retreat-button.md,2381,زر الانسحاب مقابل زر إنهاء وضع الدفاع,evidence/map-dimensions-and-retreat-button.txt,docs/DATA-MAP.md,متحلل
+docs/analysis/missions-and-army-tables.md,5209,المهمات (١٣ جدول خارجي · ٤٠٣) + pveArmyPosition وpvpNpcArenaArmy و١٨ عمود تعزيز,evidence/drone-pass-4tp.txt,docs/DATA-MAP.md,متحلل
+evidence/drone-pass-4tp.txt,7370,توزيع الطائرات _-4TP — أقرب مبنى بعد sortOn(dist) · ٤ هرتز,client-42f5b7f9.swf,docs/DATA-MAP.md,دليل

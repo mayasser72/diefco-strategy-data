@@ -2,35 +2,38 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 26 أصلي · 8 مش متأكدين · 3 من محمد · 12 مننا** (المجموع 49).
+**العدد: 33 أصلي · 8 مش متأكدين · 3 من محمد · 12 مننا** (المجموع 56).
 
 
-> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = **رقم أو ميكانيكا من صاحب اللعبة نفسه، مكتوب بمصدره (رسالة + وقت + مكانها)** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-> ⚠️ **`FROM_USER` مش أقل شأنًا من `ORIGINAL` — لكنها **مش في الملفات ومستحيل تتلاقى في الكود**، لأنها كانت على السيرفر.** **لو حد دوّر عليها في الـ٣٬١٢٢ كلاس ومش لاقيها، ده مش نقص في البحث.**
-
-
-## ✅ أصلي — من اللعبة (26)
+## ✅ أصلي — من اللعبة (33)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
+| `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
 | `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
+| `drone_building_assignment` | الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز | ?_-3Oi?:20587 · 20751–20945 · 22853–22863 |
+| `enemy_army_composition` | pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات | data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv |
+| `enemy_stat_bonuses` | ١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition — صعوبة الموجات من هنا | نفس الملف — الأعمدة ٧–٢٤ |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
+| `mission_definitions` | محتوى المهمات غير متاح عندنا — ١٣ جدول خارجي على CDN كلهم ٤٠٣ والـWayback صفر صفوف | config.xml · RedWar.pcode:5110–5114 · CDN 403 |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
+| `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
 | `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
 | `unit_direction_count` | the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols | src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447) |
@@ -39,6 +42,7 @@
 | `unit_fire_rate` | 40 Hz frame counters with overshoot carried | the client's own fire cycle |
 | `unit_move` | straight line to the target | ?_-6XM?:5553-5582 |
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
+| `unit_targeting` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 |
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
@@ -59,7 +63,7 @@
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
-| `base_repair_timer` | الإصلاح بيبدأ أول ما أفتح اللعبة مش عند نهاية الهجوم · لو قاعدة سايبة متدمرة تلات-أربع أيام مش بتتصين · السكنات بتتقفل لحد ما الإصلاح يخلص | محمد · نفس الرسالة الصوتية 13:35 · جروب `4294969794` |
+| `base_repair_timer` | الإصلاح بيبدأ أول ما أفتح اللعبة مش عند نهاية الهجوم · قاعدة سايبها ٣-٤ أيام مش بتتصين · الأثر: سقف الأفراد بيقل مش إنتاج متوقف | محمد · صوتية 2026-12-17 13:35 · جروب 4294969794 · الأثر على السقف من deployCap (Command Center + Group camp) |
 | `battle_duration` | مدة المعركة ٣٠٠ ثانية (٥ دقايق) | محمد · رسالة نصية 2026-12-17 13:35 · خاص `160530670` |
 | `pvp_offline_rule` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · رسالة صوتية 2026-12-17 13:35 · جروب `4294969794` |
 
@@ -82,4 +86,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (49 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (56 صف × ٤ أعمدة).
