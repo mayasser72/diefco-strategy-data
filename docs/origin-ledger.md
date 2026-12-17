@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 79 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 179 صف).
+**العدد: 80 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 180 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,20 +11,20 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 179 صف = 186 اسم ميزة = 186 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 186 ميزة يبقى بيعدّ صح، وأي حد يقول «186 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 180 صف = 187 اسم ميزة = 187 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 187 ميزة يبقى بيعدّ صح، وأي حد يقول «187 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = f25c79f` · `synced_at = 2026-12-17T15:41:18Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = ca87cbf` · `synced_at = 2026-12-17T15:41:59Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (79)
+## ✅ أصلي — من اللعبة (80)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
 | `air_unit_cap` | حد الوحدات الجوية: 250 · 320 · 510 · 820 · 1300 · 1650 (يختلف عند مستوى 3: 510 بدل 640) — مش مستخدم في وضع الهجوم | data/swf-tables/RedWar_buildingData_zh_CN.tsv · الصف 14 (0-based) / 15 (1-based) · **العمود 26 (0-based) / 27 (1-based) = 空中单位上限(storageAir)** = الحد الأقصى للوحدات الجوية — حد عدد وحدات مش عدّاد إنزال · مش مستخدم في وضع الهجوم |
 | `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
-| `armor_multiplier_qoq` | مضاعف الضرر حسب أرمر الهدف — دالة qoq(armorType) في Midic.as:17074: armor 1 → ×1 · armor 2 → ×2.5 · armor 3 → ×2.5 · أي نوع تاني (4 وأعلى، ومنها 5) → ×0.1 · بتتطبق كـ finalDamage * qoq(target.armorType) في ٧ مواضع · **الأنواع الموجودة فعلاً في armyData**: 1 (١٣ وحدة) · 2 (٢١) · 3 (١١٢) · 5 (٤٢) — النوع 4 مش مستخدم | client.swf · jadyzem/Midic.as:17074 (qoq) و١٣١٤٠/١٣١٥٤/١٣٢٠٨/١٣٥٨٣/١٣٥٩٤/١٣٧١٣ مواضع الاستخدام · توزيع الأنواع من data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 45 装甲类型(armorType) · **ناقص**: دالة gotywa(param1,param2) في Midic.as:17145 — جدول تاني بفئات 1/2/4 × نوع الأرمر، مش مقروء من الـdecompiler لسه (nested switch متلخبط) — ومش مسجّل هنا لحد ما يتقرأ |
+| `armor_multiplier_qoq` | مضاعف الضرر حسب أرمر الهدف — دالة qoq(armorType) في Midic.as:17074: armor 1 → ×1 · armor 2 → ×2.5 · armor 3 → ×2.5 · أي نوع تاني (4 وأعلى، ومنها 5) → ×0.1 · بتتطبق كـ finalDamage * qoq(target.armorType) في ٧ مواضع · **الأنواع الموجودة فعلاً في armyData**: 1 (١٣ وحدة) · 2 (٢١) · 3 (١١٢) · 5 (٤٢) — النوع 4 مش مستخدم · **gotywa: مقفولة رسميًا كـ«موجودة ومش مقروءة»** — qoq هي المعتمدة، ومفيش أرقام مسجّلة من gotywa | client.swf · jadyzem/Midic.as:17074 (qoq) و١٣١٤٠/١٣١٥٤/١٣٢٠٨/١٣٥٨٣/١٣٥٩٤/١٣٧١٣ مواضع الاستخدام · توزيع الأنواع من data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 45 装甲类型(armorType) · **ناقص**: دالة gotywa(param1,param2) في Midic.as:17145 — جدول تاني بفئات 1/2/4 × نوع الأرمر، مش مقروء من الـdecompiler لسه (nested switch متلخبط) — ومش مسجّل هنا لحد ما يتقرأ |
 | `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
 | `attack_deploy_cap` | سقف التنزيل الأرضي: 250 · 320 · 640 · 820 · 1300 · 1650 — 250 عند مستوى 1 | data/swf-tables/RedWar_buildingData_zh_CN.tsv (gb18030) · الصف 14 (0-based) / 15 (1-based) = 指挥中心 · **العمود 25 (0-based) / 26 (1-based) = 地面可部署兵力(deployCap)** · الحجة النص الخام مش رقم العمود · building_data.json مشتق منه (INDEX.md:93) |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
@@ -80,6 +80,7 @@
 | `screen_projection` | إسقاط الرسم الحقيقي: `Jozed.recubuwe(Point(X,Y), offset)` → **screenX = X − Y** · **screenY = (X + Y) × 0.5 − offset** · و`Jozed.vajy` و`Jozed.qukom` هما **العكس** (شاشة → عالم): X = sx×0.5 + sy · Y = sy − sx×0.5 · تحقق ٢:١: عالم x ∈ [−2000,2000] و y ∈ [−1000,1000] ⇒ screenX ∈ [−3000,3000] (٦٠٠٠) و screenY ∈ [−1500,1500] (٣٠٠٠) · **`qukom` مش إسقاط رسم** — بتتنادى في التصويب/الإشغال (Pededo.vajy · Building60:196 · Cif:3245 جوه FindTargets · Building22:2318) · الرسم بيتحط في `Pyn.as:3573–3574`: `_mc.x/_mc.y = recubuwe(new Point(X,Y), 0)` | client.swf · riwe/Jozed.as:1597 (recubuwe) · 1611 (vajy) · 1618 (qukom) · jadyzem/Pyn.as:3573-3574 · jadyzem/Pyn.as:1218 (_middle = _footprint[0].height * 0.5) · vyny/Pededo.as:951-953 · **offset** = إزاحة رأسية بالبيكسل (0 في نداء الرسم، _middle في مسار التصويب) |
 | `second_to_frame_rule` | ثانية → فريم = int(v × 10÷7) — قاعدة عامة على المحرك كله | الثابت ٧: ?-3Oi?:1806 · :1859–1863 · الحقل :427 · نفس التحويل على _animSkip :9028–9038 · :9457–9467 |
 | `speed_display_scale` | maxSpeed اللي بيتعرض = maxSpeed الخام ÷ 100 · أمثلة من الجدول المخبوز: 240→2.4 · 150→1.5 · 100→1.0 · 90→0.9 · 80→0.8 · يعني «دبابة ميجا 0.8» = 80 خام (الفرضية القديمة اتأكدت) | client.swf · jadyzem/Sokavimi.as (عمود maxSpeed) مقابل data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 12 最大速度(maxSpeed) · 36 زوج مطابق على النسبة ÷100 · صفر استثناء |
+| `speed_units_per_tick` | حركة الوحدة = **بيكسل في الفريم**: الخطوة في الفريم = speed × 4 × (Mec.caji.Get()/10) = **speed × 2.8** (caji = 7) · وبالثانية = speed × 2.8 × 40 = **speed × 112 بيكسل/ثانية** · أمثلة: 0.9 → 2.52 px/frame → 100.8 px/s (يقطع 4000 بكسل في ~40ث) · **القيمة المستخدمة هي الصورة ÷١٠٠ (0.9) مش الخام (90)** — لأن 90 كانت تدّي 252 px/frame = 10080 px/s وتقطع الخريطة في 0.4ث وده مستحيل · **caji لو طلع 10 بدل 7**: السرعة تبقى speed × 160 px/s — النسبة بين الوحدات ثابتة في الحالتين | client.swf · jadyzem/Midic.as:2604 (cipyzuno · ونفس الصيغة في 6874 و6882) · 27457 (_speed = gejisuniw = GetProperty("maxSpeed")) · tick = 1 frame = 1/40s (هيدر SWF frame_rate = 40.0) · **مفتوح**: مكان القسمة على 100 مش ملاقيه (مش في Obj_unitData ولا في مسار GetProperty) — الترجيح إن الكلاينت بيقرا كونفيج جاهز فيه القيمة مقسومة |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `strengths_category_order` | ترتيب فئات strengths (٤ قيم) — مؤكد من ثوابت مسمّاة في الكود: [0] = مشاة (HeroSkillInfoData.SKILL_TO_ARMY) · [1] = مركبات (SKILL_TO_TANK) · [2] = جو (SKILL_TO_AIR، بييجي من case 2/3 fall-through) · [3] = مبانى (SKILL_TO_BUILDING) · **و strengths بتخص مسار الانفجار بس، مش مسار الضرر العادي**: بتتقرا مرة واحدة في Midic.as:9300 جوه dozeg()، اللي بتتنادى من zohig() (نداءها في 23494 جوه فرع `if(unitData.suicide)`) تحت شرط `d &lt;= splash` · **صيغة ضرر الانفجار**: _loc5_ = int(Math.max(1, sqrt(score² × (1 − d/splash)))) ثم `_loc1_.Damage(_loc5_,true,this)` (8819–8822) · يعني strengths بتدخل في الانفجار كوزن للفئة، **ومش مضروبة في qoq** (qoq كلها جوه cesuqetu في ٧ مواضع) | client.swf · jadyzem/Midic.as:9048-9215 (سويتش تعيين _loc4_ بثوابت HeroSkillInfoData) · 9300 (this._unitData.strengths[_loc4_]) · 9308 (Zomu.zeb باف فوقها) · 8809 (نداء dozeg) · 8819-8822 (صيغة الانحدار + Damage) · 23483-23494 (فرع suicide → zohig) · **تنبيه**: strengths مش مصفوفة ضرر عامة — اللي بيستخدمها ضرر الانفجار بس |
@@ -264,4 +265,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (179 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (180 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
