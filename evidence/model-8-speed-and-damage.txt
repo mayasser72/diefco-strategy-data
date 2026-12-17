@@ -1,0 +1,140 @@
+==================================================================
+MODEL EVIDENCE [8] — movement speed and damage/fire-rate formulas
+==================================================================
+
+## A. MOVEMENT  — ?_-2ID?/?_-6XM?.pcode
+
+A1. where maxSpeed is read (3507-3515):
+  3506  ofs006a:
+  3507  getlocal0
+  3508  getlocal0
+  3509  getproperty _unitData
+  3510  pushstring "maxSpeed"
+  3511  pushbyte 0
+  3512  getlocal0
+  3513  getproperty _attacker
+  3514  callproperty GetProperty, 3
+  3515  setproperty _-1J0
+   => this._-1J0 = GetProperty(unitData, "maxSpeed", 0, this._attacker)
+
+A2. _speed = maxSpeed * (1 - slow)  (12417-12427):
+ 12416  ofs012d:
+ 12417  getlocal0
+ 12418  getlocal0
+ 12419  getproperty _-1J0
+ 12420  getlocal 11
+ 12421  iftrue ofs013d
+ 12422  pushbyte 1
+ 12423  getlocal1
+ 12424  subtract
+ 12425  multiply
+ 12426  ofs013d:
+ 12427  initproperty _speed
+
+A3. position update  (12996-13013):
+ 12995  setproperty _angle
+ 12996  getlocal0
+ 12997  getlocal0
+ 12998  getproperty _x
+ 12999  getlocal 10
+ 13000  iffalse ofs05ac
+ 13001  getlex Math
+ 13002  getlocal0
+ 13003  getproperty _angle
+ 13004  getlocal0
+ 13005  getproperty 13,"PI180")
+ 13006  multiply
+ 13007  callproperty cos, 1
+ 13008  getlocal0
+ 13009  getproperty _speed
+ 13010  multiply
+ 13011  add
+ 13012  ofs05ac:
+ 13013  setproperty _x
+   => this._x = this._x + cos( this._angle * PI180 ) * this._speed
+   => speed is PIXELS PER UPDATE, no delta-time factor
+
+A4. arrival threshold (12657-12659):
+ 12656  ofs030a:
+ 12657  iffalse ofs0636
+ 12658  pushbyte 100
+ 12659  ifnlt ofs038d
+   => pushbyte 100 : if distance to target < 100 px -> arrived
+
+## B. FIRE LOOP — ?_-2ID?/?_-6XM?.pcode 21488-21526
+ 21487  getlocal0
+ 21488  getproperty 13,"_frame")
+ 21489  ofs0bc2:
+ 21490  callproperty Get, 0
+ 21491  findpropstrict int
+ 21492  getlocal0
+ 21493  getproperty _-3dI
+ 21494  callproperty Get, 0
+ 21495  getlex _-3Oi
+ 21496  getproperty _-75a
+ 21497  callproperty Get, 0
+ 21498  pushbyte 10
+ 21499  divide
+ 21500  divide
+ 21501  callproperty int, 1
+ 21502  modulo
+ 21503  ofs0bde:
+ 21504  pushbyte 0
+ 21505  getlocal 5
+ 21506  iftrue ofs1c85
+ 21507  equals
+ 21508  dup
+ 21509  getlocal 4
+ 21510  iffalse ofs1502
+ 21511  ofs0bee:
+ 21512  iffalse ofs0c05
+ 21513  getlocal 5
+ 21514  iftrue ofs1d58
+ 21515  pop
+ 21516  getlocal0
+ 21517  getproperty 13,"_fired")
+ 21518  ofs0bfd:
+ 21519  getlocal0
+ 21520  getproperty 13,"_-1Or")
+ 21521  ofs0c01:
+ 21522  callproperty Get, 0
+ 21523  ofs0c04:
+ 21524  lessthan
+ 21525  ofs0c05:
+ 21526  iffalse ofs2e73
+
+## C. DAMAGE — ?_-7Hg?/?_-1ui?.pcode 2845-2865
+  2844  returnvoid
+  2845  end ; code
+  2846  end ; body
+  2847  end ; method
+  2848  }
+  2850  private function §_-1nN§(param1:§_-3qS§, param2:§_-6XM§, param3:§_-1ui§, param4:Number, param5:Boolean = false, param6:int = 0) : void
+  2851  {
+  2852  trait method 910,"_-1nN")
+  2853  dispid 0
+  2854  method
+  2855  name null
+  2856  flag HAS_OPTIONAL
+  2857  param _-3qS
+  2858  param _-6XM
+  2859  param _-1ui
+  2860  param Number
+  2861  param Boolean
+  2862  param int
+  2863  optional False()
+  2864  optional Integer(0)
+  2865  returns void
+
+## D. armyData rows used for the cross-check
+type 2 Rifleman    speed=100 damage L1=50  fireRate=1 clipSize=1  reload=40
+type 3 HeavyGunner speed= 90 damage L1=10  fireRate=3 clipSize=40 reload=20
+
+## E. computed
+frames = int(value * 10 / 7)   (SecNum(7), ?_-3Oi?.pcode:1861)
+HeavyGunner: interval=int(3*10/7)=4 | reload=int(20*10/7)=28
+             cycle = 40*4 + 28 = 188 frames = 4.70 s @40fps
+             DPS L1 = 10*40/4.70 = 85.1
+Rifleman   : interval=int(1*10/7)=1 | reload=int(40*10/7)=57
+             cycle = 1*1 + 57 = 58 frames = 1.45 s
+             DPS L1 = 50/1.45 = 34.5

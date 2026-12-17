@@ -2,13 +2,13 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 21 أصلي · 8 مش متأكدين · 9 مننا** (المجموع 38).
+**العدد: 21 أصلي · 8 مش متأكدين · 10 مننا** (المجموع 39).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** **`defense_mode_rules`** (الدفاع بلا تحريك وحدات ولا ترقية ولا إنتاج) · **`defense_mode_unit_movement`** (أي حركة = OUR_ADDITION) · **`npc_defense_req_level`** (مستوى ١٢ شرط البدء).
+> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** `defense_mode_rules` · `defense_mode_unit_movement` · `npc_defense_req_level` · **`roster_unit_stats`** (أرقام الروستر من كروت ٨★ مش من `armyData`).
 
 
 ## ✅ أصلي — من اللعبة (21)
@@ -50,7 +50,7 @@
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 
-## 🔧 مننا — إضافة (9)
+## 🔧 مننا — إضافة (10)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -58,6 +58,7 @@
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
 | `pathfinding` | A* on a 32x32 grid, only when the straight line is blocked | the original has no pathfinding; its collision behaviour is unreadable from the code |
+| `roster_unit_stats` | أرقام الوحدات في الروستر من كروت ٨★ (36 كارت · 23 وحدة) — مش من armyData اللي المحرك بيقراه | media/sources/src_8star_*.jpg · research/gameplay/units-8star.json · upgrade-tree.md — المحرك بيقرا armyData |
 | `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
 | `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
 | `storage_start` | 12,000 | the server held it |
@@ -66,4 +67,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (38 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (39 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.

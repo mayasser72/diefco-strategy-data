@@ -20,13 +20,14 @@
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
 | `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
-| `docs/verification-log-npcdef.md` | **606** | **60,814** | `b6c58cbe0e35cce1d874a11b47df65a5ad4bba420dcfbe76be77b9fb823cb25d` | **الجزء ٢ — الأقسام ٢١→٤٥:** الـNPC · الموجات · الثوابت · النموذج · ملف اللغة |
+| `docs/verification-log-npcdef.md` | **642** | **64,561** | `f3920df66795c6e32a676b4ef93af934b8f1a3acc77d7416ca085625f6a0c7a7` | **الجزء ٢ — الأقسام ٢١→٤٦:** الـNPC · الموجات · الثوابت · النموذج · معادلات المحرك |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
 | `evidence/model-4c-enclosing-method.txt` | **110** | **3,152** | `426d626ccab49da05bce0ee902913ce56ea36d6699f4d0b5bd784f4c5a75c968` | توقيع `_-4VJ` (local2=param2) + مسار الـ`min` لـ`best_tf` + `NPC_TOTAL_AMOUNT` |
 | `evidence/model-6-panel-args-and-timer.txt` | **71** | **2,930** | `47f984cf3d1cf3f1bf557cf71e15164b8df63fd3369fa75e3b4fb24614f5b019` | `timer:int` · `count_tf = maxCount − _-3eG` · `leftTime_tf` = `param1:String` · `activityData` = `_-0gI` |
 | `evidence/model-7-maxcount-and-locale.txt` | **53** | **2,343** | `e0509b93457ef0214436748da734718143ff722d82e67248add589d4e89a25a1` | `maxCount=3`/`reqLevel=12` ×٨٣٥ · مفيش تكلفة · 403 على ملف اللغة |
+| `evidence/model-8-speed-and-damage.txt` | **140** | **3,727** | `946ef645e196747c2637317f1e72821e6206e06522fc4b03780e5e9189b9ab81` | معادلات السرعة والضرر والطلق + حساب DPS لوحدتين |
 | `data/lang/zh_CN_2026102901.txt` | **١٠٬١٣٤ مفتاح** | **1,113,051** | `078bfe85c84d6abdcd34aa9dbebd4abe204d9503d69f21f02382d23bc047f78f` | ملف اللغة الكامل من `redwar-cdn.sincetimes.com` — هو اللي حسم النموذج (§٤٤) |
 
 | # | الملف | ليه |
