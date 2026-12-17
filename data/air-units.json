@@ -1,0 +1,847 @@
+{
+  "_file": "air-units.json",
+  "_version": 3,
+  "_supersedes": "v2 — كانت مبنية على أرقام الكروت الصينية (مصادر خارجية). النسخة دي مبنية على units.csv المستخرج من الـSWF، وهو المرجع.",
+  "_source": {
+    "file": "units.csv",
+    "origin": "RedWar_armyData_zh_CN (داخل الـSWF)",
+    "rows": 188,
+    "levelsPerUnit": 10,
+    "levelIndex": "المصفوفة فيها ١٠ قيم = المستويات ١–١٠. الكارت «٨ نجوم» = العنصر الثامن. اتأكد على ٥ وحدات (hp وdamage وrange وcost)."
+  },
+  "units": [
+    {
+      "id": "intruder",
+      "typeId": 22,
+      "nameEn": "Wing Drones",
+      "nameZh": "入侵者战机",
+      "nameAr": "المغير",
+      "nameArStatus": "confirmed",
+      "mapping": {
+        "basis": [
+          "pop 20 = 20",
+          "hp مستوى ٨: 317 = 317",
+          "damage مستوى ٨: 346 = 346",
+          "range 300 = 300",
+          "تكلفة مستوى ٨: 4,392 / 7,530 = الكارت بالحرف",
+          "requires = 0 (أول طيارة في السلسلة)",
+          "air_type 2 = نفاثة"
+        ],
+        "fieldsMatched": "8 من 8",
+        "confidence": "confirmed"
+      },
+      "pop": 20,
+      "speedRaw": 600,
+      "speedTilesPerSec": 6.0,
+      "fireRate": 5,
+      "reload": 40,
+      "buildTime": 1200,
+      "armor": 2,
+      "airType": 2,
+      "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+      "canHitAir": null,
+      "canHitLand": 1,
+      "requires": 0,
+      "useable": 1,
+      "levels": {
+        "hp": [
+          220,
+          220,
+          220,
+          264,
+          264,
+          264,
+          317,
+          317,
+          332,
+          348
+        ],
+        "damage": [
+          200,
+          240,
+          240,
+          240,
+          288,
+          288,
+          288,
+          346,
+          363,
+          380
+        ],
+        "range": [
+          200,
+          200,
+          250,
+          250,
+          250,
+          300,
+          300,
+          300,
+          300,
+          300
+        ],
+        "costMetal": [
+          700,
+          910,
+          1183,
+          1538,
+          1999,
+          2599,
+          3379,
+          4392,
+          5490,
+          6313
+        ],
+        "costOil": [
+          1200,
+          1560,
+          2028,
+          2636,
+          3427,
+          4456,
+          5792,
+          7530,
+          9412,
+          10824
+        ]
+      },
+      "atLevel8": {
+        "hp": 317,
+        "damage": 346,
+        "range": 300,
+        "rangeTiles": 10.91,
+        "costMetal": 4392,
+        "costOil": 7530
+      },
+      "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+      "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+      "dpsDerived": {
+        "formula": "damage في الضربة (مفيش ختم 每秒伤害)",
+        "value": null,
+        "status": "documented per-attack",
+        "implementation": "دالة واحدة مشتقة (derivedDps) — مش عمود في الجدول"
+      },
+      "codeName": "Wing Drones"
+    },
+    {
+      "id": "wzhi",
+      "typeId": 23,
+      "nameEn": "Copter Drones",
+      "nameZh": "武装直升机",
+      "nameAr": "الهليكوبتر",
+      "nameArStatus": "confirmed",
+      "mapping": {
+        "basis": [
+          "pop 35 = 35",
+          "hp مستوى ٨: 576 = 576",
+          "range 290 = 290",
+          "تكلفة مستوى ٨: 25,099 / 40,861 = الكارت بالحرف",
+          "requires = 22 (بعد المغير)",
+          "air_type 1 = مروحية"
+        ],
+        "fieldsMatched": "7 من 8 — الضرر مختلف (52 في الأصل مقابل 462 على الكارت)",
+        "confidence": "confirmed"
+      },
+      "pop": 35,
+      "speedRaw": 130,
+      "speedTilesPerSec": 1.3,
+      "fireRate": 4,
+      "reload": 20,
+      "buildTime": 1200,
+      "armor": 2,
+      "airType": 1,
+      "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+      "canHitAir": null,
+      "canHitLand": 1,
+      "requires": 22,
+      "useable": 1,
+      "levels": {
+        "hp": [
+          400,
+          400,
+          400,
+          480,
+          480,
+          480,
+          576,
+          576,
+          604,
+          633
+        ],
+        "damage": [
+          30,
+          36,
+          36,
+          36,
+          43,
+          43,
+          43,
+          52,
+          54,
+          57
+        ],
+        "range": [
+          240,
+          240,
+          264,
+          264,
+          264,
+          290,
+          290,
+          290,
+          290,
+          290
+        ],
+        "costMetal": [
+          4000,
+          5200,
+          6760,
+          8788,
+          11424,
+          14852,
+          19307,
+          25099,
+          31375,
+          36080
+        ],
+        "costOil": [
+          5000,
+          6750,
+          9113,
+          12302,
+          16608,
+          22420,
+          30267,
+          40861,
+          51076,
+          58737
+        ]
+      },
+      "atLevel8": {
+        "hp": 576,
+        "damage": 52,
+        "range": 290,
+        "rangeTiles": 10.55,
+        "costMetal": 25099,
+        "costOil": 40861
+      },
+      "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+      "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+      "dpsDerived": {
+        "formula": "damage × fire_rate × 20/9",
+        "value": 462.2,
+        "status": "HYPOTHESIS — 3 من 3 مطابقة للكروت (462 · 466 · 1800)",
+        "implementation": "دالة واحدة مشتقة (derivedDps) — مش عمود في الجدول"
+      },
+      "codeName": "Copter Drones"
+    },
+    {
+      "id": "nighthawk",
+      "typeId": 24,
+      "nameEn": "Cobra",
+      "nameZh": "夜鹰直升机",
+      "nameAr": "الليل",
+      "nameArStatus": "pending_frame",
+      "mapping": {
+        "basis": [
+          "pop 60 = 60",
+          "hp مستوى ٨: 1,152 = 1,152",
+          "range 315 = 315",
+          "تكلفة مستوى ٨: 37,649 / 61,291 = الكارت بالحرف",
+          "requires = 23",
+          "air_type 1 = مروحية",
+          "اسم Cobra = «الكوبرا» اللي ميوز قراها من الشاشة"
+        ],
+        "fieldsMatched": "8 من 9 — الضرر مختلف (70 مقابل 466)",
+        "confidence": "confirmed"
+      },
+      "pop": 60,
+      "speedRaw": 160,
+      "speedTilesPerSec": 1.6,
+      "fireRate": 3,
+      "reload": 3,
+      "buildTime": 7200,
+      "armor": 2,
+      "airType": 1,
+      "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+      "canHitAir": null,
+      "canHitLand": 1,
+      "requires": 23,
+      "useable": 1,
+      "levels": {
+        "hp": [
+          800,
+          800,
+          800,
+          960,
+          960,
+          960,
+          1152,
+          1152,
+          1209,
+          1267
+        ],
+        "damage": [
+          40,
+          48,
+          48,
+          48,
+          58,
+          58,
+          58,
+          70,
+          73,
+          77
+        ],
+        "range": [
+          260,
+          260,
+          286,
+          286,
+          286,
+          315,
+          315,
+          315,
+          315,
+          315
+        ],
+        "costMetal": [
+          6000,
+          7800,
+          10140,
+          13182,
+          17137,
+          22278,
+          28961,
+          37649,
+          47061,
+          54120
+        ],
+        "costOil": [
+          7500,
+          10125,
+          13669,
+          18453,
+          24911,
+          33630,
+          45401,
+          61291,
+          76613,
+          88105
+        ]
+      },
+      "atLevel8": {
+        "hp": 1152,
+        "damage": 70,
+        "range": 315,
+        "rangeTiles": 11.45,
+        "costMetal": 37649,
+        "costOil": 61291
+      },
+      "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+      "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+      "dpsDerived": {
+        "formula": "damage × fire_rate × 20/9",
+        "value": 466.7,
+        "status": "HYPOTHESIS — 3 من 3 مطابقة للكروت (462 · 466 · 1800)",
+        "implementation": "دالة واحدة مشتقة (derivedDps) — مش عمود في الجدول"
+      },
+      "codeName": "Cobra",
+      "nameArNote": "«Cobra» (الشاشة عند ميوز) و«الليل» (الكارت) اسمين لنفس الوحدة. الكود يستخدم Cobra. العربي يستنى فريم."
+    },
+    {
+      "id": "thunder",
+      "typeId": 26,
+      "nameEn": "Thunderbolt",
+      "nameZh": "雷霆战机",
+      "nameAr": "رعد الفضاء",
+      "nameArStatus": "confirmed_screen",
+      "mapping": {
+        "basis": [
+          "hp مستوى ٨: 864 = 864",
+          "damage مستوى ٨: 1,372 = 1,372",
+          "range 600 = 600",
+          "requires = 24",
+          "air_type 2 = نفاثة",
+          "الاسم Thunderbolt = رعد"
+        ],
+        "fieldsMatched": "6 من 6",
+        "confidence": "confirmed"
+      },
+      "pop": 75,
+      "speedRaw": 1200,
+      "speedTilesPerSec": 12.0,
+      "fireRate": 1,
+      "reload": 3,
+      "buildTime": 7200,
+      "armor": 2,
+      "airType": 2,
+      "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+      "canHitAir": null,
+      "canHitLand": 1,
+      "requires": 24,
+      "useable": 1,
+      "levels": {
+        "hp": [
+          600,
+          600,
+          600,
+          720,
+          720,
+          720,
+          864,
+          864,
+          907,
+          950
+        ],
+        "damage": [
+          500,
+          700,
+          700,
+          700,
+          900,
+          900,
+          900,
+          1372,
+          1392,
+          1412
+        ],
+        "range": [
+          500,
+          500,
+          550,
+          550,
+          550,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "costMetal": [
+          6000,
+          7800,
+          10140,
+          13182,
+          17137,
+          22278,
+          28961,
+          37649,
+          47061,
+          54120
+        ],
+        "costOil": [
+          7500,
+          10125,
+          13669,
+          18453,
+          24911,
+          33630,
+          45401,
+          61291,
+          76613,
+          88105
+        ]
+      },
+      "atLevel8": {
+        "hp": 864,
+        "damage": 1372,
+        "range": 600,
+        "rangeTiles": 21.82,
+        "costMetal": 37649,
+        "costOil": 61291
+      },
+      "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+      "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+      "dpsDerived": {
+        "formula": "damage في الضربة (مفيش ختم 每秒伤害)",
+        "value": null,
+        "status": "documented per-attack",
+        "implementation": "دالة واحدة مشتقة (derivedDps) — مش عمود في الجدول"
+      },
+      "codeName": "Thunderbolt"
+    },
+    {
+      "id": "blackhawk",
+      "typeId": 27,
+      "nameEn": "Raptor",
+      "nameZh": "黑鹰战机",
+      "nameAr": "الصقر",
+      "nameArStatus": "confirmed",
+      "mapping": {
+        "basis": [
+          "pop 220 = 220",
+          "hp مستوى ٨: 3,920 = 3,920",
+          "damage مستوى ٨: 1,382 = 1,382",
+          "range 475 = 475",
+          "تكلفة مستوى ٨: 125,497 / 408,608 = الكارت بالحرف",
+          "requires = 26",
+          "air_type 2 = نفاثة"
+        ],
+        "fieldsMatched": "8 من 8 — أقوى ربط",
+        "confidence": "confirmed"
+      },
+      "pop": 220,
+      "speedRaw": 2000,
+      "speedTilesPerSec": 20.0,
+      "fireRate": 1,
+      "reload": 80,
+      "buildTime": 10800,
+      "armor": 2,
+      "airType": 2,
+      "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+      "canHitAir": null,
+      "canHitLand": 1,
+      "requires": 26,
+      "useable": 1,
+      "levels": {
+        "hp": [
+          2000,
+          2000,
+          2000,
+          2800,
+          2800,
+          2800,
+          3920,
+          3920,
+          4116,
+          4312
+        ],
+        "damage": [
+          800,
+          960,
+          960,
+          960,
+          1152,
+          1152,
+          1152,
+          1382,
+          1451,
+          1520
+        ],
+        "range": [
+          330,
+          330,
+          396,
+          396,
+          396,
+          475,
+          475,
+          475,
+          475,
+          475
+        ],
+        "costMetal": [
+          20000,
+          26000,
+          33800,
+          43940,
+          57122,
+          74259,
+          96536,
+          125497,
+          156871,
+          180400
+        ],
+        "costOil": [
+          50000,
+          67500,
+          91125,
+          123019,
+          166075,
+          224202,
+          302672,
+          408608,
+          510760,
+          587374
+        ]
+      },
+      "atLevel8": {
+        "hp": 3920,
+        "damage": 1382,
+        "range": 475,
+        "rangeTiles": 17.27,
+        "costMetal": 125497,
+        "costOil": 408608
+      },
+      "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+      "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+      "dpsDerived": {
+        "formula": "damage في الضربة (مفيش ختم 每秒伤害)",
+        "value": null,
+        "status": "documented per-attack",
+        "implementation": "دالة واحدة مشتقة (derivedDps) — مش عمود في الجدول"
+      },
+      "codeName": "Raptor"
+    }
+  ],
+  "sixthAirUnit": {
+    "id": "tiger",
+    "typeId": 29,
+    "nameEn": "Comanche",
+    "nameZh": "虎式攻击机",
+    "nameAr": null,
+    "nameArStatus": "unknown",
+    "mapping": {
+      "basis": [
+        "pop 260 = 260",
+        "hp مستوى ٨: 6,500 = 6,500",
+        "range 315 = 315",
+        "requires = 27 (بعد الصقر)",
+        "air_type 1 = مروحية"
+      ],
+      "fieldsMatched": "5 من 6 — الضرر مختلف (270 مقابل 1800)",
+      "confidence": "probable"
+    },
+    "pop": 260,
+    "speedRaw": 140,
+    "speedTilesPerSec": 1.4,
+    "fireRate": 3,
+    "reload": 3,
+    "buildTime": 16200,
+    "armor": 2,
+    "airType": 1,
+    "airTypeMeaning": "1 = مروحية · 2 = نفاثة (استنتاج من الأسماء والأرقام، مش موثّق في المصدر)",
+    "canHitAir": null,
+    "canHitLand": 1,
+    "requires": 27,
+    "useable": 1,
+    "levels": {
+      "hp": [
+        3500,
+        3500,
+        3500,
+        5000,
+        5000,
+        5000,
+        6500,
+        6500,
+        6825,
+        7150
+      ],
+      "damage": [
+        130,
+        175,
+        175,
+        175,
+        225,
+        225,
+        225,
+        270,
+        283,
+        297
+      ],
+      "range": [
+        270,
+        270,
+        290,
+        290,
+        290,
+        315,
+        315,
+        315,
+        315,
+        315
+      ],
+      "costMetal": [
+        45000,
+        55000,
+        82200,
+        134560,
+        196790,
+        253420,
+        358643,
+        488788,
+        610985,
+        702632
+      ],
+      "costOil": [
+        75000,
+        98000,
+        192280,
+        274380,
+        365290,
+        455920,
+        585143,
+        696950,
+        871189,
+        1001865
+      ]
+    },
+    "atLevel8": {
+      "hp": 6500,
+      "damage": 270,
+      "range": 315,
+      "rangeTiles": 11.45,
+      "costMetal": 488788,
+      "costOil": 696950
+    },
+    "speedRule": "speed ÷ 100 = خانة/ثانية — المرجع: Rifleman سرعته 100 والكارت بيقول 1.0. الطيران على نفس المقاس، والنفّاثة فعلاً 6–20× أسرع من المشاة",
+    "rangeRule": "range ÷ 27.5 = خانة (نفس src/data/scale.ts)",
+    "dpsDerived": {
+      "formula": "damage × fire_rate × 20/9",
+      "value": 1800.0,
+      "status": "HYPOTHESIS — 3 من 3 مطابقة للكروت (462 · 466 · 1800)"
+    },
+    "note": "«Comanche» مروحية بالاسم، لكن أرقامها (6500 صحة / 260 سكان / 315 مدى) تطابق 虎式攻击机 في أرشيفنا بالحرف. الربط مرجّح مش مؤكد.",
+    "codeName": "Comanche"
+  },
+  "unmappedAirRows": [
+    {
+      "typeId": 25,
+      "name": "UH-60 Chopper",
+      "useable": 0,
+      "pop": 100,
+      "speedRaw": 200,
+      "hpL8": 864,
+      "damageL8": 1098,
+      "rangeL8": 360,
+      "costMetal": 0,
+      "costOil": 0,
+      "buildTime": 0,
+      "requires": 24,
+      "airType": 1,
+      "status": "useable = 0 → مش قابلة للشراء، تكلفتها 0 ووقت بنائها 0. مش عارف هي إيه: نسخة غير مستخدمة؟ وحدة حدث؟ مش هخمن."
+    }
+  ],
+  "airMultCheck": {
+    "note": "هل الطيران في الأصل أقوى من الأرضي ١٫٥× على نفس التكلفة؟ لأ — الجدول بيقارن كل وحدة جوية بأقرب وحدة أرضية بنفس التكلفة عند مستوى ٨.",
+    "rows": [
+      {
+        "unit": "intruder",
+        "ground": "Jackrabbit",
+        "airHp": 317,
+        "groundHp": 648,
+        "hpRatio": 0.49,
+        "airDmg": 346,
+        "groundDmg": 63,
+        "dmgRatio": 5.49
+      },
+      {
+        "unit": "wzhi",
+        "ground": "Paladin",
+        "airHp": 576,
+        "groundHp": 3906,
+        "hpRatio": 0.15,
+        "airDmg": 52,
+        "groundDmg": 1075,
+        "dmgRatio": 0.05
+      },
+      {
+        "unit": "nighthawk",
+        "ground": "Hercules",
+        "airHp": 1152,
+        "groundHp": 2880,
+        "hpRatio": 0.4,
+        "airDmg": 70,
+        "groundDmg": 77,
+        "dmgRatio": 0.91
+      },
+      {
+        "unit": "thunder",
+        "ground": "Hercules",
+        "airHp": 864,
+        "groundHp": 2880,
+        "hpRatio": 0.3,
+        "airDmg": 1372,
+        "groundDmg": 77,
+        "dmgRatio": 17.82
+      },
+      {
+        "unit": "blackhawk",
+        "ground": "Challenger",
+        "airHp": 3920,
+        "groundHp": 5469,
+        "hpRatio": 0.72,
+        "airDmg": 1382,
+        "groundDmg": 2344,
+        "dmgRatio": 0.59
+      }
+    ],
+    "conclusion": "الأصل بيعمل طيران بصحة أقل من الأرضي بنفس التكلفة (0.15–0.72×) — «زجاج ومدفع» مش ١٫٥×. تطبيق AIR_MULT حرفي على أرقام الأصل هيقلب توازن الأصل."
+  },
+  "discrepancies": [
+    {
+      "item": "ضرر المروحيات (23 · 24 · 29)",
+      "card": {
+        "wzhi": 462,
+        "nighthawk": 466,
+        "tiger": 1800
+      },
+      "swf": {
+        "wzhi": 52,
+        "nighthawk": 70,
+        "tiger": 270
+      },
+      "finding": "الكروت بتعرض «كل ثانية» والـSWF بيعرض «في الضربة». العلاقة بينهم ثابتة: damage × fire_rate × 20/9 = 462 · 466 · 1800 بالحرف. ٣ من ٣.",
+      "status": "فرضية قوية مش موثّقة — محتاجة تأكيد."
+    },
+    {
+      "item": "ضرر النفّاثات (22 · 26 · 27)",
+      "finding": "الكارت = الـSWF بالحرف (346 · 1372 · 1382)، ومفيش ختم «每秒伤害» — متسق مع إن رقمها في الضربة."
+    },
+    {
+      "item": "وقت البناء",
+      "finding": "الكروت: 960 / 960 / 6840 / 8640. الـSWF: 1200 / 1200 / 7200 / 7200 / 10800. الـSWF هو المرجع."
+    },
+    {
+      "item": "تكلفة ثاندر",
+      "finding": "مفيش تكلفة على الكارت (كانت تصميمي 69,000/158,000). الأصل: 37,649 / 61,291 — نفس تكلفة الليل بالحرف، وpop 75."
+    },
+    {
+      "item": "جودة الاستخراج",
+      "finding": "صفّين في الـCSV اتزحزحت أعمدتهم: type 4 (Rocket Launcher) وtype 7 (Suicide Bomber). مش من وحداتنا، بس الاستخراج محتاج مراجعة قبل أي جدول أرضي."
+    }
+  ],
+  "openQuestions": [
+    "مقاتلات الكوبرا (شاشة) = Cobra = type 24 = «الليل» (كارت). الكود على Cobra، والعربي مستني فريم.",
+    "type 25 UH-60 Chopper: useable=0 — إيه بالظبط؟ مرجع بس لحد ما يبان.",
+    "«Comanche» (29) = 虎式攻击机؟ أرقام مطابقة (6500/260/315) — مرجّح مش مؤكد.",
+    "معادلة الضرر: فرضية ٣/٣، محتاجة تأكيد.",
+    "air_type 1/2 = مروحية/نفاثة؟ استنتاج مش موثّق.",
+    "«飞鹰战机» في نص 5068 — مش في الـSWF.",
+    "صفّين الـCSV المتزحزحين (4 و7) — محتاجين إعادة تصدير من المصدر."
+  ],
+  "_decisions": {
+    "_source": "قرارات الماين — ١٧ ديسمبر ٢٠٢٦، ٠٩:٤٣",
+    "AIR_MULT": "removed (original-faithful)",
+    "AIR_MULT_reason": "محمد: «مرجعك برضو هو اللعبة الأصلية». أي معامل من عندنا فوق أرقام الأصل = تقليد مش أصل. الكود يتشال منه AIR_MULT، والتعليق: «الأصل مبيطبّقش معامل على الطيران — الأرقام من armyData مباشرة».",
+    "damageFormula": "derived-hypothesis-3of3",
+    "mapping": "22 · 23 · 24 · 26 · 27 — معتمد",
+    "type25": "يتشال من قايمة الشراء (useable=0) ويبقى مرجع بس",
+    "comanche": "يفضل في sixthAirUnit، مش داخل الخمسة، وميتسمّاش في الواجهة",
+    "arabicName": "الاسم العربي من الكارت لما يتحسم بفريم — الكود يستخدم الاسم الإنجليزي (Cobra ...)"
+  },
+  "damageFormula": {
+    "status": "derived-hypothesis-3of3",
+    "formula": "damage × fire_rate × 20/9",
+    "appliesTo": "air_type 1 (المروحيات) — الوحدات اللي عليها ختم «每秒伤害»",
+    "evidence": "wzhi: 52×4×20/9 = 462.2 (الكارت 462) · nighthawk: 70×3×20/9 = 466.7 (466) · tiger: 270×3×20/9 = 1800.0 (1800). ٣ من ٣ مطابقة بالحرف.",
+    "why": "الـSWF بيعرض الضرر «في الضربة»، والكارت بيعرضه «في الثانية». المعادلة هي الجسر بينهم.",
+    "caveat": "فرضية مش حقيقة موثّقة. لو طلعت غلط تتشال من مكان واحد (دالة واحدة).",
+    "notFor": "air_type 2 (النفّاثات) — رقمها في الضربة ومفيش ختم، فمفيش dps مشتق منها."
+  },
+  "dataIssues": [
+    {
+      "typeId": 4,
+      "name": "Rocket Launcher",
+      "extractionShift": true,
+      "detail": "عمود build_time واقع في عمود cost_metal: القيمة ,150,300,300,300,300,300,300,300,300,300 — دي مصفوفة وقت بناء في مكان التكلفة.",
+      "action": "متصحّحش يدوي — يتصلّح في المستخرِج ويُعاد التصدير من المصدر."
+    },
+    {
+      "typeId": 7,
+      "name": "Suicide Bomber",
+      "extractionShift": true,
+      "detail": "عمود speed واقع في مكانه الصح لكن النص متقطّع (يبدأ بفاصلة)، وكذلك hp/damage/cost — الصف محتاج إعادة تصدير.",
+      "action": "نفس الشيء — من المصدر."
+    },
+    {
+      "typeId": 25,
+      "name": "UH-60 Chopper",
+      "extractionShift": false,
+      "detail": "useable=0 · cost_metal=0 · cost_oil=0 · build_time=0 — صف مش متزحزح، لكنه غير قابل للشراء أصلاً.",
+      "action": "مرجع بس."
+    }
+  ]
+}

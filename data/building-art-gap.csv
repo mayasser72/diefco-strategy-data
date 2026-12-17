@@ -59,7 +59,7 @@ data_id,name,type,art_folder,art_files,art_state,spare
 58,StateBuilding,special,StateBuilding,2,فن جزئي,لا
 59,War College,special,WarCollege,3,فن كامل,لا
 60,French Cannon,tower,,0,مفيش فن,لا
-61,Trap Factory,special,,0,مفيش فن,لا
+61,Trap Factory,special,TrapFactory,4,فن كامل,لا
 62,Standstill Trap,trap,,0,مفيش فن,لا
 63,Blast Trap,trap,,0,مفيش فن,لا
 64,Arms Center,special,,0,مفيش فن,لا

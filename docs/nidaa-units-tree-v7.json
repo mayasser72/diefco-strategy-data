@@ -3,9 +3,9 @@
  "note": "«غير موثّق» = المصادر المتاحة ما بتغطيهاش، مش دليل على عدم وجودها. الأولوية لكلام محمد (لاعب) عند التعارض. الأعمدة المنفصلة: مساحة | مدى الهجوم | مدى الرؤية.",
  "row_count": 173,
  "status_counts": {
-  "موثّق — كود": 242,
+  "موثّق — كود": 386,
   "مصدر عام": 145,
-  "غير موثّق": 73,
+  "غير موثّق": 69,
   "موثّق — داتا": 5
  },
  "videos": [
@@ -735,71 +735,71 @@
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "نقاط الحياة (HP)",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 1152 · UH-60 Chopper (25) = 864 · Thunderbolt (26) = 864 · Raptor (27) = 3920 · Comanche (29) = 6500",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "الضرر",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 70 · UH-60 Chopper (25) = 1098 · Thunderbolt (26) = 1372 · Raptor (27) = 1382 · Comanche (29) = 270",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "مدى الهجوم",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 315 · UH-60 Chopper (25) = 360 · Thunderbolt (26) = 600 · Raptor (27) = 475 · Comanche (29) = 315",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "مدى الرؤية",
-   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "value": "مفيش عمود رؤية في units.csv — مدى واحد بس (range)",
    "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
    "status": "موثّق — كود",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "note": "الكود فيه عمود range واحد. مفيش مدى رؤية منفصل."
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "سرعة الحركة",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 160 · UH-60 Chopper (25) = 200 · Thunderbolt (26) = 1200 · Raptor (27) = 2000 · Comanche (29) = 140",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "التكلفة",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 37649 معدن + 61291 نفط · UH-60 Chopper (25) = 0 معدن + 0 نفط · Thunderbolt (26) = 37649 معدن + 61291 نفط · Raptor (27) = 125497 معدن + 408608 نفط · Comanche (29) = 488788 معدن + 696950 نفط",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
    "field": "زمن التدريب",
-   "value": "غير منشور",
+   "value": "Cobra (24) = 7200 ثانية · UH-60 Chopper (25) = 0 ثانية · Thunderbolt (26) = 7200 ثانية · Raptor (27) = 10800 ثانية · Comanche (29) = 16200 ثانية",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
@@ -825,71 +825,71 @@
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "نقاط الحياة (HP)",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 317 · Copter Drones (23) = 576",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "الضرر",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 346 · Copter Drones (23) = 52",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "مدى الهجوم",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 300 · Copter Drones (23) = 290",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "مدى الرؤية",
-   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "value": "مفيش عمود رؤية في units.csv — مدى واحد بس (range)",
    "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
    "status": "موثّق — كود",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "note": "الكود فيه عمود range واحد. مفيش مدى رؤية منفصل."
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "سرعة الحركة",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 600 · Copter Drones (23) = 130",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "التكلفة",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 4392 معدن + 7530 نفط · Copter Drones (23) = 25099 معدن + 40861 نفط",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
    "entity": "طائرة مسيّرة",
    "field": "زمن التدريب",
-   "value": "غير منشور",
+   "value": "Wing Drones (22) = 1200 ثانية · Copter Drones (23) = 1200 ثانية",
    "dependency": "",
-   "source": "",
-   "status": "غير موثّق",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
   },
   {
    "category": "عائلة وحدة",
@@ -2179,7 +2179,7 @@
    "dependency": "",
    "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv + docs/analysis/building-footprint.md",
    "status": "موثّق — كود",
-   "note": "المقاس من الكود: _footprint كليب Rectangle في كونستركتور كل كلاس، ودالة _-6Bp() (سطر 25665) بتختار الماركر المرئي من عرض الكليب — **مش مصدر المقاس**؛ المصدر هو `Rectangle` في كونستركتور كل كلاس (20→20×20 · 70→70×70 · 100→100×100 · 130→130×130 · 140→140×140 · 160→160×160 · 190→190×160 · 280→220×220 · أي عرض تاني = مفيش بصمة). الربط مش بعمود size."
+   "note": "المقاس من الكود: _footprint كليب Rectangle في كونستركتور كل كلاس، ودالة _-6Bp() (سطر 25665) بتختار البصمة بعرض الكليب (20→20×20 · 70→70×70 · 100→100×100 · 130→130×130 · 140→140×140 · 160→160×160 · 190→190×160 · 280→220×220 · أي عرض تاني = مفيش بصمة). الربط مش بعمود size."
   },
   {
    "category": "الدفاعات",
@@ -3692,56 +3692,6 @@
    "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
   },
   {
-   "category": "وحدات الكود — جوية",
-   "entity": "intruder",
-   "field": "الحالة",
-   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
-   "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
-   "status": "غير موثّق",
-   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
-  },
-  {
-   "category": "وحدات الكود — جوية",
-   "entity": "wzhi",
-   "field": "الحالة",
-   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
-   "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
-   "status": "غير موثّق",
-   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
-  },
-  {
-   "category": "وحدات الكود — جوية",
-   "entity": "nighthawk",
-   "field": "الحالة",
-   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
-   "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
-   "status": "غير موثّق",
-   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
-  },
-  {
-   "category": "وحدات الكود — جوية",
-   "entity": "thunder",
-   "field": "الحالة",
-   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
-   "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
-   "status": "غير موثّق",
-   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
-  },
-  {
-   "category": "وحدات الكود — جوية",
-   "entity": "blackhawk",
-   "field": "الحالة",
-   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
-   "dependency": "",
-   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
-   "status": "غير موثّق",
-   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
-  },
-  {
    "category": "دفاعات الكود",
    "entity": "برج الرشاش (machine_gun_tower)",
    "field": "المدى",
@@ -4670,9 +4620,1459 @@
    "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
    "status": "موثّق — كود",
    "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "نقاط الحياة (HP)",
+   "value": "317",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=220 · L2=220 · L3=220 · L4=264 · L5=264 · L6=264 · L7=317 · L8=317 · L9=332 · L10=348"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "الضرر",
+   "value": "346",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=200 · L2=240 · L3=240 · L4=240 · L5=288 · L6=288 · L7=288 · L8=346 · L9=363 · L10=380"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "المدى",
+   "value": "300",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=200 · L2=200 · L3=250 · L4=250 · L5=250 · L6=300 · L7=300 · L8=300 · L9=300 · L10=300 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "السرعة",
+   "value": "600",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "التكلفة",
+   "value": "4392 معدن + 7530 نفط",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=700 · L2=910 · L3=1183 · L4=1538 · L5=1999 · L6=2599 · L7=3379 · L8=4392 · L9=5490 · L10=6313 | L1=1200 · L2=1560 · L3=2028 · L4=2636 · L5=3427 · L6=4456 · L7=5792 · L8=7530 · L9=9412 · L10=10824"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "زمن البناء",
+   "value": "1200 ثانية",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "السكان (pop)",
+   "value": "20",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Wing Drones (22)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "5",
+   "dependency": "requires = 0",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=2 · L2=2 · L3=3 · L4=3 · L5=4 · L6=4 · L7=5 · L8=5 · L9=5 · L10=5 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "نقاط الحياة (HP)",
+   "value": "576",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=400 · L2=400 · L3=400 · L4=480 · L5=480 · L6=480 · L7=576 · L8=576 · L9=604 · L10=633"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "الضرر",
+   "value": "52",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=30 · L2=36 · L3=36 · L4=36 · L5=43 · L6=43 · L7=43 · L8=52 · L9=54 · L10=57"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "المدى",
+   "value": "290",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=240 · L2=240 · L3=264 · L4=264 · L5=264 · L6=290 · L7=290 · L8=290 · L9=290 · L10=290 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "السرعة",
+   "value": "130",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "التكلفة",
+   "value": "25099 معدن + 40861 نفط",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=4000 · L2=5200 · L3=6760 · L4=8788 · L5=11424 · L6=14852 · L7=19307 · L8=25099 · L9=31375 · L10=36080 | L1=5000 · L2=6750 · L3=9113 · L4=12302 · L5=16608 · L6=22420 · L7=30267 · L8=40861 · L9=51076 · L10=58737"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "زمن البناء",
+   "value": "1200 ثانية",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "السكان (pop)",
+   "value": "35",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Copter Drones (23)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "6",
+   "dependency": "requires = 22",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=2 · L2=3 · L3=3 · L4=4 · L5=4 · L6=5 · L7=5 · L8=6 · L9=6 · L10=6 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "نقاط الحياة (HP)",
+   "value": "1152",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=800 · L2=800 · L3=800 · L4=960 · L5=960 · L6=960 · L7=1152 · L8=1152 · L9=1209 · L10=1267"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "الضرر",
+   "value": "70",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=40 · L2=48 · L3=48 · L4=48 · L5=58 · L6=58 · L7=58 · L8=70 · L9=73 · L10=77"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "المدى",
+   "value": "315",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=260 · L2=260 · L3=286 · L4=286 · L5=286 · L6=315 · L7=315 · L8=315 · L9=315 · L10=315 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "السرعة",
+   "value": "160",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "التكلفة",
+   "value": "37649 معدن + 61291 نفط",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=6000 · L2=7800 · L3=10140 · L4=13182 · L5=17137 · L6=22278 · L7=28961 · L8=37649 · L9=47061 · L10=54120 | L1=7500 · L2=10125 · L3=13669 · L4=18453 · L5=24911 · L6=33630 · L7=45401 · L8=61291 · L9=76613 · L10=88105"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "زمن البناء",
+   "value": "7200 ثانية",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "السكان (pop)",
+   "value": "60",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Cobra (24)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "6",
+   "dependency": "requires = 23",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=3 · L2=3 · L3=4 · L4=4 · L5=5 · L6=5 · L7=6 · L8=6 · L9=6 · L10=6 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "الحالة في المصدر",
+   "value": "غير قابل للشراء (useable=0)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "نقاط الحياة (HP)",
+   "value": "864",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=600 · L2=600 · L3=600 · L4=720 · L5=720 · L6=720 · L7=864 · L8=864 · L9=907 · L10=950"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "الضرر",
+   "value": "1098",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=400 · L2=560 · L3=560 · L4=560 · L5=784 · L6=784 · L7=784 · L8=1098 · L9=1152 · L10=1207"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "المدى",
+   "value": "360",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=250 · L2=250 · L3=300 · L4=300 · L5=300 · L6=360 · L7=360 · L8=360 · L9=360 · L10=360 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "السرعة",
+   "value": "200",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "التكلفة",
+   "value": "0 معدن + 0 نفط",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=0 | L1=0"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "زمن البناء",
+   "value": "0 ثانية",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "السكان (pop)",
+   "value": "100",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "UH-60 Chopper (25)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "9",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=5 · L2=5 · L3=6 · L4=6 · L5=7 · L6=7 · L7=8 · L8=9 · L9=9 · L10=9 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "نقاط الحياة (HP)",
+   "value": "864",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=600 · L2=600 · L3=600 · L4=720 · L5=720 · L6=720 · L7=864 · L8=864 · L9=907 · L10=950"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "الضرر",
+   "value": "1372",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=500 · L2=700 · L3=700 · L4=700 · L5=900 · L6=900 · L7=900 · L8=1372 · L9=1392 · L10=1412"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "المدى",
+   "value": "600",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=500 · L2=500 · L3=550 · L4=550 · L5=550 · L6=600 · L7=600 · L8=600 · L9=600 · L10=600 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "السرعة",
+   "value": "1200",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "التكلفة",
+   "value": "37649 معدن + 61291 نفط",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=6000 · L2=7800 · L3=10140 · L4=13182 · L5=17137 · L6=22278 · L7=28961 · L8=37649 · L9=47061 · L10=54120 | L1=7500 · L2=10125 · L3=13669 · L4=18453 · L5=24911 · L6=33630 · L7=45401 · L8=61291 · L9=76613 · L10=88105"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "زمن البناء",
+   "value": "7200 ثانية",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "السكان (pop)",
+   "value": "75",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Thunderbolt (26)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "6",
+   "dependency": "requires = 24",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=3 · L2=3 · L3=4 · L4=4 · L5=5 · L6=5 · L7=6 · L8=6 · L9=6 · L10=6 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "نقاط الحياة (HP)",
+   "value": "3920",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=2000 · L2=2000 · L3=2000 · L4=2800 · L5=2800 · L6=2800 · L7=3920 · L8=3920 · L9=4116 · L10=4312"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "الضرر",
+   "value": "1382",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=800 · L2=960 · L3=960 · L4=960 · L5=1152 · L6=1152 · L7=1152 · L8=1382 · L9=1451 · L10=1520"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "المدى",
+   "value": "475",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=330 · L2=330 · L3=396 · L4=396 · L5=396 · L6=475 · L7=475 · L8=475 · L9=475 · L10=475 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "السرعة",
+   "value": "2000",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "التكلفة",
+   "value": "125497 معدن + 408608 نفط",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=20000 · L2=26000 · L3=33800 · L4=43940 · L5=57122 · L6=74259 · L7=96536 · L8=125497 · L9=156871 · L10=180400 | L1=50000 · L2=67500 · L3=91125 · L4=123019 · L5=166075 · L6=224202 · L7=302672 · L8=408608 · L9=510760 · L10=587374"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "زمن البناء",
+   "value": "10800 ثانية",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "السكان (pop)",
+   "value": "220",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Raptor (27)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = 26",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=6 · L2=7 · L3=7 · L4=8 · L5=9 · L6=9 · L7=10 · L8=10 · L9=10 · L10=10 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "نقاط الحياة (HP)",
+   "value": "6500",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=3500 · L2=3500 · L3=3500 · L4=5000 · L5=5000 · L6=5000 · L7=6500 · L8=6500 · L9=6825 · L10=7150"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "الضرر",
+   "value": "270",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=130 · L2=175 · L3=175 · L4=175 · L5=225 · L6=225 · L7=225 · L8=270 · L9=283 · L10=297"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "المدى",
+   "value": "315",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=270 · L2=270 · L3=290 · L4=290 · L5=290 · L6=315 · L7=315 · L8=315 · L9=315 · L10=315 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "السرعة",
+   "value": "140",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "التكلفة",
+   "value": "488788 معدن + 696950 نفط",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=45000 · L2=55000 · L3=82200 · L4=134560 · L5=196790 · L6=253420 · L7=358643 · L8=488788 · L9=610985 · L10=702632 | L1=75000 · L2=98000 · L3=192280 · L4=274380 · L5=365290 · L6=455920 · L7=585143 · L8=696950 · L9=871189 · L10=1001865"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "زمن البناء",
+   "value": "16200 ثانية",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "السكان (pop)",
+   "value": "260",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Comanche (29)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = 27",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=7 · L2=7 · L3=8 · L4=8 · L5=9 · L6=9 · L7=10 · L8=10 · L9=10 · L10=10 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "نقاط الحياة (HP)",
+   "value": "40000",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=40000 · L2=40000 · L3=40000 · L4=40000 · L5=40000 · L6=40000 · L7=40000 · L8=40000 · L9=40000 · L10=40000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "الضرر",
+   "value": "20000",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=8000 · L2=12000 · L3=12000 · L4=12000 · L5=16000 · L6=16000 · L7=16000 · L8=20000 · L9=21000 · L10=22000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "المدى",
+   "value": "30",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=20 · L4=20 · L5=20 · L6=30 · L7=30 · L8=30 · L9=30 · L10=30 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "السرعة",
+   "value": "70",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "التكلفة",
+   "value": "628788 معدن + 797500 نفط",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=80000 · L2=120000 · L3=150000 · L4=210000 · L5=296790 · L6=403420 · L7=518643 · L8=628788 · L9=785985 · L10=903882 | L1=130000 · L2=160000 · L3=199000 · L4=249700 · L5=315600 · L6=421300 · L7=612700 · L8=797500 · L9=996875 · L10=1146406"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "السكان (pop)",
+   "value": "500",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov Airship (30)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=9 · L2=9 · L3=9 · L4=9 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=10 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "الحالة في المصدر",
+   "value": "قابل للشراء (useable=1)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "نقاط الحياة (HP)",
+   "value": "8000",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=5500 · L2=5500 · L3=5500 · L4=6500 · L5=6500 · L6=6500 · L7=8000 · L8=8000 · L9=8500 · L10=9000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "الضرر",
+   "value": "2900",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=2000 · L2=2300 · L3=2300 · L4=2300 · L5=2600 · L6=2600 · L7=2600 · L8=2900 · L9=3200 · L10=3500"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "المدى",
+   "value": "175",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=150 · L2=150 · L3=160 · L4=160 · L5=160 · L6=170 · L7=170 · L8=175 · L9=185 · L10=185 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "السرعة",
+   "value": "600",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "التكلفة",
+   "value": "750000 معدن + 800000 نفط",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=250000 · L2=300000 · L3=350000 · L4=420000 · L5=500000 · L6=580000 · L7=650000 · L8=750000 · L9=840000 · L10=960000 | L1=280000 · L2=330000 · L3=380000 · L4=460000 · L5=550000 · L6=640000 · L7=700000 · L8=800000 · L9=910000 · L10=1000000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "السكان (pop)",
+   "value": "500",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "B25Fly (44)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = 29",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=10 · L4=10 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=10 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "الحالة في المصدر",
+   "value": "غير قابل للشراء (useable=0)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "نقاط الحياة (HP)",
+   "value": "3000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=3000 · L2=3000 · L3=3000 · L4=3000 · L5=3000 · L6=3000 · L7=3000 · L8=3000 · L9=3000 · L10=3000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "الضرر",
+   "value": "3600",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=3600 · L2=3600 · L3=3600 · L4=3600 · L5=3600 · L6=3600 · L7=3600 · L8=3600 · L9=3600 · L10=3600"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "المدى",
+   "value": "495",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=495 · L2=495 · L3=495 · L4=495 · L5=495 · L6=495 · L7=495 · L8=495 · L9=495 · L10=495 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "السرعة",
+   "value": "3000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "التكلفة",
+   "value": "550000 معدن + 650000 نفط",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=150000 · L2=187500 · L3=230000 · L4=280000 · L5=330000 · L6=420000 · L7=480000 · L8=550000 · L9=650000 · L10=800000 | L1=200000 · L2=260000 · L3=320000 · L4=375000 · L5=450000 · L6=520000 · L7=580000 · L8=650000 · L9=780000 · L10=900000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "السكان (pop)",
+   "value": "220",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorS (63)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=10 · L4=10 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=10 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "الحالة في المصدر",
+   "value": "غير قابل للشراء (useable=0)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "نقاط الحياة (HP)",
+   "value": "56000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=56000 · L2=56000 · L3=56000 · L4=56000 · L5=56000 · L6=56000 · L7=56000 · L8=56000 · L9=56000 · L10=56000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "الضرر",
+   "value": "33600",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=33600 · L2=33600 · L3=33600 · L4=33600 · L5=33600 · L6=33600 · L7=33600 · L8=33600 · L9=33600 · L10=33600"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "المدى",
+   "value": "14",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=14 · L2=14 · L3=14 · L4=14 · L5=14 · L6=14 · L7=14 · L8=14 · L9=14 · L10=14 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "السرعة",
+   "value": "98",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "التكلفة",
+   "value": "550000 معدن + 650000 نفط",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=150000 · L2=187500 · L3=230000 · L4=280000 · L5=330000 · L6=420000 · L7=480000 · L8=550000 · L9=650000 · L10=800001 | L1=200000 · L2=260000 · L3=320000 · L4=375000 · L5=450000 · L6=520000 · L7=580000 · L8=650000 · L9=780000 · L10=900001"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "السكان (pop)",
+   "value": "500",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipS (64)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=10 · L4=10 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=11 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "الحالة في المصدر",
+   "value": "غير قابل للشراء (useable=0)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "نقاط الحياة (HP)",
+   "value": "6000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=6000 · L2=6000 · L3=6000 · L4=6000 · L5=6000 · L6=6000 · L7=6000 · L8=6000 · L9=6000 · L10=6000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "الضرر",
+   "value": "7200",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=7200 · L2=7200 · L3=7200 · L4=7200 · L5=7200 · L6=7200 · L7=7200 · L8=7200 · L9=7200 · L10=7200"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "المدى",
+   "value": "500",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=500 · L2=500 · L3=500 · L4=500 · L5=500 · L6=500 · L7=500 · L8=500 · L9=500 · L10=500 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "السرعة",
+   "value": "6000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "التكلفة",
+   "value": "550000 معدن + 650000 نفط",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=150000 · L2=187500 · L3=230000 · L4=280000 · L5=330000 · L6=420000 · L7=480000 · L8=550000 · L9=650000 · L10=800007 | L1=200000 · L2=260000 · L3=320000 · L4=375000 · L5=450000 · L6=520000 · L7=580000 · L8=650000 · L9=780000 · L10=900007"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "السكان (pop)",
+   "value": "220",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "air_type",
+   "value": "2",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "RaptorSuper (70)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=10 · L4=10 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=17 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "الحالة في المصدر",
+   "value": "غير قابل للشراء (useable=0)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "نقاط الحياة (HP)",
+   "value": "120000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=120000 · L2=120000 · L3=120000 · L4=120000 · L5=120000 · L6=120000 · L7=120000 · L8=120000 · L9=120000 · L10=120000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "الضرر",
+   "value": "72000",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=72000 · L2=72000 · L3=72000 · L4=72000 · L5=72000 · L6=72000 · L7=72000 · L8=72000 · L9=72000 · L10=72000"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "المدى",
+   "value": "30",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=30 · L2=30 · L3=30 · L4=30 · L5=30 · L6=30 · L7=30 · L8=30 · L9=30 · L10=30 — المستوى الأول فاضي في المصدر"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "السرعة",
+   "value": "210",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "التكلفة",
+   "value": "550000 معدن + 650000 نفط",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=150000 · L2=187500 · L3=230000 · L4=280000 · L5=330000 · L6=420000 · L7=480000 · L8=550000 · L9=650000 · L10=800008 | L1=200000 · L2=260000 · L3=320000 · L4=375000 · L5=450000 · L6=520000 · L7=580000 · L8=650000 · L9=780000 · L10=900008"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "زمن البناء",
+   "value": "21600 ثانية",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "السكان (pop)",
+   "value": "500",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "يضرب جو (can_hit_air)",
+   "value": "null في المصدر — مش مخترع",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "غير موثّق",
+   "note": "الخانة فاضية في units.csv لكل صفوف group=3. مسجّلة null زي ما هي."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "air_type",
+   "value": "1",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": ""
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "Kirov AirshipSuper (71)",
+   "field": "شرط الترقية (upg_academy_lv)",
+   "value": "10",
+   "dependency": "requires = مفيش",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "L1=10 · L2=10 · L3=10 · L4=10 · L5=10 · L6=10 · L7=10 · L8=10 · L9=10 · L10=18 — مستوى الأكاديمية المطلوب لكل ليفل"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "مجموعة group=3",
+   "field": "عدد الصفوف في المصدر",
+   "value": "١٣ صف (22 · 23 · 24 · 25 · 26 · 27 · 29 · 30 · 44 · 63 · 64 · 70 · 71)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "السبعة (22–29) هي المجموعة الأساسية. فيه ٦ كمان: Kirov Airship (30) وB25Fly (44) قابلين للشراء، وRaptorS (63) · Kirov AirshipS (64) · RaptorSuper (70) · Kirov AirshipSuper (71) كلهم useable=0. مضافين كلهم كصفوف."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "الوحدات الجوية الخمس القديمة (intruder · wzhi · nighthawk · thunder · blackhawk)",
+   "field": "الحالة",
+   "value": "اتشالت — الأرقام الحقيقية وصلت من units.csv (group=3)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
+   "status": "موثّق — كود",
+   "note": "الصفوف الخمسة القديمة كانت «مصمّمة DESIGNED» بقيم null من research/units/air-units.json. اتحولت لصفوف كاملة بالأرقام في نفس القسم."
   }
  ],
- "version": "v6",
+ "version": "v7",
  "corrections": [
   "2012 infantry unit: fifth bar is «مساحة» = 30, NOT attack range. Corrected on the parent's instruction after he read the frame himself.",
   "Attack range and sight range are now separate fields; both are «غير منشور» for the 2012 infantry unit.",
@@ -4688,10 +6088,11 @@
  },
  "reconciled": {
   "undocumented_in_v4": 102,
-  "still_undocumented": 73,
+  "still_undocumented": 69,
   "public_source": 145,
-  "code": 242,
+  "code": 386,
   "data": 5
  },
- "basis": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+ "basis": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول",
+ "air_units": "١٣ صف في group=3 من data/derived/units.csv — ٧ أساسية (22–29) + Kirov (30) + B25Fly (44) + ٤ نسخ useable=0"
 }
