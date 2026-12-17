@@ -1,0 +1,258 @@
+TICK DRIVER + FRAME RATE  --  where the battle time step comes from
+source: client-42f5b7f9.swf (decompressed), dll-488e2acc.xml
+pcode tree: /tmp/pcode/scripts/
+
+RESULT (settled):
+  Event.ENTER_FRAME  ->  GLOBAL.TickFast(Event)  ->  _-3Oi.Tick(param1)  ->  each unit _-6XM.Tick()
+  ->  Move()  ->  _x += cos(_angle*PI180) * _speed
+
+  client.swf frame_rate = 40.0 fps  (decompressed SWF header: RECT nbits=16 ends at byte 9,
+  frame_rate bytes frac=0x00 int=0x28 => 40.0, frame_count=1)
+  client.swf stage = 950 x 730 px
+  => 1 Tick = 1 frame = 1/40 s = 25 ms.  No modulo gate, no Timer, no deltaTime anywhere.
+
+  therefore  px per second = _speed * 40 = maxSpeed * (1 - slow) * 40
+  armyData maxSpeed: 100 for 39 units, 15 for 18 units, 35 distinct values in 80..240
+  => a maxSpeed=100 unit moves 100 px/frame = 4000 px/s.
+
+PVEBattleMap-df1ae3bb.swf has its own frame_rate 24.0 and stage 550x400 -- it is a loaded
+asset; the main timeline's 40 fps governs Event.ENTER_FRAME.
+
+
+==============================================================================
+1) THE DRIVER: addEventListener(Event.ENTER_FRAME, GLOBAL.TickFast)
+  RedWar.pcode:7366-7371  (document class registers the frame handler)
+------------------------------------------------------------------------------
+  7364  getlocal 4
+  7365  iffalse ofs1d9c
+  7366  findpropstrict addEventListener
+  7367  getlex Event
+  7368  getproperty ENTER_FRAME
+  7369  getlex GLOBAL
+  7370  getproperty TickFast
+  7371  callpropvoid addEventListener, 2
+  7373  getlex GLOBAL
+
+==============================================================================
+2) GLOBAL.TickFast(Event) -> _-3Oi.Tick(param1)  every frame, no throttle
+  GLOBAL.pcode:8015 signature, 8206-8210 the battle tick call
+------------------------------------------------------------------------------
+  8015  public static function TickFast(param1:Event) : *
+...
+  8200  ifngt ofs0165
+  8202  findproperty _-3Ly
+  8203  pushtrue
+  8204  setproperty _-3Ly
+  8206  getlex _-3Oi
+  8207  getlocal1
+  8208  callpropvoid Tick, 1
+  8209  getlex _-2AE
+  8210  callpropvoid Tick, 0
+  8212  pushbyte 0
+
+==============================================================================
+3) NO throttle at top of TickFast (only a timestamp write, not a gate)
+  GLOBAL.pcode:8064-8096
+------------------------------------------------------------------------------
+  8064  getlex _-4xc
+  8065  getproperty _-4NM
+  8066  iffalse ofs0043
+  8067  getlocal 9
+  8068  iffalse ofs0043
+  8069  returnvoid
+  8071  findpropstrict getTimer
+  8072  callproperty getTimer, 0
+  8073  convert_i
+  8074  setlocal2
+  8075  getlex _-1EA
+  8076  getlocal 9
+  8077  dup
+  8078  iftrue ofs0059
+  8079  pop
+  8080  getlocal2
+  8081  convert_b
+  8083  iffalse ofs0135
+  8084  iftrue ofs04ad
+  8085  findpropstrict getTimer
+  8086  callproperty getTimer, 0
+  8087  convert_i
+  8088  getlocal 9
+  8089  dup
+  8090  iftrue ofs0073
+  8091  pop
+  8092  getlocal2
+  8093  convert_b
+  8095  iffalse ofs0175
+  8096  setlocal3
+
+==============================================================================
+4) ?_-3Oi?.Tick(param1:Event=null) : void  -- NO modulo, NO frame counter in the whole body
+  ?-2ID?/?_-3Oi?.pcode:21552 signature ; grep modulo in 21552..21720 => 0 hits
+------------------------------------------------------------------------------
+ 21552  public static function Tick(param1:Event = null) : void
+
+==============================================================================
+5) ?_-3Oi?.Tick loops the unit list and calls each unit's Tick()
+  ?-2ID?/?_-3Oi?.pcode:21990-21997
+------------------------------------------------------------------------------
+ 21988  dup
+ 21989  iftrue ofs0346
+ 21990  pop
+ 21991  getlocal1
+ 21992  convert_b
+ 21994  iffalse ofs07a3
+ 21995  getlocal3
+ 21996  callproperty Tick, 0
+ 21997  iffalse ofs03e1
+ 21998  getlocal 25
+
+==============================================================================
+6) ?_-6XM?.Tick() has exactly ONE modulo in its whole body, and it does NOT gate Move()
+  ?-2ID?/?_-6XM?.pcode:7428-7459  -> divisor local2 = 4 only when _type == _-3Oi._-5iU,
+  else local2 keeps its earlier 0 (modulo by 0 -> NaN -> branch taken, skipped).
+  Either way the guarded call is _-4V0(), NOT Move().
+------------------------------------------------------------------------------
+  7428  getlex _-3Oi
+  7429  getproperty _-5iU
+  7430  ifne ofs0730
+  7431  pushbyte 4
+  7432  setlocal2
+  7433  getlocal 12
+  7434  dup
+  7435  iffalse ofs072c
+  7436  pop
+  7437  getlocal1
+  7438  convert_b
+  7440  iftrue ofs0751
+  7442  getlocal0
+  7443  getproperty 13,"_frame")
+  7445  callproperty Get, 0
+  7447  getlocal2
+  7448  getlocal 13
+  7449  iffalse ofs0741
+  7451  modulo
+  7453  pushbyte 0
+  7455  ifne ofs0751
+  7457  getlocal0
+  7458  callpropvoid 13,"_-4V0"), 0
+  7459  getlocal 13
+  7460  iffalse ofs076e
+
+==============================================================================
+7) Move() is called from Tick() once per tick
+  ?-2ID?/?_-6XM?.pcode:8933-8937
+------------------------------------------------------------------------------
+  8933  getlocal 13
+  8934  iffalse ofs1b4c
+  8935  getlocal0
+  8936  callproperty Move, 0
+  8937  iffalse ofs1412
+  8938  getlex GLOBAL
+
+==============================================================================
+8) Move() one step, no deltaTime:  _x += cos(_angle*PI180) * _speed
+  ?-2ID?/?_-6XM?.pcode:12996-13013
+------------------------------------------------------------------------------
+ 12996  getlocal0
+ 12997  getlocal0
+ 12998  getproperty _x
+ 12999  getlocal 10
+ 13000  iffalse ofs05ac
+ 13001  getlex Math
+ 13002  getlocal0
+ 13003  getproperty _angle
+ 13004  getlocal0
+ 13005  getproperty 13,"PI180")
+ 13006  multiply
+ 13007  callproperty cos, 1
+ 13008  getlocal0
+ 13009  getproperty _speed
+ 13010  multiply
+ 13011  add
+ 13013  setproperty _x
+ 13014  getlocal 10
+
+==============================================================================
+9) _speed = maxSpeed * (1 - slow), raw, no /fps conversion
+  ?-2ID?/?_-6XM?.pcode:12417-12427
+------------------------------------------------------------------------------
+ 12417  getlocal0
+ 12418  getlocal0
+ 12419  getproperty _-1J0
+ 12420  getlocal 11
+ 12421  iftrue ofs013d
+ 12422  pushbyte 1
+ 12423  getlocal1
+ 12424  subtract
+ 12425  multiply
+ 12427  initproperty _speed
+ 12428  getlocal0
+
+==============================================================================
+10) _-1J0 (the speed source) = GetProperty(unitData,"maxSpeed",0,attacker) -- raw table value
+  ?-2ID?/?_-6XM?.pcode:3507-3515 ; setter -> _-6Je.SecNum._-39d :2999-3035
+------------------------------------------------------------------------------
+  3507  getlocal0
+  3508  getlocal0
+  3509  getproperty _unitData
+  3510  pushstring "maxSpeed"
+  3511  pushbyte 0
+  3512  getlocal0
+  3513  getproperty _attacker
+  3514  callproperty GetProperty, 3
+  3515  setproperty _-1J0
+
+==============================================================================
+11) off-map guard: _speed = 0 when MAP.onMap2(_x,_y) is false
+  ?-2ID?/?_-6XM?.pcode:12367-12386
+------------------------------------------------------------------------------
+ 12365  iftrue ofs0574
+ 12366  pop
+ 12367  getlex MAP
+ 12368  getlocal0
+ 12369  getproperty _x
+ 12370  getlocal0
+ 12371  getproperty _y
+ 12372  callproperty onMap2, 2
+ 12373  not
+ 12374  getlocal 11
+ 12375  dup
+ 12376  iffalse ofs00e3
+ 12377  pop
+ 12378  getlocal1
+ 12379  convert_b
+ 12381  iftrue ofs06b6
+ 12383  iffalse ofs0103
+ 12384  getlocal0
+ 12385  pushbyte 0
+ 12386  initproperty _speed
+ 12387  getlocal 11
+
+==============================================================================
+12) MAP copies scaleX/scaleY from the loaded map container, no fixed zoom constant
+  ?-3pZ?/MAP.pcode:3792-3816
+------------------------------------------------------------------------------
+  3792  ifeq ofs011a
+  3793  getlex _GROUND
+  3794  getlex _-6J5
+  3795  getproperty scaleX
+  3796  setproperty scaleX
+  3797  getlocal2
+  3798  dup
+  3799  iftrue ofs0116
+  3800  pop
+  3801  getlocal1
+  3802  convert_b
+  3804  iffalse ofs01d5
+  3806  getlex _GROUND
+  3807  getproperty scaleY
+  3808  getlex _-6J5
+  3809  getproperty scaleY
+  3810  ifeq ofs0140
+  3811  getlocal1
+  3812  iftrue ofs01a0
+  3813  getlex _GROUND
+  3814  getlex _-6J5
+  3815  getproperty scaleY
+  3816  setproperty scaleY
+  3817  getlocal2

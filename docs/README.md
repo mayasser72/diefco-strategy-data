@@ -11,7 +11,7 @@
 
 | السطور | البايت | sha256 | الكوميت |
 |---|---|---|---|
-| **340** | **43,697** | `15c5258cd157e1e7d05a7fd11782db1a1bc2d62a3776be6c471354abf2f63046` | نسخة الباني `cf1655f6` + قرار النسخ التلاتة + قاعدة `armyData` + تعليم الصفّين المتجاوَزين |
+| **342** | **44,074** | `8cb39b867f592dc50cb340178d389fc3c03685adfba4d7218337c28a8b9cf4e7` | نسخة الباني `cf1655f6` + قراراتنا + تعليم الصفّين المتجاوَزين |
 
 **لو السطور قلت أو الـsha256 اتغير من غير ما حد يقول — يبقى فيه حاجة اتشالت.**
 
@@ -30,8 +30,9 @@
 | `evidence/model-8-speed-and-damage.txt` | **140** | **3,727** | `946ef645e196747c2637317f1e72821e6206e06522fc4b03780e5e9189b9ab81` | معادلات السرعة والضرر والطلق + حساب DPS لوحدتين |
 | `evidence/secnum-and-speed-factor.txt` | **520** | **14,177** | `ee1b3e7a4b743a95f839e114d88c57cf071da6cf486fd989094ffea82de13884` | نفي معامل السرعة: SecNum تشويش · `_-33h` كود ميت · الخريطة scale 1.0 |
 | `evidence/move-call-sites-and-target-finder.txt` | **200** | **5,958** | `3b33ba0efb78530291ebfff3f23afed192dc4d8ebcf9b3104450f9738e6ddc45` | `Move()` مكان واحد · `_-4V0()` باحثة الهدف ١٠ هرتز · الحركة = maxSpeed×40 |
+| `evidence/tick-driver-and-frame-rate.txt` | **258** | **8,351** | `7713983df7f9a1b33252c7a66b553ebeef35d23c2a1da70788adcd34439fe81d` | ١٢ مقطع: Tick · Move · TickFast · ENTER_FRAME · هيدر ٤٠ fps · stage ٩٥٠×٧٣٠ |
 | `data/lang/zh_CN_2026102901.txt` | **١٠٬١٣٤ مفتاح** | **1,113,051** | `078bfe85c84d6abdcd34aa9dbebd4abe204d9503d69f21f02382d23bc047f78f` | ملف اللغة الكامل من `redwar-cdn.sincetimes.com` — هو اللي حسم النموذج (§٤٤) |
-| `docs/analysis/tick-and-time-scale.md` | **158** | **10,887** | `9790675bcec7262ce9b2b90da524b8eaba586681117c47f9959ed44431cceea0` | محرّك الزمن: ENTER_FRAME ٤٠ fps · Tick ٢٥ms · جدول المعدلات ٤٠/١٠/٤ هرتز |
+| `docs/analysis/tick-and-time-scale.md` | **160** | **11,264** | `058e8a9fcc3ec0d82ea258fa1259371d08f21f71bd545e740c03c6085ab1683a` | محرّك الزمن: ٤٠ fps · Tick ٢٥ms · معدلات ٤٠/١٠/٤ |
 
 | # | الملف | ليه |
 |---|---|---|

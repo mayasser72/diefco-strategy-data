@@ -1453,7 +1453,7 @@ docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP 
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-4b-count-tf.txt,2797,سطور ١٤٤٠–١٥٣٠ — كتابة count_tf/leftTime_tf بـhtmlText · Math.min(_-1rw(),maxWave) → setlocal 6,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-constants.txt,9090,٨ أقسام ثوابت مسماة بقيمها وأسطر تعريفها — أنواع المعارك · _-1rw · فئات الوحدات · مبانى · وقت · مانيفست · ٦٠ ثابت وحدة · قاعدة الكتابة,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/DATA-MAP.md,43697,خريطة الداتا الكاملة — المرجع الأول للنموذج · ٣٤٠ سطر · §8.1–§8.17 + قراراتنا وتعليم الصفّين المتجاوَزين,docs/analysis/tick-and-time-scale.md,docs/README.md,متحلل
+docs/DATA-MAP.md,44074,خريطة الداتا — مالك الملف وكيل الداتا · ٣٤٢ سطر · §8.1–§8.17,docs/analysis/tick-and-time-scale.md,docs/README.md,متحلل
 evidence/model-4c-enclosing-method.txt,3152,توقيع _-4VJ @1406 (local2=param2) + مسار min→local6→local4→best_tf + NPC_TOTAL_AMOUNT + أرجومنت timer,client-42f5b7f9.swf,docs/verification-log.md,دليل
 docs/verification-log.md,27475,الجزء ١ من سجل التحقق — الأقسام ١→٢٠ (الأساسيات والقواعد) · مالك الملف وكيل الداتا,docs/verification-log-npcdef.md,docs/README.md,متحلل
 evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + timer:int + count_tf=maxCount−_-3eG + المدة من السيرفر,client-42f5b7f9.swf,docs/verification-log.md,دليل
@@ -1466,4 +1466,5 @@ docs/analysis/roster-vs-engine.md,6272,الروستر مقابل المحرك �
 data/roster-vs-engine.csv,1503,١٧ صف × ١٤ عمود — DPS المحرك والروستر والفرق والمعامل,RedWar_armyData_zh_CN.tsv + units-8star.json,docs/analysis/roster-vs-engine.md,مستخرج
 evidence/secnum-and-speed-factor.txt,14177,نفي معامل السرعة كامل — SecNum · _-33h · الخريطة · بوابات _frame,client-42f5b7f9.swf,docs/verification-log-npcdef.md,دليل
 evidence/move-call-sites-and-target-finder.txt,5958,Move مكان واحد · الحارس ثابت · _-4V0 باحثة الهدف ١٠ هرتز,client-42f5b7f9.swf,docs/verification-log-npcdef.md,دليل
-docs/analysis/tick-and-time-scale.md,10887,محرّك الزمن — ENTER_FRAME ٤٠ fps · Tick ٢٥ms · SecNum · _-4V0 باحثة الهدف · معدلات ٤٠/١٠/٤,evidence/move-call-sites-and-target-finder.txt,docs/DATA-MAP.md,متحلل
+docs/analysis/tick-and-time-scale.md,11264,محرّك الزمن — ٤٠ fps · Tick ٢٥ms · معدلات ٤٠/١٠/٤ · مالك الملف وكيل الداتا,evidence/tick-driver-and-frame-rate.txt,docs/DATA-MAP.md,متحلل
+evidence/tick-driver-and-frame-rate.txt,8351,١٢ مقطع خام — Tick · Move · TickFast · ENTER_FRAME · frame_rate 0x28 · stage 950×730,client-42f5b7f9.swf,docs/analysis/tick-and-time-scale.md,دليل
