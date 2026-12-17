@@ -8,7 +8,7 @@
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** `defense_mode_rules` · `defense_mode_unit_movement` · `npc_defense_req_level` · **`roster_unit_stats`** (أرقام الروستر من كروت ٨★ مش من `armyData`).
+> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** `defense_mode_rules` · `defense_mode_unit_movement` · `npc_defense_req_level` · **`roster_unit_stats`** — **الفرق مش في الأرقام: أرقام الروستر = `armyData` مستوى ٨ بالضبط (١٧/١٧)، والفرق في معادلة الـDPS.** التفاصيل: `docs/analysis/roster-vs-engine.md`.
 
 
 ## ✅ أصلي — من اللعبة (21)
@@ -58,7 +58,7 @@
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
 | `pathfinding` | A* on a 32x32 grid, only when the straight line is blocked | the original has no pathfinding; its collision behaviour is unreadable from the code |
-| `roster_unit_stats` | أرقام الوحدات في الروستر من كروت ٨★ (36 كارت · 23 وحدة) — مش من armyData اللي المحرك بيقراه | media/sources/src_8star_*.jpg · research/gameplay/units-8star.json · upgrade-tree.md — المحرك بيقرا armyData |
+| `roster_unit_stats` | DPS الروستر محسوب من معادلة الكارت (بلا تحويل ×10/7) — الأرقام نفس أرقام armyData مستوى ٨ | docs/analysis/roster-vs-engine.md — ١٧/١٧ وحدة: damage/clip/hp متطابقة مع armyData L8 · الفرق في المعادلة |
 | `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
 | `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
 | `storage_start` | 12,000 | the server held it |

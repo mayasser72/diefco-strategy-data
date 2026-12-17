@@ -37,4 +37,4 @@ npc_wave_data,,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used
 defense_mode_rules,لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر,ORIGINAL,data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢)
 defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع
 npc_defense_req_level,مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء,ORIGINAL,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥
-roster_unit_stats,أرقام الوحدات في الروستر من كروت ٨★ (36 كارت · 23 وحدة) — مش من armyData اللي المحرك بيقراه,OUR_ADDITION,media/sources/src_8star_*.jpg · research/gameplay/units-8star.json · upgrade-tree.md — المحرك بيقرا armyData
+roster_unit_stats,DPS الروستر محسوب من معادلة الكارت (بلا تحويل ×10/7) — الأرقام نفس أرقام armyData مستوى ٨,OUR_ADDITION,docs/analysis/roster-vs-engine.md — ١٧/١٧ وحدة: damage/clip/hp متطابقة مع armyData L8 · الفرق في المعادلة
