@@ -1,0 +1,67 @@
+id,name_en,note_zh,language_zh,language_en,ar,status
+1,Metal Factory,金属工厂,金属冶炼厂,Metal Smelter,مصهر المعادن,conflict
+2,Oil Pump,油井,油井,Oil Pump,آبار النفط,match
+3,Metal Storage,金属仓库,金属仓库,Metal Storage,مستودع المعادن,match
+4,Oil Storage,石油仓库,石油仓库,Oil Storage,مستودع النفط,match
+5,Mine Factory,地雷工厂,地雷工厂,Mine Factory,مصنع الألغام,match
+6,Power Plant,发电厂,发电厂,Power Plant,محطة الكهرباء,match
+7,MINE,无效,铀仓库,Uranium Storage,مستودعاليورانيوم,conflict
+8,SPARE,无效,SPARE,SPARE,تجنيب,conflict
+9,Junkyard,回收工厂,战车回收站,Recycling Center,عربة سلة المحذوفات,conflict
+10,Blueprints,无效,基座,Platform,قاعدة,conflict
+11,War Room,间谍卫星,间谍卫星,Spy Satellite,قمر التجسس,match
+12,SPARE,无效,防御实验室,Defense Lab,مختبرالدفاع,conflict
+13,Airfield,空指部,空指部,Airforce Center,مركز التحكم,match
+14,Command Center,指挥中心,指挥中心,Command Center,مركز القيادة,match
+15,SPARE,无效,SPARE,SPARE,تجنيب,conflict
+16,SPARE,无效,SPARE,SPARE,تجنيب,conflict
+17,Wall,墙,围墙,Wall,جدران,conflict
+18,SPARE,无效,空位,Space,وقت الفراغ,conflict
+19,Go-Go Bar,作战演习室,作战演习室,Drill Room,غرفة المكافحة,match
+20,Mortar Tower,防空炮台,飞毛腿对地导弹,Scud Missile,صواريخ سكود,conflict
+21,Gun Turret,机枪塔,机枪塔,Gun Turret,برج المدفع,match
+22,Bunker,堡垒,机枪碉堡,Bunker,مخبئ المدفع,conflict
+23,Laser Cannon,无效,光棱塔,Prism Tower,برج البﻻزمة,conflict
+24,Light Mine,地雷,地雷,Mine,منجم,match
+25,Tesla Coil,无效,,,,no_language_entry
+26,Academy,步兵训练营,步兵训练营,Academy,معسكر تدريب المشاة,match
+27,Outpost Command Center,无效,,,,no_language_entry
+28,Radio Tower,无效,无线电接收器,Radio Receiver,جهاز إستقبال,conflict
+29,Barracks,兵工厂,兵营,Barrack,ثكنة,conflict
+30,War Factory,战车工厂,战车工厂,War Factory,مصنع الحرب,match
+31,Tech Center,作战实验室,作战实验室,Battle Lab,مختبر المعركة,match
+32,,无效,,,,no_language_entry
+33,,无效,,,,no_language_entry
+34,,无效,,,,no_language_entry
+35,,无效,SPARE,SPARE,تجنيب,conflict
+36,,无效,SPARE,SPARE,تجنيب,conflict
+37,,无效,SPARE,SPARE,تجنيب,conflict
+38,,无效,SPARE,SPARE,تجنيب,conflict
+39,,无效,SPARE,SPARE,تجنيب,conflict
+40,Scrap Metal,报废汽车,报废金属,Scrap metal,الغاء المعدن,conflict
+41,Yellow_Gnu,黄钻机枪塔,,,,no_language_entry
+42,War Room,武器中心,武器中心,Weapons Center,مركز الأسلحة,match
+43,Mortar Tower,佯攻对地导弹,英雄底座,Hero Base,منصة البطل,conflict
+44,Gun Turret,佯攻机枪塔,英雄祭坛,Hero's Altar,مذبح البطل,conflict
+45,SlaveRoom,战俘营,英雄竞技场, Hero Arena ,ساحة البطل,conflict
+46,Group camp,集团军营,,,,no_language_entry
+47,Tower of Pisa,比萨斜塔,,,,no_language_entry
+48,Eiffel,埃菲尔铁塔,水晶矿,Credits Mine,عمﻻت المنجم,conflict
+49,BigBen,大本钟,直升机库,Helipad,مهبط الطائرات,conflict
+50,Liberty,自由女神像,炮舰,,,conflict
+51,RedSquare,红场,,,,no_language_entry
+52,StateBuilding,帝国大厦,,,,no_language_entry
+53,LaserTower,光棱塔,,,,no_language_entry
+54,Mortar Tower,VIP爱国者导弹塔,,,,no_language_entry
+55,Trap,战车控制器,,,,no_language_entry
+56,Heroes Center,英雄中心,,,,no_language_entry
+57,RedSquare,万磁陀螺,,,,no_language_entry
+58,StateBuilding,英雄徽章雕塑,,,,no_language_entry
+59,War College,战争学院,,,,no_language_entry
+60,French Cannon,法国巨炮,,,,no_language_entry
+61,Trap Factory,陷阱制造厂,,,,no_language_entry
+62,Standstill Trap,静止陷阱,,,,no_language_entry
+63,Blast Trap,爆炸陷阱,,,,no_language_entry
+64,Arms Center,军备科技中心,,,,no_language_entry
+65,Guild,公会,,,,no_language_entry
+66,The tree,植树招募令,,,,no_language_entry
