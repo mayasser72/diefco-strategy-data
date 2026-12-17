@@ -11,7 +11,7 @@ unit5_name,喷火兵,821,قاذف اللهب,official_2017
 building6_name,发电厂,707,محطة الكهرباء,official_2017
 unit6_name,狙击手,823,قناص,official_2017
 building7_name,地雷,714,لغم أرضي,internal
-unit7_name,爆破兵,825,مفرقع,internal
+unit7_name,爆破兵,825,مفخّخ انتحاري,official_2017_corrected
 building8_name,SPARE,722,تجنيب,official_2017
 unit8_name,工程师,827,مهندس,official_2017
 building9_name,战车回收站,729,ساحة خردة الدبابات,official_2017_corrected
@@ -25,11 +25,11 @@ unit12_name,防空车,835,مركبة الدفاع الجوي,official_2017
 building13_name,空指部,762,مركز التحكم,official_2017
 unit13_name,V3火箭车,837,السيارة الصاروخية V3,official_2017
 building14_name,指挥中心,772,مركز القيادة,official_2017
-unit14_name,灰熊坦克,839,دبابات الدب,official_2017
+unit14_name,灰熊坦克,839,دبابة غريزلي,official_2017_corrected
 building15_name,SPARE,777,تجنيب,official_2017
 unit15_name,犀牛坦克,841,دبابة وحيد القرن,official_2017
 building16_name,SPARE,780,تجنيب,official_2017
-unit16_name,坦克杀手,843,قاتل الدبابة,official_2017
+unit16_name,坦克杀手,843,مدمّرة الدبابات,official_2017_corrected
 building17_name,围墙,672,جدران,official_2017
 unit17_name,超级光棱坦克,845,دبابة الليزر الخارقة,internal
 building18_name,空位,674,وقت الفراغ,official_2017
@@ -65,7 +65,7 @@ unit32_name,黄金天启坦克,875,دبابة القيامة الذهبية,inte
 building33_name,Long Range Strike,684,ضربة بعيدة المدى,internal
 unit33_name,谭雅特种兵,877,تانيا,internal
 building34_name,Repair Shop,695,ورشة إصلاح,internal
-unit34_name,磁暴坦克,879,دبابة تسلا,internal
+unit34_name,磁暴坦克,879,دبابة العاصفة المغناطيسية,internal
 building35_name,SPARE,705,تجنيب,official_2017
 unit35_name,黄金磁暴坦克,881,دبابة تسلا الذهبية,internal
 building36_name,SPARE,716,تجنيب,official_2017
