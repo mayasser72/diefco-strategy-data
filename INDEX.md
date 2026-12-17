@@ -50,15 +50,41 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 
 ## الصوت (`audio/`)
 
+### مؤثرات وأصوات اللعبة — ٣٣٧ ملف (`audio/sfx/`)
+
+| المجموعة | العدد | أمثلة |
+|---|---|---|
+| وحدات (`units_*`) | ٢٢٩ | `units_11_1.wav.mp3` · `units_5_6.wav.mp3` |
+| واجهة (`ui_*`) | ٥٤ | `ui_click.mp3` · `ui_voice_notenoughoil.mp3` · `ui_promotion_drumroll.mp3` |
+| هجوم (`attack_*`) | ٣٤ | `attack_bullet_single.mp3` · `attack_flame.mp3` |
+| تعليم (`tut_*`) | ٩ | `tut_beep.mp3` · `tut_cc1.mp3` |
+| موسيقى (`music_*`) | ٥ | `music_base_1…4.mp3` · `music_GOGO.mp3` |
+| متفرقات | ٦ | `bunker_enter/exit` · `bunkerdoor_open/close` · `scrap_unit(_short)` |
+
+**الإجمالي: ٣٣٧ ملف · حوالي ٥٫٦ ميجا.** كلهم MP3 واتأكدوا بـ`ffprobe` (مدة + بت ريت) — **صفر ملف صفر أو غير مقروء**.
+
+**المصدر:** `https://redwar-cdn.sincetimes.com/100616028/res/20120522/sounds/sounds_{units,ui,attack,tutorial,music}.v13.swf`
+**اللاحقة `.v13` هي السر** — من غيرها بيرجع ٤٠٤.
+
+| ملف المصدر | الحجم | عدد الأصوات |
+|---|---|---|
+| `sounds_units.v13.swf` | 2,552,616 بايت | ٢٤٩ |
+| `sounds_ui.v13.swf` | 612,373 بايت | ٤٠ |
+| `sounds_attack.v13.swf` | 101,917 بايت | ٣٤ |
+| `sounds_tutorial.v13.swf` | 33,909 بايت | ٩ |
+| `sounds_music.v13.swf` | 1,486,775 بايت | ٥ |
+
+### موسيقى الخلفية (خام)
+
 | المسار | إيه ده |
 |---|---|
-| `audio/bgm_Map.mp3` | موسيقى الخريطة | 1,456,716 بايت |
-| `audio/bgm_PVE.mp3` | موسيقى PVE | 397,608 بايت |
-| `audio/bgm_PVP.mp3` | موسيقى PVP | 591,123 بايت |
-| `audio/build_loop.wav` | تراك البناء (لوب) | — |
-| `audio/build_ready.wav` | تراك انتهاء البناء | — |
+| `audio/bgm_Map.mp3` | موسيقى الخريطة |
+| `audio/bgm_PVE.mp3` | موسيقى PVE |
+| `audio/bgm_PVP.mp3` | موسيقى PVP |
+| `audio/build_loop.wav` | تراك البناء (لوب) |
+| `audio/build_ready.wav` | تراك انتهاء البناء |
 
-**ناقص: تراك واحد** — `bgm_GVG` (مش موجود في الريبو ولا في `research/origin`؛ لازم يتجاب من البيلد).
+**الخمسة الأصلية كلها موجودة**: `music_base_1…4` + `music_GOGO` في `audio/sfx/`.
 
 ## التوثيق (`docs/`)
 
@@ -114,7 +140,6 @@ research/      شجرة البحث الكاملة (تحليل · توثيق مص
 
 ## الناقص (مسجّل)
 
-- **تراك صوت واحد**: `bgm_GVG` (التلاتة التانية اترفعت: Map · PVE · PVP).
 - **البورتريهات (`units/portrait/*_90.jpg`)** — لسه مش عندنا؛ الشيتات الـ٢٦ اترفعت.
 - **٥ مباني في `BuildingRes.dat` مالهم فن**: `LaserCannon` · `LongRangeStrike` · `TeslaCoil` · `RepairShop` · `Blueprints` — الـbaseurl موجود، الفن مش موجود على الـCDN.
 - **مصدر `tower_base_*` / `tower_head_*` مش مثبت** — مش على مسارات الـCDN، الأرجح من الـSWF، ومحتاج تأكيد.
