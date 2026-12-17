@@ -17,9 +17,10 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **646** | **58,247** | `17a5c0f8c80b39ba2664d565aa8cf26b9d910a50cba1d9cc45d1aac54aace516` | نسخة الجروب ١٣:٢٢ + §35 + §18-ب + §36 قاعدة الثوابت + §37 [4] |
+| `docs/verification-log.md` | **667** | **60,808** | `30dfdf7b286188d456aae256ebe8a42c5fa63b09d9dfc8bfee115a34aa483f77` | نسخة الجروب ١٣:٢٢ + §35 · §18-ب · §36–§38 (الثوابت المسماة · [4] جزئي) |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
+| `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
 
 | # | الملف | ليه |
 |---|---|---|

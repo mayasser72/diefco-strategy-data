@@ -1,0 +1,154 @@
+==================================================================
+MODEL CONSTANTS — every named constant in the 5 evidence excerpts,
+                 with its resolved value and its definition line.
+
+source SWF: client-42f5b7f9.swf
+pcode tree: /tmp/pcode/scripts/  (FFDec -format script:pcode)
+
+RULE: a named constant is printed as  NAME (=VALUE)  file:line
+      so that searching for the literal number never returns
+      'not found' when the number is really there under a name.
+==================================================================
+
+## 1. FIGHT TYPES
+PROVINGGROUND (=13)      ?_-0Ua?/FightingData.pcode:24
+MATERIALPLUNDERING (=16) ?_-0Ua?/FightingData.pcode:26
+  raw:
+       24  public static const PROVINGGROUND:int = 13;
+       26  public static const MATERIALPLUNDERING:int = 16;
+  NOTE: ?_-3db?/?_-54b?.pcode:1027-1028 compares FightRecFrom against
+        the NAME FightingData.PROVINGGROUND, not the literal 13.
+        FightRecFrom == PROVINGGROUND (=13)
+        FightRecFrom == MATERIALPLUNDERING (=16)
+        other compared values with no name: 11 and 14
+
+## 2. _-1rw() RETURN VALUES
+_-1rw() returns 60 (=0x3C) / 70 (=0x46) / 80 (=0x50)
+  definition: ?_-md?/?_-4xm?.pcode:404  public static function _-1rw(param1:int = -1) : int
+      498  pushbyte 60
+      510  pushbyte 70
+      515  pushbyte 80
+  usage (only 3 call sites in the whole client):
+   ?_-md?/?_-4xm?.pcode:1371-1375    Math.min( _-1rw() , _-6-o.maxWave )
+   ?_-md?/?_-4xm?.pcode:3916-3920    Math.min( _-1rw() , _-6-o.maxWave )
+   ?_-3BT?/NPCDefActivePanel.pcode:1482-1489  Math.min( _-1rw() , _-6-o.maxWave )
+
+## 3. UNIT GROUP CONSTANTS  (?_-2ID?/?_-3Oi?.pcode)
+      391  public static const _-7I9:int = 1;
+      393  public static const _-4qh:int = 2;
+      395  public static const _-2X2:int = 3;
+      397  public static const _-1JX:int = 4;
+      399  public static const _-2jm:int = 5;
+      401  public static const _-4w9:int = 0;
+      403  public static const _-4FW:int = 1;
+      405  public static const _-72-:int = 2;
+  -> _-7I9 (=1) infantry | _-4qh (=2) vehicles | _-2X2 (=3) air
+     _-1JX (=4) ground hero | _-2jm (=5) air hero
+     _-4w9 (=0) | _-4FW (=1) | _-72- (=2)   [air/move type]
+
+## 4. BUILDING-ID CONSTANTS  (?_-2ID?/?_-3Oi?.pcode)
+      413  public static const _-2fj:int = 61;
+      415  public static const _-4ZX:int = 62;
+      417  public static const _-35l:int = 63;
+      419  public static const _-2nA:int = 64;
+  -> _-2fj (=61) | _-4ZX (=62) | _-35l (=63) | _-2nA (=64)
+     NOTE: numeric match with building ids 61-64 is NOT proof of use.
+
+## 5. TIME / FRAME CONSTANTS
+_-k5 (=600000)   ?_-2ID?/?_-17q?.pcode:12   -> 600,000 ms = 10 minutes
+   used as: getTimer() / _-k5   (?_-17q?.pcode:919-921)
+            getTimer() / (_-k5 + 2*58*1000)   (?_-3Oi?.pcode:23568-23578)
+_-75a = SecNum(7)   ?_-2ID?/?_-3Oi?.pcode:1861  -> frames = int(value * 10 / 7)
+
+## 6. MANIFEST KEY -> FIELD  (?_-2ID?/?_-7WD?.pcode)
+      371  getproperty Multiname("firerows",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+      384  getproperty Multiname("cols",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+      398  getproperty Multiname("rows",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+      411  getproperty Multiname("sets",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+      415  getproperty Multiname("centerX",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+      428  getproperty Multiname("centerY",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+  -> _-7Px = firerows (set only, never read) | _-1EN = cols | _-6da = rows
+     _-0KB = sets | _centerX | _centerY | _-550 = loopLength
+  loopLength == 0  ->  loopLength = cols  :
+      636  getproperty "_-550")
+      637  ofs009e:
+      638  pushbyte 0
+      639  ofs00a0:
+      640  ifne ofs00b2
+      641  getlocal 4
+      642  iffalse ofs00b8
+      643  getlocal0
+      644  getlocal0
+      645  getproperty "_-1EN")
+      646  initproperty "_-550")
+  -> direction = int( _-05h(angle - 45) * loopLength / 360 )
+     (?_-7WD?.pcode:2414 pushbyte 45 | :2427 _-550 | :2440 pushshort 360)
+
+## 7. UNIT TYPE CONSTANTS  (?_-2ID?/?_-3Oi?.pcode:123-387)
+      123  public static const UNIT_VEHICLE_TANK1:int = 14;
+      125  public static const UNIT_VEHICLE_TANK2:int = 15;
+      127  public static const UNIT_VEHICLE_TANK3:int = 16;
+      143  public static const UNIT_AIR_CHOPPER1:int = 24;
+      145  public static const UNIT_AIR_CHOPPER2:int = 25;
+      147  public static const UNIT_AIR_PLANE1:int = 26;
+      149  public static const UNIT_AIR_PLANE2:int = 27;
+      151  public static const UNIT_AIR_PLANE3:int = 29;
+      251  public static const UNIT_T90TANK:int = 79;
+      255  public static const UNIT_T99TANK:int = 90;
+      257  public static const UNIT_T99TANKGOLDEN:int = 91;
+      259  public static const UNIT_T99TANKSUPEREND:int = 92;
+      275  public static const UNIT_LEVIATHAN_H1N1:int = 111;
+      281  public static const UNIT_LEVIATHAN_H1N1_GOLDEN:int = 138;
+      283  public static const UNIT_LEVIATHAN_H1N1_SUPEREND:int = 139;
+      285  public static const UNIT_HORSE_H1N1_GOLDEN:int = 140;
+      287  public static const UNIT_HORSE_H1N1_SUPEREND:int = 141;
+      301  public static const UNIT_HERO100:int = 1100;
+      303  public static const UNIT_HERO101:int = 1101;
+      305  public static const UNIT_HERO102:int = 1102;
+      307  public static const UNIT_HERO103:int = 1103;
+      309  public static const UNIT_HERO104:int = 1104;
+      311  public static const UNIT_HERO105:int = 1105;
+      313  public static const UNIT_HERO106:int = 1106;
+      315  public static const UNIT_HERO107:int = 1107;
+      317  public static const UNIT_HERO108:int = 1108;
+      319  public static const UNIT_HERO109:int = 1109;
+      321  public static const UNIT_HERO110:int = 1110;
+      323  public static const UNIT_HERO111:int = 1111;
+      325  public static const UNIT_HERO112:int = 1112;
+      327  public static const UNIT_HERO113:int = 1113;
+      329  public static const UNIT_HERO114:int = 1114;
+      331  public static const UNIT_HERO115:int = 1115;
+      333  public static const UNIT_HERO116:int = 1116;
+      335  public static const UNIT_HERO117:int = 1117;
+      337  public static const UNIT_HERO118:int = 1118;
+      339  public static const UNIT_HERO119:int = 1119;
+      341  public static const UNIT_HERO120:int = 1120;
+      343  public static const UNIT_HERO121:int = 1121;
+      345  public static const UNIT_HERO122:int = 1122;
+      347  public static const UNIT_HERO123:int = 1123;
+      349  public static const UNIT_HERO124:int = 1124;
+      351  public static const UNIT_HERO125:int = 1125;
+      353  public static const UNIT_HERO126:int = 1126;
+      355  public static const UNIT_HERO127:int = 1127;
+      357  public static const UNIT_HERO128:int = 1128;
+      359  public static const UNIT_HERO129:int = 1129;
+      361  public static const UNIT_HERO130:int = 1130;
+      363  public static const UNIT_HERO131:int = 1131;
+      365  public static const UNIT_HERO132:int = 1132;
+      367  public static const UNIT_HERO133:int = 1133;
+      369  public static const UNIT_HERO134:int = 1134;
+      371  public static const UNIT_HERO135:int = 1135;
+      373  public static const UNIT_HERO136:int = 1136;
+      375  public static const UNIT_HERO137:int = 1137;
+      377  public static const UNIT_HERO138:int = 1138;
+      379  public static const UNIT_HERO139:int = 1139;
+      381  public static const UNIT_HERO140:int = 1140;
+      383  public static const UNIT_HERO141:int = 1141;
+      387  public static const UNIT_HERO1:int = 28;
+  -> full table: data/unit-type-ids-named.csv (60 rows)
+
+## 8. FIELD-WRITE RULE (learned this block)
+A field may be READ by name and WRITTEN through another property.
+Example: count_tf / leftTime_tf are read with getproperty <name>,
+then written via  setproperty htmlText  (?_-3BT?/NPCDefActivePanel.pcode:1450-1467).
+=> 'setproperty <fieldname>' returning nothing is NOT evidence the field is absent.
