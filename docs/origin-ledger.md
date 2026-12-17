@@ -2,21 +2,23 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 21 أصلي · 8 مش متأكدين · 11 مننا** (المجموع 40).
+**العدد: 23 أصلي · 8 مش متأكدين · 11 مننا** (المجموع 42).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (21)
+## ✅ أصلي — من اللعبة (23)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
+| `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
 | `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
+| `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
@@ -59,10 +61,10 @@
 | `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
 | `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
 | `storage_start` | 12,000 | the server held it |
-| `unit_speed_interpretation` | maxSpeed بتتقري بكسل/ثانية — الكود بيضرب في ١ كل فريم على ٤٠ فريم فالرقم الخام (٤٠٠٠ بكسل/ث) بيعدّي الخريطة في ثانية | evidence/secnum-and-speed-factor.txt — مفيش معامل في الكود (SecNum تشويش · _-33h كود ميت · الخريطة scale 1.0) · البديل ×10 لو Move جوه _frame%4 |
+| `unit_speed_interpretation` | السرعة في الكود = maxSpeed × 40 بكسل/ث (Move كل فريم · حارس ثابت) — وإحنا بنستخدم سرعة معايَرة بصريًا على خريطة ٢٤×٢٤ | evidence/move-call-sites-and-target-finder.txt — Move مكان واحد ?_-6XM?:8936 · الحارس local13 ثابت · ٤٠٠٠ بكسل/ث بتعبر خريطتنا ١٥٣٦ بكسل في ٠.٣٨ث |
 | `war_college_gate` | blocks unit level-up until built | the sourced role is a 6-strategy research tree, not a building |
 | `wave_gold` | 150 per cleared wave | no reward column read yet |
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (40 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (42 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.

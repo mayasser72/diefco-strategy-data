@@ -1,0 +1,200 @@
+WHERE Move() IS CALLED, AND WHAT _-4V0() ACTUALLY IS
+source: client-42f5b7f9.swf (decompressed)
+pcode tree: /tmp/pcode/scripts/
+
+ANSWERS
+  1) Move() is called in EXACTLY ONE place in the whole client: ?-6XM?:8936, inside Tick(),
+     with a guard (local 13) that is a constant true -- local 13 is written once, at 6456.
+     So Move() runs once per Tick = 40 times per second.
+
+  2) _-4V0() does NOT move anything. It is the TARGET FINDER.
+     Its own slot table (29292-29360) declares: tempBuilding, tempDistance, tempAttackRange,
+     findUnit, tempTargetIndex, toSearchBuildings, buildingCanBeTarget, firstTargetIndex,
+     firstTargetPos, firstTargetBuilding, tempTargets, targetFinder.
+     Its body calls FindTargets (29628, 4 args) and FindUintTargets (29741, 2 args).
+     The _frame % 4 gate (7451) fires it every 4 frames = 10 Hz per unit, staggered by the
+     random seed int(Math.random()*40) at 689-697.
+
+  3) _speed is recomputed and consumed inside the same Move() call (written 12417-12427,
+     read 12996-13013). Nothing caches it for 4 frames.
+
+  => the step is maxSpeed per frame at 40 fps, i.e. maxSpeed * 40 px/s.
+
+
+==============================================================================
+1) Move() has EXACTLY ONE call site in all 3,122 pcode files -- ?-6XM?:8936
+  grep 'callproperty "Move"' over the whole tree -> 1 hit
+------------------------------------------------------------------------------
+?-2ID?/?_-6XM?.pcode:8933-8937
+  8933  getlocal 13
+  8934  iffalse ofs1b4c
+  8935  getlocal0
+  8936  callproperty Move, 0
+  8937  iffalse ofs1412
+  8938  getlex GLOBAL
+
+==============================================================================
+2) the guard on it (local 13) is a constant true: written ONCE, at 6456
+  ?-2ID?/?_-6XM?.pcode:6444-6457 (prologue) -- no other write to local 13 in the whole Tick body
+------------------------------------------------------------------------------
+  6444  pushfalse
+  6445  pushtrue
+  6446  swap
+  6447  jump ofs0011
+  6448  dup
+  6449  inclocal 6
+  6450  kill 12
+  6451  kill 6
+  6452  decrement
+  6453  declocal 3
+  6454  ofs0011:
+  6455  setlocal 12
+  6456  setlocal 13
+  6457  getlocal0
+  6458  pushscope
+
+==============================================================================
+3) _-4V0() is the TARGET FINDER, not a mover -- its slot table names it
+  ?-2ID?/?_-6XM?.pcode:29278 declaration, 29292-29360 slots
+------------------------------------------------------------------------------
+ 29278  private function §_-4V0§() : void
+ 29279  {
+ 29280  trait method 13,"_-4V0")
+ 29281  dispid 0
+ 29282  method
+ 29283  name null
+ 29284  flag NEED_ACTIVATION
+ 29285  returns void
+...
+ 29292  trait slot tempBuilding
+ 29293  slotid 1
+ 29294  type _-3qS
+ 29295  end ; trait
+ 29296  trait slot tempDistance
+ 29297  slotid 2
+ 29298  type int
+ 29299  end ; trait
+ 29300  trait slot tempAttackRange
+ 29301  slotid 3
+ 29302  type int
+ 29303  end ; trait
+ 29304  trait slot findUnit
+ 29305  slotid 4
+ 29306  type Boolean
+ 29307  end ; trait
+ 29308  trait slot tempTargetIndex
+ 29309  slotid 5
+ 29310  type int
+ 29311  end ; trait
+ 29312  trait slot toSearchBuildings
+ 29313  slotid 6
+ 29314  type Object
+ 29315  end ; trait
+ 29316  trait slot buildingCanBeTarget
+ 29317  slotid 7
+ 29318  type Boolean
+ 29319  end ; trait
+ 29320  trait slot firstTargetIndex
+ 29321  slotid 8
+ 29322  type int
+ 29323  end ; trait
+ 29324  trait slot firstTargetPos
+ 29325  slotid 9
+ 29326  type Point
+ 29327  end ; trait
+ 29328  trait slot firstTargetBuilding
+ 29329  slotid 10
+ 29330  type _-3qS
+ 29331  end ; trait
+ 29332  trait slot tempTargets
+
+==============================================================================
+4) _-4V0() calls FindTargets (4 args) and FindUintTargets (2 args)
+  ?-2ID?/?_-6XM?.pcode:29628 and :29741
+------------------------------------------------------------------------------
+ 29626  not
+ 29627  ofs01e7:
+ 29628  callproperty FindTargets, 4
+ 29629  coerce Array
+ 29630  setslot 11
+...
+ 29739  getscopeobject 1
+ 29740  getslot 3
+ 29741  callproperty FindUintTargets, 2
+ 29742  coerce _-6iu
+ 29743  setslot 14
+
+==============================================================================
+5) the % 4 gate that fires _-4V0()
+  ?-2ID?/?_-6XM?.pcode:7428-7459
+------------------------------------------------------------------------------
+  7428  getlex _-3Oi
+  7429  getproperty _-5iU
+  7430  ifne ofs0730
+  7431  pushbyte 4
+  7432  setlocal2
+  7433  getlocal 12
+  7434  dup
+  7435  iffalse ofs072c
+  7436  pop
+  7437  getlocal1
+  7438  convert_b
+  7439  ofs072c:
+  7440  iftrue ofs0751
+  7441  ofs0730:
+  7442  getlocal0
+  7443  getproperty 13,"_frame")
+  7444  ofs0734:
+  7445  callproperty Get, 0
+  7446  ofs0737:
+  7447  getlocal2
+  7448  getlocal 13
+  7449  iffalse ofs0741
+  7450  ofs073e:
+  7451  modulo
+  7452  ofs073f:
+  7453  pushbyte 0
+  7454  ofs0741:
+  7455  ifne ofs0751
+  7456  ofs0745:
+  7457  getlocal0
+  7458  callpropvoid 13,"_-4V0"), 0
+  7459  getlocal 13
+  7460  iffalse ofs076e
+
+==============================================================================
+6) _speed is written and read inside the SAME Move() call -- no 4-frame caching
+  ?-2ID?/?_-6XM?.pcode:12417-12427 (write) ... :12996-13013 (read + position update)
+------------------------------------------------------------------------------
+ 12417  getlocal0
+ 12418  getlocal0
+ 12419  getproperty _-1J0
+ 12420  getlocal 11
+ 12421  iftrue ofs013d
+ 12422  pushbyte 1
+ 12423  getlocal1
+ 12424  subtract
+ 12425  multiply
+ 12426  ofs013d:
+ 12427  initproperty _speed
+ 12428  getlocal0
+...
+ 12996  getlocal0
+ 12997  getlocal0
+ 12998  getproperty _x
+ 12999  getlocal 10
+ 13000  iffalse ofs05ac
+ 13001  getlex Math
+ 13002  getlocal0
+ 13003  getproperty _angle
+ 13004  getlocal0
+ 13005  getproperty 13,"PI180")
+ 13006  multiply
+ 13007  callproperty cos, 1
+ 13008  getlocal0
+ 13009  getproperty _speed
+ 13010  multiply
+ 13011  add
+ 13012  ofs05ac:
+ 13013  setproperty _x
+ 13014  getlocal 10

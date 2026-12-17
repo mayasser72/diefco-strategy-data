@@ -38,4 +38,6 @@ defense_mode_rules,لا تحريك وحدات · لا ترقية مبانى · �
 defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع
 npc_defense_req_level,مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء,ORIGINAL,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥
 roster_unit_stats,DPS الروستر محسوب من معادلة الكارت (بلا تحويل ×10/7) — الأرقام نفس أرقام armyData مستوى ٨,OUR_ADDITION,docs/analysis/roster-vs-engine.md — ١٧/١٧ وحدة: damage/clip/hp متطابقة مع armyData L8 · الفرق في المعادلة
-unit_speed_interpretation,maxSpeed بتتقري بكسل/ثانية — الكود بيضرب في ١ كل فريم على ٤٠ فريم فالرقم الخام (٤٠٠٠ بكسل/ث) بيعدّي الخريطة في ثانية,OUR_ADDITION,evidence/secnum-and-speed-factor.txt — مفيش معامل في الكود (SecNum تشويش · _-33h كود ميت · الخريطة scale 1.0) · البديل ×10 لو Move جوه _frame%4
+unit_speed_interpretation,السرعة في الكود = maxSpeed × 40 بكسل/ث (Move كل فريم · حارس ثابت) — وإحنا بنستخدم سرعة معايَرة بصريًا على خريطة ٢٤×٢٤,OUR_ADDITION,evidence/move-call-sites-and-target-finder.txt — Move مكان واحد ?_-6XM?:8936 · الحارس local13 ثابت · ٤٠٠٠ بكسل/ث بتعبر خريطتنا ١٥٣٦ بكسل في ٠.٣٨ث
+ai_retarget_rate,باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩,ORIGINAL,?_-6XM?:7451 · 689–697
+engine_periodic_check,الفحص الدوري للمحرك ٤ هرتز (_frame % 10),ORIGINAL,?_-3Oi?:22870–22874
