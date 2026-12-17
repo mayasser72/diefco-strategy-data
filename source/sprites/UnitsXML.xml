@@ -1,0 +1,842 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker http://texturepacker.com-->
+<!-- $TexturePacker:SmartUpdate:00dd79708b093364baf19676b2c1a8d9$ -->
+<TextureAtlas imagePath="Units.png">
+    <SubTexture name="Academy-top.1.damaged" x="1112" y="902" width="191" height="139"/>
+    <SubTexture name="Academy-top.1.destroyed" x="1396" y="891" width="197" height="114"/>
+    <SubTexture name="Academy-top.1" x="1663" y="883" width="202" height="143" frameX="-4" frameY="0" frameWidth="206" frameHeight="143"/>
+    <SubTexture name="Air_Mortar Tower-donghua (1)" x="416" y="1338" width="80" height="62" frameX="-2" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (10)" x="378" y="1175" width="76" height="62" frameX="-8" frameY="-17" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (11)" x="2" y="1639" width="74" height="64" frameX="-10" frameY="-14" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (12)" x="1438" y="1427" width="70" height="66" frameX="-12" frameY="-13" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (13)" x="1041" y="1104" width="70" height="70" frameX="-12" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (14)" x="1972" y="1286" width="74" height="70" frameX="-9" frameY="-12" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (15)" x="1227" y="1042" width="76" height="72" frameX="-8" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (16)" x="168" y="1313" width="80" height="72" frameX="-5" frameY="-10" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (17)" x="1313" y="755" width="82" height="70" frameX="-4" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (18)" x="1313" y="897" width="82" height="68" frameX="-3" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (19)" x="406" y="1532" width="78" height="64" frameX="-5" frameY="-13" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (2)" x="2" y="1456" width="80" height="62" frameX="-3" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (20)" x="313" y="1577" width="74" height="62" frameX="-5" frameY="-14" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (21)" x="80" y="1623" width="74" height="64" frameX="-7" frameY="-13" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (22)" x="407" y="1463" width="78" height="68" frameX="-4" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (23)" x="84" y="1355" width="80" height="70" frameX="-3" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (24)" x="865" y="932" width="78" height="72" frameX="-2" frameY="-11" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (25)" x="1227" y="1115" width="76" height="70" frameX="-2" frameY="-12" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (26)" x="1587" y="1321" width="74" height="68" frameX="-2" frameY="-13" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (27)" x="1971" y="1470" width="74" height="66" frameX="-2" frameY="-13" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (28)" x="327" y="1471" width="78" height="64" frameX="-1" frameY="-14" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (29)" x="83" y="1426" width="80" height="62" frameX="0" frameY="-17" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (3)" x="245" y="1474" width="78" height="62" frameX="-5" frameY="-15" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (30)" x="165" y="1386" width="80" height="62" frameX="-1" frameY="-17" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (31)" x="249" y="1350" width="80" height="62" frameX="-2" frameY="-17" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (32)" x="335" y="1291" width="80" height="62" frameX="-2" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (4)" x="1294" y="1344" width="74" height="60" frameX="-7" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (5)" x="1202" y="1345" width="74" height="58" frameX="-5" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (6)" x="246" y="1413" width="80" height="60" frameX="-3" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (7)" x="587" y="1314" width="82" height="62" frameX="-3" frameY="-15" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (8)" x="443" y="1275" width="82" height="62" frameX="-4" frameY="-16" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-donghua (9)" x="2" y="1393" width="80" height="62" frameX="-5" frameY="-17" frameWidth="100" frameHeight="100"/>
+    <SubTexture name="Air_Mortar Tower-top.1.damaged" x="377" y="1720" width="68" height="52" frameX="0" frameY="-11" frameWidth="80" frameHeight="80"/>
+    <SubTexture name="Air_Mortar Tower-top.1.destroyed" x="525" y="1371" width="57" height="37" frameX="-8" frameY="-23" frameWidth="75" frameHeight="75"/>
+    <SubTexture name="Air_Mortar Tower-top.1" x="1033" y="1548" width="36" height="36" frameX="-21" frameY="-27" frameWidth="80" frameHeight="80"/>
+    <SubTexture name="Airfield-top.1.damaged" x="381" y="2" width="378" height="217" frameX="-2" frameY="0" frameWidth="380" frameHeight="217"/>
+    <SubTexture name="Airfield-top.1.destroyed" x="760" y="2" width="378" height="206" frameX="-2" frameY="0" frameWidth="380" frameHeight="206"/>
+    <SubTexture name="Airfield-top.1" x="2" y="2" width="378" height="258" frameX="-2" frameY="0" frameWidth="380" frameHeight="258"/>
+    <SubTexture name="Barracks-top.1.damaged" x="1663" y="756" width="214" height="126" frameX="-1" frameY="0" frameWidth="216" frameHeight="126"/>
+    <SubTexture name="Barracks-top.1.destroyed" x="1132" y="429" width="218" height="126" frameX="-3" frameY="0" frameWidth="222" frameHeight="126"/>
+    <SubTexture name="Barracks-top.1" x="1663" y="615" width="214" height="140" frameX="-2" frameY="0" frameWidth="216" frameHeight="140"/>
+    <SubTexture name="Bunker-top.1.damaged" x="1002" y="453" width="121" height="90"/>
+    <SubTexture name="Bunker-top.1.destroyed" x="965" y="751" width="121" height="81"/>
+    <SubTexture name="Bunker-top.1" x="238" y="583" width="122" height="90"/>
+    <SubTexture name="Challenger (1)" x="238" y="674" width="122" height="58" frameX="-1" frameY="-14" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (10)" x="1594" y="927" width="68" height="80" frameX="-37" frameY="-5" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (11)" x="525" y="1409" width="56" height="80" frameX="-38" frameY="-5" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (12)" x="254" y="1269" width="80" height="80" frameX="-20" frameY="-7" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (13)" x="1663" y="1231" width="108" height="70" frameX="-9" frameY="-14" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (14)" x="239" y="418" width="126" height="52" frameX="-2" frameY="-25" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (15)" x="239" y="261" width="128" height="48" frameX="-2" frameY="-21" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (16)" x="238" y="526" width="124" height="56" frameX="0" frameY="-15" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (2)" x="747" y="1339" width="84" height="74" frameX="-14" frameY="-9" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (3)" x="690" y="978" width="58" height="76" frameX="-33" frameY="-9" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (4)" x="749" y="1147" width="96" height="68" frameX="-18" frameY="-12" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (5)" x="481" y="696" width="118" height="60" frameX="-7" frameY="-14" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (6)" x="618" y="409" width="128" height="50" frameX="-1" frameY="-18" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (7)" x="239" y="310" width="128" height="44" frameX="0" frameY="-22" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (8)" x="239" y="355" width="126" height="62" frameX="-3" frameY="-17" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger (9)" x="1772" y="1231" width="92" height="78" frameX="-27" frameY="-7" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Challenger.dead" x="1865" y="1286" width="106" height="58" frameX="-10" frameY="-14" frameWidth="134" frameHeight="88"/>
+    <SubTexture name="Command Center-top.1" x="381" y="220" width="236" height="222" frameX="-4" frameY="0" frameWidth="240" frameHeight="224"/>
+    <SubTexture name="Command Center-top.2" x="366" y="443" width="234" height="252" frameX="-5" frameY="0" frameWidth="240" frameHeight="254"/>
+    <SubTexture name="Command Center-top.3" x="760" y="209" width="241" height="253" frameX="-5" frameY="0" frameWidth="247" frameHeight="255"/>
+    <SubTexture name="Command Center-top.4" x="2" y="433" width="235" height="298" frameX="-2" frameY="0" frameWidth="241" frameHeight="298"/>
+    <SubTexture name="Command Center-top.5" x="1139" y="176" width="256" height="252" frameX="-3" frameY="0" frameWidth="264" frameHeight="252"/>
+    <SubTexture name="Command Center-top.damaged" x="1139" y="2" width="266" height="173"/>
+    <SubTexture name="Command Center-top.destroyed" x="1396" y="259" width="229" height="127"/>
+    <SubTexture name="Flamethrower (1)" x="1518" y="1810" width="42" height="41" frameX="-11" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (10)" x="1429" y="1646" width="32" height="43" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (11)" x="1709" y="1933" width="36" height="39" frameX="-10" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (12)" x="1734" y="1680" width="44" height="39" frameX="-3" frameY="-6" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (13)" x="1346" y="1814" width="38" height="43" frameX="-8" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (14)" x="1362" y="1902" width="34" height="43" frameX="-14" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (15)" x="1520" y="1896" width="40" height="41" frameX="-12" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (16)" x="1154" y="1617" width="46" height="39" frameX="-11" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (17)" x="1783" y="1664" width="44" height="39" frameX="-11" frameY="-6" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (18)" x="1363" y="1726" width="32" height="43" frameX="-11" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (19)" x="1571" y="1936" width="36" height="41" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (2)" x="1676" y="1935" width="32" height="41" frameX="-12" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (20)" x="1105" y="1617" width="48" height="39" frameX="-2" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (21)" x="1202" y="1928" width="42" height="43" frameX="-6" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (22)" x="1078" y="1913" width="34" height="45" frameX="-13" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (23)" x="932" y="1989" width="40" height="45" frameX="-12" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (24)" x="1056" y="1617" width="48" height="39" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (25)" x="1992" y="1801" width="42" height="37" frameX="-12" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (26)" x="1652" y="1977" width="32" height="41" frameX="-11" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (27)" x="1853" y="1904" width="34" height="39" frameX="-12" frameY="-9" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (28)" x="1566" y="1735" width="44" height="39" frameX="-3" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (29)" x="1317" y="1858" width="38" height="43" frameX="-8" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (3)" x="1598" y="1894" width="36" height="41" frameX="-10" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (30)" x="1346" y="1946" width="34" height="43" frameX="-12" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (31)" x="1492" y="1938" width="40" height="41" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (32)" x="1687" y="1676" width="46" height="37" frameX="-11" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (33)" x="1479" y="1854" width="42" height="41" frameX="-11" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (34)" x="1399" y="1990" width="32" height="43" frameX="-11" frameY="-6" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (35)" x="1899" y="1853" width="38" height="39" frameX="-11" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (36)" x="1097" y="2005" width="46" height="41" frameX="-4" frameY="-6" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (37)" x="1113" y="1703" width="38" height="45" frameX="-8" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (38)" x="1048" y="1960" width="34" height="45" frameX="-12" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (39)" x="1276" y="1859" width="40" height="43" frameX="-10" frameY="-5" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (4)" x="1503" y="1643" width="44" height="41" frameX="-3" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (40)" x="611" y="1876" width="46" height="41" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (5)" x="1694" y="1800" width="40" height="39" frameX="-7" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (6)" x="1635" y="1893" width="34" height="41" frameX="-13" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (7)" x="1522" y="1852" width="40" height="41" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (8)" x="1476" y="1726" width="46" height="41" frameX="-10" frameY="-7" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower (9)" x="1992" y="1723" width="42" height="39" frameX="-11" frameY="-8" frameWidth="74" frameHeight="57"/>
+    <SubTexture name="Flamethrower.dead" x="316" y="1889" width="51" height="29" frameX="-1" frameY="-3" frameWidth="63" frameHeight="35"/>
+    <SubTexture name="Go-Go Bar-top.1.damaged" x="1878" y="718" width="151" height="142" frameX="-2" frameY="0" frameWidth="153" frameHeight="142"/>
+    <SubTexture name="Go-Go Bar-top.1.destroyed" x="601" y="678" width="148" height="97" frameX="-2" frameY="0" frameWidth="150" frameHeight="97"/>
+    <SubTexture name="Go-Go Bar-top.1" x="1896" y="2" width="150" height="178" frameX="-1" frameY="0" frameWidth="152" frameHeight="178"/>
+    <SubTexture name="GoldMegaTank (1)" x="2" y="988" width="101" height="74" frameX="-39" frameY="-19" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (10)" x="1784" y="1585" width="55" height="78" frameX="-50" frameY="-3" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (11)" x="1603" y="783" width="59" height="78" frameX="-46" frameY="-4" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (12)" x="292" y="1131" width="85" height="78" frameX="-39" frameY="-6" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (13)" x="2" y="864" width="105" height="70" frameX="-38" frameY="-13" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (14)" x="355" y="840" width="115" height="54" frameX="-39" frameY="-26" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (15)" x="589" y="884" width="115" height="52" frameX="-40" frameY="-25" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (16)" x="106" y="946" width="101" height="74" frameX="-39" frameY="-19" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (2)" x="88" y="1215" width="83" height="78" frameX="-41" frameY="-20" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (3)" x="977" y="1519" width="55" height="76" frameX="-49" frameY="-22" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (4)" x="1509" y="1216" width="77" height="78" frameX="-35" frameY="-20" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (5)" x="1865" y="1345" width="105" height="72" frameX="-13" frameY="-21" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (6)" x="237" y="810" width="117" height="58" frameX="0" frameY="-23" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (7)" x="1396" y="1146" width="113" height="52" frameX="0" frameY="-25" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (8)" x="355" y="777" width="117" height="62" frameX="-1" frameY="-20" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="GoldMegaTank (9)" x="1304" y="966" width="91" height="78" frameX="-24" frameY="-6" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Gun Turret-donghua (1)" x="631" y="1719" width="44" height="32" frameX="-33" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (10)" x="1072" y="1500" width="50" height="26" frameX="-21" frameY="-7" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (11)" x="568" y="1727" width="52" height="24" frameX="-19" frameY="-8" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (12)" x="446" y="1751" width="54" height="24" frameX="-17" frameY="-8" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (13)" x="931" y="1799" width="52" height="22" frameX="-17" frameY="-10" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (14)" x="654" y="1752" width="52" height="22" frameX="-17" frameY="-10" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (15)" x="337" y="1867" width="50" height="20" frameX="-19" frameY="-11" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (16)" x="984" y="1799" width="46" height="22" frameX="-23" frameY="-9" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (17)" x="1582" y="2020" width="42" height="26" frameX="-26" frameY="-5" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (18)" x="1221" y="2018" width="36" height="28" frameX="-31" frameY="-3" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (19)" x="1507" y="1614" width="32" height="28" frameX="-34" frameY="-2" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (2)" x="1591" y="1775" width="38" height="34" frameX="-35" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (20)" x="1540" y="1614" width="30" height="28" frameX="-35" frameY="-1" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (21)" x="1521" y="1585" width="30" height="28" frameX="-35" frameY="-1" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (22)" x="1488" y="1585" width="32" height="28" frameX="-34" frameY="-2" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (23)" x="1625" y="2020" width="38" height="26" frameX="-32" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (24)" x="1611" y="1747" width="44" height="26" frameX="-31" frameY="-5" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (25)" x="749" y="1967" width="48" height="24" frameX="-31" frameY="-7" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (26)" x="601" y="1752" width="52" height="22" frameX="-30" frameY="-9" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (27)" x="631" y="1696" width="54" height="22" frameX="-30" frameY="-9" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (28)" x="646" y="1968" width="52" height="24" frameX="-32" frameY="-8" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (29)" x="593" y="1968" width="52" height="24" frameX="-32" frameY="-8" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (3)" x="1105" y="1548" width="32" height="36" frameX="-35" frameY="-3" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (30)" x="1552" y="1585" width="50" height="26" frameX="-33" frameY="-6" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (31)" x="229" y="1890" width="48" height="28" frameX="-33" frameY="-5" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (32)" x="1661" y="1714" width="44" height="32" frameX="-33" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (4)" x="1169" y="1548" width="30" height="36" frameX="-37" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (5)" x="925" y="1618" width="30" height="38" frameX="-36" frameY="-3" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (6)" x="1138" y="1548" width="30" height="36" frameX="-36" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (7)" x="1070" y="1548" width="34" height="36" frameX="-34" frameY="-3" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (8)" x="1550" y="1775" width="40" height="34" frameX="-30" frameY="-4" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-donghua (9)" x="368" y="1888" width="46" height="30" frameX="-25" frameY="-6" frameWidth="86" frameHeight="50"/>
+    <SubTexture name="Gun Turret-top.1.damaged" x="919" y="1966" width="51" height="22" frameX="-1" frameY="0" frameWidth="53" frameHeight="22"/>
+    <SubTexture name="Gun Turret-top.1.destroyed" x="761" y="1664" width="47" height="38" frameX="-1" frameY="0" frameWidth="51" frameHeight="38"/>
+    <SubTexture name="Gun Turret-top.1" x="1652" y="1595" width="50" height="34"/>
+    <SubTexture name="Heavy Gunner (1)" x="1414" y="1943" width="40" height="42" frameX="-13" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (10)" x="1474" y="1769" width="32" height="42" frameX="-13" frameY="-11" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (11)" x="809" y="1664" width="44" height="38" frameX="-6" frameY="-10" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (12)" x="1616" y="1706" width="44" height="40" frameX="-7" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (13)" x="1144" y="2000" width="38" height="44" frameX="-14" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (14)" x="1165" y="1794" width="36" height="44" frameX="-19" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (15)" x="1571" y="1694" width="44" height="40" frameX="-18" frameY="-10" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (16)" x="1824" y="1740" width="42" height="40" frameX="-18" frameY="-11" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (17)" x="1146" y="1840" width="36" height="44" frameX="-15" frameY="-10" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (18)" x="1202" y="1772" width="34" height="44" frameX="-11" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (19)" x="1736" y="1639" width="46" height="40" frameX="-6" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (2)" x="989" y="1869" width="34" height="46" frameX="-14" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (20)" x="284" y="1846" width="52" height="42" frameX="-7" frameY="-6" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (21)" x="965" y="1822" width="42" height="46" frameX="-14" frameY="-5" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (22)" x="698" y="1993" width="38" height="48" frameX="-17" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (23)" x="309" y="1037" width="44" height="46" frameX="-18" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (24)" x="1393" y="1857" width="44" height="42" frameX="-16" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (25)" x="1432" y="1986" width="36" height="42" frameX="-16" frameY="-12" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (26)" x="1441" y="1769" width="32" height="42" frameX="-14" frameY="-12" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (27)" x="884" y="1618" width="40" height="38" frameX="-7" frameY="-11" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (28)" x="1689" y="1635" width="46" height="40" frameX="-6" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (29)" x="1440" y="1899" width="38" height="42" frameX="-14" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (3)" x="1126" y="1795" width="38" height="44" frameX="-9" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (30)" x="1116" y="1955" width="38" height="44" frameX="-17" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (31)" x="1294" y="1647" width="46" height="42" frameX="-17" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (32)" x="1906" y="1700" width="42" height="40" frameX="-18" frameY="-11" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (33)" x="1113" y="1910" width="38" height="44" frameX="-13" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (34)" x="1183" y="1839" width="34" height="44" frameX="-12" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (35)" x="1294" y="1606" width="50" height="40" frameX="-6" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (36)" x="196" y="1838" width="52" height="42" frameX="-6" frameY="-6" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (37)" x="659" y="1993" width="38" height="48" frameX="-14" frameY="-5" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (38)" x="679" y="1918" width="38" height="48" frameX="-17" frameY="-6" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (39)" x="1101" y="1865" width="44" height="44" frameX="-17" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (4)" x="1397" y="1900" width="42" height="42" frameX="-6" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (40)" x="1432" y="1813" width="42" height="42" frameX="-17" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (5)" x="1469" y="1985" width="36" height="42" frameX="-14" frameY="-7" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (6)" x="1441" y="1726" width="34" height="42" frameX="-16" frameY="-8" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (7)" x="1394" y="1770" width="46" height="42" frameX="-13" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (8)" x="1385" y="1814" width="46" height="42" frameX="-13" frameY="-9" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner (9)" x="1455" y="1942" width="36" height="42" frameX="-14" frameY="-11" frameWidth="74" frameHeight="62"/>
+    <SubTexture name="Heavy Gunner.dead" x="477" y="1974" width="43" height="19" frameX="0" frameY="-6" frameWidth="47" frameHeight="31"/>
+    <SubTexture name="Hercules (1)" x="411" y="1401" width="79" height="61" frameX="-14" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (10)" x="726" y="1541" width="69" height="61" frameX="-6" frameY="-28" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (11)" x="2" y="1851" width="67" height="59" frameX="0" frameY="-28" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (12)" x="1366" y="1408" width="71" height="57" frameX="0" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (13)" x="832" y="1402" width="73" height="63" frameX="0" frameY="-20" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (14)" x="2" y="1787" width="71" height="63" frameX="-8" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (15)" x="2" y="1519" width="79" height="61" frameX="-18" frameY="-26" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (16)" x="1971" y="1357" width="75" height="57" frameX="-16" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (17)" x="1034" y="1244" width="77" height="61" frameX="-16" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (18)" x="927" y="1384" width="73" height="63" frameX="-8" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (19)" x="74" y="1733" width="71" height="63" frameX="0" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (2)" x="1369" y="1344" width="71" height="63" frameX="-6" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (20)" x="1718" y="1535" width="65" height="61" frameX="0" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (21)" x="1652" y="1531" width="65" height="63" frameX="0" frameY="-22" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (22)" x="1653" y="1469" width="71" height="61" frameX="-4" frameY="-21" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (23)" x="2" y="1581" width="77" height="57" frameX="-13" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (24)" x="82" y="1565" width="77" height="57" frameX="-15" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (25)" x="663" y="1397" width="77" height="59" frameX="-19" frameY="-30" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (26)" x="388" y="1597" width="73" height="59" frameX="-7" frameY="-30" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (27)" x="741" y="1414" width="73" height="61" frameX="0" frameY="-29" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (28)" x="1294" y="1463" width="71" height="55" frameX="0" frameY="-26" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (29)" x="1840" y="1542" width="65" height="61" frameX="0" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (3)" x="652" y="1581" width="69" height="61" frameX="0" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (30)" x="582" y="1546" width="69" height="61" frameX="-8" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (31)" x="313" y="1640" width="73" height="57" frameX="-19" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (32)" x="1587" y="1261" width="75" height="59" frameX="-18" frameY="-26" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (33)" x="1509" y="1357" width="77" height="59" frameX="-13" frameY="-26" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (34)" x="1581" y="1458" width="71" height="61" frameX="-6" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (35)" x="656" y="1519" width="69" height="61" frameX="0" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (36)" x="1971" y="1537" width="65" height="59" frameX="0" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (37)" x="1441" y="1365" width="67" height="61" frameX="0" frameY="-22" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (38)" x="1294" y="1405" width="71" height="57" frameX="-6" frameY="-25" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (39)" x="1587" y="1199" width="75" height="61" frameX="-16" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (4)" x="1840" y="1604" width="65" height="59" frameX="0" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (40)" x="582" y="1486" width="73" height="59" frameX="-13" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (5)" x="74" y="1797" width="67" height="61" frameX="0" frameY="-22" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (6)" x="1187" y="1404" width="71" height="59" frameX="-6" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (7)" x="1509" y="1295" width="77" height="61" frameX="-16" frameY="-23" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (8)" x="582" y="1426" width="77" height="59" frameX="-14" frameY="-24" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules (9)" x="660" y="1457" width="73" height="61" frameX="-16" frameY="-28" frameWidth="115" frameHeight="107"/>
+    <SubTexture name="Hercules.dead" x="284" y="1761" width="67" height="37" frameX="-16" frameY="-25" frameWidth="87" frameHeight="65"/>
+    <SubTexture name="Humvee (1)" x="155" y="1687" width="72" height="51" frameX="-5" frameY="-21" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (10)" x="686" y="1244" width="60" height="57" frameX="-11" frameY="-14" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (11)" x="446" y="1776" width="50" height="57" frameX="-15" frameY="-13" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (12)" x="1725" y="1477" width="66" height="57" frameX="-7" frameY="-15" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (13)" x="235" y="1643" width="72" height="57" frameX="-5" frameY="-15" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (14)" x="1437" y="1494" width="70" height="53" frameX="-6" frameY="-16" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (15)" x="1906" y="1518" width="64" height="49" frameX="-8" frameY="-18" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (16)" x="1095" y="1407" width="70" height="51" frameX="-7" frameY="-19" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (2)" x="1906" y="1568" width="64" height="49" frameX="-9" frameY="-23" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (3)" x="755" y="1918" width="50" height="47" frameX="-14" frameY="-22" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (4)" x="1333" y="661" width="62" height="51" frameX="-10" frameY="-21" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (5)" x="228" y="1701" width="68" height="51" frameX="-8" frameY="-21" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (6)" x="146" y="1739" width="68" height="49" frameX="-8" frameY="-20" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (7)" x="1906" y="1618" width="64" height="47" frameX="-7" frameY="-19" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (8)" x="1508" y="1531" width="70" height="53" frameX="-6" frameY="-17" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee (9)" x="1366" y="1466" width="70" height="57" frameX="-6" frameY="-15" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Humvee.dead" x="1333" y="713" width="62" height="41" frameX="-14" frameY="-30" frameWidth="84" frameHeight="79"/>
+    <SubTexture name="Jackrabbit (1)" x="77" y="1688" width="72" height="44" frameX="-3" frameY="-12" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (10)" x="651" y="1643" width="54" height="52" frameX="-13" frameY="-7" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (11)" x="316" y="927" width="38" height="54" frameX="-23" frameY="-6" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (12)" x="525" y="1558" width="56" height="50" frameX="-15" frameY="-8" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (13)" x="215" y="1753" width="68" height="46" frameX="-6" frameY="-10" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (14)" x="243" y="1537" width="78" height="38" frameX="0" frameY="-13" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (15)" x="670" y="1360" width="76" height="36" frameX="-1" frameY="-13" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (16)" x="1112" y="1364" width="74" height="42" frameX="-3" frameY="-13" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (2)" x="462" y="1614" width="56" height="50" frameX="-14" frameY="-8" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (3)" x="195" y="1995" width="38" height="50" frameX="-22" frameY="-6" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (4)" x="525" y="1609" width="56" height="50" frameX="-12" frameY="-8" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (5)" x="906" y="1448" width="70" height="44" frameX="-7" frameY="-11" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (6)" x="82" y="1526" width="78" height="38" frameX="-6" frameY="-14" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (7)" x="83" y="1489" width="80" height="36" frameX="-5" frameY="-13" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (8)" x="324" y="1536" width="78" height="40" frameX="-6" frameY="-12" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit (9)" x="1001" y="1434" width="70" height="44" frameX="-7" frameY="-10" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Jackrabbit.dead" x="146" y="1789" width="68" height="40" frameX="-8" frameY="-15" frameWidth="90" frameHeight="62"/>
+    <SubTexture name="Junkyard-top.1.damaged" x="2" y="261" width="236" height="171" frameX="-1" frameY="0" frameWidth="240" frameHeight="173"/>
+    <SubTexture name="Junkyard-top.1.destroyed" x="2" y="732" width="234" height="131" frameX="-1" frameY="0" frameWidth="244" frameHeight="135"/>
+    <SubTexture name="Junkyard-top.1" x="1663" y="183" width="230" height="207" frameX="-2" frameY="0" frameWidth="232" frameHeight="207"/>
+    <SubTexture name="Light Mine-donghua (1)" x="747" y="450" width="12" height="40" frameX="0" frameY="-4" frameWidth="14" frameHeight="44"/>
+    <SubTexture name="Light Mine-donghua (2)" x="747" y="409" width="12" height="40" frameX="0" frameY="-4" frameWidth="14" frameHeight="44"/>
+    <SubTexture name="Light Mine-top.1" x="1839" y="1200" width="25" height="15" frameX="-1" frameY="-1" frameWidth="29" frameHeight="17"/>
+    <SubTexture name="Light Mine-top.2" x="940" y="1599" width="27" height="17" frameX="-1" frameY="0" frameWidth="29" frameHeight="17"/>
+    <SubTexture name="Light Mine-top.3" x="559" y="940" width="29" height="17"/>
+    <SubTexture name="Light Mine-top.4" x="1839" y="1182" width="25" height="17" frameX="-1" frameY="0" frameWidth="29" frameHeight="17"/>
+    <SubTexture name="Light Mine-top.5" x="1441" y="1344" width="27" height="17" frameX="-1" frameY="0" frameWidth="29" frameHeight="17"/>
+    <SubTexture name="Light Mine-top.destroyed" x="1405" y="176" width="0" height="0" frameX="0" frameY="0" frameWidth="29" frameHeight="17"/>
+    <SubTexture name="Medic.v2 (1)" x="1670" y="1893" width="32" height="41" frameX="-1" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (10)" x="1887" y="1971" width="32" height="35" frameX="-1" frameY="-8" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (11)" x="1927" y="1913" width="34" height="37" frameX="0" frameY="-5" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (12)" x="1938" y="1873" width="34" height="39" frameX="0" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (13)" x="1600" y="1810" width="34" height="41" frameX="0" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (14)" x="1563" y="1852" width="36" height="41" frameX="-4" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (15)" x="1617" y="1978" width="34" height="41" frameX="-5" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (16)" x="1839" y="1142" width="26" height="39" frameX="-8" frameY="-7" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (17)" x="1752" y="1597" width="30" height="41" frameX="-4" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (18)" x="1989" y="1839" width="34" height="39" frameX="0" frameY="-7" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (19)" x="1735" y="1822" width="36" height="39" frameX="0" frameY="-5" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (2)" x="1600" y="1852" width="34" height="41" frameX="-1" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (20)" x="1735" y="1782" width="40" height="39" frameX="0" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (21)" x="1286" y="1903" width="38" height="43" frameX="0" frameY="-2" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (22)" x="1166" y="1657" width="34" height="45" frameX="-3" frameY="-2" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (23)" x="1245" y="1905" width="40" height="43" frameX="-3" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (24)" x="1823" y="1973" width="32" height="39" frameX="-8" frameY="-5" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (25)" x="1790" y="1976" width="32" height="39" frameX="-4" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (26)" x="1630" y="1774" width="32" height="35" frameX="-2" frameY="-8" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (27)" x="1856" y="1984" width="30" height="37" frameX="0" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (28)" x="1781" y="1898" width="34" height="39" frameX="0" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (29)" x="1561" y="1894" width="36" height="41" frameX="0" frameY="-2" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (3)" x="1643" y="1935" width="32" height="41" frameX="-2" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (30)" x="1608" y="1936" width="34" height="41" frameX="-4" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (31)" x="1873" y="1664" width="32" height="41" frameX="-7" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (32)" x="1856" y="1944" width="30" height="39" frameX="-6" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (33)" x="1685" y="1977" width="36" height="39" frameX="-2" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (34)" x="1888" y="1933" width="32" height="37" frameX="-1" frameY="-7" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (35)" x="1816" y="1859" width="38" height="37" frameX="0" frameY="-6" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (36)" x="1906" y="1741" width="42" height="39" frameX="0" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (37)" x="1085" y="1749" width="38" height="45" frameX="0" frameY="-1" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (38)" x="930" y="1824" width="34" height="47" frameX="-4" frameY="0" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (39)" x="973" y="509" width="28" height="43" frameX="-7" frameY="-2" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (4)" x="1663" y="1774" width="30" height="41" frameX="-2" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (40)" x="1746" y="1933" width="34" height="39" frameX="-5" frameY="-5" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (5)" x="1892" y="1893" width="34" height="39" frameX="-4" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (6)" x="1545" y="1980" width="36" height="41" frameX="-2" frameY="-3" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (7)" x="1873" y="1706" width="32" height="41" frameX="-2" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (8)" x="1792" y="1742" width="30" height="41" frameX="-1" frameY="-4" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2 (9)" x="1480" y="1241" width="28" height="39" frameX="-4" frameY="-7" frameWidth="50" frameHeight="49"/>
+    <SubTexture name="Medic.v2.dead" x="1033" y="1527" width="35" height="20" frameX="-3" frameY="-6" frameWidth="45" frameHeight="30"/>
+    <SubTexture name="Mega Tank (1)" x="237" y="733" width="117" height="76" frameX="-26" frameY="-21" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (10)" x="2" y="1190" width="85" height="82" frameX="-34" frameY="-10" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (11)" x="2" y="1704" width="71" height="82" frameX="-37" frameY="-9" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (12)" x="588" y="1170" width="97" height="82" frameX="-28" frameY="-11" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (13)" x="944" y="908" width="121" height="72" frameX="-24" frameY="-19" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (14)" x="1002" y="272" width="131" height="58" frameX="-25" frameY="-29" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (15)" x="1002" y="331" width="131" height="54" frameX="-26" frameY="-28" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (16)" x="1002" y="386" width="129" height="66" frameX="-24" frameY="-23" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (2)" x="1304" y="1045" width="91" height="78" frameX="-31" frameY="-20" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (3)" x="815" y="1466" width="69" height="76" frameX="-41" frameY="-22" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (4)" x="850" y="1076" width="93" height="78" frameX="-29" frameY="-20" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (5)" x="944" y="833" width="121" height="74" frameX="-8" frameY="-22" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (6)" x="618" y="348" width="129" height="60" frameX="0" frameY="-26" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (7)" x="238" y="471" width="125" height="54" frameX="0" frameY="-29" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (8)" x="1002" y="209" width="131" height="62" frameX="0" frameY="-26" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank (9)" x="481" y="757" width="117" height="76" frameX="-11" frameY="-16" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Mega Tank.dead" x="1112" y="1124" width="93" height="54" frameX="-34" frameY="-35" frameWidth="169" frameHeight="98"/>
+    <SubTexture name="Metal Factory-donghua (1)" x="362" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (10)" x="2" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (11)" x="406" y="1773" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (12)" x="485" y="1538" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (13)" x="402" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (2)" x="322" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (3)" x="282" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (4)" x="242" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (5)" x="202" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (6)" x="162" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (7)" x="122" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (8)" x="82" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-donghua (9)" x="42" y="1919" width="39" height="75"/>
+    <SubTexture name="Metal Factory-top.1.damaged" x="108" y="864" width="104" height="81" frameX="-1" frameY="0" frameWidth="108" frameHeight="81"/>
+    <SubTexture name="Metal Factory-top.1.destroyed" x="355" y="895" width="102" height="61" frameX="-2" frameY="0" frameWidth="106" frameHeight="61"/>
+    <SubTexture name="Metal Factory-top.1" x="599" y="776" width="115" height="107"/>
+    <SubTexture name="Metal Storage-top.1.damaged" x="750" y="932" width="114" height="87" frameX="-2" frameY="0" frameWidth="116" frameHeight="87"/>
+    <SubTexture name="Metal Storage-top.1.destroyed" x="473" y="834" width="115" height="76" frameX="-2" frameY="0" frameWidth="117" frameHeight="76"/>
+    <SubTexture name="Metal Storage-top.1" x="361" y="696" width="119" height="80" frameX="-2" frameY="0" frameWidth="121" frameHeight="82"/>
+    <SubTexture name="Mine Factory-top.1.damaged" x="601" y="568" width="150" height="109"/>
+    <SubTexture name="Mine Factory-top.1.destroyed" x="1878" y="861" width="151" height="99"/>
+    <SubTexture name="Mine Factory-top.1" x="1894" y="296" width="152" height="123" frameX="0" frameY="0" frameWidth="152" frameHeight="127"/>
+    <SubTexture name="Mortar Tower-donghua (1)" x="895" y="1799" width="35" height="24" frameX="-8" frameY="-7" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (10)" x="1707" y="1866" width="35" height="26" frameX="-5" frameY="-6" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (11)" x="851" y="1543" width="33" height="26" frameX="-6" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (12)" x="559" y="911" width="29" height="28" frameX="-9" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (13)" x="497" y="1367" width="27" height="28" frameX="-10" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (14)" x="491" y="1456" width="33" height="28" frameX="-6" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (15)" x="1471" y="1614" width="35" height="28" frameX="-4" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (16)" x="1435" y="1614" width="35" height="28" frameX="-4" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (17)" x="1183" y="2018" width="37" height="28" frameX="-2" frameY="-3" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (18)" x="1656" y="1747" width="37" height="26" frameX="-3" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (19)" x="845" y="1966" width="37" height="24" frameX="-3" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (2)" x="859" y="1799" width="35" height="24" frameX="-8" frameY="-7" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (20)" x="971" y="1965" width="35" height="22" frameX="-5" frameY="-6" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (21)" x="1031" y="1798" width="35" height="22" frameX="-5" frameY="-6" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (22)" x="707" y="1800" width="37" height="24" frameX="-5" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (23)" x="1664" y="2019" width="35" height="26" frameX="-7" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (24)" x="278" y="1890" width="37" height="28" frameX="-6" frameY="-3" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (25)" x="1258" y="2016" width="35" height="28" frameX="-7" frameY="-3" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (26)" x="491" y="1425" width="33" height="30" frameX="-7" frameY="-2" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (27)" x="557" y="1040" width="31" height="28" frameX="-7" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (28)" x="497" y="1396" width="27" height="28" frameX="-9" frameY="-4" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (29)" x="557" y="1069" width="31" height="26" frameX="-7" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (3)" x="821" y="1799" width="37" height="24" frameX="-6" frameY="-7" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (30)" x="851" y="1570" width="33" height="26" frameX="-7" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (31)" x="1743" y="1866" width="35" height="26" frameX="-7" frameY="-5" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (32)" x="883" y="1966" width="35" height="24" frameX="-8" frameY="-7" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (4)" x="1007" y="1962" width="35" height="22" frameX="-6" frameY="-8" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (5)" x="1069" y="1527" width="35" height="20" frameX="-6" frameY="-9" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (6)" x="1067" y="1796" width="35" height="22" frameX="-6" frameY="-8" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (7)" x="783" y="1799" width="37" height="24" frameX="-4" frameY="-7" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (8)" x="745" y="1800" width="37" height="24" frameX="-3" frameY="-8" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-donghua (9)" x="1700" y="2017" width="35" height="26" frameX="-4" frameY="-6" frameWidth="47" frameHeight="36"/>
+    <SubTexture name="Mortar Tower-top.1.damaged" x="1971" y="1597" width="65" height="34"/>
+    <SubTexture name="Mortar Tower-top.1.destroyed" x="885" y="1532" width="56" height="23"/>
+    <SubTexture name="Mortar Tower-top.1" x="1906" y="1819" width="41" height="33"/>
+    <SubTexture name="Oil Pump-donghua (1)" x="749" y="1020" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (2)" x="456" y="1038" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (3)" x="589" y="937" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (4)" x="2" y="1063" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (5)" x="104" y="1021" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (6)" x="208" y="1000" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (7)" x="355" y="957" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-donghua (8)" x="458" y="911" width="100" height="126" frameX="0" frameY="-1" frameWidth="100" frameHeight="128"/>
+    <SubTexture name="Oil Pump-top.1.damaged" x="1663" y="1302" width="106" height="101"/>
+    <SubTexture name="Oil Pump-top.1.destroyed" x="213" y="869" width="102" height="72" frameX="-1" frameY="0" frameWidth="106" frameHeight="72"/>
+    <SubTexture name="Oil Storage-top.1.damaged" x="965" y="653" width="146" height="97"/>
+    <SubTexture name="Oil Storage-top.1.destroyed" x="973" y="553" width="150" height="99"/>
+    <SubTexture name="Oil Storage-top.1" x="618" y="220" width="138" height="127"/>
+    <SubTexture name="Paladin (1)" x="1294" y="1286" width="90" height="57" frameX="-5" frameY="-15" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (10)" x="1587" y="1390" width="74" height="67" frameX="-11" frameY="-5" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (11)" x="525" y="1490" width="56" height="67" frameX="-19" frameY="-4" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (12)" x="1333" y="593" width="62" height="67" frameX="-17" frameY="-4" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (13)" x="1298" y="1224" width="90" height="61" frameX="-5" frameY="-10" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (14)" x="588" y="1120" width="98" height="49" frameX="-3" frameY="-17" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (15)" x="944" y="1133" width="96" height="49" frameX="-3" frameY="-18" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (16)" x="1389" y="1241" width="90" height="57" frameX="-4" frameY="-15" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (2)" x="330" y="1354" width="80" height="61" frameX="-10" frameY="-12" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (3)" x="885" y="1556" width="54" height="61" frameX="-19" frameY="-13" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (4)" x="164" y="1505" width="78" height="59" frameX="-8" frameY="-14" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (5)" x="1770" y="1310" width="94" height="53" frameX="-1" frameY="-17" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (6)" x="846" y="1155" width="94" height="49" frameX="-1" frameY="-17" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (7)" x="1203" y="1301" width="90" height="43" frameX="-1" frameY="-19" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (8)" x="1770" y="1364" width="94" height="49" frameX="0" frameY="-17" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin (9)" x="939" y="1251" width="90" height="63" frameX="-2" frameY="-8" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Paladin.dead" x="748" y="1216" width="92" height="59" frameX="-1" frameY="-14" frameWidth="108" frameHeight="75"/>
+    <SubTexture name="Power Plant-top.1.damaged" x="1396" y="1006" width="190" height="139" frameX="-6" frameY="0" frameWidth="196" frameHeight="139"/>
+    <SubTexture name="Power Plant-top.1.destroyed" x="1663" y="1027" width="179" height="114" frameX="-2" frameY="0" frameWidth="181" frameHeight="114"/>
+    <SubTexture name="Power Plant-top.1" x="750" y="763" width="193" height="168" frameX="-2" frameY="0" frameWidth="195" frameHeight="168"/>
+    <SubTexture name="Razorback (1)" x="747" y="1276" width="90" height="62" frameX="-6" frameY="-16" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (10)" x="1313" y="826" width="82" height="70" frameX="-11" frameY="-8" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (11)" x="1041" y="1175" width="70" height="68" frameX="-16" frameY="-9" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (12)" x="865" y="1005" width="78" height="70" frameX="-12" frameY="-8" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (13)" x="932" y="1315" width="88" height="68" frameX="-7" frameY="-10" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (14)" x="846" y="1205" width="92" height="66" frameX="-4" frameY="-11" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (15)" x="1751" y="1414" width="88" height="62" frameX="-6" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (16)" x="1112" y="1179" width="92" height="58" frameX="-4" frameY="-18" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (2)" x="838" y="1335" width="88" height="66" frameX="-7" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (3)" x="160" y="1620" width="74" height="66" frameX="-14" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (4)" x="238" y="1576" width="74" height="66" frameX="-13" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (5)" x="103" y="1148" width="86" height="66" frameX="-8" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (6)" x="1112" y="1238" width="90" height="66" frameX="-6" frameY="-13" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (7)" x="841" y="1272" width="90" height="62" frameX="-5" frameY="-14" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (8)" x="1662" y="1404" width="88" height="64" frameX="-6" frameY="-11" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback (9)" x="205" y="1127" width="86" height="68" frameX="-9" frameY="-10" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Razorback.dead" x="1205" y="1186" width="92" height="56" frameX="-2" frameY="-23" frameWidth="102" frameHeight="88"/>
+    <SubTexture name="Rhino (1)" x="1203" y="1243" width="90" height="57" frameX="-28" frameY="-24" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (10)" x="582" y="1608" width="68" height="73" frameX="-33" frameY="-4" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (11)" x="796" y="1543" width="54" height="73" frameX="-40" frameY="-3" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (12)" x="1510" y="1146" width="76" height="69" frameX="-32" frameY="-8" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (13)" x="213" y="942" width="102" height="57" frameX="-25" frameY="-17" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (14)" x="1112" y="1084" width="114" height="39" frameX="-25" frameY="-28" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (15)" x="1112" y="1042" width="114" height="41" frameX="-26" frameY="-27" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (16)" x="944" y="1079" width="96" height="53" frameX="-26" frameY="-26" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (2)" x="674" y="1302" width="72" height="57" frameX="-33" frameY="-24" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (3)" x="1059" y="997" width="52" height="57" frameX="-41" frameY="-24" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (4)" x="164" y="1449" width="80" height="55" frameX="-26" frameY="-26" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (5)" x="589" y="1064" width="100" height="55" frameX="-11" frameY="-25" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (6)" x="944" y="1033" width="114" height="45" frameX="0" frameY="-26" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (7)" x="1396" y="1199" width="112" height="41" frameX="0" frameY="-27" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (8)" x="944" y="981" width="114" height="51" frameX="0" frameY="-21" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino (9)" x="941" y="1183" width="92" height="67" frameX="-17" frameY="-10" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rhino.dead" x="190" y="1196" width="84" height="53" frameX="-26" frameY="-24" frameWidth="144" frameHeight="81"/>
+    <SubTexture name="Rifleman (1)" x="1345" y="1567" width="50" height="42" frameX="-16" frameY="-10" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (10)" x="1152" y="1885" width="34" height="44" frameX="-18" frameY="-14" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (11)" x="1345" y="1524" width="50" height="42" frameX="-2" frameY="-14" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (12)" x="392" y="1849" width="50" height="38" frameX="0" frameY="-13" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (13)" x="1396" y="1726" width="44" height="42" frameX="0" frameY="-10" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (14)" x="737" y="1993" width="36" height="48" frameX="-10" frameY="-3" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (15)" x="760" y="1873" width="46" height="44" frameX="-16" frameY="-6" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (16)" x="1186" y="1464" width="56" height="40" frameX="-19" frameY="-9" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (17)" x="1174" y="1505" width="50" height="42" frameX="-19" frameY="-10" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (18)" x="1034" y="1703" width="36" height="46" frameX="-15" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (19)" x="576" y="1682" width="54" height="44" frameX="0" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (2)" x="1396" y="1569" width="40" height="44" frameX="-15" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (20)" x="1129" y="1459" width="56" height="40" frameX="0" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (21)" x="686" y="1703" width="50" height="48" frameX="0" frameY="-6" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (22)" x="316" y="982" width="38" height="54" frameX="-8" frameY="0" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (23)" x="1059" y="1055" width="52" height="48" frameX="-15" frameY="-4" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (24)" x="1072" y="1459" width="56" height="40" frameX="-20" frameY="-7" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (25)" x="1603" y="1585" width="48" height="40" frameX="-20" frameY="-13" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (26)" x="1196" y="1727" width="34" height="44" frameX="-17" frameY="-15" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (27)" x="443" y="1849" width="48" height="38" frameX="0" frameY="-15" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (28)" x="1522" y="1685" width="48" height="40" frameX="0" frameY="-13" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (29)" x="953" y="1918" width="46" height="46" frameX="0" frameY="-6" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (3)" x="1159" y="1749" width="36" height="44" frameX="-12" frameY="-13" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (30)" x="718" y="1918" width="36" height="48" frameX="-11" frameY="-2" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (31)" x="1123" y="1505" width="50" height="42" frameX="-17" frameY="-7" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (32)" x="885" y="1493" width="56" height="38" frameX="-20" frameY="-9" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (33)" x="709" y="1875" width="50" height="42" frameX="-18" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (34)" x="1006" y="1751" width="36" height="46" frameX="-15" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (35)" x="690" y="1055" width="58" height="42" frameX="0" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (36)" x="513" y="1709" width="54" height="42" frameX="0" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (37)" x="146" y="1995" width="48" height="50" frameX="0" frameY="-5" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (38)" x="486" y="1485" width="38" height="52" frameX="-10" frameY="-2" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (39)" x="706" y="1658" width="54" height="44" frameX="-14" frameY="-6" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (4)" x="807" y="1873" width="44" height="44" frameX="-3" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (40)" x="456" y="1708" width="56" height="42" frameX="-19" frameY="-8" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (41)" x="1048" y="2006" width="48" height="40" frameX="-16" frameY="-15" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (42)" x="1396" y="1524" width="40" height="44" frameX="-10" frameY="-14" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (43)" x="658" y="1875" width="50" height="42" frameX="0" frameY="-14" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (44)" x="456" y="1665" width="56" height="42" frameX="0" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (45)" x="722" y="1603" width="54" height="54" frameX="0" frameY="0" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (46)" x="715" y="834" width="34" height="56" frameX="-18" frameY="0" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (47)" x="519" y="1660" width="56" height="48" frameX="-18" frameY="-7" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (48)" x="526" y="1302" width="60" height="36" frameX="-16" frameY="-16" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (5)" x="1591" y="1626" width="48" height="40" frameX="-2" frameY="-11" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (6)" x="1462" y="1643" width="40" height="42" frameX="-10" frameY="-9" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (7)" x="1438" y="1856" width="40" height="42" frameX="-14" frameY="-9" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (8)" x="1294" y="1563" width="50" height="42" frameX="-16" frameY="-9" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman (9)" x="123" y="1864" width="52" height="38" frameX="-19" frameY="-12" frameWidth="96" frameHeight="66"/>
+    <SubTexture name="Rifleman.dead" x="553" y="1752" width="47" height="23" frameX="-13" frameY="-13" frameWidth="77" frameHeight="43"/>
+    <SubTexture name="Rocket Buggy (1)" x="172" y="1250" width="81" height="62" frameX="0" frameY="-9" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (10)" x="1587" y="1073" width="75" height="62" frameX="-4" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (11)" x="1840" y="1479" width="65" height="62" frameX="-8" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (12)" x="1587" y="1008" width="75" height="64" frameX="-5" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (13)" x="455" y="1210" width="85" height="64" frameX="0" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (14)" x="588" y="1253" width="85" height="60" frameX="0" frameY="-8" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (15)" x="275" y="1210" width="83" height="58" frameX="0" frameY="-8" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (16)" x="2" y="1273" width="83" height="60" frameX="0" frameY="-10" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (2)" x="1021" y="1369" width="73" height="64" frameX="-4" frameY="-8" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (3)" x="1603" y="862" width="59" height="64" frameX="-8" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (4)" x="734" y="1476" width="69" height="64" frameX="-6" frameY="-6" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (5)" x="1587" y="1136" width="75" height="62" frameX="-3" frameY="-8" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (6)" x="160" y="1565" width="77" height="54" frameX="-4" frameY="-10" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (7)" x="327" y="1416" width="79" height="54" frameX="-3" frameY="-9" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (8)" x="2" y="1334" width="81" height="58" frameX="0" frameY="-8" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy (9)" x="86" y="1294" width="81" height="60" frameX="-1" frameY="-7" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Buggy.dead" x="1971" y="1415" width="75" height="54" frameX="0" frameY="-16" frameWidth="89" frameHeight="74"/>
+    <SubTexture name="Rocket Launcher (1)" x="639" y="1775" width="34" height="49" frameX="-17" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (10)" x="626" y="1993" width="32" height="49" frameX="-20" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (11)" x="933" y="1703" width="36" height="47" frameX="-17" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (12)" x="1928" y="1468" width="42" height="49" frameX="-13" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (13)" x="525" y="1834" width="32" height="53" frameX="-21" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (14)" x="492" y="1834" width="32" height="53" frameX="-20" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (15)" x="595" y="1826" width="36" height="49" frameX="-18" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (16)" x="789" y="1751" width="38" height="47" frameX="-16" frameY="-14" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (17)" x="700" y="1825" width="32" height="49" frameX="-17" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (18)" x="674" y="1775" width="32" height="49" frameX="-18" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (19)" x="567" y="1776" width="36" height="49" frameX="-15" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (2)" x="632" y="1825" width="34" height="49" frameX="-18" frameY="-10" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (20)" x="285" y="1995" width="50" height="49" frameX="-6" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (21)" x="715" y="776" width="34" height="57" frameX="-17" frameY="-6" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (22)" x="851" y="1597" width="32" height="59" frameX="-18" frameY="-6" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (23)" x="316" y="869" width="38" height="57" frameX="-16" frameY="-7" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (24)" x="548" y="1994" width="38" height="49" frameX="-19" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (25)" x="644" y="1918" width="34" height="49" frameX="-18" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (26)" x="970" y="1703" width="32" height="47" frameX="-20" frameY="-14" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (27)" x="903" y="1751" width="36" height="47" frameX="-17" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (28)" x="733" y="1825" width="42" height="47" frameX="-13" frameY="-13" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (29)" x="942" y="1493" width="34" height="53" frameX="-20" frameY="-8" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (3)" x="587" y="1993" width="38" height="49" frameX="-15" frameY="-10" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (30)" x="508" y="1918" width="32" height="55" frameX="-20" frameY="-8" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (31)" x="1259" y="1458" width="34" height="53" frameX="-21" frameY="-10" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (32)" x="1050" y="1821" width="38" height="45" frameX="-18" frameY="-15" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (33)" x="558" y="1826" width="36" height="49" frameX="-16" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (34)" x="667" y="1825" width="32" height="49" frameX="-18" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (35)" x="609" y="1918" width="34" height="49" frameX="-14" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (36)" x="234" y="1995" width="50" height="49" frameX="-6" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (37)" x="497" y="1776" width="32" height="57" frameX="-16" frameY="-6" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (38)" x="442" y="1918" width="32" height="57" frameX="-17" frameY="-6" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (39)" x="475" y="1918" width="32" height="55" frameX="-21" frameY="-7" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (4)" x="41" y="1995" width="38" height="51" frameX="-14" frameY="-9" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (40)" x="780" y="1703" width="38" height="47" frameX="-18" frameY="-11" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (41)" x="1757" y="1976" width="32" height="39" frameX="-26" frameY="-25" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (42)" x="559" y="1000" width="28" height="39" frameX="-28" frameY="-25" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (43)" x="559" y="958" width="28" height="41" frameX="-25" frameY="-25" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (44)" x="1694" y="1760" width="40" height="39" frameX="-19" frameY="-25" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (45)" x="1381" y="1946" width="32" height="43" frameX="-26" frameY="-21" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (46)" x="973" y="463" width="28" height="45" frameX="-26" frameY="-21" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (47)" x="1363" y="1770" width="30" height="43" frameX="-27" frameY="-23" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (48)" x="2008" y="1879" width="34" height="37" frameX="-27" frameY="-25" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (5)" x="557" y="1150" width="30" height="51" frameX="-24" frameY="-7" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (6)" x="541" y="1918" width="32" height="53" frameX="-21" frameY="-6" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (7)" x="249" y="1838" width="34" height="51" frameX="-21" frameY="-9" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (8)" x="819" y="1703" width="38" height="47" frameX="-16" frameY="-12" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher (9)" x="973" y="1751" width="32" height="47" frameX="-18" frameY="-15" frameWidth="80" frameHeight="75"/>
+    <SubTexture name="Rocket Launcher.dead" x="397" y="1084" width="58" height="23" frameX="-4" frameY="-10" frameWidth="72" frameHeight="45"/>
+    <SubTexture name="Scrap Metal-donghua (1)" x="215" y="1800" width="53" height="37" frameX="0" frameY="0" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (2)" x="142" y="1830" width="53" height="33" frameX="0" frameY="-3" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (3)" x="1613" y="745" width="49" height="37" frameX="-3" frameY="0" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (4)" x="1033" y="1585" width="49" height="31" frameX="0" frameY="-2" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (5)" x="1083" y="1585" width="47" height="31" frameX="-9" frameY="-1" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (6)" x="415" y="1888" width="49" height="29" frameX="-4" frameY="-5" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (7)" x="465" y="1888" width="47" height="29" frameX="-3" frameY="-4" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (8)" x="1951" y="1683" width="43" height="33" frameX="-9" frameY="-1" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Scrap Metal-donghua (9)" x="1066" y="967" width="45" height="29" frameX="-6" frameY="-4" frameWidth="57" frameHeight="37"/>
+    <SubTexture name="Sniper (1)" x="560" y="1876" width="50" height="41" frameX="-9" frameY="-10" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (10)" x="1635" y="1859" width="38" height="33" frameX="-10" frameY="-15" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (11)" x="1674" y="1859" width="32" height="33" frameX="-10" frameY="-14" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (12)" x="1393" y="1690" width="44" height="35" frameX="0" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (13)" x="1523" y="1726" width="42" height="41" frameX="-2" frameY="-9" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (14)" x="384" y="1995" width="46" height="49" frameX="0" frameY="-3" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (15)" x="113" y="1995" width="32" height="51" frameX="-12" frameY="-1" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (16)" x="896" y="1703" width="36" height="47" frameX="-12" frameY="-4" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (17)" x="705" y="891" width="44" height="47" frameX="-11" frameY="-5" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (18)" x="1949" y="1717" width="42" height="39" frameX="-10" frameY="-14" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (19)" x="1973" y="1879" width="34" height="37" frameX="-10" frameY="-15" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (2)" x="176" y="1881" width="52" height="37" frameX="-8" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (20)" x="1345" y="1610" width="50" height="35" frameX="0" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (21)" x="1201" y="1683" width="48" height="43" frameX="0" frameY="-9" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (22)" x="1351" y="429" width="44" height="55" frameX="0" frameY="0" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (23)" x="1626" y="259" width="36" height="53" frameX="-8" frameY="0" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (24)" x="530" y="1776" width="36" height="49" frameX="-13" frameY="0" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (25)" x="1294" y="1519" width="50" height="43" frameX="-10" frameY="-7" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (26)" x="1346" y="1690" width="46" height="35" frameX="-9" frameY="-14" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (27)" x="1816" y="1897" width="36" height="37" frameX="-9" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (28)" x="1640" y="1630" width="48" height="37" frameX="0" frameY="-12" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (29)" x="1345" y="1646" width="44" height="43" frameX="0" frameY="-10" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (3)" x="1722" y="1973" width="34" height="39" frameX="-11" frameY="-12" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (30)" x="1351" y="539" width="44" height="53" frameX="0" frameY="-1" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (31)" x="557" y="1096" width="30" height="53" frameX="-12" frameY="0" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (32)" x="1928" y="1418" width="42" height="49" frameX="-12" frameY="-1" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (33)" x="1200" y="1551" width="50" height="43" frameX="-10" frameY="-10" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (34)" x="1779" y="1704" width="44" height="37" frameX="-10" frameY="-16" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (35)" x="1438" y="1690" width="38" height="35" frameX="-9" frameY="-15" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (36)" x="1250" y="1690" width="48" height="35" frameX="-2" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (37)" x="1218" y="1817" width="46" height="43" frameX="0" frameY="-11" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (38)" x="541" y="1248" width="46" height="53" frameX="0" frameY="-2" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (39)" x="80" y="1995" width="32" height="51" frameX="-14" frameY="0" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (4)" x="1867" y="1748" width="38" height="39" frameX="-5" frameY="-12" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (40)" x="737" y="1703" width="42" height="47" frameX="-12" frameY="-4" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (41)" x="1396" y="1614" width="38" height="31" frameX="-16" frameY="-25" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (42)" x="1480" y="1281" width="28" height="35" frameX="-13" frameY="-24" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (43)" x="1131" y="1585" width="40" height="31" frameX="-1" frameY="-22" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (44)" x="513" y="1888" width="46" height="29" frameX="0" frameY="-22" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (45)" x="1858" y="1828" width="40" height="37" frameX="-6" frameY="-14" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (46)" x="1087" y="751" width="24" height="43" frameX="-21" frameY="-11" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (47)" x="1906" y="1666" width="44" height="33" frameX="-20" frameY="-21" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (48)" x="1437" y="1586" width="50" height="27" frameX="-16" frameY="-26" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (5)" x="1828" y="1702" width="44" height="37" frameX="-2" frameY="-13" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (6)" x="1251" y="1602" width="42" height="43" frameX="-3" frameY="-9" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (7)" x="942" y="1547" width="34" height="51" frameX="-8" frameY="-2" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (8)" x="509" y="1994" width="38" height="49" frameX="-10" frameY="-3" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper (9)" x="1183" y="1974" width="44" height="43" frameX="-9" frameY="-7" frameWidth="68" frameHeight="65"/>
+    <SubTexture name="Sniper.dead" x="699" y="1967" width="49" height="25" frameX="0" frameY="-2" frameWidth="49" frameHeight="31"/>
+    <SubTexture name="Suicide Bomber (1)" x="1024" y="1868" width="38" height="45" frameX="-9" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (10)" x="1582" y="1978" width="34" height="41" frameX="-8" frameY="-8" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (11)" x="1356" y="1858" width="36" height="43" frameX="-8" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (12)" x="1390" y="1646" width="38" height="43" frameX="-7" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (13)" x="776" y="1825" width="40" height="47" frameX="-10" frameY="-4" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (14)" x="750" y="1751" width="38" height="47" frameX="-11" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (15)" x="887" y="1918" width="34" height="47" frameX="-13" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (16)" x="1083" y="1959" width="32" height="45" frameX="-13" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (17)" x="1124" y="1749" width="34" height="45" frameX="-10" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (18)" x="1325" y="1902" width="36" height="43" frameX="-8" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (19)" x="1324" y="1726" width="38" height="43" frameX="-7" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (2)" x="866" y="1751" width="36" height="47" frameX="-10" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (20)" x="999" y="1657" width="44" height="45" frameX="-6" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (21)" x="470" y="1994" width="38" height="49" frameX="-9" frameY="-3" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (22)" x="2" y="1995" width="38" height="51" frameX="-9" frameY="-3" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (23)" x="431" y="1995" width="38" height="49" frameX="-9" frameY="-4" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (24)" x="901" y="1991" width="30" height="47" frameX="-13" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (25)" x="1507" y="1768" width="42" height="41" frameX="-7" frameY="-9" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (26)" x="1366" y="1990" width="32" height="43" frameX="-11" frameY="-9" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (27)" x="1225" y="1505" width="32" height="45" frameX="-9" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (28)" x="1282" y="1770" width="40" height="43" frameX="-8" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (29)" x="1087" y="1657" width="40" height="45" frameX="-9" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (3)" x="574" y="1918" width="34" height="49" frameX="-8" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (30)" x="1626" y="363" width="36" height="49" frameX="-12" frameY="-4" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (31)" x="1003" y="1703" width="30" height="47" frameX="-14" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (32)" x="1044" y="1657" width="42" height="45" frameX="-8" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (33)" x="901" y="1872" width="44" height="45" frameX="-6" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (34)" x="940" y="1751" width="32" height="47" frameX="-10" frameY="-7" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (35)" x="707" y="1752" width="42" height="47" frameX="-7" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (36)" x="903" y="1657" width="48" height="45" frameX="-3" frameY="-4" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (37)" x="1351" y="485" width="44" height="53" frameX="-7" frameY="-2" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (38)" x="1259" y="1404" width="34" height="53" frameX="-13" frameY="-2" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (39)" x="1626" y="313" width="36" height="49" frameX="-14" frameY="-4" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (4)" x="922" y="1918" width="30" height="47" frameX="-13" frameY="-5" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (40)" x="852" y="1872" width="48" height="45" frameX="-7" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (5)" x="1331" y="1991" width="34" height="43" frameX="-13" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (6)" x="1011" y="1985" width="36" height="45" frameX="-10" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (7)" x="1152" y="1703" width="34" height="45" frameX="-11" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (8)" x="1089" y="1819" width="36" height="45" frameX="-9" frameY="-6" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber (9)" x="1270" y="1949" width="38" height="43" frameX="-8" frameY="-9" frameWidth="64" frameHeight="61"/>
+    <SubTexture name="Suicide Bomber.dead" x="501" y="1752" width="51" height="23" frameX="0" frameY="-3" frameWidth="51" frameHeight="35"/>
+    <SubTexture name="Tanya (1)" x="1995" y="1683" width="42" height="39" frameX="-12" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (10)" x="1949" y="1795" width="42" height="37" frameX="-14" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (11)" x="1992" y="1763" width="42" height="37" frameX="-10" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (12)" x="1299" y="1690" width="46" height="35" frameX="-10" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (13)" x="1187" y="1884" width="46" height="43" frameX="-8" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (14)" x="1479" y="1896" width="40" height="41" frameX="-17" frameY="-5" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (15)" x="1208" y="1595" width="42" height="43" frameX="-19" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (16)" x="1817" y="1821" width="40" height="37" frameX="-20" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (17)" x="1781" y="1938" width="34" height="37" frameX="-25" frameY="-13" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (18)" x="1855" y="1866" width="36" height="37" frameX="-18" frameY="-13" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (19)" x="1906" y="1781" width="42" height="37" frameX="-9" frameY="-13" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (2)" x="1477" y="1686" width="44" height="39" frameX="-10" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (20)" x="956" y="1617" width="50" height="39" frameX="-9" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (21)" x="952" y="1657" width="46" height="45" frameX="-11" frameY="-2" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (22)" x="604" y="1775" width="34" height="49" frameX="-20" frameY="-1" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (23)" x="1309" y="1947" width="36" height="43" frameX="-27" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (24)" x="1779" y="1860" width="36" height="37" frameX="-26" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (25)" x="1828" y="1664" width="44" height="37" frameX="-15" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (26)" x="1949" y="1757" width="42" height="37" frameX="-12" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (27)" x="1703" y="1597" width="48" height="37" frameX="-4" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (28)" x="1007" y="1617" width="48" height="39" frameX="-6" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (29)" x="1279" y="1726" width="44" height="43" frameX="-8" frameY="-2" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (3)" x="1475" y="1812" width="42" height="41" frameX="-10" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (30)" x="1548" y="1643" width="42" height="41" frameX="-12" frameY="-5" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (31)" x="1251" y="1558" width="42" height="43" frameX="-18" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (32)" x="1776" y="1784" width="40" height="37" frameX="-17" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (33)" x="1779" y="1822" width="36" height="37" frameX="-26" frameY="-12" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (34)" x="1816" y="1935" width="34" height="37" frameX="-21" frameY="-14" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (35)" x="1640" y="1668" width="46" height="37" frameX="-11" frameY="-13" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (36)" x="1437" y="1548" width="50" height="37" frameX="-9" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (37)" x="946" y="1872" width="42" height="45" frameX="-10" frameY="-4" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (38)" x="893" y="1824" width="36" height="47" frameX="-17" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (39)" x="866" y="1991" width="34" height="47" frameX="-25" frameY="-1" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (4)" x="1294" y="1993" width="36" height="43" frameX="-12" frameY="-5" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (40)" x="1740" y="1893" width="34" height="39" frameX="-27" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (41)" x="1155" y="1930" width="46" height="43" frameX="-19" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (42)" x="848" y="1918" width="38" height="47" frameX="-17" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (43)" x="1237" y="1771" width="44" height="43" frameX="-9" frameY="-8" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (44)" x="1506" y="1980" width="38" height="41" frameX="-12" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (45)" x="543" y="1202" width="44" height="45" frameX="-10" frameY="-4" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (46)" x="1265" y="1815" width="40" height="43" frameX="-15" frameY="-3" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (47)" x="854" y="1657" width="48" height="45" frameX="-18" frameY="-4" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (48)" x="1201" y="1639" width="48" height="43" frameX="-17" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (5)" x="1561" y="1810" width="38" height="41" frameX="-14" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (6)" x="1948" y="1833" width="40" height="39" frameX="-17" frameY="-6" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (7)" x="1865" y="1788" width="40" height="39" frameX="-17" frameY="-7" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (8)" x="1703" y="1893" width="36" height="39" frameX="-14" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tanya (9)" x="1652" y="1816" width="40" height="37" frameX="-21" frameY="-9" frameWidth="80" frameHeight="55"/>
+    <SubTexture name="Tech Center-top.1.damaged" x="1896" y="181" width="150" height="114" frameX="-4" frameY="0" frameWidth="154" frameHeight="114"/>
+    <SubTexture name="Tech Center-top.1.destroyed" x="601" y="471" width="144" height="96" frameX="-2" frameY="0" frameWidth="146" frameHeight="96"/>
+    <SubTexture name="Tech Center-top.1" x="1866" y="961" width="179" height="235"/>
+    <SubTexture name="Tech.v2 (1)" x="1063" y="1867" width="37" height="45" frameX="-4" frameY="-6" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (10)" x="1823" y="1781" width="41" height="39" frameX="0" frameY="-11" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (11)" x="1706" y="1720" width="43" height="39" frameX="0" frameY="-9" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (12)" x="1066" y="923" width="45" height="43" frameX="0" frameY="-5" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (13)" x="1617" y="565" width="45" height="47" frameX="-4" frameY="-4" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (14)" x="1617" y="517" width="45" height="47" frameX="-8" frameY="-5" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (15)" x="1043" y="1750" width="41" height="45" frameX="-10" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (16)" x="1258" y="1512" width="35" height="45" frameX="-7" frameY="-9" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (17)" x="855" y="1824" width="37" height="47" frameX="-4" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (18)" x="1228" y="1972" width="41" height="43" frameX="-1" frameY="-9" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (19)" x="1250" y="1646" width="43" height="43" frameX="0" frameY="-8" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (2)" x="858" y="1703" width="37" height="47" frameX="-5" frameY="-5" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (20)" x="1613" y="659" width="49" height="45" frameX="0" frameY="-4" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (21)" x="336" y="1995" width="47" height="49" frameX="0" frameY="-3" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (22)" x="1792" y="1531" width="47" height="53" frameX="-5" frameY="-2" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (23)" x="1617" y="465" width="45" height="51" frameX="-8" frameY="-3" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (24)" x="1475" y="1317" width="33" height="47" frameX="-9" frameY="-6" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (25)" x="1306" y="1814" width="39" height="43" frameX="-4" frameY="-10" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (26)" x="1750" y="1742" width="41" height="39" frameX="-1" frameY="-11" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (27)" x="1533" y="1938" width="37" height="41" frameX="-1" frameY="-9" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (28)" x="1066" y="879" width="45" height="43" frameX="0" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (29)" x="822" y="1991" width="43" height="47" frameX="-4" frameY="-4" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (3)" x="828" y="1751" width="37" height="47" frameX="-6" frameY="-6" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (30)" x="774" y="1992" width="47" height="47" frameX="-6" frameY="-5" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (31)" x="1128" y="1657" width="37" height="45" frameX="-11" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (32)" x="817" y="1824" width="37" height="47" frameX="-5" frameY="-8" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (33)" x="1066" y="833" width="45" height="45" frameX="-1" frameY="-8" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (34)" x="1008" y="1822" width="41" height="45" frameX="0" frameY="-8" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (35)" x="1231" y="1727" width="47" height="43" frameX="0" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (36)" x="1613" y="613" width="49" height="45" frameX="0" frameY="-4" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (37)" x="1617" y="413" width="45" height="51" frameX="-3" frameY="-3" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (38)" x="1792" y="1477" width="47" height="53" frameX="-6" frameY="-2" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (39)" x="1034" y="1479" width="37" height="47" frameX="-10" frameY="-5" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (4)" x="1040" y="1914" width="37" height="45" frameX="-8" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (40)" x="806" y="1918" width="41" height="47" frameX="-4" frameY="-6" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (5)" x="1234" y="1861" width="41" height="43" frameX="-7" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (6)" x="1000" y="1916" width="39" height="45" frameX="-5" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (7)" x="1071" y="1703" width="41" height="45" frameX="-5" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (8)" x="973" y="1988" width="37" height="45" frameX="-4" frameY="-7" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2 (9)" x="1323" y="1770" width="39" height="43" frameX="-3" frameY="-10" frameWidth="59" frameHeight="57"/>
+    <SubTexture name="Tech.v2.dead" x="1591" y="1667" width="48" height="26" frameX="-2" frameY="-7" frameWidth="54" frameHeight="38"/>
+    <SubTexture name="Wall-top.1.damaged" x="1613" y="705" width="49" height="39" frameX="-1" frameY="0" frameWidth="51" frameHeight="39"/>
+    <SubTexture name="Wall-top.1.destroyed" x="690" y="1098" width="58" height="37"/>
+    <SubTexture name="Wall-top.1" x="70" y="1859" width="52" height="43" frameX="-1" frameY="-1" frameWidth="54" frameHeight="45"/>
+    <SubTexture name="Wall-top.2.damaged" x="338" y="1824" width="53" height="42"/>
+    <SubTexture name="Wall-top.2.destroyed" x="690" y="939" width="59" height="38"/>
+    <SubTexture name="Wall-top.2" x="284" y="1799" width="53" height="46"/>
+    <SubTexture name="Wall-top.3.damaged" x="977" y="1479" width="56" height="39"/>
+    <SubTexture name="Wall-top.3.destroyed" x="686" y="1203" width="61" height="40"/>
+    <SubTexture name="Wall-top.3" x="777" y="1617" width="54" height="46"/>
+    <SubTexture name="War Factory-top.1.damaged" x="1396" y="387" width="220" height="181"/>
+    <SubTexture name="War Factory-top.1.destroyed" x="1396" y="752" width="206" height="138" frameX="-1" frameY="0" frameWidth="208" frameHeight="138"/>
+    <SubTexture name="War Factory-top.1" x="1663" y="2" width="232" height="180" frameX="-4" frameY="0" frameWidth="236" frameHeight="180"/>
+    <SubTexture name="War Room-top.1.damaged" x="1124" y="556" width="208" height="172" frameX="-2" frameY="0" frameWidth="210" frameHeight="172"/>
+    <SubTexture name="War Room-top.1.destroyed" x="1884" y="420" width="161" height="133" frameX="-2" frameY="0" frameWidth="167" frameHeight="133"/>
+    <SubTexture name="War Room-top.1" x="1112" y="729" width="200" height="172"/>
+    <SubTexture name="WeaponCenter-top.1.damaged" x="760" y="463" width="212" height="168" frameX="0" frameY="-33" frameWidth="220" frameHeight="220"/>
+    <SubTexture name="WeaponCenter-top.1.destroyed" x="752" y="632" width="212" height="130" frameX="0" frameY="-71" frameWidth="220" frameHeight="220"/>
+    <SubTexture name="WeaponCenter-top.1" x="1396" y="569" width="216" height="182" frameX="0" frameY="-19" frameWidth="220" frameHeight="220"/>
+    <SubTexture name="Worker (1)" x="1030" y="1306" width="81" height="62" frameX="-4" frameY="-7" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (10)" x="352" y="1773" width="53" height="50" frameX="-13" frameY="-17" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (11)" x="1509" y="1480" width="71" height="50" frameX="-8" frameY="-17" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (12)" x="1304" y="1175" width="91" height="48" frameX="0" frameY="-15" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (13)" x="1385" y="1299" width="89" height="44" frameX="0" frameY="-15" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (14)" x="1304" y="1124" width="91" height="50" frameX="0" frameY="-12" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (15)" x="1112" y="1305" width="89" height="58" frameX="0" frameY="-9" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (16)" x="1840" y="1418" width="87" height="60" frameX="-1" frameY="-8" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (2)" x="687" y="1136" width="61" height="66" frameX="-12" frameY="-4" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (3)" x="397" y="1108" width="57" height="66" frameX="-14" frameY="-4" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (4)" x="1509" y="1417" width="71" height="62" frameX="-8" frameY="-7" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (5)" x="359" y="1238" width="83" height="52" frameX="-3" frameY="-13" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (6)" x="455" y="1165" width="87" height="44" frameX="-1" frameY="-14" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (7)" x="309" y="1084" width="87" height="46" frameX="-1" frameY="-15" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (8)" x="583" y="1377" width="79" height="48" frameX="-5" frameY="-16" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="Worker (9)" x="1971" y="1632" width="63" height="50" frameX="-12" frameY="-17" frameWidth="103" frameHeight="78"/>
+    <SubTexture name="buildingFootprint160x160_1" x="1878" y="636" width="160" height="81"/>
+    <SubTexture name="buildingFootprint160x160_2" x="1884" y="554" width="160" height="81"/>
+    <SubTexture name="buildingFootprint190x160_1" x="1865" y="1197" width="175" height="88"/>
+    <SubTexture name="buildingFootprint190x160_2" x="1663" y="1142" width="175" height="88"/>
+    <SubTexture name="buildingFootprint220x220_1" x="1663" y="391" width="220" height="111"/>
+    <SubTexture name="buildingFootprint220x220_2" x="1663" y="503" width="220" height="111"/>
+    <SubTexture name="cancel" x="1581" y="1520" width="70" height="64"/>
+    <SubTexture name="full_icon" x="1396" y="176" width="8" height="25" frameX="-1" frameY="-1" frameWidth="10" frameHeight="27"/>
+    <SubTexture name="icon_halt" x="497" y="1338" width="28" height="28" frameX="-9" frameY="-9" frameWidth="46" frameHeight="46"/>
+    <SubTexture name="icon_powerlow_small" x="1313" y="729" width="19" height="24" frameX="0" frameY="-1" frameWidth="19" frameHeight="26"/>
+    <SubTexture name="mapTile" x="1406" y="2" width="256" height="256"/>
+    <SubTexture name="movingArrowGreen_1" x="977" y="1596" width="35" height="20"/>
+    <SubTexture name="movingArrowGreen_2" x="1172" y="1597" width="35" height="19" frameX="0" frameY="-1" frameWidth="35" frameHeight="21"/>
+    <SubTexture name="movingArrowRed_1" x="557" y="1972" width="35" height="20"/>
+    <SubTexture name="movingArrowRed_2" x="521" y="1974" width="35" height="19" frameX="0" frameY="-1" frameWidth="35" frameHeight="21"/>
+    <SubTexture name="ok" x="308" y="1698" width="68" height="62" frameX="-1" frameY="-1" frameWidth="70" frameHeight="64"/>
+    <SubTexture name="okBtn_disabled" x="387" y="1657" width="68" height="62" frameX="-1" frameY="-1" frameWidth="70" frameHeight="64"/>
+    <SubTexture name="orderCursor" x="601" y="443" width="16" height="27"/>
+    <SubTexture name="selected_1" x="442" y="1976" width="34" height="17"/>
+    <SubTexture name="selected_2" x="798" y="1966" width="46" height="24" frameX="-1" frameY="0" frameWidth="48" frameHeight="24"/>
+    <SubTexture name="selected_3" x="526" y="1339" width="60" height="31" frameX="-1" frameY="0" frameWidth="62" frameHeight="31"/>
+    <SubTexture name="selected_4" x="2" y="935" width="103" height="52" frameX="-2" frameY="-1" frameWidth="107" frameHeight="54"/>
+</TextureAtlas>
