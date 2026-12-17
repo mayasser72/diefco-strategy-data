@@ -1,0 +1,188 @@
+DPS FORMULA -- WHICH VERSION THE ORIGINAL USES, IN EACH PLACE
+source: client-42f5b7f9.swf (decompressed)
+pcode tree: /tmp/pcode/scripts/
+
+VERDICT: the original uses TWO DIFFERENT formulas. The difference is ORIGINAL, not ours.
+
+  1) UI CARD  ( ?-6uc?/?_-57K?.pcode:8443-8455 )
+       dps = int( (damage * clipSize * 40) / (fireRate * clipSize + reloadTime) )
+     raw fireRate and raw reloadTime. NO conversion.
+
+  2) BATTLE ENGINE  ( ?-2ID?/?_-6XM?.pcode )
+       fire cadence : _frame.Get() % int( fireRate / (7/10) ) == 0        (:21487-21502)
+       reload       : _-2sa = int( reloadTime / (7/10) ) * _-5id          (:21358-21372, :26099-26121)
+     i.e. BOTH go through int( value * 10/7 ) before being used as frames.
+
+  The 7:  ?-3Oi?.get _-75a() returns a lazily built new SecNum(7)  (:1806, :1859-1863, static at :427).
+
+  The same int(value * 10/7) is applied to _animSkip (:9028-9038, :9457-9467), so it is the general
+  seconds->frames rule of the engine, not a special case.
+
+  3) armyData : stores RAW fireRate / reloadTime columns. No column holds a computed DPS, and
+     nothing in the client writes one back. So the table is "neither formula" -- it is the input.
+
+CONSEQUENCE
+  10/7 = 1.428571. The engine's cycle is int(fireRate*10/7)*clip + int(reloadTime*10/7) frames.
+  The card divides by (fireRate*clip + reloadTime) frames. So the card reads about 1.4286x faster
+  than the engine actually fires -- a constant +42.9% on every unit, which is why the measured
+  gap was 1.27x-1.42x and largest for artillery (+41.9%).
+  => ORIGINAL behaviour. The player-facing card has always overstated DPS by up to ~43%.
+
+
+==============================================================================
+1) UI CARD: DPS with NO x10/7 conversion  (int((damage*clip*40)/(fireRate*clip+reloadTime)))
+  ?-6uc?/?_-57K?.pcode:8341-8455  (clipSize 8352, fireRate 8368, reloadTime 8397, formula 8443-8455)
+------------------------------------------------------------------------------
+  8341  pushstring "clipSize"
+  8342  getlocal1
+  8343  getproperty serverData
+  8344  getproperty level
+...
+  8364  getlex _-3Oi
+  8365  getlocal1
+  8366  getproperty dataBase
+  8367  getproperty id
+  8368  pushstring "fireRate"
+  8369  getlocal1
+...
+  8393  getlex _-3Oi
+  8394  getlocal1
+  8395  getproperty dataBase
+  8396  getproperty id
+  8397  pushstring "reloadTime"
+  8398  getlocal1
+...
+  8440  iffalse ofs0103
+  8441  getlocal 7
+  8442  iffalse ofs0103
+  8443  findpropstrict int
+  8444  getlocal2
+  8445  getlocal3
+  8446  multiply
+  8447  pushbyte 40
+  8448  multiply
+  8449  getlocal 4
+  8450  getlocal3
+  8451  multiply
+  8452  getlocal 5
+  8453  add
+  8454  divide
+  8455  callproperty int, 1
+  8456  convert_i
+  8457  getlocal 8
+
+==============================================================================
+2) ENGINE fire cadence: _frame % int(fireRate / (7/10)) == 0   -- WITH the conversion
+  ?-2ID?/?_-6XM?.pcode:21487-21502
+------------------------------------------------------------------------------
+ 21485  iffalse ofs0d0c
+ 21487  getlocal0
+ 21488  getproperty 13,"_frame")
+ 21490  callproperty Get, 0
+ 21491  findpropstrict int
+ 21492  getlocal0
+ 21493  getproperty _-3dI
+ 21494  callproperty Get, 0
+ 21495  getlex _-3Oi
+ 21496  getproperty _-75a
+ 21497  callproperty Get, 0
+ 21498  pushbyte 10
+ 21499  divide
+ 21500  divide
+ 21501  callproperty int, 1
+ 21502  modulo
+ 21504  pushbyte 0
+ 21505  getlocal 5
+
+==============================================================================
+3) ENGINE reload: _-2sa = int(reloadTime / (7/10)) * _-5id   -- WITH the conversion
+  ?-2ID?/?_-6XM?.pcode:21358-21372 and :26099-26121
+------------------------------------------------------------------------------
+ 21356  add
+ 21357  setproperty 13,"_fired")
+ 21358  getlocal0
+ 21359  findpropstrict int
+ 21360  getlocal0
+ 21361  callproperty reloadTime, 0
+ 21362  getlex _-3Oi
+ 21363  getproperty _-75a
+ 21364  callproperty Get, 0
+ 21365  pushbyte 10
+ 21366  divide
+ 21367  divide
+ 21368  callproperty int, 1
+ 21369  getlocal0
+ 21370  getproperty _-5id
+ 21371  multiply
+ 21372  setproperty 13,"_-2sa")
+ 21373  getlocal0
+...
+ 26099  getlocal0
+ 26100  findpropstrict int
+ 26101  getlocal0
+ 26102  callproperty reloadTime, 0
+ 26103  getlex _-3Oi
+ 26104  jump ofs2e40
+ 26105  greaterthan
+ 26106  lshift
+ 26107  getlocal3
+ 26108  convert_s
+ 26109  popscope
+ 26110  setlocal3
+ 26112  getproperty _-75a
+ 26113  callproperty Get, 0
+ 26114  pushbyte 10
+ 26115  divide
+ 26116  divide
+ 26117  callproperty int, 1
+ 26118  getlocal0
+ 26119  getproperty _-5id
+ 26120  multiply
+ 26121  setproperty 13,"_-2sa")
+ 26122  getlocal 4
+
+==============================================================================
+4) the '7' comes from ?-3Oi?._-75a  =  new SecNum(7)
+  ?-2ID?/?_-3Oi?.pcode:1806 getter, :1859-1863 construction, :427 the static
+------------------------------------------------------------------------------
+  1806  public static function get §_-75a§() : SecNum
+  1807  {
+...
+  1859  findproperty 30,"_-1Sc")
+  1860  findpropstrict SecNum
+  1861  pushbyte 7
+  1862  constructprop SecNum, 1
+  1863  setproperty 30,"_-1Sc")
+  1865  getlex 30,"_-1Sc")
+...
+   427  private static var §_-1Sc§:SecNum;
+
+==============================================================================
+5) the same conversion is used for animation skip (so it is the general seconds->frames rule)
+  ?-2ID?/?_-6XM?.pcode:9028-9038 and :9457-9467
+------------------------------------------------------------------------------
+  9028  findpropstrict int
+  9029  getlocal0
+  9030  getproperty 13,"_animSkip")
+  9031  getlex _-3Oi
+  9032  getproperty _-75a
+  9033  callproperty Get, 0
+  9034  pushbyte 10
+  9035  divide
+  9036  divide
+  9037  callproperty int, 1
+  9038  modulo
+  9039  getlocal 13
+...
+  9457  findpropstrict int
+  9458  getlocal0
+  9459  getproperty 13,"_animSkip")
+  9460  getlex _-3Oi
+  9461  getproperty _-75a
+  9462  callproperty Get, 0
+  9463  pushbyte 10
+  9464  divide
+  9465  divide
+  9466  callproperty int, 1
+  9467  modulo
+  9468  pushbyte 0

@@ -11,7 +11,7 @@
 
 | السطور | البايت | sha256 | الكوميت |
 |---|---|---|---|
-| **403** | **52,657** | `db2afc5adc8567ed7a6565f13f3bbdbffb06ca23336f6db4f4a2cdc68e58dfb2` | 403 سطر · §8.1–§8.21 · مالك الملف وكيل الداتا |
+| **405** | **54,206** | `596327221f0f3034530d1ce5aaa811fb7dfe00bf7c719f26a821a619f48855e0` | 405 سطر · §8.1–§8.21 · مالك الملف وكيل الداتا |
 
 **لو السطور قلت أو الـsha256 اتغير من غير ما حد يقول — يبقى فيه حاجة اتشالت.**
 
@@ -20,7 +20,7 @@
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
 | `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
-| `docs/verification-log-npcdef.md` | **738** | **75,668** | `1e92b5c3b3eec1829d080f088365e3207d6ed955df766411401459d8c7cf4c95` | **الجزء ٢ — الأقسام ٢١→٤٩** |
+| `docs/verification-log-npcdef.md` | **809** | **81,704** | `5ae31ace441069d953ee2aa40238a47542f0665f2d6094a11af9581f7d15d22f` | **الجزء ٢ — الأقسام ٢١→٥٠** |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
@@ -28,6 +28,7 @@
 | `evidence/model-6-panel-args-and-timer.txt` | **71** | **2,930** | `47f984cf3d1cf3f1bf557cf71e15164b8df63fd3369fa75e3b4fb24614f5b019` | `timer:int` · `count_tf = maxCount − _-3eG` · `leftTime_tf` = `param1:String` · `activityData` = `_-0gI` |
 | `evidence/model-7-maxcount-and-locale.txt` | **53** | **2,343** | `e0509b93457ef0214436748da734718143ff722d82e67248add589d4e89a25a1` | `maxCount=3`/`reqLevel=12` ×٨٣٥ · مفيش تكلفة · 403 على ملف اللغة |
 | `evidence/model-8-speed-and-damage.txt` | **140** | **3,727** | `946ef645e196747c2637317f1e72821e6206e06522fc4b03780e5e9189b9ab81` | معادلات السرعة والضرر والطلق + حساب DPS لوحدتين |
+| `evidence/dps-formula-card-vs-engine.txt` | **188** | **6,038** | `76a116a26757158bca43fdfd99cb6e5267134fa5b6458fe64ba17a57684791b9` | **معادلتا الـDPS بالسطر:** الكارت بلا تحويل · المحرك `int(x×10/7)` · الفرق +٤٢٫٩٪ أصلي |
 | `evidence/secnum-and-speed-factor.txt` | **520** | **14,177** | `ee1b3e7a4b743a95f839e114d88c57cf071da6cf486fd989094ffea82de13884` | نفي معامل السرعة: SecNum تشويش · `_-33h` كود ميت · الخريطة scale 1.0 |
 | `evidence/move-call-sites-and-target-finder.txt` | **200** | **5,958** | `3b33ba0efb78530291ebfff3f23afed192dc4d8ebcf9b3104450f9738e6ddc45` | `Move()` مكان واحد · `_-4V0()` باحثة الهدف ١٠ هرتز · الحركة = maxSpeed×40 |
 | `evidence/tick-driver-and-frame-rate.txt` | **258** | **8,351** | `7713983df7f9a1b33252c7a66b553ebeef35d23c2a1da70788adcd34439fe81d` | ١٢ مقطع: Tick · Move · TickFast · ENTER_FRAME · هيدر ٤٠ fps · stage ٩٥٠×٧٣٠ |
@@ -80,6 +81,6 @@
 
 | الملف | إيه اللي فيه |
 |---|---|
-| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **٧٥ صف = ٨٢ اسم ميزة**: ٣٩ أصلي · ١٠ مش متأكدين · ٦ من محمد · ٣ مش في إيدينا · ١٧ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
+| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **٨٢ صف = ٨٩ اسم ميزة**: ٤٥ أصلي · ١٠ مش متأكدين · ٦ من محمد · ٤ مش في إيدينا · ١٧ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
 | `docs/unit-directions-report.md` | اتجاهات الشيتات — طريقة القياس (FFT على مركز ثقل البكسل) + الاستثناءات |
 | `docs/unit-sheets-direction-count.csv` | ٢٦ شيت × ٧ أعمدة: `cols · rows · frames · frame px · دورات · اتجاهات · حكم` |
