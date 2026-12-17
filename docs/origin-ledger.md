@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 84 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 184 صف).
+**العدد: 86 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 186 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 184 صف = 191 اسم ميزة = 191 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 191 ميزة يبقى بيعدّ صح، وأي حد يقول «191 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 186 صف = 193 اسم ميزة = 193 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 193 ميزة يبقى بيعدّ صح، وأي حد يقول «193 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = afbf4bd` · `synced_at = 2026-12-17T15:53:29Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = cf2d429` · `synced_at = 2026-12-17T15:58:55Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (84)
+## ✅ أصلي — من اللعبة (86)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -27,6 +27,7 @@
 | `armor_multiplier_qoq` | مضاعف الضرر حسب أرمر الهدف — دالة qoq(armorType) في Midic.as:17074: armor 1 → ×1 · armor 2 → ×2.5 · armor 3 → ×2.5 · أي نوع تاني (4 وأعلى، ومنها 5) → ×0.1 · بتتطبق كـ finalDamage * qoq(target.armorType) في ٧ مواضع · **الأنواع الموجودة فعلاً في armyData**: 1 (١٣ وحدة) · 2 (٢١) · 3 (١١٢) · 5 (٤٢) — النوع 4 مش مستخدم · **gotywa: مقفولة رسميًا كـ«موجودة ومش مقروءة»** — qoq هي المعتمدة، ومفيش أرقام مسجّلة من gotywa | client.swf · jadyzem/Midic.as:17074 (qoq) و١٣١٤٠/١٣١٥٤/١٣٢٠٨/١٣٥٨٣/١٣٥٩٤/١٣٧١٣ مواضع الاستخدام · توزيع الأنواع من data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 45 装甲类型(armorType) · **ناقص**: دالة gotywa(param1,param2) في Midic.as:17145 — جدول تاني بفئات 1/2/4 × نوع الأرمر، مش مقروء من الـdecompiler لسه (nested switch متلخبط) — ومش مسجّل هنا لحد ما يتقرأ |
 | `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
 | `attack_deploy_cap` | سقف التنزيل الأرضي: 250 · 320 · 640 · 820 · 1300 · 1650 — 250 عند مستوى 1 | data/swf-tables/RedWar_buildingData_zh_CN.tsv (gb18030) · الصف 14 (0-based) / 15 (1-based) = 指挥中心 · **العمود 25 (0-based) / 26 (1-based) = 地面可部署兵力(deployCap)** · الحجة النص الخام مش رقم العمود · building_data.json مشتق منه (INDEX.md:93) |
+| `battle_duration_source` | مدة الهجوم: **مفيش أي رقم ثابت في الكلاينت** (لا 180 ولا غيره). اللي موجود: عدّاد `Mabineqa.vokyjovek` (int) بيتنقص **١ كل ثانية** (Mabineqa.as:261–269)، و`Mabineqa.wurewy` = قيمة البداية اللي منها بيتحسب المنقضي (Hyzup.as:1285 · Pyn.as:15727)، والـHUD بيعرضه بـ`GLOBAL.ToTime(...)` (UI_TOP_subLogicAttack.as:1758/1772). **قيمة البداية مش موجودة في أي كلاس مقروء** — كل اللي اتلقى تنقيص، و١٩٥ كلاس من ٤٤٣٦ مش متصدّرين (`/tmp/missing2.txt`). وفي تقرير المعركة وقت جاي من السيرفر: `param1.time` بالثواني عبر مفتاح `battleTime` (Segaki.as:3114 · language `"battleTime":"#v1#秒"`). ⇒ **١٨٠ ثانية مش من الأصل**؛ مصدرها محمد (رسالة 160775959). لازم تتكتب بمصدرها أو «غير موثّقة». | Mabineqa.as:261–269 · Hyzup.as:1285 · Pyn.as:15727 · UI_TOP_subLogicAttack.as:1750–1776 · Segaki.as:3114 · source/lang/zh_CN_2026102901.txt سطر 4170 ("battleTime") |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_cost_and_time_all_24` | كل الـ٢٤ مبنى عندهم صفوف مستويات | data/building-costs.csv |
@@ -56,6 +57,7 @@
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `isometric_k` | k = 0.55 (أيزومترك ٢:١) | تحقق مستقل: ميل خطوط شبكة البلاطات في zA_cGaxirAU @104s = 0.515 · 0.536 · 0.588 |
 | `localization_source` | التعريب مصدره السيرفر مش الكلاينت: الكلاينت فيه **لغة واحدة بس** (`zh_CN`) — الـ٤٣ جدول في data/swf-tables-utf8 كلهم `_zh_CN`، وملف اللغة الوحيد source/lang/zh_CN_2026102901.txt · **الـSWF مفيهوش أي نص عربي حقيقي**: فحص الـ٢١ ميجا المفكوكة طلّع ١٥٤ «سلسلة» UTF-8 و٥١ UTF-16 كلها ضوضاء بايتات (زي ٺۯ · ڤٴ · گڗ) مش كلام · `Locales` بيحمّل ملف اللغة من الشبكة: URLLoader.load(new URLRequest(lang)) — Locales.as:267 · **الأسماء العربية في الريبو هي ترجمتنا**: data/unit-names.csv (١٣٧ صف) وdata/building-names.csv (٤٦) وعمودهم اسمه translation_ar_ours | client.swf (فحص بايتات UTF-8 وUTF-16 لكامل الملف المفكوك) · com/sincetimes/redwar/game/utils/Locales.as:267 · data/swf-tables-utf8 (٤٣ ملف، كلهم _zh_CN) · source/lang (ملف واحد zh_CN) · **النتيجة العملية**: نسخة ٢٠١٣ مش هتجيب أسماء عربية — المصدر إما باك لغة السيرفر أو صور اللعبة |
+| `loot_mechanism` | الغنيمة **موجودة** لكن مفيش «نسبة غنيمة» ولا عمود loot/reward في أي جدول. الآلية: عمود 43 في buildingData اسمه `isResourceBuilding` (是否是可掠夺资源建筑 = مبنى موارد قابل للنهب) = 1 في ٦ مباني بس: 1 Metal Factory · 2 Oil Pump · 3 Metal Storage · 4 Oil Storage · 14 Command Center · 45 SlaveRoom. المبلغ المأخوذ = **الموارد المخزّنة في المبنى نفسه** (`_stored:SecNum` في Pyn.as:420/671) مش نسبة من مخزون الخصم الكلي ولا رقم ثابت لكل مبنى. فيه مُعدّلين في الكلاينت: (أ) `Pyn.as:11508` المبلغ × (1 − `GLOBAL.zetomega`/100) — وzetomega = SecNum مبدئيًا 0 (GLOBAL.as:667/1103، يحدده السيرفر) · (ب) `Pyn.as:11484` المبلغ المقيّد × `Fejyz.hozyko(BASE.bys)` — ودالة hozyko بترجع **1 دايمًا** (Fejyz.as:29، stub). الجمع **مش تلقائي عند التدمير**: وحدة بتمشي للأنقاض وتاخدها (`PickWorker` → بروتوكول `Quwybi.mekycybe` بـ X/Y، Pyn.as:11605 `Nizar.Increment("lootpicked",1)`). كمان `Building45` (SlaveRoom) بيضرب `bosimi`/`vapymopy` في (1 − zetomega/100) — Building45.as:775/782. | data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv (العمود 43، 1-based) · Pyn.as:420,444,594,596,671,11484,11508,11539,11553,11605 · GLOBAL.as:667,1103 · Fejyz.as:29 · Building45.as:775,782 |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
 | `map_pixel_bounds_original` | حدود الخريطة في الأصل: صورة الخريطة ٤٠٠٠ × ٢٠٠٠ بكسل (new BitmapData(4000,2000) · MAP.as:918) ومتمركزة على ٠ (g.x = -4000*0.5 · g.y = -2000*0.5) · حدود اللعب من onMap2: نصف العرض = _GROUND.width*0.5 = 2000 · نصف الارتفاع = _GROUND.height*0.5 + 160 = 1160 · ⇒ x ∈ [−2000,+2000] وy ∈ [−1160,+1160] · **الـ2320 = مدى y (2000 + 320 إزاحة) مش مقاس صورة** | client.swf · vyny/MAP.as (نسخة بأسماء مُعاد تسميتها) سطر 918 و763 · onMap2 في MAP · **مقابل**: our_map_size = 2048×1024 بكسل = 32×32 خانة × (64×32) — ده تصميمنا إحنا مش الأصل · «3000×3000» مش موجودة في الكلاينت (لا MAP.as ولا config.xml ولا جداول الداتا) |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
@@ -269,4 +271,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (184 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (186 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
