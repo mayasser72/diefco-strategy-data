@@ -3,8 +3,9 @@ start_layout,26 objects: 6 buildings + 20 walls,ORIGINAL,TUTORIAL.pcode:665 (coo
 start_layout_offset,+13 cells on both axes,OUR_ADDITION,so every source coordinate lands positive on a 24x24 map
 wall_spacing,6 west / 4 corner / 7 south / 3 east,ORIGINAL-UNCONFIRMED,"TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented"
 barracks_rally,"[187,193]",ORIGINAL-UNCONFIRMED,TUTORIAL.pcode:665; read but not yet wired to spawn placement
-unit_direction_count,"the sheet's own cols (8,14,15,32,33,36,52,64)",ORIGINAL,"?_-7WD?.pcode:2404-2447 and :384-385, ?_-4cq?:636-646"
-unit_frame_index,frame * cols + direction,ORIGINAL,?_-7WD?.pcode:2404-2447
+unit_direction_count,"the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols",ORIGINAL,src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447)
+unit_direction_count_unconfirmed,"Razorback 24, Tanya 52",ORIGINAL-UNCONFIRMED,the measured signal is not clean for these two; cols used and marked unconfirmed
+unit_frame_index,frame * cols + direction,ORIGINAL-UNCONFIRMED,"?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping"
 unit_facing_source,"the intended step, not a rendered delta",ORIGINAL,?_-6XM?:5553-5582 (straight-line move toward the order)
 unit_facing_angle,"plain screen angle, no second 1.414214 / -45",ORIGINAL,"dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7])"
 horizontal_flip,none,ORIGINAL,"110 scaleX writes in 3122 pcode files, none negative"
