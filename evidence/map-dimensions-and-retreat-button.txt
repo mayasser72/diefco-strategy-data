@@ -1,0 +1,265 @@
+MAP DIMENSIONS (tiles?) AND THE RETREAT BUTTON
+source: client-42f5b7f9.swf (decompressed), PVEBattleMap-df1ae3bb.swf
+pcode tree: /tmp/pcode/scripts/
+
+A) MAP SIZE -- there is NO tile grid in the client.
+   MAP.pcode contains zero occurrences of tile / grid / cellSize / cellW / cellH.
+   Coordinates are continuous pixels centred on 0.
+   onMap2(x,y) (?-3pZ?/MAP.pcode:11497):
+     halfWidth  = int(_GROUND.width  * 0.5)         (11550-11556)
+     halfHeight = int(_GROUND.height * 0.5 + 160)   (11558-11573)
+     y-160 is tested against those bounds           (11531-11535)
+   _GROUND.width/height come from the loaded map asset: pvebattlemap.jpg is 4000x2000 px and
+   PVEBattleMap.swf places it with NO matrix, i.e. scale 1.0.
+   => playable area 4000 x 2320 px ; x in [-2000,+2000] ; y in [-1160,+1160].
+   Buildings are 100x100 px (building-footprint-code.csv: 100, 90x90, 130x130)
+   => 40 building-widths across. A 64-px tile is NOT a game unit.
+
+B) THE RETREAT BUTTON
+   ?-5bB? extends CREATUREBUTTON_CLIP (per-unit-type button in the battle HUD).
+   mcAirMenu.bRetreat  label = Locales.Get("btn_retreat")   (439-440)
+   mcAirMenu.bRetarget label = Locales.Get("btn_retarget")  (467-468)
+   bRetreat.addEventListener(MouseEvent.CLICK, this._-3za)  (2864-2871)
+   bRetarget.addEventListener(MouseEvent.CLICK, this._-6FS) (2873-2880)
+   _-3za(e): collects every unit in ?-3Oi?._units whose _type == this._-Xe,
+             calls unit._-3za(), subtracts unit._unitData.storage from _-00T._-4kw,
+             builds protocol message _-2Pm with type = 4 and _-5LV.army = [...],
+             then Transport.Send(msg).
+   unit._-3za(flag): calls this._-0GH("retreat") -- the retreat state/animation string.
+
+
+==============================================================================
+A1) MAP has NO tile / grid concept -- continuous pixel space
+  grep -iE 'tile|grid|cellSize|cellW|cellH' ?-3pZ?/MAP.pcode -> 0 hits
+------------------------------------------------------------------------------
+(no code; absence of the term)
+
+==============================================================================
+A2) map bounds come from the map asset's width/height, centred on 0, +160 Y offset
+  ?-3pZ?/MAP.pcode:11497 onMap2, 11529-11575
+------------------------------------------------------------------------------
+ 11529  getlocal 5
+ 11530  iffalse ofs003d
+ 11531  getlocal2
+ 11532  getlocal 6
+ 11533  iftrue ofs003c
+ 11534  pushshort 160
+ 11535  subtract
+ 11536  getlocal 5
+ 11537  dup
+ 11538  iftrue ofs0031
+ 11539  pop
+ 11540  getlocal2
+ 11541  convert_b
+ 11543  iffalse ofs0045
+ 11544  convert_i
+ 11545  getlocal 6
+ 11546  iftrue ofs0046
+ 11548  setlocal2
+ 11550  getlex _GROUND
+ 11551  getproperty width
+ 11552  pushdouble 0.5
+ 11553  multiply
+ 11555  convert_i
+ 11557  setlocal3
+ 11558  getlex _GROUND
+ 11559  getproperty height
+ 11560  pushdouble 0.5
+ 11561  multiply
+ 11562  getlocal 5
+ 11563  dup
+ 11564  iftrue ofs0059
+ 11565  pop
+ 11566  getlocal2
+ 11567  convert_b
+ 11569  iffalse ofs0061
+ 11570  pushshort 160
+ 11571  add
+ 11573  convert_i
+ 11574  setlocal 4
+ 11575  getlocal 5
+ 11576  iffalse ofs016a
+
+==============================================================================
+A3) GROUND scale copied from the map container; the asset places its bitmap at scale 1.0
+  ?-3pZ?/MAP.pcode:99 ; 3792-3816 ; PVEBattleMap.swf = 9 tags, 1 DefineBitsJPEG2 + 1 PlaceObject2 with no matrix
+------------------------------------------------------------------------------
+    99  public static var §_-6J5§:Sprite;
+...
+  3792  ifeq ofs011a
+  3793  getlex _GROUND
+  3794  getlex _-6J5
+  3795  getproperty scaleX
+  3796  setproperty scaleX
+  3797  getlocal2
+  3798  dup
+  3799  iftrue ofs0116
+  3800  pop
+  3801  getlocal1
+  3802  convert_b
+  3804  iffalse ofs01d5
+  3806  getlex _GROUND
+  3807  getproperty scaleY
+  3808  getlex _-6J5
+  3809  getproperty scaleY
+  3810  ifeq ofs0140
+  3811  getlocal1
+  3812  iftrue ofs01a0
+  3813  getlex _GROUND
+  3814  getlex _-6J5
+  3815  getproperty scaleY
+  3816  setproperty scaleY
+  3817  getlocal2
+
+==============================================================================
+B1) retreat button: unit-type button with bRetreat / bRetarget in mcAirMenu
+  ?-3mG?/?_-5bB?.pcode:439 btn_retreat ; 467 btn_retarget ; 2862-2881 wiring
+------------------------------------------------------------------------------
+   427  getlex _-FV
+   428  getproperty mcAirMenu
+   429  getproperty bRetreat
+   430  getproperty label_txt
+   431  pushfalse
+   432  setproperty mouseEnabled
+   433  getlex _-5E5
+   434  getlex _-FV
+   435  getproperty mcAirMenu
+   436  getproperty bRetreat
+   437  getproperty label_txt
+   438  getlex Locales
+   439  pushstring "btn_retreat"
+   440  callproperty Get, 1
+   441  getlex _-6ei
+   442  getproperty NORMAL
+   443  callpropvoid _-5-k, 3
+   444  getlocal 4
+   445  dup
+...
+  2862  iffalse ofs09f9
+  2864  getlex _-FV
+  2865  getproperty mcAirMenu
+  2866  getproperty bRetreat
+  2867  getlex MouseEvent
+  2868  getproperty CLICK
+  2869  getlocal0
+  2870  getproperty _-3za
+  2871  callpropvoid addEventListener, 2
+  2873  getlex _-FV
+  2874  getproperty mcAirMenu
+  2875  getproperty bRetarget
+  2876  getlex MouseEvent
+  2877  getproperty CLICK
+  2878  getlocal0
+  2879  getproperty _-6FS
+  2880  callpropvoid addEventListener, 2
+  2881  getlocal 7
+
+==============================================================================
+B2) bRetreat CLICK -> _-3za(MouseEvent)
+  ?-3mG?/?_-5bB?.pcode:2864-2871
+------------------------------------------------------------------------------
+  2864  getlex _-FV
+  2865  getproperty mcAirMenu
+  2866  getproperty bRetreat
+  2867  getlex MouseEvent
+  2868  getproperty CLICK
+  2869  getlocal0
+  2870  getproperty _-3za
+  2871  callpropvoid addEventListener, 2
+
+==============================================================================
+B3) handler: collect units of this type, call unit._-3za(), free storage, send protocol type=4
+  ?-3mG?/?_-5bB?.pcode:1157-1361
+------------------------------------------------------------------------------
+  1157  getlocal 10
+  1158  iftrue ofs0037
+  1159  getlex _-00T
+  1160  callpropvoid _-6U7, 0
+  1162  newarray 0
+  1163  coerce Array
+  1164  setlocal3
+  1165  pushbyte 0
+  1166  setlocal 7
+  1167  getlex _-3Oi
+  1168  getproperty _units
+  1169  coerce_a
+  1170  setlocal 8
+...
+  1223  getlocal3
+  1224  getlocal2
+  1225  callpropvoid push, 1
+  1226  getlocal2
+  1227  callpropvoid _-3za, 0
+  1228  getlocal 9
+  1229  iffalse ofs00ce
+  1230  getlocal2
+  1231  getproperty _unitData
+  1232  getproperty air
+  1233  pushbyte 2
+  1234  jump ofs00ca
+  1235  typeof
+  1236  subtract_i
+  1237  declocal 6
+  1238  declocal 4
+  1239  lshift
+  1240  kill 8
+  1242  ifne ofs00e3
+  1244  getlex _-00T
+  1245  getlex _-00T
+  1246  getproperty _-4kw
+  1247  getlocal2
+  1248  getproperty _unitData
+  1249  getproperty storage
+  1250  subtract
+  1251  setproperty _-4kw
+  1253  hasnext2 8, 7
+...
+  1272  findpropstrict _-2Pm
+  1273  constructprop _-2Pm, 0
+  1274  coerce _-2Pm
+  1275  dup
+  1276  setlocal 4
+  1277  pushbyte 4
+  1278  setproperty type
+  1279  getlocal 10
+  1280  iftrue ofs012e
+  1281  getlocal 4
+  1282  findpropstrict _-3g6
+  1283  constructprop _-3g6, 0
+  1284  setproperty _-5LV
+  1286  newarray 0
+  1287  coerce Array
+  1288  setlocal 6
+...
+  1341  getlocal 9
+  1342  iffalse ofs01bc
+  1344  getlocal 4
+  1345  getproperty _-5LV
+  1346  getlocal 6
+  1347  setproperty army
+  1348  getlocal 10
+  1349  dup
+  1350  iffalse ofs01b1
+  1351  pop
+  1352  getlocal1
+  1353  convert_b
+  1355  iftrue ofs01bc
+  1356  getlex Transport
+  1357  getlocal 4
+  1358  callpropvoid Send, 1
+  1360  getlocal0
+  1361  callpropvoid Update, 0
+
+==============================================================================
+B4) unit side: _-3za(Boolean=false) sets the state string "retreat"
+  ?-2ID?/?_-6XM?.pcode:35386, 35419-35423
+------------------------------------------------------------------------------
+ 35386  public function §_-3za§(param1:Boolean = false) : void
+ 35387  {
+...
+ 35419  getlocal2
+ 35420  iftrue ofs0028
+ 35421  getlocal0
+ 35422  pushstring "retreat"
+ 35423  callpropvoid 13,"_-0GH"), 1
+ 35424  getlocal3

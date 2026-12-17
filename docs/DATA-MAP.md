@@ -315,6 +315,9 @@
 
 ### 8.17) محرّك الزمن: `ENTER_FRAME` بـ**40.0 fps** → 1 Tick = **25 ms** (بلوك ٩ — محسوم)
 
+> ✅ **راجعه وكيل الداتا سطرًا بسطر على الأدلة الخام** (`evidence/tick-driver-and-frame-rate.txt` · `evidence/move-call-sites-and-target-finder.txt` · `evidence/secnum-and-speed-factor.txt` · `evidence/model-8-speed-and-damage.txt`): **٤٠ fps · ٢٥ ms · ٤٠٠٠ بكسل/ث · ٢٤ fps للأصل المحمَّل · stage ٩٥٠×٧٣٠ · `_-33h` كود ميت · `SecNum` مش معامل.** **التحليل الكامل: `docs/analysis/tick-and-time-scale.md` · والتفاصيل والحكم: `verification-log-npcdef.md` §٤٧–§٤٨.**
+
+
 | القطعة | المسار | المحتوى | الحالة |
 |---|---|---|---|
 | التسجيل | `RedWar.pcode:7366–7371` | `addEventListener(Event.ENTER_FRAME, GLOBAL.TickFast)` — **مفيش `Timer`** | **CODE** |
@@ -340,3 +343,23 @@
 | **إغلاق بند السرعة** | `?-6XM?:8936` · `:29278` | **`Move()` مكان نداء واحد بس في 3,122 ملف** ومفيش شرط فريم (`local 13` = true دايمًا، `:6456`) · **`_-4V0()` = باحثة الهدف** (slots: `tempDistance`·`tempAttackRange`·`firstTargetPos`·`targetFinder`) بتنادي `FindTargets` `:29628` و`FindUintTargets` `:29741` → **الحركة ٤٠ هرتز والاستهداف ١٠ هرتز** | **محسوم** |
 | معدلات المعايرة | `?-6XM?:7451` · `?-3Oi?:22853` | `Move` **٤٠ هرتز** · `_-4V0` **١٠ هرتز** · `_-4TP` **٤ هرتز** | **CODE** |
 | دليل | `evidence/move-call-sites-and-target-finder.txt` | **200** سطر | **جاهز** |
+
+### 8.18) الخريطة والانسحاب: **مفيش تايلات** · ٤٠٠٠×٢٣٢٠ بكسل · `btn_retreat` ≠ `npcDefActivePanelEndBtn` (بلوك ٩)
+
+**كتبه وكيل الداتا من الأدلة الخام — مش منقول.**
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| **مفيش تايلات** | `?_-3pZ?/MAP.pcode` | `grep -iE 'tile\|grid\|cellSize\|cellW\|cellH'` = **صفر نتيجة**. الإحداثيات **بكسل متصل**، مش شبكة | **CODE (نفي)** |
+| **مساحة اللعب** | `MAP.pcode:11497–11573` (`onMap2`) | `halfWidth = int(_GROUND.width × 0.5)` · `halfHeight = int(_GROUND.height × 0.5 + 160)` → **٤٠٠٠ × ٢٣٢٠ بكسل** · `x ∈ [−2000,+2000]` · `y ∈ [−1160,+1160]` | **CODE** |
+| **مصدر المقاس** | `pvebattlemap.jpg` · `PVEBattleMap-df1ae3bb.swf` | الصورة **٤٠٠٠×٢٠٠٠** والمكان **بلا matrix** = scale **١٫٠** | **CODE** |
+| **مقياس اللعب** | `data/building-footprint-code.csv` | المبنى **١٠٠×١٠٠** بكسل (وفيه ٩٠×٩٠ و١٣٠×١٣٠) → **٤٠ مبنى عرضًا · ٢٣ طولًا** | **CODE** |
+| **`btn_retreat`** | `?_-5bB?.pcode:439` · `:2864–2881` · `?-6XM?:35386` | زر لكل **نوع وحدة** في `mcAirMenu`: بيجمع وحدات النوع ده ويبعت **رسالة سيرفر `type = 4`** | **CODE** |
+| **`npcDefActivePanelEndBtn`** | `npcDefActivePanelEndTip` | **بينهي وضع الدفاع كله** — مش سحب وحدة | **CODE** |
+| **الخريطة عندنا** | — | **٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل** — أصغر **٢٫٦×** من الأصل في العرض | **`OUR_ADDITION`** |
+
+> ⚠️ **تحذير:** **`btn_retreat`** بيسحب **نوع وحدة** أثناء المعركة · **`npcDefActivePanelEndBtn`** بيقفل **وضع الدفاع**. **الاسمين متشابهين والوظيفتين مختلفين — الخلط بينهم يبني زر بيعمل حاجة تانية خالص.**
+
+> 🔴 **سؤال مفتوح بالرقم:** **نكبّر خريطتنا لـ٤٠٠٠×٢٣٢٠ (٤٠×٢٣ مبنى) ونسيب السرعة أصلية؟** **لو آه، مشكلة السرعة بتتحل من جذرها بدل المعايرة.**
+
+**التفاصيل:** `docs/analysis/map-dimensions.md` · `docs/analysis/retreat-button.md` · `verification-log-npcdef.md` §٤٩ · **الدليل:** `evidence/map-dimensions-and-retreat-button.txt`

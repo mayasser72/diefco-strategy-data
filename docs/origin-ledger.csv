@@ -41,3 +41,7 @@ roster_unit_stats,DPS الروستر محسوب من معادلة الكارت (
 unit_speed_interpretation,السرعة في الكود = maxSpeed × 40 بكسل/ث (Move كل فريم · حارس ثابت) — وإحنا بنستخدم سرعة معايَرة بصريًا على خريطة ٢٤×٢٤,OUR_ADDITION,evidence/move-call-sites-and-target-finder.txt — Move مكان واحد ?_-6XM?:8936 · الحارس local13 ثابت · ٤٠٠٠ بكسل/ث بتعبر خريطتنا ١٥٣٦ بكسل في ٠.٣٨ث
 ai_retarget_rate,باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩,ORIGINAL,?_-6XM?:7451 · 689–697
 engine_periodic_check,الفحص الدوري للمحرك ٤ هرتز (_frame % 10),ORIGINAL,?_-3Oi?:22870–22874
+map_dimensions,مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠),ORIGINAL,?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0
+map_tiles,مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل,ORIGINAL,grep tile|grid|cellSize على MAP.pcode = صفر
+our_map_size,خريطتنا ٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل — أصغر ٢٫٦× من الأصل في العرض,OUR_ADDITION,المقارنة مع map_dimensions — والسرعة اتصححت بالمعايرة بدل ما الخريطة تتكبّر
+retreat_button,زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4,ORIGINAL,?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386

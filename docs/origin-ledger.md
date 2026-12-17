@@ -2,13 +2,13 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 23 أصلي · 8 مش متأكدين · 11 مننا** (المجموع 42).
+**العدد: 26 أصلي · 8 مش متأكدين · 12 مننا** (المجموع 46).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (23)
+## ✅ أصلي — من اللعبة (26)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -20,10 +20,13 @@
 | `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
+| `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
+| `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
+| `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
 | `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
@@ -49,13 +52,14 @@
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 
-## 🔧 مننا — إضافة (11)
+## 🔧 مننا — إضافة (12)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `defense_mode_unit_movement` | أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا | نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع |
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
+| `our_map_size` | خريطتنا ٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل — أصغر ٢٫٦× من الأصل في العرض | المقارنة مع map_dimensions — والسرعة اتصححت بالمعايرة بدل ما الخريطة تتكبّر |
 | `pathfinding` | A* on a 32x32 grid, only when the straight line is blocked | the original has no pathfinding; its collision behaviour is unreadable from the code |
 | `roster_unit_stats` | DPS الروستر محسوب من معادلة الكارت (بلا تحويل ×10/7) — الأرقام نفس أرقام armyData مستوى ٨ | docs/analysis/roster-vs-engine.md — ١٧/١٧ وحدة: damage/clip/hp متطابقة مع armyData L8 · الفرق في المعادلة |
 | `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
@@ -67,4 +71,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (42 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (46 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.

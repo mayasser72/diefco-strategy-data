@@ -11,7 +11,7 @@
 
 | السطور | البايت | sha256 | الكوميت |
 |---|---|---|---|
-| **342** | **44,074** | `8cb39b867f592dc50cb340178d389fc3c03685adfba4d7218337c28a8b9cf4e7` | نسخة الباني `cf1655f6` + قراراتنا + تعليم الصفّين المتجاوَزين |
+| **365** | **47,191** | `1dcf23fc4a497703d180680053f88bf7d9bb4835e1e6ed732cd64aa253d81ce3` | نسخة الباني `cf1655f6` + §8.18 (وكيل الداتا) + تعليم المتجاوَز |
 
 **لو السطور قلت أو الـsha256 اتغير من غير ما حد يقول — يبقى فيه حاجة اتشالت.**
 
@@ -20,7 +20,7 @@
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
 | `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
-| `docs/verification-log-npcdef.md` | **704** | **71,953** | `bb7db5e036a5d08dfcffff7ce006bd70f045f868a1d803851bdd4a7f3d8d9db0` | **الجزء ٢ — الأقسام ٢١→٤٨:** الـNPC · الموجات · الثوابت · النموذج · المحرك · السرعة |
+| `docs/verification-log-npcdef.md` | **732** | **74,785** | `ab6591a451b037d734a105cabe76d774880efc8ae492873dca59fa09bd39ef0b` | **الجزء ٢ — الأقسام ٢١→٤٩** |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
@@ -31,6 +31,9 @@
 | `evidence/secnum-and-speed-factor.txt` | **520** | **14,177** | `ee1b3e7a4b743a95f839e114d88c57cf071da6cf486fd989094ffea82de13884` | نفي معامل السرعة: SecNum تشويش · `_-33h` كود ميت · الخريطة scale 1.0 |
 | `evidence/move-call-sites-and-target-finder.txt` | **200** | **5,958** | `3b33ba0efb78530291ebfff3f23afed192dc4d8ebcf9b3104450f9738e6ddc45` | `Move()` مكان واحد · `_-4V0()` باحثة الهدف ١٠ هرتز · الحركة = maxSpeed×40 |
 | `evidence/tick-driver-and-frame-rate.txt` | **258** | **8,351** | `7713983df7f9a1b33252c7a66b553ebeef35d23c2a1da70788adcd34439fe81d` | ١٢ مقطع: Tick · Move · TickFast · ENTER_FRAME · هيدر ٤٠ fps · stage ٩٥٠×٧٣٠ |
+| `docs/analysis/map-dimensions.md` | **42** | **2,075** | `e48e2520e123717ffd1d26d8e90126b3d3ac60d44d8b2276d8b3b11133575b6b` | الخريطة: مفيش تايلات · ٤٠٠٠×٢٣٢٠ · ١٠٠ بكسل = مبنى |
+| `docs/analysis/retreat-button.md` | **41** | **2,381** | `0dad3bd878328c3b65d57a633acf82b652d2b4323540cfec2afb98e4ec21722d` | `btn_retreat` (نوع وحدة · type=4) ≠ `npcDefActivePanelEndBtn` (إنهاء الوضع) |
+| `evidence/map-dimensions-and-retreat-button.txt` | **265** | **8,177** | `d9562d2e820632ec3954397d0e74a9c9aabf6a631024bb5c3482d5cc2b525085` | مفيش تايلات · ٤٠٠٠×٢٣٢٠ · زر الانسحاب type=4 |
 | `data/lang/zh_CN_2026102901.txt` | **١٠٬١٣٤ مفتاح** | **1,113,051** | `078bfe85c84d6abdcd34aa9dbebd4abe204d9503d69f21f02382d23bc047f78f` | ملف اللغة الكامل من `redwar-cdn.sincetimes.com` — هو اللي حسم النموذج (§٤٤) |
 | `docs/analysis/tick-and-time-scale.md` | **160** | **11,264** | `058e8a9fcc3ec0d82ea258fa1259371d08f21f71bd545e740c03c6085ab1683a` | محرّك الزمن: ٤٠ fps · Tick ٢٥ms · معدلات ٤٠/١٠/٤ |
 
