@@ -1,0 +1,2084 @@
+key,zh
+cm_label_level,#v1#级
+cm_label_maxLevel,满级
+cm_label_qpoint,#v1#Q点
+cm_label_unknown,未知
+cm_label_none,无
+cm_label_undetermined,待定
+cm_label_equip,装备
+cm_label_hero,英雄
+cm_label_artillery,火炮
+cm_label_all,全部
+cm_label_previewUI,头像框预览
+cm_label_barracksArmy,集团军营部队
+cm_label_remarkMaxVal,(最大#v1#)
+cm_label_changePhoto,更换头像
+cm_label_changeNickName,更换昵称
+btn_select,选择
+btn_attack,攻击
+btn_sweep,扫荡
+btn_setup,编队
+btn_buy_credits,兑换#v1#
+btn_cancel_cation,撤销#v1#
+unlocking_action_label,解锁
+upgrading_action_label,升级
+btn_friends,好友
+btn_battleReport,战斗记录
+btn_stop,停止
+cancel_upgrade_btn,取消升级
+cancel_locked_btn,取消解锁
+options_title,<b>选项</b>
+fail_defend_wave_attack_label,由于您没有成功防守住自己的指挥中心，指挥官，我不得不遗憾地提醒您，您战败了。
+wave_complete_label,您在指挥中心被毁坏之前防御住了敌人。恭喜您，进入下一波攻击！
+wave_count_complete_label,<b>第#v1#波完成！</b>
+sale_label,<b>出售</b>
+defenders_amount_label,防御者：#v1#/#v2#
+ready_label,<b>准备</b>
+bttles_amount_label,#v1#次战斗
+on_label,开启
+off_label,关闭
+go_on_btn,继续邀请
+btn_retarget,重新锁定目标
+btn_retreat,撤退<br>
+upgrade_need_lock_error,您需要建造#v1#个等级#v2#的#v3#来升级该建筑。
+dozer_busy_des_title,<b>立即完成#v2#的#v1#工作？</b>
+dozer_busy_title,工程车正在工作中
+dozer_busy_title_gold,您的工程车一次只能在一个建筑上工作，所有黄金建筑，无法使用勋章加速升级。
+resources_looted_label,拥有的资源：
+honor_looted_label,获得荣誉：
+feat_looted_label,获取功勋：
+btn_roger,明白
+btn_show_reinforcements,显示增援部队
+reinforcements_title,增援部队
+btn_cancel_building,撤销建造
+confirm_title,操作确认
+deployed_label,<b>部署陆军：#v1#/#v2#</b>
+deployed_air_label,<b>部署空军：#v1#/#v2#</b>
+resources_collect_full_label,<b>爆满</b>
+btn_announce_your_promotion,宣布您的晋升
+btn_forfeit_protection,血战到底！
+warning_title,警告！
+loading_percent_label,载入中#v1#%
+please_wait_title,请稍候
+please_wait_title1,数据正在加载中
+level_uppercase_label,等级
+level_lowercase_label,等级
+resources_lost_label,失去的资源：
+base_damage_label,受损程度：
+percent_damaged_label,<b>#v1#% 受损</b>
+superWeapon_btn1,直接战斗
+superWeapon_btn2,现在使用
+superWeapon_btn3,下次再说
+btn_repair_slowly,缓慢修复
+level_up_title,<b>恭喜您，指挥官！</b>
+btn_inform_your_followers,通知您的下属
+increase_metal_storage_title,增加金属存储容量
+increase_oil_storage_title,增加石油存储容量
+alert_title,警报
+error_no_message,发生错误，请稍后再试
+overdrive_title,超负载运行
+maxed_out_title,已达上限
+buy_resources_title,购买资源
+not_needed_resources_error,您没有足够的资源来#v1#该单位。
+btn_scrap_vehicles,分解
+scrap_vehicles_title,分解战车
+need_resources_title,需要更多的资源
+btn_visit_the_store,进入商城
+btn_invite_getReward,邀请获取
+upgrade_command_center_title,升级指挥中心
+currentLevel_mine_title,当前地雷
+nextLevel_mine_title,下一级地雷
+mine_vip_unlock_title,开启地雷位置
+mine_factory_title,地雷工厂
+error_label,错误
+prompt_label,提示
+low_power_title,低电量
+power_levels_critical_title,低功率警告！
+concrete_blocks_title,混凝土围墙
+barricades_title,路障
+ironWall_title,钢铁围墙
+promotion_title,军衔晋级
+damaged_buildings_title,受损的建筑物
+btn_reprogram,入侵R.U.B.I
+btn_done,完成
+btn_will_do,好的！
+btn_i_see,准备攻击
+btn_show_me_how,侦查他们基地
+btn_i_am_on_it,建造防御
+btn_give_them_hell,下一步
+btn_how_can_i_help,下一步
+go_go_bar_label,需要：<br/>可用 / 已存储：
+btn_max_energy,最大能量
+btn_clear,清空
+btn_activate,开始演练
+btn_reconnect,重新连接
+btn_inviteGuide,邀请好友获得奖励
+btn_inviteGuide1,领取勋章+资源
+speed_up_processing_title,加速#v1#
+total_increase_label, (总计增加 #v1#%)
+have_resource_to_max_label,您已经拥有了您可以拥有#v1#的最大量。
+fill_capacity_to_max_label,填满您的#v1#容量至#v2#。
+no_room_for_extra_something_label,您没有足够的存储空间来保存额外的#v1##v2#。
+extra_something_description_label,给您添加额外的#v1##v2#。
+extra_something_label,#v1#额外的#v2#
+metal_label,金属
+oil_label,石油
+credits_label, 勋章
+honor_label,荣誉
+exploit_label, 功勋
+feat_label,功勋
+thew_label,行动力
+morale_label,士气
+advSoul_label,参谋魂
+zhangong_label,战功
+RCZhangong_label,跨服阵营战战功
+active_label,限时活动
+btn_bufangtu,布防图
+time_label,时间
+base_label,基地
+attack_ended_title,战斗结束
+btn_brag,炫耀战绩
+btn_brag_one,炫耀成果
+battle_won_title,战斗胜利
+battle_lost_title,战斗失败
+enemy_spotted_title,发现敌人
+enimies_list_intro_label,这里会显示您攻击过的玩家和攻击您的玩家。
+attackable_only_label,仅显示我能攻击的玩家
+base_occupied_title,基地已被占领！
+base_occupied_label,该基地的指挥官已返回基地！我们必须要等到他们再一次离开之后才能进攻。
+base_under_attack_title,基地受到攻击！
+base_under_attack_label,该基地已经受到攻击了，所以您需要等待下一次机会了。
+fully_trained_label, 已经满级了。
+settings_panel_title,游戏设置
+scenceSelect_panel_title,场景设置
+unit_voices_enabled_label,开启作战单位音效
+dead_thing_enabled_label,显示乌鸦和尸体特效
+destroyed_thing_enabled_label,显示被摧毁的坦克特效
+smoke_enabled_label,显示发电厂烟雾特效
+admiralAniamtion_label,显示将领动画
+uiSelect_panel_title,头像框设置
+changeUISkinLabel,您已成功切换至#v1#，点击“确定”按钮重新刷新游戏。
+changeGardenMapSkinLabel,您已成功切换至#v1#。
+changeBDSkinOrgLabel_1,您的指挥中心已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_7,您的万磁陀螺已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_8,您的配件中心已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_9,您的间谍卫星已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_10,您的作战实验室已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_11,您的爱国者已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_12,您的空指部已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_13,您的大本钟已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_2,您的帝国大厦已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+changeBDSkinOrgLabel_3,您的埃菲尔铁塔已成功还原回为初始皮肤，点击“确定”按钮重新刷新游戏。
+commandBDSelect_wnd_title1,更换建筑皮肤
+commandBDSelect_wnd_title2,更换称号
+commandBDSelect_wnd_title3,更换专属火炮皮肤
+commandBDSelect_wnd_title4,更换实景树皮肤
+commandBDSelect_wnd_title5,更换蛋糕皮肤
+commandBDSelect_wnd_title50,注：【天启神将】（30天）权益和【决战千里】（30天）属性在礼包购买后即生效，与30天称号是否使用及剩余时间无关。
+commandBDSelect_wnd_title11,联盟称号
+SkinPreview_titleFrame,头像框预览
+SkinPreview_titleTitle,称号预览
+SkinPreview_titleSkin,皮肤预览
+ground_label,地面
+air_label,空中
+name_label,名字
+battles_label,战斗次数
+releationship_label,关系
+level_label,等级
+slave_label,是否被占领
+fight_label,战斗力
+instant_label,立即完成
+start_repairs_label,开始修复
+start_unlocking_label,开始解锁
+start_upgrading_label,开始升级
+vs_infantry_label,步兵克制
+vs_vehicle_label,坦克克制
+vs_air_label,飞机克制
+vs_buildings_label,建筑物克制
+cannot_hit_inverse_label,极差
+poor_inverse_label,差
+not_great_inverse_label,中
+ok_inverse_label,良
+good_inverse_label,优
+best_inverse_label,最佳
+speed_label,速度
+health_label,生命值
+range_label,攻击范围
+heal_label,治愈力
+damage_label,攻击力
+space_label,人口
+dps_label,[每秒伤害]
+hps_label,[每秒治愈]
+airfield_cap_label,<b>空中部队人口: #v1#</b>
+others_cap_label,<b>地面部队人口: #v1#</b>
+finish_all_label,全部完成
+finish_label,完成
+finish_item_label,道具完成
+ui_popup_mission_title,任务
+ui_popup_mission_btnlable1,升级
+ui_popup_mission_btnlable2,建造
+ui_popup_mission_btnlable3,生产
+ui_popup_mission_btnlable4,解锁
+ui_popup_mission_btnlable5,收取
+ui_popup_mission_btnlable6,邀请
+ui_popup_mission_btnlable7,加入
+ui_popup_mission_btnlable8,加入
+ui_popup_mission_btnlable9,攻击
+ui_popup_mission_btnlable10,充值
+ui_popup_mission_btnlable11,关注
+ui_popup_mission_btnlable12,升级
+ui_popup_mission_btnlable13,建造
+ui_popup_mission_btnlable14,前往
+title_tooltip,称号选择
+acad_confirmcancel_btn,Stop Training
+acad_starttraining_btn,Start Training
+acad_stream_title,Behold! #fname#'s #v1# has graduated from the Monster Academy and is now level #v2#.
+acad_title,MONSTER ACADEMY
+ai_engage_btn,立刻开战
+ai_monsterbar_title,WILD MONSTERS SPOTTED!
+ai_trojan_sendback_btn,Send Back
+ai_trojan_accept_btn,Accept Truce
+ai_preparedefenses_btn,准备防御
+ai_gooddefense_streamtitle,Boo-Ya! #fname# successfully defended their base against the #v1# Wild Monster Tribe.
+ai_repairdamage_btn,Repair the damage
+ai_popupwarning_title,WILD MONSTER ALERT
+ai_settings_title,ATTACK REPELLED 
+ai_settings_more_btn,"""Bring more monsters next time."""
+ai_settings_same_btn,"""I'll be waiting."""
+ai_settings_less_btn,"""Can't we all just get along?"""
+aibase_victory_title,VICTORY!
+aibase_defeat_title,DEFEAT!
+attack_gooddefense_streamtitle,#fname# successfully defended their base from an attack by #v1#.
+attack_taunt_streamtitle,Monster Attack!
+attack_log_title,Attack Log
+bait_clear_btn,Clear All
+bait_getmusk_btn,Get More Musk
+bait_start_btn,Start Spraying!
+bait_title,WILD MONSTER BAITER
+base_damaged_title,Lend a Hand
+base_damaged_alert_btn,Alert Them
+base_damaged_streamtitle,Monsters at Work
+btn_scout_and_attack,攻击
+btn_end,撤退
+btn_pveEnd,跳过
+btn_pveSpeed,速度
+btn_open_map,打开地图
+btn_everyone,所有玩家
+btn_rivals,敌人
+btn_enemy_country,敌对国
+btn_apply,应用
+btn_overdrive,超负载
+btn_stop_overdrive,停止超负载
+btn_speedup,加速
+btn_cancel_build,撤销建造
+btn_cancel_upgrade,撤销升级
+btn_place_flag,设置雷区
+btn_set_rally_point,设置集结点
+btn_collect_bombs,回收地雷
+btn_eject_all,全部退出
+btn_visit,访问
+btn_home,返回
+btn_source,加为资源地
+btn_zhidaol,知道了
+btn_fasong,确认添加
+btn_quxiao,取消
+btn_zaixiangxiang,再想想
+btn_invite,邀请
+btn_continue_invite,领取并邀请好友
+btn_addstorage,Add to Storage
+btn_all,全部
+btn_cancel,撤销
+btn_hireanother,Hire Another Worker
+btn_close,关闭
+btn_share,炫耀
+btn_bank,收取 #v1#
+btn_metal,获取金属 #v1#
+btn_borders,Borders
+btn_build,建造
+btn_colonyRoom,资源地数量
+btn_Teck,进攻
+btn_Teck2,防守
+btn_Property,改造
+btn_place,放置
+btn_buildings,Buildings
+btn_buy,购买
+btn_buyed,已购买
+btn_collect,收取
+btn_draw_medal,领取并继续邀请
+btn_openQQClcok,开启
+btn_qzoneActive,开启
+btn_goAhead,前往
+btn_compose,Compose
+btn_decorations,Decorations
+btn_defensive,Defensive
+btn_editmessage,Edit Message
+btn_endattack,结束攻击
+btn_flags,Flags
+btn_good,Leisure
+btn_evil,War
+btn_premium,Special
+btn_ground,Turf
+btn_help,帮助
+btn_housing,Housing
+btn_inbox,Inbox
+btn_invitefriends,立刻邀请
+btn_juicemonsters,Juice Monsters
+btn_more,更多……
+btn_move,移动
+btn_next,Next
+btn_ok,确定
+btn_notOk,取消
+btn_openacademy,Open Academy
+btn_openbaiter,Open Baiter
+btn_openhatchery,Open Hatchery
+btn_openhcc,Open HCC
+btn_openlocker,Open Locker
+btn_openstore,Open Store
+btn_outbox,Sent
+btn_pick,Pick
+btn_plants,Nature
+btn_previous,Previous
+btn_recycle,Recycle
+btn_repair,Repair
+btn_resources,Resources
+btn_returnhome,返回基地
+btn_selectedall,全部选择
+btn_send,发送
+btn_sendfreegifts,Send FREE Gifts
+btn_signs,Signs
+btn_skip,跳过
+btn_invitefriendstoplay,Invite Friends To Play
+btn_startunlocking,开始解锁
+btn_stopbuild,停止建造
+btn_stopupgrade,停止升级
+btn_talktrash,Talk Trash
+btn_topup,Get More Resources
+btn_truceaccept,接受
+btn_trucereject,拒绝
+btn_unlock,解锁
+btn_upgrade,升级
+btn_goldUpgrade,黄金升级
+btn_freeGolden,续费年卡镀金
+btn_ticketGolden,300勋章 立即镀金
+btn_viewhatchery,View Hatchery
+btn_viewhcc,View HCC
+btn_viewhousing,View Housing
+btn_viewmap,View Map
+btn_viewmessage,View Message
+btn_warnyourfriends,警告您的朋友
+btn_yardplanner,Base Planner
+btn_yes,是
+btn_no,否
+buildYellowTowerError,建造失败
+buildPseBuildingError1,建造所需物品不足
+buildPseBuildingError2,扣除物品失败，请重试
+buildingModifyError56,等级不足
+cloc_prodstats_label,<b>Production Stats<b><br>(once unlocked)
+cloc_title,MONSTER LOCKER
+cloc_upgrade_streamtitle,#fname#'s Monster Locker has been upgraded to Level #v1#
+hwn_rsvp_btn,RSVP Here
+hwn_mini_title,"Your Daily Pumpkin, Wheel of Trick or Treats"
+hwn_mini_spin_btn,Spin The Wheel!
+hwn_reward_title,#v1# #v2#!
+hwn_treat_title,#v1# #v2#
+hat_title,THE HATCHERY
+hcc_title,HATCHERY CONTROL CENTER
+mail_open_btn,Open
+mail_ignoreplayer_btn,Ignore This Player
+mail_title,MAILBOX
+map_attack_btn,进攻
+map_attack_btn2,进攻！
+map_help_btn,Help
+map_list_btn,List
+map_map_btn,Map
+map_message_btn,Message
+map_truce_btn,休战
+map_trucereq_btn,发送请求
+map_truceaccept_streamtitle,我已经同意了和#v1#的停战协议。
+map_view_btn,查看
+QG_btn,确定强攻
+score_title,战绩
+mh_cancel_btn,撤销
+mh_juicemonsterX_btn,Juice #v1# monster (#v2# Goo)
+mh_juicemonstersX_btn,Juice #v1# monsters (#v2# Goo)
+mh_nomonsters_btn,No monsters selected
+mh_selectall_btn,Select All
+mh_title,MONSTER HOUSING
+mkting_academy_btn,Build Academy
+mkting_academy_title,Train your Monsters
+mkting_catapult_btn,Build Catapult
+mkting_catapult_title,Exact Your Revenge
+mkting_fillapult_title,Maximize Destruction
+mkting_fillapult_btn,Top-off Twigs
+mkting_hcc_title,Get more control
+mkting_hcc_btn,Build Hatchery Control Center
+mkting_laser_title,Build a Laser Tower
+mkting_laser_btn,Build Laser Tower
+mkting_silo_title,Build more Storage
+mkting_silo_btn,Build Storage Silo
+mkting_siloupgrade_title,Upgrade your Storage
+mkting_siloupgrade_btn,Upgrade Storage Silo
+mkting_tesla_title,Zap more monsters
+mkting_tesla_btn,Build Tesla Tower
+mkting_overdrive_title,Pump out those Monsters!
+mkting_overdrive_btn,Overdrive Hatcheries
+mkting_unlock_btn,Open Locker
+mkting_unlock_title,Put your Monster Locker to work!
+mkting_upgradeapult_title,Rain down Pebbles
+mkting_upgradeapult_btn,Upgrade Catapult
+mon_statscostlabel,#r_goo# cost
+mon_statsdamagelabel,Damage
+mon_statshealthlabel,Health
+mon_statshousinglabel,Housing
+mon_statsspeedlabel,Speed
+mon_statstimelabel,Time
+msg_recyclebuilding_btn,Recycle Building
+msg_stopupgrading_btn,Stop Upgrading
+planner_expand_btn,Expand Base
+planner_hideranges_btn,Hide Tower Ranges
+planner_showranges_btn,Show Tower Ranges
+planner_title,BASE PLANNER
+planner_zoomin_btn,Zoom In
+planner_zoomout_btn,Zoom Out
+pop_goldenmushroom_title,Your worker struck gold!
+pop_questcomplete_collect_btn,Collect reward
+pop_timeout_title,Anyone home?
+pop_noshiny_title,You don't have enough Shiny 
+pop_damaged_title,Call the repairman!
+pop_damaged_repairall_btn,Start the repairs
+pop_levelup_title,Congratulations!
+pop_levelup_streamtitle,Start the celebration! #fname# is now level #v1#.
+pop_afk_title,It's better to give than to receive 
+pop_invitefriends_title,Your friends are all good for now.
+pop_invitenofriends_title,Need a hand?
+pop_hireanother_title,All Workers Are Busy
+pop_rupgraded_title,#v1# level #v2# completed.
+pop_rupgraded_streamtitle,#fname# now has a level #v1# #v2# and is on their way to the top!
+pop_tupgraded_title,#v1# level #v2# completed.
+pop_tupgraded_streamtitle,#fname# now has a level #v1# #v2# protecting their yard from Wild Monsters and other players.
+pop_planner_title,Base Planner Constructed
+pop_planner_streamtitle,#fname# now has a Base Planner and is doing some 'light' landscaping.
+pop_hatbuilt_title,Hatchery Constructed
+pop_hatbuilt_streamtitle,#fname# just built a Hatchery and can now transform Goo into Monsters.
+pop_hatupgraded_title,Hatchery Upgraded
+pop_hatupgraded_streamtitle,#fname#'s Hatchery has been upgraded to Level #v1# and now produces monsters faster.
+pop_housingupgraded_title,Monster Housing Upgraded
+pop_housingupgraded_streamtitle,#fname#'s Monster Housing has been upgraded to Level #v1#
+pop_hccbuilt_title,Hatchery Control Center Constructed
+pop_hccbuilt_streamtitle,New advances in monster management technologies have allowed #fname# to build a Hatchery Control Center.
+pop_baiterbuilt_title,Wild Monster Baiter Constructed
+pop_baiterbuilt_streamtitle,#fname# built a Wild Monster Baiter and can now test their base for defensive weak points.
+pop_baitupgraded_title,Wild Monster Baiter Upgraded
+pop_baitupgraded_streamtitle,#fname#'s Wild Monster Baiter has been upgraded to Level #v1# and can now send larger test attacks.
+pop_laserbuilt_title,Laser Tower Constructed
+pop_laserbuilt_streamtitle,ZAP! #fname# built a Laser Tower and is incinerating monsters left and right.
+pop_acadbuilt_title,Monster Academy Constructed
+pop_acadbuilt_streamtitle,Fiat Lux! #fname# built a Monster Academy.
+pop_flingerupgraded_title,Flinger Upgraded
+pop_flingerupgraded_streamtitle,#fname#'s Flinger has been upgraded to Level #v1#
+pop_catapultbuilt_title,Catapult Constructed
+pop_catapultbuilt_streamtitle,#fname# built a Resource Catapult and can now launch twig missiles during an attack.
+pop_catapultupgraded_title,Catapult Upgraded
+pop_catapultupgraded2_streamtitle,#fname# now has a Level 2 Resource Catapult and can now launch pebble bombs during an attack.
+pop_catapultupgraded3_streamtitle,#fname# now has a Level 3 Resource Catapult and can now launch Putty Rage during an attack to engrage monsters and make them more powerful.
+pop_siloupgraded_title,Storage Silo Upgraded
+pop_siloupgraded_streamtitle,#fname#'s Storage Silo has been upgraded to Level #v1#
+pop_clocbuilt_title,Monster Locker Constructed
+pop_clocbuilt_streamtitle,#fname# just built a Monster Locker and has hired top scientists to research new monsters.
+pop_juicerbuilt_title,Monster Juice Loosener Constructed
+pop_juicerbuilt_streamtitle,Let the sacrifices begin!
+pop_juicerupgraded_title,Monster Juice Loosener Upgraded
+pop_juicerupgraded_streamtitle,#fname#'s Monster Juice Loosener has been upgraded to Level #v1#
+pop_protection_title,Player Protection
+pop_oops_title,"Oops, something broke! "
+pop_gift_title,You untie the mysterious burlap sack from <b>#v1#</b> and find....
+pop_giftback_btn,Gift Back
+pop_saythanks_btn,Say Thanks
+pop_givethanks_streamtitle,Thanks for sending me a gift in War Commander!
+pop_youlooted_streamtitle,I just looted #v1# from #v2#'s base.
+pop_displaywelcome_title,Nice work!
+pop_displaywelcome_streamtitle,I started playing War Commander.
+pop_helped_title,#v1# just helped you out.
+pop_helped_title_pl,Some friends just helped you out.
+pop_helped_saythanks_btn,Say Thanks to #v1#
+pop_helped_streamtitle,Thanks for visiting my Yard and lending a hand. I'll be sure to return the favor.
+popup_upgrade_btn,升级
+popup_recycle_btn,回收
+popup_cancel_btn,撤销
+pumpkin_spin_btn,Spin the Wheel!
+q_errorcollecting,"There was a problem collecting that quest, please try again"
+q_c14_streamtitle,#fname# just completed the Golden Mushroom Booty Quest and got #collected# as a reward.
+q_c15_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c16_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c17_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c18_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c4_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c51_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c5_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c6_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c7_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c8_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_c9_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_cr1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_cr2_streamtitle,
+q_cr3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_d1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_fan_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_generic_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_gi1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_gi2_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_gi3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_invite10_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_invite1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_invite5_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_m1_streamtitle,Delicious Mushroom Soup
+q_m2_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_m3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_m4_streamtitle,Eureka! Mushroom Booty!
+q_m5_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_m6_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_s1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_s2_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_s3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_s4_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_s5_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_t1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_t2_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_t3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_u1_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_wm1_streamtitle,#fname# completed the Junior Destroyer Quest!
+q_wm2_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_wm3_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+q_wm4_streamtitle,#fname# just completed the #questname# Quest and collected #collected# as a reward.
+str_getmore_btn,Get More Shiny
+str_30minutes_trainlabel,Reduce training by 1 hour
+str_30minutes_unlocklabel,Reduce unlocking by 1 hour
+str_60minutes_trainlabel,Reduce training by 2 hours
+str_60minutes_unlocklabel,Reduce unlocking by 2 hours
+str_code_bew_title,Extra Worker purchased
+str_code_bew_title2,1 Extra Worker
+str_code_bip_title,Improved packing skills
+str_code_bst_title,Sharper Tools purchased
+str_code_bst_title2,Sharper Tools
+str_code_clod_title,Locker overdrive purchased
+str_code_enl_title,Base expanded
+str_code_enl_title2,More Yardage
+str_code_hod2_title,Hatchery Overdrive Stage 2 Purchased
+str_code_hod3_title,Hatchery Overdrive Stage 3 Purchased
+str_code_hod_title,Hatchery Overdrive Stage 1 Purchased
+str_code_pro1_title,24 hours of protection purchased
+str_code_pro2_title,7 days of protection purchased
+str_code_pro3_title,28 days of protection purchased
+str_finishnow_trainlabel,Finish #v1#'s training NOW!
+str_finishnow_unlocklabel,Finish unlocking #v1# NOW!
+str_24hoursprot_title,Daily Protection
+str_holidayprot_title,Weekly Protection
+str_ultimateprot_title,Ultimate Protection
+str_title,GENERAL STORE
+str_top_fill_label,Fill your #v1#.
+tut_finish_btn,Finish
+tut_next_btn,Next
+ui_worker_stacktitle_repairing,修复
+ui_worker_stacktitle_repairing2,修复
+ui_worker_stacktitle_building,建造中
+ui_worker_stacktitle_upgrading,升级中
+bomb_fire_btn,Fire!
+str_code_hod2_title2,Hatchery Overdrive Stage 2
+str_code_hod3_title2,Hatchery Overdrive Stage 3
+str_code_hod_title2,Hatchery Overdrive Stage 1
+str_code_musk_title,Monster Musk
+str_code_pro1_title2,Daily Protection
+str_code_pro2_title2,Weekly Protection
+str_code_pro3_title2,Ultimate Protection
+pop_youlooted_title,Battle Report
+quests_title,QUESTS
+ai_monsterbar_sendnow_btn,我准备好了
+btn_continue,Continue
+pop_bunkerupgraded_title,Monster Bunker Upgraded
+pop_bunkerupgraded_streamtitle,#fname# upgraded their Monster Bunker to Level 2.
+pop_bunkerbuilt_title,Monster Bunker built.
+pop_bunkerbuilt_streamtitle,#fname#'s Monster Bunker is now fully operational. 
+btn_openbunker,Open Bunker
+bunker_title,MONSTER BUNKER
+bunker_btn_housing,From Housing
+bunker_btn_store,From Store
+bunker_btn_juice,Juice 1
+bunker_btn_remove,Kill 1
+bunker_btn_transfer,Transfer
+bunker_btn_lowputty,Get More Putty
+btn_topup2,Top Off
+newmap_truce_btn,Request Truce
+newmap_take_btn,接管基地
+confirm_btn,Confirm
+btn_open,打开
+newmap_bookmark_btn,Bookmark
+newmap_sk_title,OUTPOST STARTER KITS
+newmap_sk_btn,View Starter Kits
+btn_upgradeall,全部升级
+btn_goldPlate,镀金
+btn_strengthen,强化
+btnMsg,留言
+btn_addResource,拨款
+btn_addResourceB,单次拨款
+btn_addResourceC,批量拨款
+btn_buildingTf,建筑效果  #v1#
+btn_buildingGreatTf,拨款说明：<br>1、成就类建筑需完成“拨款”后才会产生作用。<br>2、每次拨款消耗石油及金属资源，拨款后建筑的“完成度”上升，当完成度达到要求后该建筑建造或升级完成。<br>3、拨款时完成度的增加有概率产生2倍暴击、4倍暴击和8倍暴击，暴击时可获得额外完成度奖励。<br>4、“批量拨款”即将玩家现有的全部资源对该建筑进行拨款，剩余资源不足一次拨款时为止。<br>5、成就类建筑可升至12级，建筑等级越高，对部队属性加成越多。
+btnCleanMsg,清除留言
+btn_buildingGreatB,成就建筑说明：<br>1、当玩家等级达到25级且指挥中心达到5级时可以建造成就类建筑。<br>2、建造成就类建筑后，玩家需对该建筑进行拨款才能完成该建筑的建造。<br>3、成就建筑的建造与玩家的国籍无关。<br>4、成就建筑建造完成后，可分别提升玩家步兵、坦克、飞机类单位的攻击力与最大血量。
+btnMsg1,王者宣言
+btn_repairall,全部修复
+btn_transformation,变身
+btn_openradio,打开无线电
+btn_Dashang_expert,打赏专家
+btn_Dashang_superexpert,打赏神秘专家
+btn_useresources,使用资源
+btn_useshiny,Use #v1# Shiny
+btn_instantupgrade,Upgrade Instantly
+empiredestroyed_title,Your empire has been overrun by your enemies!
+empiredestroyed_btnflee,Get Me Out Of Here!
+empiredestroyed_btnstay,I'll Stay & Fight!
+str_code_tod_title,Tower Overdrive
+str_code_mod_title,Monster Dust
+tod_title2,Tower Overdrive purchased
+mod_title,Monster Dust purchased
+btn_bankall,全部收取
+exh_title,Housing Expansion purchased
+pop_aabuilt_streamtitle,Operation Flyswatter
+pop_aabuilt_title,Aerial Defense Tower Constructed
+str_30minutes_poweruplabel,Reduce #v1# by 1 hour
+str_60minutes_poweruplabel,Reduce #v1# by 2 hours
+str_finishnow_poweruplabel,Finish #v1# NOW!
+pop_labbuilt_streamtitle,It's ALIVE!
+lab_confirmcancel_btn,Stop Researching
+btn_openlab,Open Monster Lab
+pop_labbuilt_title,Monster Lab Constructed
+q_cm1_streamtitle,Rumble In The Jungle
+q_cm2_streamtitle,Gorgo the Great!
+q_cm3_streamtitle,CHOMP! CHOMP!
+q_cm4_streamtitle,Drull the Destroyer!
+q_cm5_streamtitle,Death Is In The Air
+q_cm6_streamtitle,Fomor the Fearless!
+q_cm7_streamtitle,Ultimate Surrender!
+btn_opencage,Open Cage
+btn_juiceguardian,Juice Champion
+buffSeccess_title,领取成功
+buffUnseccess_title,领取失败
+invite_title,邀请好友送勋章
+invite_title_2,恭喜您
+invite_btn_2,获取奖励
+novip_title,黄钻新手礼包
+novip_title1,会员新手礼包
+newvip_title,黄钻贵族新手礼包
+newvip_title1,会员贵族新手礼包
+vip_title1,会员贵族每日礼包
+vip_title,黄钻贵族每日礼包
+btn_blue_kai,开通蓝钻
+btn_vip,开通黄钻
+btn_vip1,开通会员
+btn_vip_2,续费黄钻
+btn_vip_blue,续费蓝钻
+btn_vip1_2,续费会员
+btn_yearvip1,开通年费会员
+btn_yearvip,开通年费黄钻
+btn_yearvip1_2,续费年费会员
+btn_yearvip_2,续费年费黄钻
+btn_active_tip,科技最终排名奖励<br>第1—10名：限量版【红警大战】T恤+888勋章<br>第11—20名：888勋章<br>第21—100名：88勋章+888荣誉
+btn_getres,领取奖励
+btn_getres_2,已领取
+btn_succ,返回游戏
+btn_gift,赠送/索取礼物
+btn_notice,礼物消息
+btn_respons,赠送礼物
+btn_request,索取礼物
+succ_title,礼包领取成功
+succ_blue_title,奖励领取成功
+freegift_title,免费礼物送资源
+freegifttip_title,免费礼物送资源
+btn_freegift,立即赠送
+attack_btn,侦查
+summary_btn,摘要
+detailed_btn,详细
+levelBtn_record_label,等级
+nameBtn_record_label,敌方名字
+typeBtn_record_label,事件
+timeBtn_record_label,时间
+detailBtn_record_label,拥有资源
+webError,上传照片失败！WEB服务器错误
+techHonorBtn,升级
+techCreditBtn,勋章升级
+techUpgradeError,科技升级失败！
+techUpgradeTitle,科技升级
+techDescriptionBtn,?科技/荣誉说明
+propertyUpgradeDescBtn,改造说明
+propertyUpgradeInitBtn,重置改造
+propertyUpgradeBtn,改造
+propertyUpgradeError1,属性不存在
+propertyUpgradeError2,改造等级不足
+propertyUpgradeError3,勋章不足
+propertyUpgradeError4,道具不足
+propertyUpgradeError5,已升到最高等级
+propertyUpgradeJoinGuildBtn,加入公会
+techError_honor,升级失败！荣誉不足！<br>（在间谍卫星中攻击其他玩家可以获得荣誉值）
+techError_credit,升级失败！勋章不足！
+techError_userLv,升级失败！您的等级不足！
+techError_techLv,升级失败！科技等级不足！
+techError_techCenterLv,升级失败！作战实验室等级不足！
+activityTitle,活动
+activityStart_btn,开始防守
+activitySkip_btn,快速过#v1#关
+activitySkip_title,提示
+activitySkip_title2,快速通过
+activityDesc_btn,活动介绍
+activityError1,活动不同
+activityError2,数据不一致
+activityError3,玩家为空
+activityError4,关卡找不到
+activityError5,还在进攻
+activityError6,获取礼物关卡数不对
+activityError7,已经领取了礼物
+activityError11,勋章不足
+activityError12,当前关卡已经超过15关
+activityErrorDefault,未知错误
+activityGiftGetTitle,获得奖励
+activityEndTitle,战斗结束
+activityReStartBtn,挑战上一关
+activityMissionError,关卡不匹配！
+acitvityDescBtn,"<font color=""#FFFF00"">活动说明</font>"
+acitveDesBtn,<a href='event:'><u>?活动说明</u></a>
+acitveDesBtn1,<a href='event:'><u>周边预览</u></a>
+quickAddHPBtn,快速治疗
+quickAddArmyBtn,快速生产
+quickAddCreditBtn,充值
+quickAddTitle,快速治疗/快速生产
+quickAddError1,操作失败！勋章数不一致！
+quickAddError2,操作失败！勋章不足！
+quickAddError3,操作失败！服务器越位！
+btn_remould,改造
+remouldByHonor_btn,荣誉改造
+remouldByCredit_btn,勋章改造
+remouldError1,改造失败，该建筑没有开放改造功能！
+remouldError2,改造失败，建筑等级不足！
+remouldError3,改造失败，科技总和不足#v1#！
+remouldError4,改造失败，荣誉不足！
+remouldError5,改造失败，勋章不足！
+remouldError6,改造失败，扣除勋章失败！
+remouldError7,改造失败，扣除荣誉失败！
+remouldError8,改造失败！请再接再厉！
+remouldError9,改造失败！改造等级下降！
+remouldAutoTitle,自动改造
+remouldInfoBtn,"<font color=""#FFFF00"">?改造说明</font>"
+remouldAddCreditBtn,立即充值
+giftGetTitle,礼包
+data_load_error,数据加载出错
+weaponCenterTitle,配件中心
+weapon_btncardok,使用
+weapon_btncardno,取消
+bagTitle,背包
+weaponBaseSeachBtn,基地探索
+weaponComponenetBtn,配件激活
+weaponInfoBtn,"<font color=""#FFCC33"">?配件中心说明</font>"
+weaponFreeExploreBtn,免费探索
+weaponFreeCountGetBtn,立即获取
+weaponExploreCountBtn,探索#v1#次
+weaponMyDropListTitle,"<font color=""#FFCC33"">个人探索</font>"
+weaponComponentLabel0,基地
+weaponComponentLabel1,士兵
+weaponComponentLabel2,坦克
+weaponComponentLabel3,飞机
+weaponComponentLabel4,英雄
+weaponComComposeBtn,组装
+weaponComAllComposeBtn,一键组装
+weaponComInfoDescBtn,"<font color=""#FFCC33"">?配件组装说明</font>"
+weaponExploreError1,次数已用尽，请等待恢复或进行其他场景探索！
+weaponExploreError2,勋章数不匹配！
+weaponExploreError3,未找到探索次数！
+weaponExploreError4,勋章不足！
+weaponExploreError5,道具不足
+weaponExploreError6,道具类型不符
+weaponExploreError7,配件中心道具上限不得超过2000个，请清理后再探索。
+weaponOptError-1,未知错误！
+weaponOptError1,未找到配件！
+weaponOptError2,激活已存在配件！
+weaponOptError3,发送类型错误！
+weaponOptError4,配件相同或数量已达上限！
+weaponOptError5,同类配件只能激活一个！
+weaponOptError6,被组合配件已锁定！
+weaponOptError7,组合配件达到最大级！
+weaponOptError11,被吞噬配件等级高于吞噬配件！
+weaponOptError12,该配件不能进阶！
+weaponOptError13,进阶所需道具不足！
+weaponOptError14,该配件已经达到最大阶级！
+weaponOptError15,该配件不能进行分解！
+weaponOptError16,
+weaponOptError17,勋章不足！
+weaponOptError18,经验配件不能装配！
+weaponOptError19,新配件位置上不可激活火箭推进器和复合反应装甲及加速齿轮，请您重新选择配件。
+weaponOptError20,超出满级经验的#v1#经验将被系统回收，是否继续？
+weaponOptError21,新徽记位置上不可激活钢甲徽记和增程徽记及巡航徽记，请您重新选择徽记。
+weaponOptError22,vip孔位已满，无法装备该配件。
+weaponOptError23,续费VIP才能激活该配件。
+weaponOptError24,该配件仅能装备在坦克上。
+weaponOptError25,vip特权有效期内，免费开启孔位
+weaponOptError26,核心孔位已满，无法装备该配件。
+weaponOptError50,无法继续升级。您需要首先将配件中心升级到6级才能合成11、12级的配件和将领书籍。
+weaponOptComposeError_1,核心干扰器只可以为核心干扰器提供经验！
+weaponOptComposeError_2,核心书籍只可以为核心书籍提供经验！
+weaponOptComposeError_3,核心组件只可以为核心组件提供经验！
+weaponOptComposeSpecialError,核心配件、核心书籍、核心干扰器、VIP干扰器、VIP配件之间不能互相提供经验。
+slaveTitle,战俘营
+slaveViewBtnRob,抢占
+slaveViewBtnSave,解救
+slaveViewBtnRelease,释放
+slaveViewBtnAttack,占领
+slaveViewBtnFight,反抗
+slaveViewBtnBuySave,赎身
+slaveViewBtnHit,教训
+slaveCheckTitle,被占领...
+slaveAttackWinTitle,敌人的基地被占领了
+slaveAttackFailTitle,敌人的基地未被占领
+slaveAttackSaveWinTitle,敌人的战俘营被摧毁了
+slaveAttackSaveFailTitle,未能摧毁敌人的战俘营
+slaveAttackBtnWinFeed,炫耀战绩
+slaveAttackBtnProduce,生产并返回基地
+slaveAttackBtnFail,我还会回来的
+slaveAttackBtnSaveWinFeed,告知天下
+slaveAttackBtnReturn,返回基地
+slaveOptError12,未找到战俘营！
+slaveOptError13,战俘营已满！
+slaveOptError14,超过最大解救次数！
+slaveOptError15,超过最大占领次数！
+slaveOptError16,已经被占领！
+slaveOptError17,已经被解救！
+slaveOptError18,无解救玩家ID！
+slaveOptError19,无抢占玩家ID！
+slaveOptError20,无占领玩家ID！
+slaveOptError21,该玩家正在被占领中
+slaveAttackDescBtn,"<font color=""#FFFF00"">?占领说明</font>"
+slaveAttackDescBtn2,"<font color=""#FFFF00"">?资源地说明</font>"
+slaveFightDescBtn,"<font color=""#FFCC33"">?反抗说明</font>"
+dailyTaskBtn,每日任务
+loginRewardBtn,登录奖励
+signInBtn,每日推荐
+dailyTaskBtn1,活跃任务
+strut_title,向好友炫耀一下
+challenge_title,你敢应战吗？
+rankUpBtnTip,上一页
+rankDownBtnTip,下一页
+fightPointDescBtn,"<font color=""#FFCC33"">?战斗力说明</font>"
+admiralPointDescBtn,"<font color=""#FFCC33"">?将领评分说明</font>"
+pvePointDescBtn,"<font color=""#FFCC33"">?征战世界排行说明</font>"
+allServerBattleRankDescBtn,"<font color=""#FFCC33"">?跨服争霸说明</font>"
+pveAllRegionBtn,？征战至强排行说明
+bag_all_btn,全部
+bag_resource_btn,资源
+bag_army_btn,兵种
+bag_item_btn,道具
+bag_tmp_btn,临时背包
+bagInfo_btn,背包信息
+bag_intoBag_btn,一键放入背包
+batchUse_btn_txt,使用道具
+batchDestory_btn_txt,批量摧毁
+batchSynthesise_btn_txt,合成道具
+bag_reduceBuildTimeError,"<font color=""#FF6600"">当前没有处于升级状态的建筑（首次建造不可使用加速卡）。</font>"
+bag_reduceBuildTimeErrorRepairing,"<font color=""#FF6600"">#name# 处于维修状态，暂时不能使用加速卡！</font>"
+max_label,最大
+use_btn_txt,使用
+synthesise_btn_txt,合成
+tidy_btn_txt,整理
+destory_btn_txt,摧毁
+expansion_btn,扩充背包
+useBagItem_error1,物品不存在
+useBagItem_error2,物品数量不足
+useBagItem_error9,尊敬的指挥官，您的基地人口已超上限。
+useBagItem_error10,尊敬的指挥官，您的石油仓库已满。
+useBagItem_error11,尊敬的指挥官，您的金属仓库已满。
+useBagItem_error12,尊敬的指挥官，您的行动力或士气已达上限。
+useBagItem_error13,您已拥有【#v1#】！请选择其他道具
+useBagItem_error14,您已全部拥有，请选择其他道具
+useBagItem_error15,配件中心道具上限不得超过2000个，请清理后再使用。
+useBagItem_error16,将领装备道具上限不得超过2000个，请清理后再使用。
+useBagItem_error17,当前没有可升级建筑。
+useTmpspcItemErrorLow,当前已使用 #v1#人口扩充卡，在人口扩充剩余时间结束之前无法使用#lowitem#。
+useBagItem_error3,不可使用或销毁
+useBagItem_error4,不符合使用条件
+useBagItem_error5,配表错误
+useBagItem_error6,该物品已过期
+useBagItem_error7,消耗代币类物品数量不足
+useBagItem_error8,对不起，背包容量不足，请扩充背包
+admiral_btn_tip,"将领
+招募将领，征战世界"
+admiral_btn_tip2,还能免费招募将领或收集书籍或铸造授勋令#01#次
+country_btn_tip,"国家
+群雄争霸，胜者为王"
+country_btn_tip2,还能领取国家宝箱#01#个
+equip_btn_tip,"装备强化
+包括装备强化、进阶、转移、分解等"
+equip_btn_tip2,还能获得将领装备#01#件
+pve_btn_tip,"征战世界
+集团军营中配置部队，挑战强敌"
+pve_btn_tip2,今日还能免费征战#01#次
+pveBoss_btn_tip,世界废墟
+pveBoss_btn_tip_full_onhook,"世界废墟
+挂机时间已满12小时"
+bag_btn_tip,"道具背包
+包括热卖道具、资源道具、建筑道具和便携道具"
+tech_btn_tip,"科技
+升级科技，增加战斗力"
+build_btn_tip,"建造建筑
+包括资源建筑、军事建筑和防御建筑"
+build_btn_tip2,有#01#个新建筑等待建造
+weaponCenter_btn_tip,"配件中心
+装备武器配件，增加战斗实力"
+weaponCenter_btn_tip2,今日还能免费探索#01#次
+battleTop_btn_tip,"战绩
+达成战绩，获得荣耀奖杯"
+guild_btn_tip,"公会
+团结一致，称霸世界"
+guild_btn_tip2,还能兑换公会福利#01#次
+shop_btn_tip,"商城
+可以购买各种道具和资源"
+officer_btn_tip,"国家官员
+查看国家官员，使用官员技能"
+mapRoom_btn_tip,"间谍卫星
+查看战斗详细信息"
+mapRoom_btn_tip2,战斗信息刷新
+bPVEBlockade_btn_tip1,军备研究
+bPVEBlockade_btn_tip2,当前剩余#01#枚军令
+shop_base_label,基地
+shop_item_label,道具
+shop_huiji_label,活动道具
+shop_discount_label,折扣专区
+shop_equipment_label,基地补给
+shop_fierceFighting_label,激战商城
+shop_discounts_label,特惠商店
+discount_label,<font color='#ff0000'>打折结束时间：#v1#月#v2#日 #v3#时#v4#分#v5#秒</font>
+shop_buy_error52,超过购买上限
+shop_buy_error53,功勋不足
+shop_buy_error54,基地等级不够，无法购买
+shop_buy_error58,没有足够的公会贡献
+shop_buy_error59,未找到公会
+shop_buy_error60,已达购买上限
+shop_buy_error61,没有权限
+emblemBtn,徽记配备
+emblemLvUpBtn,徽记升级
+emblemAutoLvUpBtn,一键升级
+emblemBuyBtn,购买徽记
+emblemLvUpOptBtn,升级
+emblemMenuEquipBtn,配备
+emblemMenuUnequipBtn,摘除
+emblemMenuLvUpBtn,升级
+emblemMenuLockBtn,锁定
+emblemMenuUnLockBtn,解锁
+emblemMenuDelBtn,回收
+emblemDelTitle,徽记回收
+emblemDelBtn,回收
+emblemDescBtn,"<font color=""#FFCC33"">?徽记风暴说明</font>"
+emblemOptError1,同类徽记已配备
+emblemOptError2,徽记不存在
+emblemOptError3,徽记数量不足
+emblemOptError4,勋章不足
+emblemOptError5,格子已满
+emlbemOptError6,未知错误
+emblemOptError7,已达到最大级
+emblemOptError8,该徽记已装备
+emblemOptError9,该徽记已锁定
+emblemOptError10,经验徽记不能装配
+emblemOptError11,请开启新徽记格子
+emblemOptError12,新徽记格子已满
+emblemOptError20,超出满级经验的#v1#经验将被系统回收，是否继续？
+weaponBookBtn,将领培训
+weaponBookDescBtn,"<font color=""#FFCC33"">?将领培训说明</font>"
+weaponBookOptError1,同类书籍已配备
+weaponBookOptError2,书籍不存在
+weaponBookOptError3,书籍数量不足
+weaponBookOptError4,勋章不足
+weaponBookOptError5,格子已满
+weaponBookOptError6,未知错误
+weaponBookOptError7,已达到最大级
+weaponBookOptError8,书籍记已装备
+weaponBookOptError9,书籍记已锁定
+weaponBookOptError10,该孔位只能装备核心书籍
+weaponBookOptError11,vip干扰器不可当做当前道具升级使用
+weaponBookOptError12,vip配件不可当做当前道具升级使用
+weaponBookOptError50,无法继续升级。您需要首先将配件中心升级到6级才能合成11、12级的配件和将领书籍。
+weaponBookOptError20,超出满级经验的#v1#经验将被系统回收，是否继续？
+weaponAdvBookInfoDescBtn,"<font color=""#FFCC33"">?领悟说明</font>"
+weaponAdvBookLabel,加强型书籍
+weaponAdvBookErrorLock,已锁定的书籍无法进行领悟！
+weaponAdvBookErrorLvup,已经经行领悟的加强型书籍不能直接为主书籍提供经验。请先“领悟还原”！
+weaponAdvJammerInfoDescBtn,"<font color=""#FFCC33"">?增幅说明</font>"
+weaponAdvJammerLabel,加强型干扰器
+weaponAdvJammerErrorLock,已锁定的干扰器无法进行增幅！
+weaponAdvJammerErrorLvup,已经经行增幅的加强型干扰器不能直接为主书籍提供经验。请先“增幅还原”！
+gift_respons_btn,继续赠送
+gift_request_btn,继续索取
+gift_resbox_btn,领取赠送宝箱
+gift_reqbox_btn,领取索取宝箱
+dianjuan_error,点券不足
+jinbi_error,金币不足
+btn_recharge,兑换勋章
+npcActivityTitle,军团的逆袭
+npcActivityAttackBtn,攻击
+npcActivityOptError1,NPC条件不符
+npcActivityOptError2,无剩余次数
+npcActivityOptError3,没有找到NPC
+npcActivityOptError4,时间不符
+npcActivityDescBtn,"<font color=""#FFCC33"">?活动说明</font>"
+admiralInfoOkBtn,确定
+admiralFirstTitle,将领
+admiralFirstTitle2,将领组合重置
+admiralFirstTitle3,是否确认重置组合？重置需要扣除100勋章
+admiralFirstTitle4,组合未升级，重置失败！
+admiralFirstTitle5,获得#v1#印记一枚
+admiralFirstTitle6,请先将反击战进阶到15阶。
+admiralFirstBtn,选择
+admiralInfoPanelPosBtn,出战
+admiralInfoPanelRelBtn,休息
+admiralInfoPanelDelBtn,流放
+admiralInfoPanelCheckBtn,查看已出战将领
+admiralInfoPanelTransBtn,传授
+admiralInfoPanelTransError0,请选择不同将领
+admiralInfoPanelTransError1,等级大于1级才能传授
+admiralInfoPanelTransError2,技能等级大于1级才能传授
+admiralInfoPanelTransError3,只有紫将才能传授
+admiralInfoPanelTransError4,只有紫将才能被传授
+admiralInfoPanelChargeBtn,兑换
+admiralInfoPanelChargeError,将魂不足！
+admiralInfoDescBtn,"<font color=""#FFCC33"">?将领说明</font>"
+admiralSkillStrengthDescBtn,"<font color=""#FFCC33"">?技能升级说明</font>"
+admiralLetterDescBtn,"<font color=""#FFCC33"">?将领碎片说明</font>"
+admiralMilitarySoulDescBtn,"<font color=""#FFCC33"">?军魂说明</font>"
+admiralDelPanelTitle,流放将领
+admiralAddWindowTitle,属性成长
+admiralSubWindowTitle,将魂返还
+admiralSelectWindowTitle,更换将领
+admiralAddEXPWindowTitle,提升将领经验
+admiralPositionWindowTitle,将领出战
+admiralCenterTitle,指挥中心
+admiralCenterBtnChange,更换
+admiralCenterBtnPos,出战
+admiralCenterDescBtn,"<font color=""#FFCC33"">?指挥中心说明</font>"
+admiralOptError1,未找到将领
+admiralOptError2,该将领处于出战状态
+admiralOptError3,等级不符
+admiralOptError4,将魂数不足
+admiralOptError5,属性达到上限
+admiralOptError6,双方计算将魂数不一致
+admiralOptError7,未找到道具
+admiralOptError8,道具类型不符
+admiralOptError9,道具数量不足
+admiralOptError10,道具数量不对
+admiralOptError11,技能已经升到最高级
+admiralOptError12,未放入技能书
+admiralOptError13,道具错误
+admiralOptError14,道具数量不足
+admiralOptError15,升级失败
+admiralOptError16,不是紫将
+admiralOptError17,技能只能传授给低级的将领
+admiralOptError18,信物不足
+admiralOptError19,不能合成 
+admiralOptError20,信物不存在
+admiralOptError23,有中秋*逐月头像框才可使用逐月6级学习书
+admiralOptError24,学习书种类不同，无法同时使用！
+admiralOptError51,军魂不足，组合升级失败。
+admiralOptError52,道具不足，组合升级失败。
+admiralOptError53,已升至最高级。
+admiralOptError54,已升至最高级
+admiralOptError55,进阶材料不足
+admiralOptError56,已到最大阶次
+admiralOptError57,重置所需勋章不足
+admiralOptError58,组合不存在
+admiralOptError59,不足进阶条件
+admiralOptError60,未知组合错误
+admiralPosError,出战已达上限
+admiralVisitError1,勋章不足
+admiralVisitError2,勋章不一致
+admiralVisitError3,没有免费次数
+admiralVisitError4,没有找到将领
+admiralVisitError5,道具数不足
+admiralVisitError6,道具类型不符
+admiralVisitError7,将魂数不足
+admiralVisitError8,道具不足，需消耗#v1#高级招募卡及#v2#勋章进行冶炼10次
+admiralVisitError9,道具不足，需消耗#v1#勋章进行冶炼10次
+toAbilityBtnTip0,影响士兵属性
+toAbilityBtnTip1,影响坦克属性
+toAbilityBtnTip2,影响飞机属性
+toAbilityBtnTip3,影响建筑属性
+admiralGroupUpGradePanelTitle,将领组合升级
+admiralGroupUpGradePanelTitle2,将领组合进阶
+admiralGroupPropertyPanelTitle,将领组合属性
+admiralGroupPropertyPanelTitle2,属性总览
+marsBarracks_title,集团军营
+marsBarracks_descBtn,"<font color=""#FFCC33"">?集团军营说明</font>"
+marsBarracks_desc1Btn,"<font color=""#FFCC33"">?兵种进阶说明</font>"
+marsBarracks_baseLandPopularTitle,基地陆军人口：
+marsBarracks_baseAirpopularTitle,基地空军人口：
+marsBarracks_popuLimitTitle,军营单位上限：
+marsBarracks_landPopTitle,军营陆军人口：
+marsBarracks_airPopTitle,军营空军人口：
+marsBarracks_landPop1Title,陆军人口：
+marsBarracks_airPop1Title,空军人口：
+marsBarracks_delTitle,遣散兵种
+marsBarracks_transTitle,转移完成
+marsBarracks_gradeOptError1,该单位不存在
+marsBarracks_gradeOptError2,该单位已进阶为三级兵种
+marsBarracks_gradeOptError3,单位类型错误
+marsBarracks_gradeOptError4,道具错误
+marsBarracks_gradeOptError5,道具数量不足
+marsBarracks_gradeOptError6,勋章不足
+marsBarracks_gradeOptError7,单位类型不一致
+marsBarracks_changePlanError1,部分将领带兵数量未达到上限，可根据需要手动配置兵种到将领麾下。
+marsBarracks_changePlanError2,发现兵种缺失，部分将领带兵数量未达到上限，可根据需要手动配置兵种到将领麾下。
+marsBarracks_changePlanError4,部分将领带兵数量达到上限，请手动配置部队。
+pve_descBtn,"<font color=""#FFCC33"">?征战世界说明</font>"
+pve_viewFightBtn,观战
+pve_autoFightBtn,自动战斗
+pve_privilegeBtn,特权征战
+pve_startFightBtn,进攻
+pve_freshProgressBtn,重新征战
+pve_oneClickBattleBtn,一键扫荡
+pve_oneClickBattleRewardTitle,一键扫荡奖励
+pve_changeGeneralPosBtn,配置部队
+pve_cancelAutoFightBtn,取消自动
+pve_settingTitle,战斗设置
+pve_settingCheckBoxLabel,战斗结束，自动补满伤兵血量
+pve_cureAllBtn,全部治疗
+pve_setGeneralPositionBtn,布兵
+pve_lastCutomRewardTitle,<font color='#fdd000' size='16'>第#v1#关奖励</font>
+pve_VipOkBtn,【成为VIP】
+pve_itemFreshBtn,使用征战卡
+pveboss_label,世界废墟
+pveboss_descBtn,"<font color=""#FFCC33"">?世界废墟说明</font>"
+npcDefTitle,基地保卫战
+npcDefActivePanelStartBtn,开始防守
+npcDefActivePanelEndBtn,放弃防守
+npcDefActivePanelAdBtn,详情
+npcDefEndNoRewardGetBtn,全部领取
+npcDefAdWindowDescBtn,"<font color=""#FFCC33"">?基地保卫战说明</font>"
+npcDefPlayerTitleMidDesc,通关征战70关，基地保卫战可以挑战70波
+npcDefPlayerTitleHighDesc,通关征战80关，基地保卫战可以挑战80波
+npcDefWaveError,npc数据缺失！
+npcDefError1,无此NPC或时间不符
+npcDefError2,指挥官，您本期基地保卫战挑战机会已经用完。
+npcDefError3,操作类型错误 
+npcDefError4,数据不一致 
+npcDefError5,玩家正在战斗中
+npcDefError6,战斗数据错误
+npcDefError7,指挥官，您的抽奖次数已经用完
+lover_showFreeBtn,免费
+lover_showBigRoseBtn,488勋章
+lover_showMaxRoseBtn,999勋章
+lover_error,您输入的ID或数量有误，请重新输入
+countrySelectBtn,确定
+chat_error1,屏蔽不得超过30名玩家
+chat_error2,"<font size='15' color='#ffffff'>缺少道具</font><font size='15' color='#0eff0c'>发报机*1</font><font size='15' color='#ffffff'>,可在商城购买</font>"
+explore_descBtn,?探宝说明
+GVERush_descBtn,?一键通关说明
+explore_descBtn1,?说明
+countryNPC_labelHelp,?魔多军团支援兵说明
+countryNPC_labelCall,召唤支援兵
+countryNPC_labelCallCost,单次最多使用99个支援兵道具
+countryNPC_callTitle,摩多军团支援兵
+countryNPC_callBatchButton,召唤
+countryNPC_callErrorItemNotEnough,摩多军团支援兵不足！您可以在商城中购买！
+countryNPC_labelCallOther,继续召唤
+recharge_btn,立即购买
+explore_confirmBtn,探宝
+explore_oneKeyBtn,一键探宝
+explore_countdownlabel,后，您可在该好友家进行探宝
+explore_visitFriendTimeslabel,去好友家探宝次数：
+explore_visitedTimeslabel,被好友探宝次数：
+explore_friendVisitedTimeslabel,好友被探宝次数：
+explore_giftTitle,探宝奖励
+explort_optError0,当前没有可探索好友，请召集战友上线吧！
+explort_optError1,对不起，您今天探宝次数已用完，请明天再来探宝。
+explort_optError2,好友家的宝库还没有产出奖励，请稍后再来。
+explort_optError3,您的好友今天没在家，您无法在此探宝。快去提醒好友上线吧！
+explort_optError4,今天您好友家的宝库已被淘空，请去其他好友家看看吧。
+explort_optError5,对不起，您今天已在该好友家得到宝物，请去其他好友基地看看吧。
+explort_optError6,该奖励已领取或不存在
+explort_optError7,您与该好友不再同一区无法探宝，请去其他好友家探宝。
+explort_optError8,您与该玩家不是好友无法进行探宝，请去好友家进行探宝。
+explort_optError9,探索失败
+explort_optError10,领取失败
+fight_btn_tips,秣马厉兵，为荣耀而战。
+pvpBtn0,?争霸战说明
+pvpBtn1,增加
+pvpBtn2,争霸战成就
+pvpBtn3,排行榜
+pvpBtn4,积分商城
+pvpBtn5,配置部队
+pvpBtn6,详细记录
+pvpBtn7,刷新排名
+pvpBtnView,查看
+pvpBtnAtk,复仇
+pvp_buy_error,指挥官，您的争霸战积分不足，不能购买该商品。
+w_pvpBtn0,?争霸战说明
+w_pvpTitle,超级争霸战
+w_currentRankTitle,当前排名
+w_currentOwnScoreTitle,当前拥有积分：
+endGainScoreTitle,当前排名结束后获得积分：
+playerRankTitle,排名
+playerNameTitle,玩家名称
+playerRewardTitle,排名奖励
+w_pvptrBtn1,荣誉殿堂
+w_pvpBtn1,?竞技场成就
+w_pvpError1,没有剩余挑战机会，是否消耗勋章购买？
+w_pvpError2,本届争霸战已结束
+w_pvpError3,指挥官，您没有收到超级争霸战的邀请。只有在争霸战每周排名前200名的玩家可以参加下一周的超级争霸战。
+w_rankAllTitle,"第#v1#届超级争霸战
+排行榜"
+w_openAllListError,第一届超级争霸战正在进行，暂时无法查看
+w_openAllListError1,首期超级争霸战尚未结束，还不能查看英雄榜。
+cs_pvpBtn0,?争霸战说明
+cs_pvpBtn2,?挑战赛说明
+cs_pvpTitle,跨服争霸战
+cs_currentRankTitle,当前排名
+cs_currentOwnScoreTitle,当前拥有积分：
+cs_pvpStartTimeTitle,本期跨服争霸活动将于
+cs_signUpBtn1,报名
+cs_signUpBtn2,已报名
+cs_signUpBtn4,英雄免费报名
+cs_signUpBtn5,付费报名
+cs_signUpBtn3,已截止
+cs_pvptrBtn1,荣誉殿堂
+cs_pvpBtn1,?竞技场成就
+cs_pvpError1,没有剩余挑战机会，是否消耗勋章购买？
+cs_pvpError2,本届争霸战已结束
+cs_pvpError5,跨服争霸战活动尚未开启。
+cs_rankAllTitle,"第#v1#届跨服争霸战
+排行榜"
+cs_openAllListError,第一届跨服争霸战正在进行，暂时无法查看
+cs_openAllListError1,首期跨服争霸战尚未结束，还不能查看英雄榜。
+cs_pvp_two_challengeBtn,挑战
+cs_pvp_two_refreshCompBtn,刷新对手
+heroPVP_Btn0,?争霸战说明
+heroPVP_Title,英雄争霸战
+heroPVP_currentRankTitle,当前排名
+heroPVP_currentOwnScoreTitle,当前拥有积分：
+heroPVP_StartTimeTitle,本期英雄争霸活动将于
+heroPVP_signUpBtn1,报名
+heroPVP_signUpBtn2,已报名
+heroPVP_signUpBtn4,英雄免费报名
+heroPVP_signUpBtn5,付费报名
+heroPVP_signUpBtn3,已截止
+heroPVP_Btn1,?竞技场成就
+heroPVP_Btn2,争霸战成就
+heroPVP_Btn3,排行榜
+heroPVP_Btn4,英雄积分商城
+heroPVP_Btn5,选择出战英雄
+heroPVP_Btn6,配置出战英雄
+heroPVP_Btn7,确认出战
+heroPVPError2,本届争霸战已结束
+heroPVPError5,英雄争霸战活动尚未开启。
+heroPVP_rankAllTitle,"第#v1#届英雄争霸战
+排行榜"
+heroPVP_openAllListError,第一届英雄争霸战正在进行，暂时无法查看
+heroPVP_openAllListError1,首期英雄争霸战尚未结束，还不能查看英雄榜。
+heroPVP_buy_error,指挥官，您的英雄积分不足，不能购买该商品。
+heroPVP_buy_error1,指挥官，该物品的购买次数已达上限，不能再次购买该物品
+openBoxShop_buy_error,指挥官，您的补给箱积分不足，不能购买该商品。
+heroShop_buyBtn,兑换
+countryTitle,国家
+countryDescBtn,"<font color=""#FFCC33"">?国家说明</font>"
+countryOptTitle,国家
+countryOptChangeBtn,"<font color=""#FFCC33"">叛国</font>"
+countryOptNoticeTitle,国家公告
+countryOptNoticeSendBtn,"<font color=""#FFCC33"">发布公告</font>"
+countryOptTargetAtkTitle,"<font color=""#FF0000"">进攻</font>目标城市"
+countryOptTargetDefTitle,"<font color=""#00FF00"">防守</font>目标城市"
+countryOptError1,未知错误
+countryOptError2,国家ID错误
+countryOptError3,勋章数不一致 
+countryOptError4,勋章不足
+countryOptError5,选择国家后3天内不可再次变更国家
+countryOptError6,不是同一个国家
+countryOptError7,已在这个城市
+countryOptError8,无法到达城市
+countryOptError9,行动力不足，是否消耗勋章或行动力恢复卡或国战恢复卡，恢复行动力？
+countryOptError10,不符合攻击条件
+countryOptError11,尚未生排行榜
+countryOptError12,数量不一致
+countryOptError13,国家宝箱已领取
+countryOptError14,战功不足
+countryOptError15,该玩家已被击败或不在此城市
+countryOptError16,未找到NPC
+countryOptError17,选择国家后第二天才可领取宝箱
+countryOptError18,六点之前不可领取
+countryOptError19,该城不是空城，不能前往
+countryOptError20,不可对该玩家发动【攻击】<br>对方已离开或所在城市与您所在城市不相邻。
+countryOptError21,战斗CD中，请稍候…
+countryOptError22,士气小于100不能离开首都
+countryOptError23,城市错误
+countryOptError24,人数太多不可选
+countryOptError25,指挥官，您还没有配置部队，请前往【集团军营】配置部队！
+countryOptError26,您在昨日的战功排行榜中不是第1名，不能进行设置！
+countryOptError28,城市不存在
+countryOptError29,竞技场CD中，请稍后…
+countryOptError30,移动CD中，请稍后…
+countryOptError31,指挥官，您的 血战令 不足，不能发动血战！
+countryOptError32,本国有血战在进行
+countryOptError33,目标国家有血战在进行
+countryOptError34,是同一个国家，无法发起血战
+countryOptError35,该城市处在血战准备期
+countryOptError36,该城市处于血战保护期
+countryOptError37,该城市处于血战结算期
+countryOptError38,该城市正在发生血战，不能前往！
+countryOptError39,目标城市正在进行血战，不可移动
+countryOptError40,血战中只有双方城市可攻击
+countryOptError41,不是血战时间！
+countryOptError42,请退出公会后，再进行叛国操作！
+countryOptError43,已经领取了该奖励！
+countryOptError44,今日战功不足！
+countryOptError46,不允许传送！
+countryOptError47,没有传送令！
+countryOptError48,该城市已经被其他国家占领，无法传送！
+countryOptError49,不同的联盟！
+countryOptError50,相同的联盟！
+countryOptError51,指挥官您不是获胜联盟的第一名！
+countryOptError52,分配头衔的一方不在前十名！
+countryOptError53,非法的头衔！
+countryOptError54,头衔已经被设置！
+countryOptError55,已经有特殊头衔！
+countryOptError58,只用本国统领才能设置敌对国！
+countryOptError61,今日已经设置过敌对国！
+countryOptError63,您目前没有月卡。
+countryChangeTitle,更换国家
+countryMapBtnReport,"查看战报
+记录最近发生的战斗信息"
+countryMapBtnChest,"国家宝箱
+领取国家宝箱，获得丰厚奖励"
+countryCityInfoTitle,国家城市信息
+countryCityInfoCityNameTitle,名称
+countryCityInfoCityTypeTitle,类型
+countryCityInfoCityArmyNumTitle,驻守军队
+countryCityInfoCityBoomTitle,繁荣度
+countryCityInfoGotoBtn,前往
+countryCityInfoNormalSearchBtn,普通侦查
+countryCityInfoHighSearchBtn,高级侦查
+countryCityInfoAttackBtn,攻击
+countryCityInfoAttack1Btn,扫荡
+countryCityInfoAttack2Btn,投弹
+countryCityInfoAttack3Btn,一键扫荡
+countryCityInfoHeadTitle,头像
+countryCityInfoLevelTitle,等级
+countryCityInfoNameTitle,玩家名字
+countryCityInfoOfficerTitle,官职
+countryCityInfoMoraleTitle,士气
+countryCityInfoPowerTitle,战斗力
+countryCityInfoOptTitle,操作
+countryCityInfoSlaveBtn,占领
+countryCityInfotransferBtn,传送
+countryChestTitle,国家宝箱
+countryChestGetBtn,领取
+countryChestChargeBtn,兑换
+countryChestZGError,战功不足！
+countryOpenErrorNoLevel,您的等级达到#v1#，才能开启国家！
+countryBattleReportTitle,战斗信息
+countryTopTitle,国家排行榜
+countryTopNameTitle,国家名称
+countryTopBoomTitle,繁荣度
+countryTopCityTitle,拥有城市数
+countryZGTopTitle,战功排行榜
+countryZGTopLvTitle,名次
+countryZGTopNameTitle,玩家名称
+countryZGTopZGTitle,今日获得战功
+countryZGTopRewardTitle,奖励
+countryAddMoraleTitle,增加士气
+countryAddThewTitle,增加行动力
+countryCityBattleTopBtn,血战到底
+countryCityBattleTitle,血战到底
+countryCityBattleStartAttackTitle,进攻方（己方城市）
+countryCityBattleStartDefenceTitle,防守方（敌方城市）
+countryCityBattleStartCityTitle,城市名称：
+countryCityBattleStartAttackerTitle,发起人：
+countryCityBattleStartFuncError,功能尚未开放！
+countryCityBattleStartTimeError,每天10:00 - 23:00可以发动血战！
+countryCityBattleStartSendError,血战正在进行中，当前不能发动血战！
+countryCityBattleStartNPCError,不能对NPC城市发动血战！
+countryCityBattleEnterTitle,警报！警报！
+countryCityBattleEndTitle,决战
+countryCityBattleEndAttackTitle,进攻方
+countryCityBattleEndDefenceTitle,防守方
+countryCityBattleReportLostTitle,损失部队：
+countryCityBattleReportLostPerTitle,伤亡比例：
+unionBattleTitle0, 
+unionBattleTitle1,联盟战胜利国
+unionBattleTitle2,联盟战战败国
+unionBattleTitle3,凯撒大帝
+unionBattleTitle4,沙漠之狐
+unionBattleTitle5,大洋之鹫
+unionBattleTitle6,北国雄狮
+unionBattleTitle7,闪电利剑
+unionBattleTitleNull,分配称号
+unionBattleTitleget,给予称号
+unionBattleTitleset,现在分配
+unionBattleTitlesetNull,请选择称号！
+equip_title,装备
+equip_title_virtual,基地补给
+equip_title_strength,装备强化
+equip_title_grade,装备进阶
+equip_title_trans,强化转移
+equip_title_decompose,装备分解
+equip_title_compose,道具合成
+equip_title_heroEquip,英雄装备
+equip_title_archivesCenter,战略档案馆
+equip_decompse_tipTitle,分解装备
+equip_opt_error1,装备不存在
+equip_opt_error2,装备强化到最高级
+equip_opt_error3,道具非法
+equip_opt_error4,道具不足
+equip_opt_error5,缺少强化石
+equip_opt_error6,强化失败
+equip_opt_error7,没有附件
+equip_opt_error8,非法进阶
+equip_opt_error9,非法转移
+equip_opt_error10,勋章不足
+equip_opt_error11,非法合成
+equip_opt_error12,合成强化石数量不足
+equip_opt_error13,将领不存在
+equip_opt_error14,非法装备
+equip_opt_error15,6级强化石仅可对12至15级紫色装备使用，当前装备不满足条件。
+equip_virtual_btn,?基地补给说明
+equip_strengthInfo_btn,?装备强化说明
+equip_gradeInfo_btn,?装备进阶说明
+equip_transInfo_btn,?强化转移说明
+equip_discompose_btn,?装备分解说明
+equip_compose_btn,?道具合成说明
+equip_opt_errorTip,该强化石已经达到最大等级，不可合成
+equip_opt_errorTip2,高品质装备的强化等级不能向低品质装备转移
+equip_opt_errorTip3,该装备已经进阶到最高等级，不能继续进阶
+equip_opt_errorTip4,该学习书已经达到最大等级，不可合成
+equip_heroE_label_atk,攻击：
+equip_heroE_label_hp,生命：
+equip_heroE_label_lvE,+#lv#
+equip_heroE_label_excluHero,专属英雄：
+equip_heroE_label_requireLv,需要强化等级：
+equip_heroE_confirm_recycle_title,回收英雄装备
+equip_heroE_confirm_recycle_print_title,回收英雄装备图纸
+equip_heroE_tip_exclu_suit_buff_label,专属套装属性：
+hos_heroE_select_equip_title,"选择英雄装备（<font color=""#ffff00"">#type#</font>）"
+equip_heroE_btn_help,?英雄装备说明
+equip_heroE_btn_help_desc,1.英雄装备可以通过基地补给箱抽取图纸并生产获得。<br>2.英雄已经装备的装备不可进行分解；装备分解后可获得强化石；分解后装备消失。<br>3.紫色品质的装备可以通过消耗相同品质、相同位置及紫色英雄信物进阶成为专属装备。<br>4.紫色品质的装备一共可以进阶5次；装备进阶成功率为100%，进阶后增加一定百分比的装备属性。<br>5.专属装备可以佩戴在任何英雄上并提供装备自身属性，但只有佩戴在专属英雄上才会触发额外套装属性。<br>6.英雄装备提供的血量加成直接添加在英雄属性中，提供的攻击属性会换算成对应比例的每秒伤害，属性会略有浮动。
+equip_center_btn_help,?战略档案馆说明
+equip_center_btn_help_desc,1.获得图鉴可以增加相应属性，并激活图鉴，重复获得图鉴以及进阶材料，可可以进行升星。<br>2.集齐固定图鉴并达到相应阶级，可以额外增加阶级属性。<br>3.当图鉴满星后，可以手动转化为对应品质的万能图鉴，万能图鉴可以为其他同品质的图鉴和材料进行进阶。<br>4.组合内图鉴全部1星可激活1阶属性，全部3星可激活2阶属性，全部5星可激活3阶属性，单独组合内阶级属性不叠加，只生效最高阶级属性。
+testArmyPropTitle,"<font color=""#ffff00"">----------测试使用----------</font>"
+guildTitle,公会
+guildReqCountryError,请您先加入一个国家！
+guildOptError1,未知错误
+guildOptError2,未找到所属公会
+guildOptError3,未找到公会
+guildOptError4,已有公会
+guildOptError5,对方主动退出公会时间不足一天，尚不能加入公会。
+guildOptError6,勋章不足
+guildOptError7,名字长度不符
+guildOptError8,名字已被占用
+guildOptError9,创建新公会失败
+guildOptError10,达到最大申请数量
+guildOptError11,公会申请人数已满
+guildOptError12,已经申请过该公会
+guildOptError13,没有权限
+guildOptError14,不是会长
+guildOptError15,不是一个公会
+guildOptError16,无此成员
+guildOptError17,新职位人数已达上限
+guildOptError18,玩家已有公会
+guildOptError19,玩家已有公会或申请已过期
+guildOptError20,公会人员已满
+guildOptError21,未找到捐献类型 
+guildOptError22,超过最大捐献次数
+guildOptError23,所需金属、石油不足
+guildOptError24,未找到公会建筑
+guildOptError25,建筑等级不符
+guildOptError26,公会建设值不足
+guildOptError27,勾选项数量不符
+guildOptError28,公会贡献值不足 
+guildOptError29,目标职位不一致
+guildOptError30,公会有成员时会长不能退出
+guildOptError31,公会贡献值不足
+guildOptError32,您今日已经领取过福利了！
+guildOptError33,目标职位错误
+guildOptError34,未找到会长
+guildOptError35,不符合弹劾条件
+guildOptError36,科技建筑等级为
+guildOptError37,不能搜索到他国公会
+guildOptError38,超出每日最多踢出玩家上限！
+guildOptError39,超出每日同意玩家加入上限！
+guildOptError40,该区并未开启公会战
+guildOptError41,公会等级不足
+guildOptError42,公会战报名时间已经结束
+guildOptError43,已经报过名了
+guildOptError44,未报名公会战
+guildOptError45,今日鼓舞已达最大值，无法继续鼓舞。
+guildOptError46,勋章不足
+guildOptError47,荣誉不足
+guildOptError48,布阵前后人数不一致
+guildOptError49,有玩家找不到或重复使用
+guildOptError50,单路道具最多3个
+guildOptError51,道具数量过多
+guildOptError52,该场公会战尚未结束，暂不能查看战况
+guildOptError53,未找到目标国家的历史排名
+guildOptError54,已领取过奖励
+guildOptError55,奖励已过期
+guildOptError56,鼓舞失败
+guildOptError57,报名公会战后， 不能退出或被踢出公会！
+guildOptError58,仓库数量不足
+guildOptError59,该公会无人参加公会战
+guildOptError60,该轮轮空
+guildOptError61,你尚未在“集团军营”中给出战将领配置部队，无法报名
+guildOptError62,你尚未完成任何一个活跃任务！
+guildOptError63,任务数不够
+guildOptError64,已领取
+guildOptError65,数据错误！
+guildOptError215,更换会长冷却时间未到！
+guildOptError216,您已参战公会夺城战，无法退出公会！
+guildOptError217,此会员已参战公会夺城战，无法踢出公会！
+guildOptDescBtn,"<font color=""#FFFF00"">?公会说明</font>"
+guildListPanelCountryTitle,国家
+guildListRankTitle,排名
+guildListIdTitle,公会ID
+guildListNameTitle,公会名称
+guildListLeaderTitle,会长
+guildListCountryTitle,国家
+guildListLevelTitle,等级
+guildListMemberTitle,成员数
+guildListOptTitle,操作
+guildListSearchBtn,搜索
+guildListBackListBtn,返回
+guildListCreateBtn,创建公会
+guildListRefreshBtn,换一批公会
+guildCreateTitle,创建公会
+guildInfoTitle,公会信息
+guildInfoPanelRewardTitle,公会福利
+guildInfoPanelDictionaryTitle,公会日志
+guildInfoPanelContributeBtn,捐献
+guildInfoPanelEditBtn,编辑
+guildInfoPanelOkBtn,保存
+guildInfoPanelGetBtn,领取
+guildInfoPanelGetTaskBtn,公会任务
+guildInfoPanelQuitBtn,退出公会
+guildInfoPanelFireBtn,弹劾会长
+guildInfoPanelFireBtning,弹劾中
+guildContributeTitle,公会捐献
+guildContributeDescBtn,"<font color=""#FFCC33"">?捐献说明</font>"
+guildContributeLiteBtn0,#v1#勋章
+guildContributeLiteBtn1,#v1#W金属石油
+guildContributeLiteBtn2,#v1#功勋
+guildContributeLiteBtn3,捐献 #v1# 个
+guildContributeLiteError1,金属不足
+guildContributeLiteError11,石油不足
+guildContributeLiteError2,功勋不足
+guildContributeLiteError3,所需军令不足
+guildMemberListPanel_acceptBtn,同意
+guildMemberListPanel_cancelBtn,拒绝
+guildMemeberOptBtn0,任命副会长
+guildMemeberOptBtn1,任命官员
+guildMemeberOptBtn2,任命精英
+guildMemeberOptBtn3,普通会员
+guildMemeberOptBtn4,开除
+guildMemeberOptBtn5,转让会长
+guildBuildPanelContributeDicBtn,捐献日志
+guildBuildDicTitle,捐献日志
+guildBuildDicReturnBtn,返回
+guildDistributeDicTitle,仓库道具分配日志
+guildBuildUpCurrentEffTitle,本级建筑效果
+guildBuildUpNextEffTitle,下级建筑效果
+guildBuildUpOptBtn,升级
+guildTechSelectBtn,科技选择
+guildTechSelectTitle,科技选择
+guildTechLowBtn,初级研究
+guildTechHighBtn,高级研究
+guildTechNoExpEnterBtn,不再提示
+guildTechLiteTipTechTitle,科技效果：
+guildTechLiteTipTechNextTitle,下级效果：
+guildTechLiteTipNextBuildTitle,升级条件：
+guildShopPanelNormalBtn,公会商城
+guildShopPanelSecretBtn,神秘商城     
+guildShopPanelLiteBuyBtn,购买
+guildShopPanelPermitBtn,权限设置
+guildShopPanelSavePermitBtn,保存设置
+guildShopPanelLitePermitModifyBtn,权限修改
+guildBattleOpenError,公会等级不足 #v1# 级，无法参加！
+guildBattleMainNoticeTitle,公会战说明
+guildBattleMainInspireBtn,鼓舞
+guildBattleMainJoinBtn,报名
+guildBattleMainCountryTitle,国家：
+guildBattleMainLookBattleBtn,查看战况
+guildBattleMainCurrentSetupBtn,查看阵型
+guildBattleMainCurrentRankTitle,公会排名
+guildBattleMainCurrentNameTitle,公会名称
+guildBattleMainCurrentLevelTitle,公会等级
+guildBattleMainCurrentLeaderTitle,公会会长
+guildBattleMainCurrentCountryTitle,所属国家
+guildBattleMainCurrentMemberTitle,公会人数
+guildBattleMainCurrentScoreTitle,公会积分
+guildBattleMainOldNoTitle,公会战届数
+guildBattleMainOldNameTitle,公会名称
+guildBattleMainOldKingTitle,大统领
+guildBattleMainOldLookBtn,查看
+guildBattleMainTopRewardBtn,公会战奖励
+guildBattleInspireTitle,鼓舞
+guildBattleInspireDescTitle,鼓舞可获得：
+guildBattleInspireByHonorBtn,荣誉鼓舞
+guildBattleInspireByCreditBtn,勋章鼓舞
+guildBattleSetupTitle,布阵
+guildBattleSetupQuickBtn,快速布阵
+guildBattleSetupSaveBtn,保存阵型
+guildBattleProcessRankRewardBtn,查看排名奖励
+guildBattleProcessLookBattle0Btn,第一轮战斗
+guildBattleProcessLookBattle1Btn,第二轮战斗
+guildBattleProcessLookBattle2Btn,第三轮战斗
+guildBattleResultTitle,战斗结果
+guildBattleResultGetBtn,领取奖励
+guildBattleResultEnemyTitle,对战公会
+guildBattleStorageTitle,公会仓库
+guildBattleStorageMemberTitle,公会成员
+guildBattleStorageMemberPositionTitle,职务
+guildBattleStorageMemberNameTitle,成员名称
+guildBattleStorageMemberLevelTitle,成员等级
+guildBattleStorageMemberContributeTitle,个人总贡献
+guildBattleStorageStoreTitle,公会仓库
+guildBattleStorageShareTitle,分配奖励
+guildBattleStorageRewardTitle,奖励：
+guildBattleStorageDialogBtn,分配日志
+guildBattleStorageResetBtn,重置
+guildBattleStorageSplitTitle,分配数量
+guildBattleStorageSplitNumTitle,公会宝箱数量：
+guildBattleOldTopTitle,公会战排名
+guildBattleOldTopRankTitle,排名
+guildBattleOldTopNameTitle,公会名称
+guildBattleOldTopLevelTitle,公会等级
+guildBattleOldTopLeaderTitle,会长
+guildBattleOldTopCountryTitle,国家
+guildBattleOldTopMemberTitle,公会人数
+guildBattleOldTopScoreTitle,公会积分
+guildBattleTopRewardTitle,公会战排名奖励
+guildBattleTopRewardWorldTopTitle,公会战世界排名奖励
+guildBattleTopRewardCountryTopTitle,公会战本国排名奖励
+guildBattleTopRewardBattleRewardTitle,公会奖励：
+guildBattleTopRewardPositionRewardTitle,特权奖励：
+enter_label,请输入密码：（长度6~14位字母或数字）
+enter_again_label,请再次输入密码：（长度6~14位字母或数字）
+password_error_1,密码错误
+password_error_2,账号冻结
+password_error_3,密码设置失败
+buyVipPackageError29,vip#v1#以上才能购买
+countryManagerTitle,国家官员
+countryManagerDescBtn,?国家官员说明
+countryManagerPowerDescBtn,查看官员特权
+openVipError1,vip卡无效
+openVipError2,勋章不够
+openVipError3,不是黄钻
+btn_captureTank,俘虏坦克
+btn_disposeTank,分解坦克
+missle_plate_error_6,续费失败
+missle_plate_error_7,VIP等级不够
+btn_renewVip,续费VIP 免费镀金
+captureTankTitle,俘虏坦克
+vipMisslePlateError6,续费失败
+vipMisslePlateError7,vip等级不够
+openVipError5,vip期限已到上限
+plateVipMissleError,升级到vip3才能镀金
+captureTankError16,地面部队人口达到上限，不可俘虏！
+captureTankError6,您的资源不足，无法俘虏。<br>请前往商城补充资源。
+disposeTankTitle,分解坦克
+vipLevelUpTitle,<font color = '#ffff00'>恭喜您升级到vip#v1#</font>
+btnIKnow,我知道了
+btnFlaunt,炫耀
+error1_bookCollection,次数已用尽，请等待冷却时间结束或进行其他收集。
+error2_bookCollection,今日次数已用尽，请次日0:00后再收集或进行其他收集。
+error3_bookCollection,勋章不足
+wineBtn0,开采5000石油
+wineBtn1,开采10000石油
+wineBtn2,开采50000石油
+btn_yes1,立刻招募
+btn_yes2,确认治疗
+btn_yes3,满血复活
+btn_yes4,确定
+btn_no1,撤销
+btn_no2,取消
+btn_no3,普通复活
+btn_chooseInHeroTraining,选择英雄
+btn_speedInHeroTraining,特训
+btn_startTrain,开始训练
+btn_cureHeroInfo,紧急治疗
+btn_reliveHeroInfo,复活
+btn_fightHeroInfo,战
+btn_defendHeroInfo,防
+btn_campHeroInfo,营
+btn_goHomeHeroInfo,流放
+btn_normalPass,普通交换
+btn_advancedPass,高级交换
+btn_eat,吞噬
+heroTitle,英雄
+heroRecruitError1,勋章不足
+heroRecruitError2,勋章不一致
+heroRecruitError3,没有免费次数
+heroRecruitError4,没有找到英雄
+btn_selectFirstHero,选择
+btn_composeHero,合成
+heroOptError1,未找到英雄
+heroOptError2,同名英雄只能出战一个
+heroOptError3,数据加载错误
+heroOptError4,已到最大等级
+heroOptError5,勋章不足
+heroOptError6,资源不够
+heroOptError7,英雄中心等级不够
+heroOptError8,请升级英雄中心！
+heroOptError9,位置不对
+heroOptError10,阵营不对
+heroOptError15,该英雄处于任命状态
+heroOptError23,超越点不足
+heroOptError24,勋章不足 !
+heroOptError27,无可重置技能 !
+heroOptError29,超出投放信物最大限制数量 !
+heroOptError32,无效的英雄源核操作
+heroOptError33,英雄源核配置不可用
+heroOptError34,目标英雄不存在
+heroOptError35,目标英雄源核不存在
+heroOptError36,英雄源核图纸无效
+heroOptError37,英雄源核图纸不足
+heroOptError38,英雄源核装备数量已达上限
+heroOptError39,该英雄源核已装备
+heroOptError40,该英雄源核只能由专属英雄装备
+heroOptError41,英雄源核升级材料无效
+heroOptError42,英雄源核已达到最高等级
+heroOptError43,英雄源核已达到最高阶级
+heroOptError44,英雄信物不足
+heroOptError45,英雄源核进阶图纸不足
+heroOptError46,共鸣晶核不足
+heroBattleTitle,点击头像更换英雄阵容
+heroListTitle,英雄列表
+heroCoreTokenListTitle,源核信物
+heroCoreGradeListTitle,可进阶源核
+heroCoreLevelPropertyTitle,升级属性
+heroCoreGradePropertyTitle,升阶属性
+heroCoreExplainTitle,源核说明
+heroReliveTitle,指挥官，您想用哪种方式复活#v1#？
+heroGemGradeEffLabel,进阶属性：
+heroForce_resetTitle,还原英雄原力
+heroForce_helpLabel,原力说明
+buildingModifyError79,英雄不存在
+buildingModifyError80,英雄到达最大等级
+buildingModifyError81,英雄正在训练当中
+buildingModifyError82,英雄不在训练中
+buildingModifyError83,训练位错误
+buildingModifyError84,训练位锁定
+buildingModifyError85,训练完成
+buildingModifyError86,英雄没有死亡
+buildingModifyError87,英雄满血
+buildingModifyError88,英雄死亡
+buildingModifyError136,建筑维修卡不足
+buildingModifyErrorTitle136,建筑修复
+SlaveSystemTitle,资源地
+SlaveSystemTitle1,您还没有资源地，请前往其他玩家的基地进行添加！
+SlaveSystemTitle2,确定
+SlaveSystemTitle3,没有可收取的资源地！
+SlaveSystemError119,此基地不是您的资源地，无法收取。
+SlaveSystemError120,对方指挥官在线，无法进行操作。
+SlaveSystemError121,对方指挥官在保护时间内。
+SlaveSystemError122,这里已经是您的资源地了，无法重复添加。
+SlaveSystemError123,这里已经成为别人的资源地。
+SlaveSystemError124,您持有的资源地已达上限。提升VIP等级之后，可获得更多资源地。
+SlaveSystemError125,未知错误，请通知客服人员。
+SlaveSystemError126,未找到申请殖民的请求。
+SlaveSystemError127, 您没有被殖民。
+SlaveSystemError128,超出每日最大获取次数。提升VIP等级之后，每日可进行更多次的收取。
+SlaveSystemError129,您今天已经收取此玩家超过3次，感觉基地已被掏空。请明天再来。
+SlaveSystemError140,对方资源地已达上限，无法再添加。
+SlaveSystemError141,对方等级太低，没有资格成为您的资源地。
+SlaveSystemError142,对方等级太高，您无法添加他为您的资源地。
+hero_btn_tip,英雄归来，<br>谁与争锋 
+hero_btn_tip_num,还能免费招募或合成英雄#v1#次
+btnTxtTopGrade,已达最高星
+btnEatTip,消耗信物来提升星级经验
+btnComposeTip,消耗#v1#个该信物招募#v2#
+btnComposeTip1,消耗#v1#个该碎片招募#v2#
+btn_goFight,出战
+upgradeShowWndTitle,英雄进阶
+fightBtnTip,部署在攻击阵容，在进攻基地时出现
+defendBtnTip,部署在防守阵容，在基地被攻击时出战
+campBtnTip,部署在集团兵营，在集团兵营中的战斗出战
+reliveAllWndTitle,指挥官，您想用哪种方式复活全部阵亡英雄？
+btn_strRepair,开始修理
+btn_stpRepair,停止修理
+btn_strRveMine,开始排雷
+btn_stpRveMine,停止排雷
+btn_strBomb,开始轰炸!
+btn_Bomb,轰炸!
+btn_stpBomb,轰炸完成!
+btn_strExplore,开始搜索
+btn_Explore,搜索
+btn_stpExplore,搜索完成
+btn_recover,立即恢复
+btn_complete,立刻完成
+btn_credit,勋章操作
+btn_cancel_order,取消
+btn_add_order,确定
+btn_Return,返回
+lootattackAward_trBtn,领取
+lootattackIncrease_trBtn,增加
+lootattackAward_trBtnWin,领取成功!
+looIncrease_trBtn,"您今日已购买#v1#次额外的挑战机会，最多可购买#v2#次。是否花费<font color=""#FFCC33"">#v3#</font>勋章购买一次额外的挑战机会？"
+lootattackAwardbtn_ok,购买
+heroRankLabel,"<font color=""#FFCC33"">?英雄战力说明</font>"
+BW_error1,您已经领取奖励 
+BW_error2,将领已被击杀！
+BW_error3,休息一下，复活后再去战斗 
+BW_error4,勋章不足。 打仗不派饿兵，请充值
+BW_error5,将领已经逃匿！下次请不要手下留情！
+BW_error40,鼓舞已达上限。身体是革命的本钱，透支不好。
+BW_error41,鼓舞失败，请再接再厉！
+BW_error43,功勋不足，可通过占领其他玩家获得
+BW_error45,此处还没有人，指挥官在为谁点赞？
+BW_error46,点一次赞就够了！
+BW_error47,在集团军营中为将领配兵才能进行将领追击！
+BW_error50,休息一下
+BW_title,击败将领
+LM_error1,压岁钱不足
+LM_error2,该红包不存在
+LM_error3,该红包已经领取
+LM_error4,金额错误
+LM_error5,请加入公会
+LM_error6,该红包已经被抢完
+LM_error7,红包已经过期
+LM_error8,活动过期
+LM_error9,请先加入该公会
+LM_error10,只有2级及2级以上红会可以发放红包
+medal_error2,错误的ID
+medal_error3,已经到最高等级
+medal_error4,无法使用比主奖章品质更高的奖章来升级
+medal_error5,金属石油不足
+medal_error6,勋章不足
+medal_error7,超出每日最大购买次数限制
+medal_error8,没有荣誉奖章可拾取，请进行授勋
+medal_error9,授勋令不足，可前往“铸造”页面获得
+medal_error10,经验荣誉奖章不能升级
+medal_error11,荣誉奖章已经被装配
+medal_error12,今日铸造次数已达上限，请明天再来铸造
+medal_error13,错误的将领ID
+medal_error14,未装配该奖章
+medal_error15,相同属性类型的奖章无法同时佩戴，请佩戴属性不同的奖章
+medal_error16,装备的奖章过多
+medal_error17,奖章已经被锁定，无法升级
+medal_error18,授勋大厅的奖章已满，请先拾取
+medal_error19,请先解锁二级密码
+medal_error20,未解锁加强奖章
+medal_error21,普通奖章不能强化加强奖章
+medal_error22,普通奖章佩戴栏已满
+medal_error23,加强奖章佩戴栏已满
+medal_error28,已进阶的奖章不能当做副装备进行升级。
+medal_error101,未知错误
+btnOk,确定
+btnCancel,取消
+label_yes,确定
+label_no,取消
+contribution_label,公会贡献值
+MilitarySoulTxtOneError,当前无空余技能格
+FlipCardsPanelBtn0,翻一次
+FlipCardsPanelBtn1,翻十次
+FlipCardsPanelBtn2,查看奖池
+FlipCardsPanelBtn3,购买金币
+UpError,升级失败，荣誉不足。（在配件中心探索或者在间谍卫星中攻击其他玩家可以获得荣誉）
+admiralInfoBtn,<a href='event:'><u>?兑换说明</u></a>
+JammerInfoDescBtn,"<font color=""#FFCC33"">?干扰升级说明</font>"
+JammerOptError1,干扰器相同或数量已达上限！
+JammerOptError2,高品质的干扰器不能为低品质干扰器提供经验。
+JammerOptError3,核心书籍不可当做当前道具升级使用。
+JammerOptError4,核心干扰器数量已达上限！。
+trapFactoryTitle,陷阱制造厂
+btn_constTrap,静止陷阱
+btn_explodeTrap,爆炸陷阱
+btn_collect_traps,回收陷阱
+btn_place_trap,设置陷阱
+trap_modify_error1,无陷阱工厂
+trap_modify_error2,未找到陷阱
+trap_modify_error3,陷阱已存在
+workmanshipInfoDescBtn,"<font color=""#FFCC33"">?精工说明</font>"
+dailyTaskBtn2,每日激战
+fierceFightingShop_buy_error,指挥官，您的激战积分不足，无法兑换，请参与每日活动内的每日激战。
+getChickenRnakRewardError,您已领取奖励或者您未进入排行榜前50！
+tankResearchItemAcceTitle,坦克研究加速卡
+atv_rotaryTableErrorNotClose,转盘还未停止不能关闭界面
+fa_countryBuildingPlayerLogError,"<font color=""#FFFF33"">您不是此国家成员，无记录</font>"
+fa_countryBuilding_getError,贡献物资才可领奖
+label_otherUser,其他玩家
+artillery_tip_title,远程火炮
+artillery_btn_help,?远程火炮说明
+artillery_label_in_battle,已出战： #v1#/#v2#
+artillery_label_score,评分：
+artillery_btn_send,派遣
+artillery_btn_send1,派遣1次
+artillery_btn_send2,派遣10次
+artillery_certificate_label,剩余
+artillery_label_attack,攻击：
+artillery_label_firing_rate,射速：
+artillery_label_loading_time,装填时间：
+artillery_label_exclusive_admiral,专属将领：
+artillery_label_exclusive_admiral_none,无
+artillery_label_produce,生产
+artillery_error_produce_max_count,当前火炮数量已经达到上限100个，请先拆卸火炮！
+artillery_error_gunner_max_count,当前炮手数量已经达到上限100个，请先流放炮手！
+artillery_error_use_gunner_level,需要达到27级开启远程火炮系统后，才可以开启炮手宝箱。
+artillery_btn_lvup,升级
+artillery_btn_goIntoBattle,上阵
+artillery_btn_goOutBattle,下阵
+artillery_add_exp_wnd_title,提升火炮经验
+artillery_gunner_add_exp_wnd_title,提升火炮炮手经验
+artillery_label_upgrade,进  阶
+artillery_label_gunner_position,位置:
+artillery_label_gunner_eff,效果:
+artillery_label_select,确认选择
+artillery_label_select_no,已选择
+artillery_label_property_select ,重置已选属性
+artillery_label_recycle_tm_white,放入白色火炮
+artillery_label_recycle_tm_green,放入绿色火炮
+artillery_label_recycle_tm_blue,放入蓝色火炮
+artillery_label_recycle_tm_remove_white,移除白色火炮
+artillery_label_recycle_tm_remove_green,移除绿色火炮
+artillery_label_recycle_tm_remove_blue,移除蓝色火炮
+artillery_label_recycle_gm_white,放入白色炮手
+artillery_label_recycle_gm_green,放入绿色炮手
+artillery_label_recycle_gm_blue,放入蓝色炮手
+artillery_label_recycle_gm_remove_white,移除白色炮手
+artillery_label_recycle_gm_remove_green,移除绿色炮手
+artillery_label_recycle_gm_remove_blue,移除蓝色炮手
+artillery_label_recycle_pb_white,放入白色图纸
+artillery_label_recycle_pb_green,放入绿色图纸
+artillery_label_recycle_pb_blue,放入蓝色图纸
+artillery_label_recycle_pb_remove_white,移除白色图纸
+artillery_label_recycle_pb_remove_green,移除绿色图纸
+artillery_label_recycle_pb_remove_blue,移除蓝色图纸
+artillery_btn_recycle,回 收
+artillery_confirm_recycle_tm_title,回收火炮：
+artillery_confirm_recycle_mg_title,放逐炮手：
+artillery_confirm_recycle_bp_title,回收火炮图纸：
+artillery_btn_rebirth,重 生
+artillery_rebirth_error_with_inbattle,当前火炮是出战状态，请先下阵再重生。
+artillery_rebirth_error_with_gunner,当前火炮配置了炮手，请先将炮手撤销后再重生。
+artillery_rebirth_error_with_inbattle2,当前炮手是出战状态，请先下阵再重生。
+artillery_main_btn_tip,远程火炮
+artillery_main_btn_tip2,远程火炮系统，27级开启
+artillery_confirm_rebirth_tm_title,火炮重生
+artillery_error_build_mars,请先建造集团军营！
+artillery_rankDescBtn,"<font color=""#FFCC33"">?火炮评分说明</font>"
+artillery_infobtn_help,?火炮描述
+achievement_btn_help,概率公示
+achievement_btn_help2,属性说明
+adviser_main_btn_tip,作战参谋
+adviser_main_btn_tip2,作战参谋系统，27级开启
+adviser_system_title,作战参谋
+adviser_btn_help,?参谋说明
+adviser_title_exchange,"<font color=""#FFF000"">成功兑换#v1#紫色参谋一名</font><br><br>"
+adviser_title_exchange1,"<font color=""#FFFFFF"">您已获得该参谋，本次获得转化为星级经验+1。</font>"
+adviser_title_exchange2,星级经验
+adviser_title_exchange3,限时Up活动获得#v1#点参谋魂
+adviser_type_label,类型
+adviser_com_quality_label,品质
+adviser_trans_error1,等级大于1级才能传授
+adviser_trans_error2,参谋处于出战状态，不能作为传授者。
+adviser_com_title,参谋配件
+adviser_com_error1,参谋配件星级已满！！！
+adviser_com_error2,请先卸下参谋配件，再进行还原！
+adviser_com_error3,请先解锁，再进行还原！
+adviser_com_error4,请先解锁，再进行进阶操作！
+adviser_com_error5,高品质的参谋配件不能为低品质的参谋配件提供经验。
+adviser_label_total_count,总参谋数量：#v1#
+adviser_label_exile_white,放入白色参谋
+adviser_label_exile_green,放入绿色参谋
+adviser_label_exile_blue,放入蓝色参谋
+adviser_label_exile_remove_white,移除白色参谋
+adviser_label_exile_remove_green,移除绿色参谋
+adviser_label_exile_remove_blue,移除蓝色参谋
+adviser_label_exile_title,流放参谋
+adviser_label_exile_count_info,流放#color#参谋#count#个，
+adviser_label_exile_soul_info,可获得#soul#参谋魂。
+adviser_label_exile_train_soul_info,返还培养属性消耗的#soul#参谋魂。共计#total#参谋魂。
+adviser_exile_error_1,该参谋处于出战状态，不能被流放。
+adviser_exile_error_2,该参谋身上有装备配件，不能被流放。
+adviser_talent_btn_restore,一键还原
+adviser_label_score,评分：#v1#
+adviser_btn_lvup,升 级
+adviser_btn_advance,进 阶
+adviser_btn_restore,还 原
+adviser_lvup_com_info_error_max_lv,该配件已达到满级！！！
+adviser_lvup_com_info_error_lock,该配件已锁定，请先解锁！！！
+adviser_error_info_no_adviser,当前尚未拥有参谋！！！请先到参谋营地中获取。
+adviser_error_info_no_talent_adviser,"当前尚未拥有有天赋的参谋<font color=""#EC28EA"">（紫色参谋拥有天赋技能）</font>！！！请先到参谋营地中获取。"
+adviser_error_use_talent_not_enough_level,需要达到27级开启作战参谋系统后，才可以开启参谋天赋宝箱。
+adviser_error_use_talent_system_not_open,作战参谋系统暂时关闭，待系统开启后才可以开启参谋天赋宝箱。
+adviser_error_use_talent_not_adviser,您当前还未获得该参谋，无法开启！
+adviser_daily_txt_title,剿灭将领
+adviser_daily_btn_shop_buy,兑换
+adviser_daily_btn_buy_times,购 买
+adviser_daily_btn_refresh,刷 新
+adviser_daily_error_shop_not_item,兑换信物道具不存在！
+adviser_daily_error_shop_not_num,购买失败，今日已达到购买上限。
+adviser_daily_error_shop_letter_not_enough,"<font color=""#FF0000"">信物数量不足！</font>不能兑换。"
+adviser_daily_error_fight_times_not_enough,"<font color=""#FF0000"">剩余攻击次数不足！</font>不能战斗。请<font color=""#FFFF00"">购买战斗次数或者次日刷新战斗次数。</font>"
+adviser_daily_error_not_army,指挥官，你尚未在“集团军营”中给出战将领配置部队，还无法进行剿灭将领
+adviser_spy_title,出战参谋列表
+superBloodyBattle_error_not_country,请您先选择国家后，才可以参加超级血战活动！
+WeeklyRandomTaskScheduleTipsLabel,周随机任务
+armamentEquipOptError1,格子已满
+armamentEquipOptError2,同类配件已配备
+armamentEquipOptError8,该军备与主军备相同
+armamentEquipOptError3,该军备已到当前等级上限，不能再进行升级，提升建筑等级可提升军备等级上限。
+armamentEquipOptError4,军备研究所 #v1# 级开启
+armamentEquipOptError5,锁定的军备不能用于组装。
+armamentEquipOptError6,已装配的军备不能作为消耗材料，请卸下后再使用。
+armamentEquipOptError7,等级大于1级的军备不能一键组装
+armamentEquipOptError9,将领军备核心，仅可放入军备中心孔位
+armamentEquipOptError10,已经进阶的军备无法当做副军备进行升级，请先还原军备。
+armamentEquipOptError11,该军备不能放入此类槽位
+armamentEquipOptError12,副军备已进阶，无法当做升级材料
+atv_bandingErrorTimeOver,已经超出绑定活跃玩家期限。
+atv_labelRequest,申请信息
+atv_battleToken_expLabel,当前战令经验：#exp#/#maxExp#
+atv_battleToken_maxFreeLvLabel,白银战令最大等级25级
+atv_battleToken_maxPaidLvLabel,黄金战令最大等级50级
+atv_battleToken_getErrorLowLv,未达到战令等级要求
+atv_battleToken_addExpLabel,+#v1#战令经验
+atv_battleToken_dateError,不在活动期间！！！请刷新游戏后重试。点击“确定”按钮重新刷新游戏。
+atv_youthDayLabel,致敬青春*五四青年节
+atv_youthDayLabel2,致敬八一*建军献礼
+atv_youthDayLabel3,致敬礼包已发送至背包，请查收！
+atv_youthDayLabel4,还未到领取时间，请您耐心等待！
+qqHallError_Friends,QQ游戏大厅好友功能异常，请使用QQ空间游戏应用中心查看好友列表。
+qqHallError_Gift,很抱歉，赠送和索取功能已经不再提供。
+atvNewJourneyGoals_dayTabLabel,第#v1#天
+halloween_awardTitle,获得奖励
+GuildDuel_Step_title_1,军备竞赛
+GuildDuel_Step_title_2,招募竞赛
+GuildDuel_Step_title_3,火力比拼
+GuildDuel_Step_title_4,建筑升级
+GuildDuel_Step_title_5,英雄竞赛
+GuildDuel_Step_title_6,全面竞赛
+assistanceBtnName_0,黄金助力<br>
+assistanceBtnName_1,探索助力<br>
+assistanceBtnName_2,招募助力<br>
+assistanceBtnName_3,豪饮助力<br>
+assistanceBtnName_4,特工助力<br>
+assistanceBtnName_5,补给助力<br>
+treasuresOfTheSea_errorTip1,活动未开启
+treasuresOfTheSea_errorTip2,玩法阶段已结束
+treasuresOfTheSea_errorTip3,参数错误
+treasuresOfTheSea_errorTip4,货币不足
+treasuresOfTheSea_errorTip5,已达到上限
+treasuresOfTheSea_errorTip6,已处理
+treasuresOfTheSea_errorTip7,条件未完成
+treasuresOfTheSea_errorTip8,未开通深海秘闻
+treasuresOfTheSea_errorTip9,配置错误
+treasuresOfTheSea_errorTip10,服务繁忙
+garden_opt_error1,参数或配置无效
+garden_opt_error2,未拥有指定皮肤
+garden_opt_error3,指定皮肤已装备
+garden_opt_error4,指定皮肤未装备
+garden_opt_error5,皮肤与地块规格不匹配
+garden_opt_error6,已达到最高等级
+garden_opt_error7,升级物品数量不足
+garden_opt_error8,升级物品配置错误
+garden_opt_error9,已经有指定皮肤了
+garden_plot_confirm_button,确认升级

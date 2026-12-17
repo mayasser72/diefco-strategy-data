@@ -1,0 +1,134 @@
+key,id,field,zh,en_from_building_data
+building1_description,1,description,金属冶炼厂冶炼出的金属可用于生产军队和建筑,
+building1_name,1,name,金属冶炼厂,Metal Factory
+building2_description,2,description,油井中挖掘出的石油可用于生产军队和建筑,
+building2_name,2,name,油井,Oil Pump
+building3_description,3,description,金属仓库储存金属以便需要时使用。升级后的金属仓库可储存更多金属。,
+building3_name,3,name,金属仓库,Metal Storage
+building4_description,4,description,石油仓库储存石油以便需要时使用。升级后的石油仓库可储存更多石油。,
+building4_name,4,name,石油仓库,Oil Storage
+building5_description,5,description,生产可以遍布整个基地的地雷,
+building5_name,5,name,地雷工厂,Mine Factory
+building6_description,6,description,发电厂为基地的所有行动，生产，防御提供源源不断的能量。,
+building6_name,6,name,发电厂,Power Plant
+building7_description,7,description,,
+building7_name,7,name,地雷,MINE
+building8_description,8,description,,
+building8_name,8,name,SPARE,SPARE
+building9_description,9,description,从报废的战车中回收资源,
+building9_name,9,name,战车回收站,Junkyard
+building10_description,10,description,Gives you the ability to quickly modify your base layout.,
+building10_name,10,name,Blueprints,Blueprints
+building11_description,11,description,"The War Room is where intelligence data is analyzed post-recon, the hard calls are made and ideal strike locations are determined. Upgrade the War Room to extend your battlefield front, increasing your sphere of influence.",
+building11_name,11,name,间谍卫星,War Room
+building12_description,12,description,,
+building12_name,12,name,SPARE,SPARE
+building13_description,13,description,飞机和直升机均在空指部生产。升级以提升生产速度。,
+building13_name,13,name,空指部,Airfield
+building14_description,14,description,指挥中心是基地中所有活动的核心。升级后可以解锁新的建筑，升级现有建筑，增强防御力量以及提升资源生产速度。,
+building14_name,14,name,指挥中心,Command Center
+building15_description,15,description,,
+building15_name,15,name,SPARE,SPARE
+building16_description,16,description,,
+building16_name,16,name,SPARE,SPARE
+building17_description,17,description,使用沙袋来巩固您的基地，保护主要建筑物并为敌人设置障碍。您可以升级沙袋为混凝土和金属。,
+building17_name,17,name,围墙,Wall
+building18_description,18,description,,
+building18_name,18,name,空位,SPARE
+building19_description,19,description,零散的敌军很容易被作战演习室的诱饵勾引而攻击您的基地。我们利用他们来检验您的防御是否稳固。当您需要停止的时候可以随时让他们撤退。,
+building19_name,19,name,作战演习室,Go-Go Bar
+building20_description,20,description,爱国者对地导弹向空中射出爆炸物并像雨一样下在进攻者身上。升级可增加射程，伤害及生命值。,
+building20_name,20,name,爱国者对地导弹,Mortar Tower
+building21_description,21,description,机枪塔切断敌人的战线。升级可增加射程，伤害及生命值,
+building21_name,21,name,机枪塔,Gun Turret
+building22_description,22,description,步兵的作战非常依赖掩体，而机枪碉堡则为他们提供了一个绝佳的据点。升级可增加军队容量和防御力。,
+building22_name,22,name,机枪碉堡,Bunker
+building23_description,23,description,"Laser Cannons' high intensity laser beams devastate both vehicles and planes. Upgrade the Laser Cannon to improve its range, damage and health.",
+building23_name,23,name,Laser Cannon,Laser Cannon
+building24_description,24,description,"Enemy troops may tread lightly, but they can't escape explosions. Once triggered, Light Mines deal large damage. Place these at choke points and near important buildings to bring death at enemy footfall.",
+building24_name,24,name,地雷,Light Mine
+building25_description,25,description,"Tesla Coils exterminate enemy vehicles by emitting disabling high voltage electric pulses. Upgrade the Tesla Coil to improve its range, disable time and health.",
+building25_name,25,name,Tesla Coil,Tesla Coil
+building26_description,26,description,新型的步兵部队在兵营中投入训练前均来自于步兵训练营的研发。升级以研发更高级的兵种。,
+building26_name,26,name,步兵训练营,Academy
+building27_description,27,description,xxx,
+building27_name,27,name,Outpost Command Center,Outpost Command Center
+building28_description,28,description,设置您的沟通选项,
+building28_name,28,name,无线电接收器,Radio Tower
+building29_description,29,description,步兵单位从兵营中训练。升级以提升生产速度。,
+building29_name,29,name,兵营,Barracks
+building30_description,30,description,战车工厂可量产战车单位。升级以提升生产速度。,
+building30_name,30,name,战车工厂,War Factory
+building31_description,31,description,作战实验室研发新型的战车和飞机。升级以研发更高级的战车和飞机。,
+building31_name,31,name,作战实验室,Tech Center
+building32_description,32,description,,
+building32_name,32,name,SPARE,
+building33_description,33,description,Defend your base with the Long Range Strike Tower. Upgraded Towers produce advanced projectiles that unleash hell on enemy terrain. ,
+building33_name,33,name,Long Range Strike,
+building34_description,34,description,The Repair Shop repairs units PLACEHOLDER,
+building34_name,34,name,Repair Shop,
+building35_description,35,description,,
+building35_name,35,name,SPARE,
+building36_description,36,description,,
+building36_name,36,name,SPARE,
+building37_description,37,description,,
+building37_name,37,name,SPARE,
+building38_description,38,description,,
+building38_name,38,name,SPARE,
+building39_description,39,description,,
+building39_name,39,name,SPARE,
+building40_description,40,description,,
+building40_name,40,name,报废汽车,Scrap Metal
+building41_description,41,description,<font color = '#FFCC00'>VIP专享特权</font>，即日起在红警大战VIP生效内可花费勋章进行建造。,
+building41_name,41,name,VIP机枪塔,Yellow_Gnu
+building42_description,42,description,配件中心可以获得武器配件，激活后增加相应的属性。升级配件中心可以同时激活更多的配件。,
+building42_name,42,name,配件中心,War Room
+building43_description,43,description,佯攻对地导弹可以混淆敌人的视听，为掩护爱国者对地导弹而做出贡献。,
+building43_name,43,name,佯攻对地导弹,Mortar Tower
+building44_description,44,description,佯攻机枪塔可以混淆敌人的视听，为掩护机枪塔而做出贡献。,
+building44_name,44,name,佯攻机枪塔,Gun Turret
+building45_description,45,description,拥有战俘营后，可以对其他玩家进行占领操作。,
+building45_name,45,name,战俘营,SlaveRoom
+building46_description,46,description,征战大本营，可以对兵种进行治疗与遣散，升级可增加集团军营人口。,
+building46_name,46,name,集团军营,Group camp
+building47_description,47,description,意大利的标志建筑之一。比萨斜塔从地基到塔顶高58.36米，从地面到塔顶高55米。建造完成后，增加士兵血量。,
+building47_name,47,name,比萨斜塔,Tower of Pisa
+building48_description,48,description,法国标志。1889年建成位于法国巴黎战神广场上的镂空结构铁塔，总高324米。是世界建筑史上的技术杰作。建造完成后，增加士兵攻击。,
+building48_name,48,name,埃菲尔铁塔,Eiffel
+building49_description,49,description,英国伦敦著名古钟。英国国会会议厅附属的钟楼，建于1859年。建造完成后，增加飞机血量。,
+building49_name,49,name,大本钟,BigBen
+building50_description,50,description,是法国在1876年赠送给美国的独立100周年礼物。女神像高46米，重200多吨。建造完成，增加飞机攻击。,
+building50_name,50,name,女神像,Liberty
+building51_description,51,description,紧依克里姆林宫墙，是莫斯科的中央广场。十月革命后，成为原苏联庆祝重要节日的地方。完成之后，增加坦克血量。,
+building51_name,51,name,红场,RedSquare
+building52_description,52,description,德国国会大厦位于柏林市中心，体现了古典式、哥特式、文艺复兴式和巴洛克式的多种建筑风格。完成之后，增加坦克攻击。,
+building52_name,52,name,帝国大厦,StateBuilding
+building53_description,53,description,应用光棱科技的新型防御塔，可以轻易消灭单个地面单位。相邻的光棱塔可以连锁攻击，威力更大。,
+building53_name,53,name,光棱塔,LaserTower
+building54_description,54,description,VIP导弹塔描述。,
+building54_name,54,name,VIP导弹塔,Mortar Tower
+building55_description,55,description,战车控制器可以俘虏来犯敌军的坦克（特殊兵种除外），可以销毁也可以变为已方坦克，但只限玩家之间正常基地战中使用。,
+building55_name,55,name,战车控制器,Trap
+building56_description,56,description,英雄中心可以招募强大的英雄来助战，升级英雄中心可以增加部署英雄的数量。,
+building56_name,56,name,英雄中心,Heroes Center
+building57_description,57,description,战争就意味着血和铁，没有铁壁如何经受敌人无情的攻击。建造完毕，增加英雄血量。,
+building57_name,57,name,万磁陀螺,RedSquare
+building58_description,58,description,要么敌人踏着我们的尸体过去，要么我们踏着敌人的尸体过去！建造完毕，增加英雄攻击。,
+building58_name,58,name,英雄徽章雕塑,StateBuilding
+building59_description,59,description,战争学院可以激活和学习6种战略，并可解锁和学习学院技能，增强作战能力。,
+building59_name,59,name,战争学院,War College
+building60_description,60,description,法国巨炮为火力强大的究极的对陆防御单位，能有效防卫基地，抵御地面坦克部队的攻击。（不攻击步兵）,
+building60_description2,60,description2,法国巨炮为火力强大的究极的对陆防御固定守卫单位。,
+building60_name,60,name,法国巨炮,French Cannon
+building61_description,61,description,陷阱制造厂可以生产静止陷阱和爆炸陷阱，是防御基地的明智之选。,
+building61_name,61,name,陷阱制造厂,Trap Factory
+building62_description,62,description,静止陷阱,
+building62_name,62,name,静止陷阱,Standstill Trap
+building63_description,63,description,爆炸陷阱,
+building63_name,63,name,爆炸陷阱,Blast Trap
+building64_description,64,description,军备研究所可以制造军备，装配后获得相应属性。升级军备研究所可以装配更多军备。,
+building64_name,64,name,军备研究所,Arms Center
+building65_description,65,description,团结的象征，公会建筑,
+building65_name,65,name,公会建筑,Guild
+building66_description,66,description,植树节招募令活动实景树,
+building66_name,66,name,实景树,The tree
