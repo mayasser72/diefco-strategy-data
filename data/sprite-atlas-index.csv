@@ -1,0 +1,837 @@
+sprite_name,x,y,width,height,file
+Academy-top.1.damaged,1112,902,191,139,Academy-top.1.damaged.png
+Academy-top.1.destroyed,1396,891,197,114,Academy-top.1.destroyed.png
+Academy-top.1,1663,883,202,143,Academy-top.1.png
+Air_Mortar Tower-donghua (1),416,1338,80,62,Air_Mortar_Tower-donghua_1_.png
+Air_Mortar Tower-donghua (10),378,1175,76,62,Air_Mortar_Tower-donghua_10_.png
+Air_Mortar Tower-donghua (11),2,1639,74,64,Air_Mortar_Tower-donghua_11_.png
+Air_Mortar Tower-donghua (12),1438,1427,70,66,Air_Mortar_Tower-donghua_12_.png
+Air_Mortar Tower-donghua (13),1041,1104,70,70,Air_Mortar_Tower-donghua_13_.png
+Air_Mortar Tower-donghua (14),1972,1286,74,70,Air_Mortar_Tower-donghua_14_.png
+Air_Mortar Tower-donghua (15),1227,1042,76,72,Air_Mortar_Tower-donghua_15_.png
+Air_Mortar Tower-donghua (16),168,1313,80,72,Air_Mortar_Tower-donghua_16_.png
+Air_Mortar Tower-donghua (17),1313,755,82,70,Air_Mortar_Tower-donghua_17_.png
+Air_Mortar Tower-donghua (18),1313,897,82,68,Air_Mortar_Tower-donghua_18_.png
+Air_Mortar Tower-donghua (19),406,1532,78,64,Air_Mortar_Tower-donghua_19_.png
+Air_Mortar Tower-donghua (2),2,1456,80,62,Air_Mortar_Tower-donghua_2_.png
+Air_Mortar Tower-donghua (20),313,1577,74,62,Air_Mortar_Tower-donghua_20_.png
+Air_Mortar Tower-donghua (21),80,1623,74,64,Air_Mortar_Tower-donghua_21_.png
+Air_Mortar Tower-donghua (22),407,1463,78,68,Air_Mortar_Tower-donghua_22_.png
+Air_Mortar Tower-donghua (23),84,1355,80,70,Air_Mortar_Tower-donghua_23_.png
+Air_Mortar Tower-donghua (24),865,932,78,72,Air_Mortar_Tower-donghua_24_.png
+Air_Mortar Tower-donghua (25),1227,1115,76,70,Air_Mortar_Tower-donghua_25_.png
+Air_Mortar Tower-donghua (26),1587,1321,74,68,Air_Mortar_Tower-donghua_26_.png
+Air_Mortar Tower-donghua (27),1971,1470,74,66,Air_Mortar_Tower-donghua_27_.png
+Air_Mortar Tower-donghua (28),327,1471,78,64,Air_Mortar_Tower-donghua_28_.png
+Air_Mortar Tower-donghua (29),83,1426,80,62,Air_Mortar_Tower-donghua_29_.png
+Air_Mortar Tower-donghua (3),245,1474,78,62,Air_Mortar_Tower-donghua_3_.png
+Air_Mortar Tower-donghua (30),165,1386,80,62,Air_Mortar_Tower-donghua_30_.png
+Air_Mortar Tower-donghua (31),249,1350,80,62,Air_Mortar_Tower-donghua_31_.png
+Air_Mortar Tower-donghua (32),335,1291,80,62,Air_Mortar_Tower-donghua_32_.png
+Air_Mortar Tower-donghua (4),1294,1344,74,60,Air_Mortar_Tower-donghua_4_.png
+Air_Mortar Tower-donghua (5),1202,1345,74,58,Air_Mortar_Tower-donghua_5_.png
+Air_Mortar Tower-donghua (6),246,1413,80,60,Air_Mortar_Tower-donghua_6_.png
+Air_Mortar Tower-donghua (7),587,1314,82,62,Air_Mortar_Tower-donghua_7_.png
+Air_Mortar Tower-donghua (8),443,1275,82,62,Air_Mortar_Tower-donghua_8_.png
+Air_Mortar Tower-donghua (9),2,1393,80,62,Air_Mortar_Tower-donghua_9_.png
+Air_Mortar Tower-top.1.damaged,377,1720,68,52,Air_Mortar_Tower-top.1.damaged.png
+Air_Mortar Tower-top.1.destroyed,525,1371,57,37,Air_Mortar_Tower-top.1.destroyed.png
+Air_Mortar Tower-top.1,1033,1548,36,36,Air_Mortar_Tower-top.1.png
+Airfield-top.1.damaged,381,2,378,217,Airfield-top.1.damaged.png
+Airfield-top.1.destroyed,760,2,378,206,Airfield-top.1.destroyed.png
+Airfield-top.1,2,2,378,258,Airfield-top.1.png
+Barracks-top.1.damaged,1663,756,214,126,Barracks-top.1.damaged.png
+Barracks-top.1.destroyed,1132,429,218,126,Barracks-top.1.destroyed.png
+Barracks-top.1,1663,615,214,140,Barracks-top.1.png
+Bunker-top.1.damaged,1002,453,121,90,Bunker-top.1.damaged.png
+Bunker-top.1.destroyed,965,751,121,81,Bunker-top.1.destroyed.png
+Bunker-top.1,238,583,122,90,Bunker-top.1.png
+Challenger (1),238,674,122,58,Challenger_1_.png
+Challenger (10),1594,927,68,80,Challenger_10_.png
+Challenger (11),525,1409,56,80,Challenger_11_.png
+Challenger (12),254,1269,80,80,Challenger_12_.png
+Challenger (13),1663,1231,108,70,Challenger_13_.png
+Challenger (14),239,418,126,52,Challenger_14_.png
+Challenger (15),239,261,128,48,Challenger_15_.png
+Challenger (16),238,526,124,56,Challenger_16_.png
+Challenger (2),747,1339,84,74,Challenger_2_.png
+Challenger (3),690,978,58,76,Challenger_3_.png
+Challenger (4),749,1147,96,68,Challenger_4_.png
+Challenger (5),481,696,118,60,Challenger_5_.png
+Challenger (6),618,409,128,50,Challenger_6_.png
+Challenger (7),239,310,128,44,Challenger_7_.png
+Challenger (8),239,355,126,62,Challenger_8_.png
+Challenger (9),1772,1231,92,78,Challenger_9_.png
+Challenger.dead,1865,1286,106,58,Challenger.dead.png
+Command Center-top.1,381,220,236,222,Command_Center-top.1.png
+Command Center-top.2,366,443,234,252,Command_Center-top.2.png
+Command Center-top.3,760,209,241,253,Command_Center-top.3.png
+Command Center-top.4,2,433,235,298,Command_Center-top.4.png
+Command Center-top.5,1139,176,256,252,Command_Center-top.5.png
+Command Center-top.damaged,1139,2,266,173,Command_Center-top.damaged.png
+Command Center-top.destroyed,1396,259,229,127,Command_Center-top.destroyed.png
+Flamethrower (1),1518,1810,42,41,Flamethrower_1_.png
+Flamethrower (10),1429,1646,32,43,Flamethrower_10_.png
+Flamethrower (11),1709,1933,36,39,Flamethrower_11_.png
+Flamethrower (12),1734,1680,44,39,Flamethrower_12_.png
+Flamethrower (13),1346,1814,38,43,Flamethrower_13_.png
+Flamethrower (14),1362,1902,34,43,Flamethrower_14_.png
+Flamethrower (15),1520,1896,40,41,Flamethrower_15_.png
+Flamethrower (16),1154,1617,46,39,Flamethrower_16_.png
+Flamethrower (17),1783,1664,44,39,Flamethrower_17_.png
+Flamethrower (18),1363,1726,32,43,Flamethrower_18_.png
+Flamethrower (19),1571,1936,36,41,Flamethrower_19_.png
+Flamethrower (2),1676,1935,32,41,Flamethrower_2_.png
+Flamethrower (20),1105,1617,48,39,Flamethrower_20_.png
+Flamethrower (21),1202,1928,42,43,Flamethrower_21_.png
+Flamethrower (22),1078,1913,34,45,Flamethrower_22_.png
+Flamethrower (23),932,1989,40,45,Flamethrower_23_.png
+Flamethrower (24),1056,1617,48,39,Flamethrower_24_.png
+Flamethrower (25),1992,1801,42,37,Flamethrower_25_.png
+Flamethrower (26),1652,1977,32,41,Flamethrower_26_.png
+Flamethrower (27),1853,1904,34,39,Flamethrower_27_.png
+Flamethrower (28),1566,1735,44,39,Flamethrower_28_.png
+Flamethrower (29),1317,1858,38,43,Flamethrower_29_.png
+Flamethrower (3),1598,1894,36,41,Flamethrower_3_.png
+Flamethrower (30),1346,1946,34,43,Flamethrower_30_.png
+Flamethrower (31),1492,1938,40,41,Flamethrower_31_.png
+Flamethrower (32),1687,1676,46,37,Flamethrower_32_.png
+Flamethrower (33),1479,1854,42,41,Flamethrower_33_.png
+Flamethrower (34),1399,1990,32,43,Flamethrower_34_.png
+Flamethrower (35),1899,1853,38,39,Flamethrower_35_.png
+Flamethrower (36),1097,2005,46,41,Flamethrower_36_.png
+Flamethrower (37),1113,1703,38,45,Flamethrower_37_.png
+Flamethrower (38),1048,1960,34,45,Flamethrower_38_.png
+Flamethrower (39),1276,1859,40,43,Flamethrower_39_.png
+Flamethrower (4),1503,1643,44,41,Flamethrower_4_.png
+Flamethrower (40),611,1876,46,41,Flamethrower_40_.png
+Flamethrower (5),1694,1800,40,39,Flamethrower_5_.png
+Flamethrower (6),1635,1893,34,41,Flamethrower_6_.png
+Flamethrower (7),1522,1852,40,41,Flamethrower_7_.png
+Flamethrower (8),1476,1726,46,41,Flamethrower_8_.png
+Flamethrower (9),1992,1723,42,39,Flamethrower_9_.png
+Flamethrower.dead,316,1889,51,29,Flamethrower.dead.png
+Go-Go Bar-top.1.damaged,1878,718,151,142,Go-Go_Bar-top.1.damaged.png
+Go-Go Bar-top.1.destroyed,601,678,148,97,Go-Go_Bar-top.1.destroyed.png
+Go-Go Bar-top.1,1896,2,150,178,Go-Go_Bar-top.1.png
+GoldMegaTank (1),2,988,101,74,GoldMegaTank_1_.png
+GoldMegaTank (10),1784,1585,55,78,GoldMegaTank_10_.png
+GoldMegaTank (11),1603,783,59,78,GoldMegaTank_11_.png
+GoldMegaTank (12),292,1131,85,78,GoldMegaTank_12_.png
+GoldMegaTank (13),2,864,105,70,GoldMegaTank_13_.png
+GoldMegaTank (14),355,840,115,54,GoldMegaTank_14_.png
+GoldMegaTank (15),589,884,115,52,GoldMegaTank_15_.png
+GoldMegaTank (16),106,946,101,74,GoldMegaTank_16_.png
+GoldMegaTank (2),88,1215,83,78,GoldMegaTank_2_.png
+GoldMegaTank (3),977,1519,55,76,GoldMegaTank_3_.png
+GoldMegaTank (4),1509,1216,77,78,GoldMegaTank_4_.png
+GoldMegaTank (5),1865,1345,105,72,GoldMegaTank_5_.png
+GoldMegaTank (6),237,810,117,58,GoldMegaTank_6_.png
+GoldMegaTank (7),1396,1146,113,52,GoldMegaTank_7_.png
+GoldMegaTank (8),355,777,117,62,GoldMegaTank_8_.png
+GoldMegaTank (9),1304,966,91,78,GoldMegaTank_9_.png
+Gun Turret-donghua (1),631,1719,44,32,Gun_Turret-donghua_1_.png
+Gun Turret-donghua (10),1072,1500,50,26,Gun_Turret-donghua_10_.png
+Gun Turret-donghua (11),568,1727,52,24,Gun_Turret-donghua_11_.png
+Gun Turret-donghua (12),446,1751,54,24,Gun_Turret-donghua_12_.png
+Gun Turret-donghua (13),931,1799,52,22,Gun_Turret-donghua_13_.png
+Gun Turret-donghua (14),654,1752,52,22,Gun_Turret-donghua_14_.png
+Gun Turret-donghua (15),337,1867,50,20,Gun_Turret-donghua_15_.png
+Gun Turret-donghua (16),984,1799,46,22,Gun_Turret-donghua_16_.png
+Gun Turret-donghua (17),1582,2020,42,26,Gun_Turret-donghua_17_.png
+Gun Turret-donghua (18),1221,2018,36,28,Gun_Turret-donghua_18_.png
+Gun Turret-donghua (19),1507,1614,32,28,Gun_Turret-donghua_19_.png
+Gun Turret-donghua (2),1591,1775,38,34,Gun_Turret-donghua_2_.png
+Gun Turret-donghua (20),1540,1614,30,28,Gun_Turret-donghua_20_.png
+Gun Turret-donghua (21),1521,1585,30,28,Gun_Turret-donghua_21_.png
+Gun Turret-donghua (22),1488,1585,32,28,Gun_Turret-donghua_22_.png
+Gun Turret-donghua (23),1625,2020,38,26,Gun_Turret-donghua_23_.png
+Gun Turret-donghua (24),1611,1747,44,26,Gun_Turret-donghua_24_.png
+Gun Turret-donghua (25),749,1967,48,24,Gun_Turret-donghua_25_.png
+Gun Turret-donghua (26),601,1752,52,22,Gun_Turret-donghua_26_.png
+Gun Turret-donghua (27),631,1696,54,22,Gun_Turret-donghua_27_.png
+Gun Turret-donghua (28),646,1968,52,24,Gun_Turret-donghua_28_.png
+Gun Turret-donghua (29),593,1968,52,24,Gun_Turret-donghua_29_.png
+Gun Turret-donghua (3),1105,1548,32,36,Gun_Turret-donghua_3_.png
+Gun Turret-donghua (30),1552,1585,50,26,Gun_Turret-donghua_30_.png
+Gun Turret-donghua (31),229,1890,48,28,Gun_Turret-donghua_31_.png
+Gun Turret-donghua (32),1661,1714,44,32,Gun_Turret-donghua_32_.png
+Gun Turret-donghua (4),1169,1548,30,36,Gun_Turret-donghua_4_.png
+Gun Turret-donghua (5),925,1618,30,38,Gun_Turret-donghua_5_.png
+Gun Turret-donghua (6),1138,1548,30,36,Gun_Turret-donghua_6_.png
+Gun Turret-donghua (7),1070,1548,34,36,Gun_Turret-donghua_7_.png
+Gun Turret-donghua (8),1550,1775,40,34,Gun_Turret-donghua_8_.png
+Gun Turret-donghua (9),368,1888,46,30,Gun_Turret-donghua_9_.png
+Gun Turret-top.1.damaged,919,1966,51,22,Gun_Turret-top.1.damaged.png
+Gun Turret-top.1.destroyed,761,1664,47,38,Gun_Turret-top.1.destroyed.png
+Gun Turret-top.1,1652,1595,50,34,Gun_Turret-top.1.png
+Heavy Gunner (1),1414,1943,40,42,Heavy_Gunner_1_.png
+Heavy Gunner (10),1474,1769,32,42,Heavy_Gunner_10_.png
+Heavy Gunner (11),809,1664,44,38,Heavy_Gunner_11_.png
+Heavy Gunner (12),1616,1706,44,40,Heavy_Gunner_12_.png
+Heavy Gunner (13),1144,2000,38,44,Heavy_Gunner_13_.png
+Heavy Gunner (14),1165,1794,36,44,Heavy_Gunner_14_.png
+Heavy Gunner (15),1571,1694,44,40,Heavy_Gunner_15_.png
+Heavy Gunner (16),1824,1740,42,40,Heavy_Gunner_16_.png
+Heavy Gunner (17),1146,1840,36,44,Heavy_Gunner_17_.png
+Heavy Gunner (18),1202,1772,34,44,Heavy_Gunner_18_.png
+Heavy Gunner (19),1736,1639,46,40,Heavy_Gunner_19_.png
+Heavy Gunner (2),989,1869,34,46,Heavy_Gunner_2_.png
+Heavy Gunner (20),284,1846,52,42,Heavy_Gunner_20_.png
+Heavy Gunner (21),965,1822,42,46,Heavy_Gunner_21_.png
+Heavy Gunner (22),698,1993,38,48,Heavy_Gunner_22_.png
+Heavy Gunner (23),309,1037,44,46,Heavy_Gunner_23_.png
+Heavy Gunner (24),1393,1857,44,42,Heavy_Gunner_24_.png
+Heavy Gunner (25),1432,1986,36,42,Heavy_Gunner_25_.png
+Heavy Gunner (26),1441,1769,32,42,Heavy_Gunner_26_.png
+Heavy Gunner (27),884,1618,40,38,Heavy_Gunner_27_.png
+Heavy Gunner (28),1689,1635,46,40,Heavy_Gunner_28_.png
+Heavy Gunner (29),1440,1899,38,42,Heavy_Gunner_29_.png
+Heavy Gunner (3),1126,1795,38,44,Heavy_Gunner_3_.png
+Heavy Gunner (30),1116,1955,38,44,Heavy_Gunner_30_.png
+Heavy Gunner (31),1294,1647,46,42,Heavy_Gunner_31_.png
+Heavy Gunner (32),1906,1700,42,40,Heavy_Gunner_32_.png
+Heavy Gunner (33),1113,1910,38,44,Heavy_Gunner_33_.png
+Heavy Gunner (34),1183,1839,34,44,Heavy_Gunner_34_.png
+Heavy Gunner (35),1294,1606,50,40,Heavy_Gunner_35_.png
+Heavy Gunner (36),196,1838,52,42,Heavy_Gunner_36_.png
+Heavy Gunner (37),659,1993,38,48,Heavy_Gunner_37_.png
+Heavy Gunner (38),679,1918,38,48,Heavy_Gunner_38_.png
+Heavy Gunner (39),1101,1865,44,44,Heavy_Gunner_39_.png
+Heavy Gunner (4),1397,1900,42,42,Heavy_Gunner_4_.png
+Heavy Gunner (40),1432,1813,42,42,Heavy_Gunner_40_.png
+Heavy Gunner (5),1469,1985,36,42,Heavy_Gunner_5_.png
+Heavy Gunner (6),1441,1726,34,42,Heavy_Gunner_6_.png
+Heavy Gunner (7),1394,1770,46,42,Heavy_Gunner_7_.png
+Heavy Gunner (8),1385,1814,46,42,Heavy_Gunner_8_.png
+Heavy Gunner (9),1455,1942,36,42,Heavy_Gunner_9_.png
+Heavy Gunner.dead,477,1974,43,19,Heavy_Gunner.dead.png
+Hercules (1),411,1401,79,61,Hercules_1_.png
+Hercules (10),726,1541,69,61,Hercules_10_.png
+Hercules (11),2,1851,67,59,Hercules_11_.png
+Hercules (12),1366,1408,71,57,Hercules_12_.png
+Hercules (13),832,1402,73,63,Hercules_13_.png
+Hercules (14),2,1787,71,63,Hercules_14_.png
+Hercules (15),2,1519,79,61,Hercules_15_.png
+Hercules (16),1971,1357,75,57,Hercules_16_.png
+Hercules (17),1034,1244,77,61,Hercules_17_.png
+Hercules (18),927,1384,73,63,Hercules_18_.png
+Hercules (19),74,1733,71,63,Hercules_19_.png
+Hercules (2),1369,1344,71,63,Hercules_2_.png
+Hercules (20),1718,1535,65,61,Hercules_20_.png
+Hercules (21),1652,1531,65,63,Hercules_21_.png
+Hercules (22),1653,1469,71,61,Hercules_22_.png
+Hercules (23),2,1581,77,57,Hercules_23_.png
+Hercules (24),82,1565,77,57,Hercules_24_.png
+Hercules (25),663,1397,77,59,Hercules_25_.png
+Hercules (26),388,1597,73,59,Hercules_26_.png
+Hercules (27),741,1414,73,61,Hercules_27_.png
+Hercules (28),1294,1463,71,55,Hercules_28_.png
+Hercules (29),1840,1542,65,61,Hercules_29_.png
+Hercules (3),652,1581,69,61,Hercules_3_.png
+Hercules (30),582,1546,69,61,Hercules_30_.png
+Hercules (31),313,1640,73,57,Hercules_31_.png
+Hercules (32),1587,1261,75,59,Hercules_32_.png
+Hercules (33),1509,1357,77,59,Hercules_33_.png
+Hercules (34),1581,1458,71,61,Hercules_34_.png
+Hercules (35),656,1519,69,61,Hercules_35_.png
+Hercules (36),1971,1537,65,59,Hercules_36_.png
+Hercules (37),1441,1365,67,61,Hercules_37_.png
+Hercules (38),1294,1405,71,57,Hercules_38_.png
+Hercules (39),1587,1199,75,61,Hercules_39_.png
+Hercules (4),1840,1604,65,59,Hercules_4_.png
+Hercules (40),582,1486,73,59,Hercules_40_.png
+Hercules (5),74,1797,67,61,Hercules_5_.png
+Hercules (6),1187,1404,71,59,Hercules_6_.png
+Hercules (7),1509,1295,77,61,Hercules_7_.png
+Hercules (8),582,1426,77,59,Hercules_8_.png
+Hercules (9),660,1457,73,61,Hercules_9_.png
+Hercules.dead,284,1761,67,37,Hercules.dead.png
+Humvee (1),155,1687,72,51,Humvee_1_.png
+Humvee (10),686,1244,60,57,Humvee_10_.png
+Humvee (11),446,1776,50,57,Humvee_11_.png
+Humvee (12),1725,1477,66,57,Humvee_12_.png
+Humvee (13),235,1643,72,57,Humvee_13_.png
+Humvee (14),1437,1494,70,53,Humvee_14_.png
+Humvee (15),1906,1518,64,49,Humvee_15_.png
+Humvee (16),1095,1407,70,51,Humvee_16_.png
+Humvee (2),1906,1568,64,49,Humvee_2_.png
+Humvee (3),755,1918,50,47,Humvee_3_.png
+Humvee (4),1333,661,62,51,Humvee_4_.png
+Humvee (5),228,1701,68,51,Humvee_5_.png
+Humvee (6),146,1739,68,49,Humvee_6_.png
+Humvee (7),1906,1618,64,47,Humvee_7_.png
+Humvee (8),1508,1531,70,53,Humvee_8_.png
+Humvee (9),1366,1466,70,57,Humvee_9_.png
+Humvee.dead,1333,713,62,41,Humvee.dead.png
+Jackrabbit (1),77,1688,72,44,Jackrabbit_1_.png
+Jackrabbit (10),651,1643,54,52,Jackrabbit_10_.png
+Jackrabbit (11),316,927,38,54,Jackrabbit_11_.png
+Jackrabbit (12),525,1558,56,50,Jackrabbit_12_.png
+Jackrabbit (13),215,1753,68,46,Jackrabbit_13_.png
+Jackrabbit (14),243,1537,78,38,Jackrabbit_14_.png
+Jackrabbit (15),670,1360,76,36,Jackrabbit_15_.png
+Jackrabbit (16),1112,1364,74,42,Jackrabbit_16_.png
+Jackrabbit (2),462,1614,56,50,Jackrabbit_2_.png
+Jackrabbit (3),195,1995,38,50,Jackrabbit_3_.png
+Jackrabbit (4),525,1609,56,50,Jackrabbit_4_.png
+Jackrabbit (5),906,1448,70,44,Jackrabbit_5_.png
+Jackrabbit (6),82,1526,78,38,Jackrabbit_6_.png
+Jackrabbit (7),83,1489,80,36,Jackrabbit_7_.png
+Jackrabbit (8),324,1536,78,40,Jackrabbit_8_.png
+Jackrabbit (9),1001,1434,70,44,Jackrabbit_9_.png
+Jackrabbit.dead,146,1789,68,40,Jackrabbit.dead.png
+Junkyard-top.1.damaged,2,261,236,171,Junkyard-top.1.damaged.png
+Junkyard-top.1.destroyed,2,732,234,131,Junkyard-top.1.destroyed.png
+Junkyard-top.1,1663,183,230,207,Junkyard-top.1.png
+Light Mine-donghua (1),747,450,12,40,Light_Mine-donghua_1_.png
+Light Mine-donghua (2),747,409,12,40,Light_Mine-donghua_2_.png
+Light Mine-top.1,1839,1200,25,15,Light_Mine-top.1.png
+Light Mine-top.2,940,1599,27,17,Light_Mine-top.2.png
+Light Mine-top.3,559,940,29,17,Light_Mine-top.3.png
+Light Mine-top.4,1839,1182,25,17,Light_Mine-top.4.png
+Light Mine-top.5,1441,1344,27,17,Light_Mine-top.5.png
+Medic.v2 (1),1670,1893,32,41,Medic.v2_1_.png
+Medic.v2 (10),1887,1971,32,35,Medic.v2_10_.png
+Medic.v2 (11),1927,1913,34,37,Medic.v2_11_.png
+Medic.v2 (12),1938,1873,34,39,Medic.v2_12_.png
+Medic.v2 (13),1600,1810,34,41,Medic.v2_13_.png
+Medic.v2 (14),1563,1852,36,41,Medic.v2_14_.png
+Medic.v2 (15),1617,1978,34,41,Medic.v2_15_.png
+Medic.v2 (16),1839,1142,26,39,Medic.v2_16_.png
+Medic.v2 (17),1752,1597,30,41,Medic.v2_17_.png
+Medic.v2 (18),1989,1839,34,39,Medic.v2_18_.png
+Medic.v2 (19),1735,1822,36,39,Medic.v2_19_.png
+Medic.v2 (2),1600,1852,34,41,Medic.v2_2_.png
+Medic.v2 (20),1735,1782,40,39,Medic.v2_20_.png
+Medic.v2 (21),1286,1903,38,43,Medic.v2_21_.png
+Medic.v2 (22),1166,1657,34,45,Medic.v2_22_.png
+Medic.v2 (23),1245,1905,40,43,Medic.v2_23_.png
+Medic.v2 (24),1823,1973,32,39,Medic.v2_24_.png
+Medic.v2 (25),1790,1976,32,39,Medic.v2_25_.png
+Medic.v2 (26),1630,1774,32,35,Medic.v2_26_.png
+Medic.v2 (27),1856,1984,30,37,Medic.v2_27_.png
+Medic.v2 (28),1781,1898,34,39,Medic.v2_28_.png
+Medic.v2 (29),1561,1894,36,41,Medic.v2_29_.png
+Medic.v2 (3),1643,1935,32,41,Medic.v2_3_.png
+Medic.v2 (30),1608,1936,34,41,Medic.v2_30_.png
+Medic.v2 (31),1873,1664,32,41,Medic.v2_31_.png
+Medic.v2 (32),1856,1944,30,39,Medic.v2_32_.png
+Medic.v2 (33),1685,1977,36,39,Medic.v2_33_.png
+Medic.v2 (34),1888,1933,32,37,Medic.v2_34_.png
+Medic.v2 (35),1816,1859,38,37,Medic.v2_35_.png
+Medic.v2 (36),1906,1741,42,39,Medic.v2_36_.png
+Medic.v2 (37),1085,1749,38,45,Medic.v2_37_.png
+Medic.v2 (38),930,1824,34,47,Medic.v2_38_.png
+Medic.v2 (39),973,509,28,43,Medic.v2_39_.png
+Medic.v2 (4),1663,1774,30,41,Medic.v2_4_.png
+Medic.v2 (40),1746,1933,34,39,Medic.v2_40_.png
+Medic.v2 (5),1892,1893,34,39,Medic.v2_5_.png
+Medic.v2 (6),1545,1980,36,41,Medic.v2_6_.png
+Medic.v2 (7),1873,1706,32,41,Medic.v2_7_.png
+Medic.v2 (8),1792,1742,30,41,Medic.v2_8_.png
+Medic.v2 (9),1480,1241,28,39,Medic.v2_9_.png
+Medic.v2.dead,1033,1527,35,20,Medic.v2.dead.png
+Mega Tank (1),237,733,117,76,Mega_Tank_1_.png
+Mega Tank (10),2,1190,85,82,Mega_Tank_10_.png
+Mega Tank (11),2,1704,71,82,Mega_Tank_11_.png
+Mega Tank (12),588,1170,97,82,Mega_Tank_12_.png
+Mega Tank (13),944,908,121,72,Mega_Tank_13_.png
+Mega Tank (14),1002,272,131,58,Mega_Tank_14_.png
+Mega Tank (15),1002,331,131,54,Mega_Tank_15_.png
+Mega Tank (16),1002,386,129,66,Mega_Tank_16_.png
+Mega Tank (2),1304,1045,91,78,Mega_Tank_2_.png
+Mega Tank (3),815,1466,69,76,Mega_Tank_3_.png
+Mega Tank (4),850,1076,93,78,Mega_Tank_4_.png
+Mega Tank (5),944,833,121,74,Mega_Tank_5_.png
+Mega Tank (6),618,348,129,60,Mega_Tank_6_.png
+Mega Tank (7),238,471,125,54,Mega_Tank_7_.png
+Mega Tank (8),1002,209,131,62,Mega_Tank_8_.png
+Mega Tank (9),481,757,117,76,Mega_Tank_9_.png
+Mega Tank.dead,1112,1124,93,54,Mega_Tank.dead.png
+Metal Factory-donghua (1),362,1919,39,75,Metal_Factory-donghua_1_.png
+Metal Factory-donghua (10),2,1919,39,75,Metal_Factory-donghua_10_.png
+Metal Factory-donghua (11),406,1773,39,75,Metal_Factory-donghua_11_.png
+Metal Factory-donghua (12),485,1538,39,75,Metal_Factory-donghua_12_.png
+Metal Factory-donghua (13),402,1919,39,75,Metal_Factory-donghua_13_.png
+Metal Factory-donghua (2),322,1919,39,75,Metal_Factory-donghua_2_.png
+Metal Factory-donghua (3),282,1919,39,75,Metal_Factory-donghua_3_.png
+Metal Factory-donghua (4),242,1919,39,75,Metal_Factory-donghua_4_.png
+Metal Factory-donghua (5),202,1919,39,75,Metal_Factory-donghua_5_.png
+Metal Factory-donghua (6),162,1919,39,75,Metal_Factory-donghua_6_.png
+Metal Factory-donghua (7),122,1919,39,75,Metal_Factory-donghua_7_.png
+Metal Factory-donghua (8),82,1919,39,75,Metal_Factory-donghua_8_.png
+Metal Factory-donghua (9),42,1919,39,75,Metal_Factory-donghua_9_.png
+Metal Factory-top.1.damaged,108,864,104,81,Metal_Factory-top.1.damaged.png
+Metal Factory-top.1.destroyed,355,895,102,61,Metal_Factory-top.1.destroyed.png
+Metal Factory-top.1,599,776,115,107,Metal_Factory-top.1.png
+Metal Storage-top.1.damaged,750,932,114,87,Metal_Storage-top.1.damaged.png
+Metal Storage-top.1.destroyed,473,834,115,76,Metal_Storage-top.1.destroyed.png
+Metal Storage-top.1,361,696,119,80,Metal_Storage-top.1.png
+Mine Factory-top.1.damaged,601,568,150,109,Mine_Factory-top.1.damaged.png
+Mine Factory-top.1.destroyed,1878,861,151,99,Mine_Factory-top.1.destroyed.png
+Mine Factory-top.1,1894,296,152,123,Mine_Factory-top.1.png
+Mortar Tower-donghua (1),895,1799,35,24,Mortar_Tower-donghua_1_.png
+Mortar Tower-donghua (10),1707,1866,35,26,Mortar_Tower-donghua_10_.png
+Mortar Tower-donghua (11),851,1543,33,26,Mortar_Tower-donghua_11_.png
+Mortar Tower-donghua (12),559,911,29,28,Mortar_Tower-donghua_12_.png
+Mortar Tower-donghua (13),497,1367,27,28,Mortar_Tower-donghua_13_.png
+Mortar Tower-donghua (14),491,1456,33,28,Mortar_Tower-donghua_14_.png
+Mortar Tower-donghua (15),1471,1614,35,28,Mortar_Tower-donghua_15_.png
+Mortar Tower-donghua (16),1435,1614,35,28,Mortar_Tower-donghua_16_.png
+Mortar Tower-donghua (17),1183,2018,37,28,Mortar_Tower-donghua_17_.png
+Mortar Tower-donghua (18),1656,1747,37,26,Mortar_Tower-donghua_18_.png
+Mortar Tower-donghua (19),845,1966,37,24,Mortar_Tower-donghua_19_.png
+Mortar Tower-donghua (2),859,1799,35,24,Mortar_Tower-donghua_2_.png
+Mortar Tower-donghua (20),971,1965,35,22,Mortar_Tower-donghua_20_.png
+Mortar Tower-donghua (21),1031,1798,35,22,Mortar_Tower-donghua_21_.png
+Mortar Tower-donghua (22),707,1800,37,24,Mortar_Tower-donghua_22_.png
+Mortar Tower-donghua (23),1664,2019,35,26,Mortar_Tower-donghua_23_.png
+Mortar Tower-donghua (24),278,1890,37,28,Mortar_Tower-donghua_24_.png
+Mortar Tower-donghua (25),1258,2016,35,28,Mortar_Tower-donghua_25_.png
+Mortar Tower-donghua (26),491,1425,33,30,Mortar_Tower-donghua_26_.png
+Mortar Tower-donghua (27),557,1040,31,28,Mortar_Tower-donghua_27_.png
+Mortar Tower-donghua (28),497,1396,27,28,Mortar_Tower-donghua_28_.png
+Mortar Tower-donghua (29),557,1069,31,26,Mortar_Tower-donghua_29_.png
+Mortar Tower-donghua (3),821,1799,37,24,Mortar_Tower-donghua_3_.png
+Mortar Tower-donghua (30),851,1570,33,26,Mortar_Tower-donghua_30_.png
+Mortar Tower-donghua (31),1743,1866,35,26,Mortar_Tower-donghua_31_.png
+Mortar Tower-donghua (32),883,1966,35,24,Mortar_Tower-donghua_32_.png
+Mortar Tower-donghua (4),1007,1962,35,22,Mortar_Tower-donghua_4_.png
+Mortar Tower-donghua (5),1069,1527,35,20,Mortar_Tower-donghua_5_.png
+Mortar Tower-donghua (6),1067,1796,35,22,Mortar_Tower-donghua_6_.png
+Mortar Tower-donghua (7),783,1799,37,24,Mortar_Tower-donghua_7_.png
+Mortar Tower-donghua (8),745,1800,37,24,Mortar_Tower-donghua_8_.png
+Mortar Tower-donghua (9),1700,2017,35,26,Mortar_Tower-donghua_9_.png
+Mortar Tower-top.1.damaged,1971,1597,65,34,Mortar_Tower-top.1.damaged.png
+Mortar Tower-top.1.destroyed,885,1532,56,23,Mortar_Tower-top.1.destroyed.png
+Mortar Tower-top.1,1906,1819,41,33,Mortar_Tower-top.1.png
+Oil Pump-donghua (1),749,1020,100,126,Oil_Pump-donghua_1_.png
+Oil Pump-donghua (2),456,1038,100,126,Oil_Pump-donghua_2_.png
+Oil Pump-donghua (3),589,937,100,126,Oil_Pump-donghua_3_.png
+Oil Pump-donghua (4),2,1063,100,126,Oil_Pump-donghua_4_.png
+Oil Pump-donghua (5),104,1021,100,126,Oil_Pump-donghua_5_.png
+Oil Pump-donghua (6),208,1000,100,126,Oil_Pump-donghua_6_.png
+Oil Pump-donghua (7),355,957,100,126,Oil_Pump-donghua_7_.png
+Oil Pump-donghua (8),458,911,100,126,Oil_Pump-donghua_8_.png
+Oil Pump-top.1.damaged,1663,1302,106,101,Oil_Pump-top.1.damaged.png
+Oil Pump-top.1.destroyed,213,869,102,72,Oil_Pump-top.1.destroyed.png
+Oil Storage-top.1.damaged,965,653,146,97,Oil_Storage-top.1.damaged.png
+Oil Storage-top.1.destroyed,973,553,150,99,Oil_Storage-top.1.destroyed.png
+Oil Storage-top.1,618,220,138,127,Oil_Storage-top.1.png
+Paladin (1),1294,1286,90,57,Paladin_1_.png
+Paladin (10),1587,1390,74,67,Paladin_10_.png
+Paladin (11),525,1490,56,67,Paladin_11_.png
+Paladin (12),1333,593,62,67,Paladin_12_.png
+Paladin (13),1298,1224,90,61,Paladin_13_.png
+Paladin (14),588,1120,98,49,Paladin_14_.png
+Paladin (15),944,1133,96,49,Paladin_15_.png
+Paladin (16),1389,1241,90,57,Paladin_16_.png
+Paladin (2),330,1354,80,61,Paladin_2_.png
+Paladin (3),885,1556,54,61,Paladin_3_.png
+Paladin (4),164,1505,78,59,Paladin_4_.png
+Paladin (5),1770,1310,94,53,Paladin_5_.png
+Paladin (6),846,1155,94,49,Paladin_6_.png
+Paladin (7),1203,1301,90,43,Paladin_7_.png
+Paladin (8),1770,1364,94,49,Paladin_8_.png
+Paladin (9),939,1251,90,63,Paladin_9_.png
+Paladin.dead,748,1216,92,59,Paladin.dead.png
+Power Plant-top.1.damaged,1396,1006,190,139,Power_Plant-top.1.damaged.png
+Power Plant-top.1.destroyed,1663,1027,179,114,Power_Plant-top.1.destroyed.png
+Power Plant-top.1,750,763,193,168,Power_Plant-top.1.png
+Razorback (1),747,1276,90,62,Razorback_1_.png
+Razorback (10),1313,826,82,70,Razorback_10_.png
+Razorback (11),1041,1175,70,68,Razorback_11_.png
+Razorback (12),865,1005,78,70,Razorback_12_.png
+Razorback (13),932,1315,88,68,Razorback_13_.png
+Razorback (14),846,1205,92,66,Razorback_14_.png
+Razorback (15),1751,1414,88,62,Razorback_15_.png
+Razorback (16),1112,1179,92,58,Razorback_16_.png
+Razorback (2),838,1335,88,66,Razorback_2_.png
+Razorback (3),160,1620,74,66,Razorback_3_.png
+Razorback (4),238,1576,74,66,Razorback_4_.png
+Razorback (5),103,1148,86,66,Razorback_5_.png
+Razorback (6),1112,1238,90,66,Razorback_6_.png
+Razorback (7),841,1272,90,62,Razorback_7_.png
+Razorback (8),1662,1404,88,64,Razorback_8_.png
+Razorback (9),205,1127,86,68,Razorback_9_.png
+Razorback.dead,1205,1186,92,56,Razorback.dead.png
+Rhino (1),1203,1243,90,57,Rhino_1_.png
+Rhino (10),582,1608,68,73,Rhino_10_.png
+Rhino (11),796,1543,54,73,Rhino_11_.png
+Rhino (12),1510,1146,76,69,Rhino_12_.png
+Rhino (13),213,942,102,57,Rhino_13_.png
+Rhino (14),1112,1084,114,39,Rhino_14_.png
+Rhino (15),1112,1042,114,41,Rhino_15_.png
+Rhino (16),944,1079,96,53,Rhino_16_.png
+Rhino (2),674,1302,72,57,Rhino_2_.png
+Rhino (3),1059,997,52,57,Rhino_3_.png
+Rhino (4),164,1449,80,55,Rhino_4_.png
+Rhino (5),589,1064,100,55,Rhino_5_.png
+Rhino (6),944,1033,114,45,Rhino_6_.png
+Rhino (7),1396,1199,112,41,Rhino_7_.png
+Rhino (8),944,981,114,51,Rhino_8_.png
+Rhino (9),941,1183,92,67,Rhino_9_.png
+Rhino.dead,190,1196,84,53,Rhino.dead.png
+Rifleman (1),1345,1567,50,42,Rifleman_1_.png
+Rifleman (10),1152,1885,34,44,Rifleman_10_.png
+Rifleman (11),1345,1524,50,42,Rifleman_11_.png
+Rifleman (12),392,1849,50,38,Rifleman_12_.png
+Rifleman (13),1396,1726,44,42,Rifleman_13_.png
+Rifleman (14),737,1993,36,48,Rifleman_14_.png
+Rifleman (15),760,1873,46,44,Rifleman_15_.png
+Rifleman (16),1186,1464,56,40,Rifleman_16_.png
+Rifleman (17),1174,1505,50,42,Rifleman_17_.png
+Rifleman (18),1034,1703,36,46,Rifleman_18_.png
+Rifleman (19),576,1682,54,44,Rifleman_19_.png
+Rifleman (2),1396,1569,40,44,Rifleman_2_.png
+Rifleman (20),1129,1459,56,40,Rifleman_20_.png
+Rifleman (21),686,1703,50,48,Rifleman_21_.png
+Rifleman (22),316,982,38,54,Rifleman_22_.png
+Rifleman (23),1059,1055,52,48,Rifleman_23_.png
+Rifleman (24),1072,1459,56,40,Rifleman_24_.png
+Rifleman (25),1603,1585,48,40,Rifleman_25_.png
+Rifleman (26),1196,1727,34,44,Rifleman_26_.png
+Rifleman (27),443,1849,48,38,Rifleman_27_.png
+Rifleman (28),1522,1685,48,40,Rifleman_28_.png
+Rifleman (29),953,1918,46,46,Rifleman_29_.png
+Rifleman (3),1159,1749,36,44,Rifleman_3_.png
+Rifleman (30),718,1918,36,48,Rifleman_30_.png
+Rifleman (31),1123,1505,50,42,Rifleman_31_.png
+Rifleman (32),885,1493,56,38,Rifleman_32_.png
+Rifleman (33),709,1875,50,42,Rifleman_33_.png
+Rifleman (34),1006,1751,36,46,Rifleman_34_.png
+Rifleman (35),690,1055,58,42,Rifleman_35_.png
+Rifleman (36),513,1709,54,42,Rifleman_36_.png
+Rifleman (37),146,1995,48,50,Rifleman_37_.png
+Rifleman (38),486,1485,38,52,Rifleman_38_.png
+Rifleman (39),706,1658,54,44,Rifleman_39_.png
+Rifleman (4),807,1873,44,44,Rifleman_4_.png
+Rifleman (40),456,1708,56,42,Rifleman_40_.png
+Rifleman (41),1048,2006,48,40,Rifleman_41_.png
+Rifleman (42),1396,1524,40,44,Rifleman_42_.png
+Rifleman (43),658,1875,50,42,Rifleman_43_.png
+Rifleman (44),456,1665,56,42,Rifleman_44_.png
+Rifleman (45),722,1603,54,54,Rifleman_45_.png
+Rifleman (46),715,834,34,56,Rifleman_46_.png
+Rifleman (47),519,1660,56,48,Rifleman_47_.png
+Rifleman (48),526,1302,60,36,Rifleman_48_.png
+Rifleman (5),1591,1626,48,40,Rifleman_5_.png
+Rifleman (6),1462,1643,40,42,Rifleman_6_.png
+Rifleman (7),1438,1856,40,42,Rifleman_7_.png
+Rifleman (8),1294,1563,50,42,Rifleman_8_.png
+Rifleman (9),123,1864,52,38,Rifleman_9_.png
+Rifleman.dead,553,1752,47,23,Rifleman.dead.png
+Rocket Buggy (1),172,1250,81,62,Rocket_Buggy_1_.png
+Rocket Buggy (10),1587,1073,75,62,Rocket_Buggy_10_.png
+Rocket Buggy (11),1840,1479,65,62,Rocket_Buggy_11_.png
+Rocket Buggy (12),1587,1008,75,64,Rocket_Buggy_12_.png
+Rocket Buggy (13),455,1210,85,64,Rocket_Buggy_13_.png
+Rocket Buggy (14),588,1253,85,60,Rocket_Buggy_14_.png
+Rocket Buggy (15),275,1210,83,58,Rocket_Buggy_15_.png
+Rocket Buggy (16),2,1273,83,60,Rocket_Buggy_16_.png
+Rocket Buggy (2),1021,1369,73,64,Rocket_Buggy_2_.png
+Rocket Buggy (3),1603,862,59,64,Rocket_Buggy_3_.png
+Rocket Buggy (4),734,1476,69,64,Rocket_Buggy_4_.png
+Rocket Buggy (5),1587,1136,75,62,Rocket_Buggy_5_.png
+Rocket Buggy (6),160,1565,77,54,Rocket_Buggy_6_.png
+Rocket Buggy (7),327,1416,79,54,Rocket_Buggy_7_.png
+Rocket Buggy (8),2,1334,81,58,Rocket_Buggy_8_.png
+Rocket Buggy (9),86,1294,81,60,Rocket_Buggy_9_.png
+Rocket Buggy.dead,1971,1415,75,54,Rocket_Buggy.dead.png
+Rocket Launcher (1),639,1775,34,49,Rocket_Launcher_1_.png
+Rocket Launcher (10),626,1993,32,49,Rocket_Launcher_10_.png
+Rocket Launcher (11),933,1703,36,47,Rocket_Launcher_11_.png
+Rocket Launcher (12),1928,1468,42,49,Rocket_Launcher_12_.png
+Rocket Launcher (13),525,1834,32,53,Rocket_Launcher_13_.png
+Rocket Launcher (14),492,1834,32,53,Rocket_Launcher_14_.png
+Rocket Launcher (15),595,1826,36,49,Rocket_Launcher_15_.png
+Rocket Launcher (16),789,1751,38,47,Rocket_Launcher_16_.png
+Rocket Launcher (17),700,1825,32,49,Rocket_Launcher_17_.png
+Rocket Launcher (18),674,1775,32,49,Rocket_Launcher_18_.png
+Rocket Launcher (19),567,1776,36,49,Rocket_Launcher_19_.png
+Rocket Launcher (2),632,1825,34,49,Rocket_Launcher_2_.png
+Rocket Launcher (20),285,1995,50,49,Rocket_Launcher_20_.png
+Rocket Launcher (21),715,776,34,57,Rocket_Launcher_21_.png
+Rocket Launcher (22),851,1597,32,59,Rocket_Launcher_22_.png
+Rocket Launcher (23),316,869,38,57,Rocket_Launcher_23_.png
+Rocket Launcher (24),548,1994,38,49,Rocket_Launcher_24_.png
+Rocket Launcher (25),644,1918,34,49,Rocket_Launcher_25_.png
+Rocket Launcher (26),970,1703,32,47,Rocket_Launcher_26_.png
+Rocket Launcher (27),903,1751,36,47,Rocket_Launcher_27_.png
+Rocket Launcher (28),733,1825,42,47,Rocket_Launcher_28_.png
+Rocket Launcher (29),942,1493,34,53,Rocket_Launcher_29_.png
+Rocket Launcher (3),587,1993,38,49,Rocket_Launcher_3_.png
+Rocket Launcher (30),508,1918,32,55,Rocket_Launcher_30_.png
+Rocket Launcher (31),1259,1458,34,53,Rocket_Launcher_31_.png
+Rocket Launcher (32),1050,1821,38,45,Rocket_Launcher_32_.png
+Rocket Launcher (33),558,1826,36,49,Rocket_Launcher_33_.png
+Rocket Launcher (34),667,1825,32,49,Rocket_Launcher_34_.png
+Rocket Launcher (35),609,1918,34,49,Rocket_Launcher_35_.png
+Rocket Launcher (36),234,1995,50,49,Rocket_Launcher_36_.png
+Rocket Launcher (37),497,1776,32,57,Rocket_Launcher_37_.png
+Rocket Launcher (38),442,1918,32,57,Rocket_Launcher_38_.png
+Rocket Launcher (39),475,1918,32,55,Rocket_Launcher_39_.png
+Rocket Launcher (4),41,1995,38,51,Rocket_Launcher_4_.png
+Rocket Launcher (40),780,1703,38,47,Rocket_Launcher_40_.png
+Rocket Launcher (41),1757,1976,32,39,Rocket_Launcher_41_.png
+Rocket Launcher (42),559,1000,28,39,Rocket_Launcher_42_.png
+Rocket Launcher (43),559,958,28,41,Rocket_Launcher_43_.png
+Rocket Launcher (44),1694,1760,40,39,Rocket_Launcher_44_.png
+Rocket Launcher (45),1381,1946,32,43,Rocket_Launcher_45_.png
+Rocket Launcher (46),973,463,28,45,Rocket_Launcher_46_.png
+Rocket Launcher (47),1363,1770,30,43,Rocket_Launcher_47_.png
+Rocket Launcher (48),2008,1879,34,37,Rocket_Launcher_48_.png
+Rocket Launcher (5),557,1150,30,51,Rocket_Launcher_5_.png
+Rocket Launcher (6),541,1918,32,53,Rocket_Launcher_6_.png
+Rocket Launcher (7),249,1838,34,51,Rocket_Launcher_7_.png
+Rocket Launcher (8),819,1703,38,47,Rocket_Launcher_8_.png
+Rocket Launcher (9),973,1751,32,47,Rocket_Launcher_9_.png
+Rocket Launcher.dead,397,1084,58,23,Rocket_Launcher.dead.png
+Scrap Metal-donghua (1),215,1800,53,37,Scrap_Metal-donghua_1_.png
+Scrap Metal-donghua (2),142,1830,53,33,Scrap_Metal-donghua_2_.png
+Scrap Metal-donghua (3),1613,745,49,37,Scrap_Metal-donghua_3_.png
+Scrap Metal-donghua (4),1033,1585,49,31,Scrap_Metal-donghua_4_.png
+Scrap Metal-donghua (5),1083,1585,47,31,Scrap_Metal-donghua_5_.png
+Scrap Metal-donghua (6),415,1888,49,29,Scrap_Metal-donghua_6_.png
+Scrap Metal-donghua (7),465,1888,47,29,Scrap_Metal-donghua_7_.png
+Scrap Metal-donghua (8),1951,1683,43,33,Scrap_Metal-donghua_8_.png
+Scrap Metal-donghua (9),1066,967,45,29,Scrap_Metal-donghua_9_.png
+Sniper (1),560,1876,50,41,Sniper_1_.png
+Sniper (10),1635,1859,38,33,Sniper_10_.png
+Sniper (11),1674,1859,32,33,Sniper_11_.png
+Sniper (12),1393,1690,44,35,Sniper_12_.png
+Sniper (13),1523,1726,42,41,Sniper_13_.png
+Sniper (14),384,1995,46,49,Sniper_14_.png
+Sniper (15),113,1995,32,51,Sniper_15_.png
+Sniper (16),896,1703,36,47,Sniper_16_.png
+Sniper (17),705,891,44,47,Sniper_17_.png
+Sniper (18),1949,1717,42,39,Sniper_18_.png
+Sniper (19),1973,1879,34,37,Sniper_19_.png
+Sniper (2),176,1881,52,37,Sniper_2_.png
+Sniper (20),1345,1610,50,35,Sniper_20_.png
+Sniper (21),1201,1683,48,43,Sniper_21_.png
+Sniper (22),1351,429,44,55,Sniper_22_.png
+Sniper (23),1626,259,36,53,Sniper_23_.png
+Sniper (24),530,1776,36,49,Sniper_24_.png
+Sniper (25),1294,1519,50,43,Sniper_25_.png
+Sniper (26),1346,1690,46,35,Sniper_26_.png
+Sniper (27),1816,1897,36,37,Sniper_27_.png
+Sniper (28),1640,1630,48,37,Sniper_28_.png
+Sniper (29),1345,1646,44,43,Sniper_29_.png
+Sniper (3),1722,1973,34,39,Sniper_3_.png
+Sniper (30),1351,539,44,53,Sniper_30_.png
+Sniper (31),557,1096,30,53,Sniper_31_.png
+Sniper (32),1928,1418,42,49,Sniper_32_.png
+Sniper (33),1200,1551,50,43,Sniper_33_.png
+Sniper (34),1779,1704,44,37,Sniper_34_.png
+Sniper (35),1438,1690,38,35,Sniper_35_.png
+Sniper (36),1250,1690,48,35,Sniper_36_.png
+Sniper (37),1218,1817,46,43,Sniper_37_.png
+Sniper (38),541,1248,46,53,Sniper_38_.png
+Sniper (39),80,1995,32,51,Sniper_39_.png
+Sniper (4),1867,1748,38,39,Sniper_4_.png
+Sniper (40),737,1703,42,47,Sniper_40_.png
+Sniper (41),1396,1614,38,31,Sniper_41_.png
+Sniper (42),1480,1281,28,35,Sniper_42_.png
+Sniper (43),1131,1585,40,31,Sniper_43_.png
+Sniper (44),513,1888,46,29,Sniper_44_.png
+Sniper (45),1858,1828,40,37,Sniper_45_.png
+Sniper (46),1087,751,24,43,Sniper_46_.png
+Sniper (47),1906,1666,44,33,Sniper_47_.png
+Sniper (48),1437,1586,50,27,Sniper_48_.png
+Sniper (5),1828,1702,44,37,Sniper_5_.png
+Sniper (6),1251,1602,42,43,Sniper_6_.png
+Sniper (7),942,1547,34,51,Sniper_7_.png
+Sniper (8),509,1994,38,49,Sniper_8_.png
+Sniper (9),1183,1974,44,43,Sniper_9_.png
+Sniper.dead,699,1967,49,25,Sniper.dead.png
+Suicide Bomber (1),1024,1868,38,45,Suicide_Bomber_1_.png
+Suicide Bomber (10),1582,1978,34,41,Suicide_Bomber_10_.png
+Suicide Bomber (11),1356,1858,36,43,Suicide_Bomber_11_.png
+Suicide Bomber (12),1390,1646,38,43,Suicide_Bomber_12_.png
+Suicide Bomber (13),776,1825,40,47,Suicide_Bomber_13_.png
+Suicide Bomber (14),750,1751,38,47,Suicide_Bomber_14_.png
+Suicide Bomber (15),887,1918,34,47,Suicide_Bomber_15_.png
+Suicide Bomber (16),1083,1959,32,45,Suicide_Bomber_16_.png
+Suicide Bomber (17),1124,1749,34,45,Suicide_Bomber_17_.png
+Suicide Bomber (18),1325,1902,36,43,Suicide_Bomber_18_.png
+Suicide Bomber (19),1324,1726,38,43,Suicide_Bomber_19_.png
+Suicide Bomber (2),866,1751,36,47,Suicide_Bomber_2_.png
+Suicide Bomber (20),999,1657,44,45,Suicide_Bomber_20_.png
+Suicide Bomber (21),470,1994,38,49,Suicide_Bomber_21_.png
+Suicide Bomber (22),2,1995,38,51,Suicide_Bomber_22_.png
+Suicide Bomber (23),431,1995,38,49,Suicide_Bomber_23_.png
+Suicide Bomber (24),901,1991,30,47,Suicide_Bomber_24_.png
+Suicide Bomber (25),1507,1768,42,41,Suicide_Bomber_25_.png
+Suicide Bomber (26),1366,1990,32,43,Suicide_Bomber_26_.png
+Suicide Bomber (27),1225,1505,32,45,Suicide_Bomber_27_.png
+Suicide Bomber (28),1282,1770,40,43,Suicide_Bomber_28_.png
+Suicide Bomber (29),1087,1657,40,45,Suicide_Bomber_29_.png
+Suicide Bomber (3),574,1918,34,49,Suicide_Bomber_3_.png
+Suicide Bomber (30),1626,363,36,49,Suicide_Bomber_30_.png
+Suicide Bomber (31),1003,1703,30,47,Suicide_Bomber_31_.png
+Suicide Bomber (32),1044,1657,42,45,Suicide_Bomber_32_.png
+Suicide Bomber (33),901,1872,44,45,Suicide_Bomber_33_.png
+Suicide Bomber (34),940,1751,32,47,Suicide_Bomber_34_.png
+Suicide Bomber (35),707,1752,42,47,Suicide_Bomber_35_.png
+Suicide Bomber (36),903,1657,48,45,Suicide_Bomber_36_.png
+Suicide Bomber (37),1351,485,44,53,Suicide_Bomber_37_.png
+Suicide Bomber (38),1259,1404,34,53,Suicide_Bomber_38_.png
+Suicide Bomber (39),1626,313,36,49,Suicide_Bomber_39_.png
+Suicide Bomber (4),922,1918,30,47,Suicide_Bomber_4_.png
+Suicide Bomber (40),852,1872,48,45,Suicide_Bomber_40_.png
+Suicide Bomber (5),1331,1991,34,43,Suicide_Bomber_5_.png
+Suicide Bomber (6),1011,1985,36,45,Suicide_Bomber_6_.png
+Suicide Bomber (7),1152,1703,34,45,Suicide_Bomber_7_.png
+Suicide Bomber (8),1089,1819,36,45,Suicide_Bomber_8_.png
+Suicide Bomber (9),1270,1949,38,43,Suicide_Bomber_9_.png
+Suicide Bomber.dead,501,1752,51,23,Suicide_Bomber.dead.png
+Tanya (1),1995,1683,42,39,Tanya_1_.png
+Tanya (10),1949,1795,42,37,Tanya_10_.png
+Tanya (11),1992,1763,42,37,Tanya_11_.png
+Tanya (12),1299,1690,46,35,Tanya_12_.png
+Tanya (13),1187,1884,46,43,Tanya_13_.png
+Tanya (14),1479,1896,40,41,Tanya_14_.png
+Tanya (15),1208,1595,42,43,Tanya_15_.png
+Tanya (16),1817,1821,40,37,Tanya_16_.png
+Tanya (17),1781,1938,34,37,Tanya_17_.png
+Tanya (18),1855,1866,36,37,Tanya_18_.png
+Tanya (19),1906,1781,42,37,Tanya_19_.png
+Tanya (2),1477,1686,44,39,Tanya_2_.png
+Tanya (20),956,1617,50,39,Tanya_20_.png
+Tanya (21),952,1657,46,45,Tanya_21_.png
+Tanya (22),604,1775,34,49,Tanya_22_.png
+Tanya (23),1309,1947,36,43,Tanya_23_.png
+Tanya (24),1779,1860,36,37,Tanya_24_.png
+Tanya (25),1828,1664,44,37,Tanya_25_.png
+Tanya (26),1949,1757,42,37,Tanya_26_.png
+Tanya (27),1703,1597,48,37,Tanya_27_.png
+Tanya (28),1007,1617,48,39,Tanya_28_.png
+Tanya (29),1279,1726,44,43,Tanya_29_.png
+Tanya (3),1475,1812,42,41,Tanya_3_.png
+Tanya (30),1548,1643,42,41,Tanya_30_.png
+Tanya (31),1251,1558,42,43,Tanya_31_.png
+Tanya (32),1776,1784,40,37,Tanya_32_.png
+Tanya (33),1779,1822,36,37,Tanya_33_.png
+Tanya (34),1816,1935,34,37,Tanya_34_.png
+Tanya (35),1640,1668,46,37,Tanya_35_.png
+Tanya (36),1437,1548,50,37,Tanya_36_.png
+Tanya (37),946,1872,42,45,Tanya_37_.png
+Tanya (38),893,1824,36,47,Tanya_38_.png
+Tanya (39),866,1991,34,47,Tanya_39_.png
+Tanya (4),1294,1993,36,43,Tanya_4_.png
+Tanya (40),1740,1893,34,39,Tanya_40_.png
+Tanya (41),1155,1930,46,43,Tanya_41_.png
+Tanya (42),848,1918,38,47,Tanya_42_.png
+Tanya (43),1237,1771,44,43,Tanya_43_.png
+Tanya (44),1506,1980,38,41,Tanya_44_.png
+Tanya (45),543,1202,44,45,Tanya_45_.png
+Tanya (46),1265,1815,40,43,Tanya_46_.png
+Tanya (47),854,1657,48,45,Tanya_47_.png
+Tanya (48),1201,1639,48,43,Tanya_48_.png
+Tanya (5),1561,1810,38,41,Tanya_5_.png
+Tanya (6),1948,1833,40,39,Tanya_6_.png
+Tanya (7),1865,1788,40,39,Tanya_7_.png
+Tanya (8),1703,1893,36,39,Tanya_8_.png
+Tanya (9),1652,1816,40,37,Tanya_9_.png
+Tech Center-top.1.damaged,1896,181,150,114,Tech_Center-top.1.damaged.png
+Tech Center-top.1.destroyed,601,471,144,96,Tech_Center-top.1.destroyed.png
+Tech Center-top.1,1866,961,179,235,Tech_Center-top.1.png
+Tech.v2 (1),1063,1867,37,45,Tech.v2_1_.png
+Tech.v2 (10),1823,1781,41,39,Tech.v2_10_.png
+Tech.v2 (11),1706,1720,43,39,Tech.v2_11_.png
+Tech.v2 (12),1066,923,45,43,Tech.v2_12_.png
+Tech.v2 (13),1617,565,45,47,Tech.v2_13_.png
+Tech.v2 (14),1617,517,45,47,Tech.v2_14_.png
+Tech.v2 (15),1043,1750,41,45,Tech.v2_15_.png
+Tech.v2 (16),1258,1512,35,45,Tech.v2_16_.png
+Tech.v2 (17),855,1824,37,47,Tech.v2_17_.png
+Tech.v2 (18),1228,1972,41,43,Tech.v2_18_.png
+Tech.v2 (19),1250,1646,43,43,Tech.v2_19_.png
+Tech.v2 (2),858,1703,37,47,Tech.v2_2_.png
+Tech.v2 (20),1613,659,49,45,Tech.v2_20_.png
+Tech.v2 (21),336,1995,47,49,Tech.v2_21_.png
+Tech.v2 (22),1792,1531,47,53,Tech.v2_22_.png
+Tech.v2 (23),1617,465,45,51,Tech.v2_23_.png
+Tech.v2 (24),1475,1317,33,47,Tech.v2_24_.png
+Tech.v2 (25),1306,1814,39,43,Tech.v2_25_.png
+Tech.v2 (26),1750,1742,41,39,Tech.v2_26_.png
+Tech.v2 (27),1533,1938,37,41,Tech.v2_27_.png
+Tech.v2 (28),1066,879,45,43,Tech.v2_28_.png
+Tech.v2 (29),822,1991,43,47,Tech.v2_29_.png
+Tech.v2 (3),828,1751,37,47,Tech.v2_3_.png
+Tech.v2 (30),774,1992,47,47,Tech.v2_30_.png
+Tech.v2 (31),1128,1657,37,45,Tech.v2_31_.png
+Tech.v2 (32),817,1824,37,47,Tech.v2_32_.png
+Tech.v2 (33),1066,833,45,45,Tech.v2_33_.png
+Tech.v2 (34),1008,1822,41,45,Tech.v2_34_.png
+Tech.v2 (35),1231,1727,47,43,Tech.v2_35_.png
+Tech.v2 (36),1613,613,49,45,Tech.v2_36_.png
+Tech.v2 (37),1617,413,45,51,Tech.v2_37_.png
+Tech.v2 (38),1792,1477,47,53,Tech.v2_38_.png
+Tech.v2 (39),1034,1479,37,47,Tech.v2_39_.png
+Tech.v2 (4),1040,1914,37,45,Tech.v2_4_.png
+Tech.v2 (40),806,1918,41,47,Tech.v2_40_.png
+Tech.v2 (5),1234,1861,41,43,Tech.v2_5_.png
+Tech.v2 (6),1000,1916,39,45,Tech.v2_6_.png
+Tech.v2 (7),1071,1703,41,45,Tech.v2_7_.png
+Tech.v2 (8),973,1988,37,45,Tech.v2_8_.png
+Tech.v2 (9),1323,1770,39,43,Tech.v2_9_.png
+Tech.v2.dead,1591,1667,48,26,Tech.v2.dead.png
+Wall-top.1.damaged,1613,705,49,39,Wall-top.1.damaged.png
+Wall-top.1.destroyed,690,1098,58,37,Wall-top.1.destroyed.png
+Wall-top.1,70,1859,52,43,Wall-top.1.png
+Wall-top.2.damaged,338,1824,53,42,Wall-top.2.damaged.png
+Wall-top.2.destroyed,690,939,59,38,Wall-top.2.destroyed.png
+Wall-top.2,284,1799,53,46,Wall-top.2.png
+Wall-top.3.damaged,977,1479,56,39,Wall-top.3.damaged.png
+Wall-top.3.destroyed,686,1203,61,40,Wall-top.3.destroyed.png
+Wall-top.3,777,1617,54,46,Wall-top.3.png
+War Factory-top.1.damaged,1396,387,220,181,War_Factory-top.1.damaged.png
+War Factory-top.1.destroyed,1396,752,206,138,War_Factory-top.1.destroyed.png
+War Factory-top.1,1663,2,232,180,War_Factory-top.1.png
+War Room-top.1.damaged,1124,556,208,172,War_Room-top.1.damaged.png
+War Room-top.1.destroyed,1884,420,161,133,War_Room-top.1.destroyed.png
+War Room-top.1,1112,729,200,172,War_Room-top.1.png
+WeaponCenter-top.1.damaged,760,463,212,168,WeaponCenter-top.1.damaged.png
+WeaponCenter-top.1.destroyed,752,632,212,130,WeaponCenter-top.1.destroyed.png
+WeaponCenter-top.1,1396,569,216,182,WeaponCenter-top.1.png
+Worker (1),1030,1306,81,62,Worker_1_.png
+Worker (10),352,1773,53,50,Worker_10_.png
+Worker (11),1509,1480,71,50,Worker_11_.png
+Worker (12),1304,1175,91,48,Worker_12_.png
+Worker (13),1385,1299,89,44,Worker_13_.png
+Worker (14),1304,1124,91,50,Worker_14_.png
+Worker (15),1112,1305,89,58,Worker_15_.png
+Worker (16),1840,1418,87,60,Worker_16_.png
+Worker (2),687,1136,61,66,Worker_2_.png
+Worker (3),397,1108,57,66,Worker_3_.png
+Worker (4),1509,1417,71,62,Worker_4_.png
+Worker (5),359,1238,83,52,Worker_5_.png
+Worker (6),455,1165,87,44,Worker_6_.png
+Worker (7),309,1084,87,46,Worker_7_.png
+Worker (8),583,1377,79,48,Worker_8_.png
+Worker (9),1971,1632,63,50,Worker_9_.png
+buildingFootprint160x160_1,1878,636,160,81,buildingFootprint160x160_1.png
+buildingFootprint160x160_2,1884,554,160,81,buildingFootprint160x160_2.png
+buildingFootprint190x160_1,1865,1197,175,88,buildingFootprint190x160_1.png
+buildingFootprint190x160_2,1663,1142,175,88,buildingFootprint190x160_2.png
+buildingFootprint220x220_1,1663,391,220,111,buildingFootprint220x220_1.png
+buildingFootprint220x220_2,1663,503,220,111,buildingFootprint220x220_2.png
+cancel,1581,1520,70,64,cancel.png
+full_icon,1396,176,8,25,full_icon.png
+icon_halt,497,1338,28,28,icon_halt.png
+icon_powerlow_small,1313,729,19,24,icon_powerlow_small.png
+mapTile,1406,2,256,256,mapTile.png
+movingArrowGreen_1,977,1596,35,20,movingArrowGreen_1.png
+movingArrowGreen_2,1172,1597,35,19,movingArrowGreen_2.png
+movingArrowRed_1,557,1972,35,20,movingArrowRed_1.png
+movingArrowRed_2,521,1974,35,19,movingArrowRed_2.png
+ok,308,1698,68,62,ok.png
+okBtn_disabled,387,1657,68,62,okBtn_disabled.png
+orderCursor,601,443,16,27,orderCursor.png
+selected_1,442,1976,34,17,selected_1.png
+selected_2,798,1966,46,24,selected_2.png
+selected_3,526,1339,60,31,selected_3.png
+selected_4,2,935,103,52,selected_4.png

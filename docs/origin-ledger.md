@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 97 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 201 صف).
+**العدد: 98 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 202 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 201 صف = 208 اسم ميزة = 208 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 208 ميزة يبقى بيعدّ صح، وأي حد يقول «208 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 202 صف = 209 اسم ميزة = 209 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 209 ميزة يبقى بيعدّ صح، وأي حد يقول «209 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 34534f4` · `synced_at = 2026-12-17T16:48:00Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = ca9c376` · `synced_at = 2026-12-17T16:49:15Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (97)
+## ✅ أصلي — من اللعبة (98)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -94,6 +94,7 @@
 | `speed_display_scale` | maxSpeed اللي بيتعرض = maxSpeed الخام ÷ 100 · أمثلة من الجدول المخبوز: 240→2.4 · 150→1.5 · 100→1.0 · 90→0.9 · 80→0.8 · يعني «دبابة ميجا 0.8» = 80 خام (الفرضية القديمة اتأكدت) | client.swf · jadyzem/Sokavimi.as (عمود maxSpeed) مقابل data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 12 最大速度(maxSpeed) · 36 زوج مطابق على النسبة ÷100 · صفر استثناء |
 | `speed_units_per_tick` | حركة الوحدة = **بيكسل في الفريم**: الخطوة في الفريم = speed × 4 × (Mec.caji.Get()/10) = **speed × 2.8** (caji = 7) · وبالثانية = speed × 2.8 × 40 = **speed × 112 بيكسل/ثانية** · أمثلة: 0.9 → 2.52 px/frame → 100.8 px/s (يقطع 4000 بكسل في ~40ث) · **القيمة المستخدمة هي الصورة ÷١٠٠ (0.9) مش الخام (90)** — لأن 90 كانت تدّي 252 px/frame = 10080 px/s وتقطع الخريطة في 0.4ث وده مستحيل · **caji لو طلع 10 بدل 7**: السرعة تبقى speed × 160 px/s — النسبة بين الوحدات ثابتة في الحالتين | client.swf · jadyzem/Midic.as:2604 (cipyzuno · ونفس الصيغة في 6874 و6882) · 27457 (_speed = gejisuniw = GetProperty("maxSpeed")) · tick = 1 frame = 1/40s (هيدر SWF frame_rate = 40.0) · **مفتوح**: مكان القسمة على 100 مش ملاقيه (مش في Obj_unitData ولا في مسار GetProperty) — الترجيح إن الكلاينت بيقرا كونفيج جاهز فيه القيمة مقسومة |
 | `sprite_assets_inventory` | **السبرايتات موجودة ومسمّاة بالمسار في الكود**، ومش جوّه الـSWF: الكلاينت بيحمّل **PNG خارجية** من `${storageURL}` (source/config.xml سطر 20 = `http://100616028cdn-1251006671.file.myqcloud.com/100616028/res/20120522/`). **وحدات: ٩٠ شيت `units/sheets/*.png`** (زي `Drone.png` · `Rifleman.png` · `HeavyGunner.png` · `Challenger.png` · `Airdefence.png` · وأشكال `.dead.png`) **+ ١٠١ مسار `units/portrait/*`**. **مباني: ٩٩ صورة** (٩٨ في `buildings/doo/` و١ في `buildings/outpost/`)، زي `building1v2.png` · `building2v2.png` · `building3.png`. **ملف الربط:** `Mec.nomop` (`Mec.as:445` تعريف · `Mec.as:1206` بناء · `Mec.as:8676+` تعبئة: `nomop[type] = new Lozyp("units/sheets/Drone.png", {...})`) — نوع الوحدة ← مسار الشيت + إزاحات الفريمات. وللمباني: `source/config/BuildingRes.dat` (فيه `imageData` وإزاحات `{x,y,length}` لكل حالة) — موجود في الريبو. **جوّه الـSWF نفسه:** `source/client.swf` (21.1 ميجا بعد فك الضغط) فيه **1252 DefineSprite · 1369 شكل متجه · 1065 صورة مدمجة** (542 lossless + 523 JPEG3). **نسخة الموبايل** (`/tmp/apk/redwar_rus.apk`، 39.5 ميجا): `assets/swf/rus_android_1.0.1/main.swf` = **29.3 ميجا، 2000 DefineSprite · 3039 شكل · 641 صورة**. **الصيغ:** PNG + SWF symbols فقط — **مفيش `.atlas`/`.plist`/`.skel`** (اللعبة فلاش مش Spine). **الملف الكامل للمسارات: `data/client-sprite-paths.csv` (189 صف).** | Mec.as:445,1206,8676+ · source/config.xml:20 (storageURL) · data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv · source/client.swf (عدّ tags: SymbolClass/DefineSprite/DefineBits) · /tmp/apk/redwar_rus.apk |
+| `sprite_atlas_recovered` | **السبرايتات اتلقت فعلًا — جوّه `main.swf` بتاع الموبايل** (من `redwar_rus.apk`). الأطلس اسمه `Units.png` وهو مدمج كـsymbol `myDisplay.GDisplay.GAssetManager_myAssets` = **2048×2048**، وفهرسه مدمج كـDefineBinaryData `myAssetsXML` (114,966 بايت، TexturePacker) وفيه **837 SubTexture** بالاسم والإحداثيات `x y width height` + `frameX/frameY/frameWidth/frameHeight`. **اتقصّ ٨٣٦ سبرايت** (واحد اسمه `Light Mine-top.destroyed` مقاسه صفر فاتخطى) وحطيتهم في `mobile-sprites-836.zip`. أسماء السبرايتات زي `Academy-top.1` · `Air_Mortar Tower-donghua (1..35)` (فريمات أنيميشن) · `buildingFootprint160x160` · `selected`. الفهرس الكامل في `data/sprite-atlas-index.csv`. **⚠️ الـCDN القديم (`100616028cdn-1251006671.file.myqcloud.com`) بيرد 403 على كل المسارات، و`web.archive.org` كان واقع وقت المحاولة.** فالأطلس ده هو المصدر الوحيد المتاح للصور دلوقتي، وهو **نسخة الموبايل** — ممكن تختلف عن نسخة الفيسبوك ٢٠١٢. | /tmp/apk/redwar_rus.apk → assets/swf/rus_android_1.0.1/main.swf (29.3 ميجا) · symbol 7917 (myAssets) + binaryData 7957 (myAssetsXML) · data/sprite-atlas-index.csv |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `storage_start_vs_original_base` | تصحيح/تكملة لصف `storage_start_12000`: الأصل **فيه** سقف أساسي مكتوب في الكود = **10000** (BASE.as:17219/17193). فالـ12000 بتاعتنا مش «مفيش مقابل» — هي **زيادة 2000 فوق سقف الأصل**. لو البناء عايز يطابق الأصل: `storageStart = 10000`، وسقف الرصيد = 10000 + مجموع `capacity` من مخازن الحديد/النفط. والـ500 بتاعة مركز القيادة **متشيلة من الحساب** لأنها تعداد. | BASE.as:17193,17219 · ومقابلها توثيق البناء src/data/economy.json (commit b1ac288) |
@@ -283,4 +284,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (201 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (202 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
