@@ -1446,14 +1446,14 @@ evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,35951,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,35220,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,36193,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,35458,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-4b-count-tf.txt,2797,سطور ١٤٤٠–١٥٣٠ — كتابة count_tf/leftTime_tf بـhtmlText · Math.min(_-1rw(),maxWave) → setlocal 6,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-constants.txt,9090,٨ أقسام ثوابت مسماة بقيمها وأسطر تعريفها — أنواع المعارك · _-1rw · فئات الوحدات · مبانى · وقت · مانيفست · ٦٠ ثابت وحدة · قاعدة الكتابة,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/DATA-MAP.md,64710,خريطة الداتا — 464 سطر · §8.1–§8.23 (نطاق المرحلة + وضع الهجوم),docs/analysis/protection-circle.md,docs/README.md,متحلل
+docs/DATA-MAP.md,64729,خريطة الداتا — 464 سطر · §8.1–§8.23 (نطاق المرحلة + وضع الهجوم),docs/analysis/protection-circle.md,docs/README.md,متحلل
 evidence/model-4c-enclosing-method.txt,3152,توقيع _-4VJ @1406 (local2=param2) + مسار min→local6→local4→best_tf + NPC_TOTAL_AMOUNT + أرجومنت timer,client-42f5b7f9.swf,docs/verification-log.md,دليل
 docs/verification-log.md,27475,الجزء ١ من سجل التحقق — الأقسام ١→٢٠ (الأساسيات والقواعد) · مالك الملف وكيل الداتا,docs/verification-log-npcdef.md,docs/README.md,متحلل
 evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + timer:int + count_tf=maxCount−_-3eG + المدة من السيرفر,client-42f5b7f9.swf,docs/verification-log.md,دليل
