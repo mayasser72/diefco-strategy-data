@@ -1462,5 +1462,5 @@ data/lang/zh_CN_2026102901.txt,1113051,ملف اللغة الكامل (١٠٬١�
 data/lang-npcdef-keys.csv,3574,٣٨ مفتاح npcDef بنصوصهم الكاملة,data/lang/zh_CN_2026102901.txt,docs/verification-log.md,مستخرج
 docs/verification-log-npcdef.md,65514,الجزء ٢ — الأقسام ٢١→٤٦ + تصحيح معنى فرق الروستر,docs/verification-log.md,docs/README.md,متحلل
 evidence/model-8-speed-and-damage.txt,3727,معادلات السرعة والضرر والطلق بأرقام سطورها + حساب DPS,client-42f5b7f9.swf,docs/verification-log-npcdef.md,دليل
-docs/analysis/roster-vs-engine.md,5410,الروستر مقابل المحرك — ١٧ وحدة بـDPS للاتنين والفرق ٪ مرتب تنازليًا,data/roster-vs-engine.csv,docs/README.md,تحليل
-data/roster-vs-engine.csv,1741,١٧ صف × ١٦ عمود — DPS المحرك والروستر والفرق والمعامل لكل وحدة,RedWar_armyData_zh_CN.tsv + units-8star.json,docs/analysis/roster-vs-engine.md,مستخرج
+docs/analysis/roster-vs-engine.md,6272,الروستر مقابل المحرك — ١٧ وحدة · DPS للاتنين والفرق مرتب تنازليًا + تحذير أسماء armyData,data/roster-vs-engine.csv,docs/README.md,تحليل
+data/roster-vs-engine.csv,1503,١٧ صف × ١٤ عمود — DPS المحرك والروستر والفرق والمعامل,RedWar_armyData_zh_CN.tsv + units-8star.json,docs/analysis/roster-vs-engine.md,مستخرج
