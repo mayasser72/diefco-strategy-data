@@ -14,7 +14,7 @@
 > 📊 **الرقم الرسمي: 137 صف = 144 اسم ميزة = 144 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 144 ميزة يبقى بيعدّ صح، وأي حد يقول «144 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 78be99c` · `synced_at = 2026-12-17T12:45:53Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = e72a5c8` · `synced_at = 2026-12-17T12:46:04Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
 ## ✅ أصلي — من اللعبة (55)
@@ -54,7 +54,7 @@
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `protection_circle` | ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist &lt;= القطر÷٢ | ?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347 |
 | `protection_circle_diameter` | القطر = ١٫٦٠ × عرض مساحة اللعب — نسبة مش قيمة مطلقة | مقاس: ٤ نقاط على القوس البرتقالي MlUPZrKSN9E @100s · حل ٣ معادلات لـ٣ مجاهيل لكل k · k=0.55 (باقي +0.009) · المركز cx=195 cy=408 على فريم 885×502 |
-| `protection_circle_radius_computed` | نصف القطر ٤٦٠٫٨ world px = 1.6 × 576 ÷ 2 · و576 = (rangeX+rangeY) × TILE_W/2 = (9+9) × 32 | protection.ts:14,18 · src/sim/attack.ts:30–32 و:51–57 · النسبة ١٫٦ مقاسة (protection_circle_diameter) · محسوم بالسطور |
+| `protection_circle_radius_computed` | نصف القطر ٤٦٠٫٨ world px = 1.6 × 576 ÷ 2 · و576 = (rangeX+rangeY) × TILE_W/2 = (9+9) × 32 | protection.ts:14,18 · src/sim/attack.ts:30–32 و:51–57 · النسبة ١٫٦ مقاسة (protection_circle_diameter) · محسوم بالسطور · محتاج تأكيد بعد ما الحلقة بقت ٣٨ حيطة — لو صندوق المباني اتغير يبقى 576 و460.8 بيتغيروا |
 | `region_city_data` | RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون) | data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢ |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `roster_unit_stats` | أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧ | مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula) |
@@ -126,17 +126,16 @@
 | `uncovered_classes_1253` | ١٢٥٣ كلاس غير مفكوك من ٣١٢٢ ملف pcode — الجزء غير المتاح من client_class_coverage | data/class-coverage.csv (4436 كلاس · 3183 مفكوك) |
 | `wall_level4_sprite` | السور: ٤ مستويات في الداتا و٣ سبرايتات عندنا — lv4 مش عندنا | data/derived/building_levels.csv مقابل assets |
 
-## ❓ مش معروف — مش هنخمّن (5)
+## ❓ مش معروف — مش هنخمّن (4)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `air_units_in_video` | الوحدات الجوية في الفيديو مش واضحة | ملخص الإقفال |
 | `attack_start_moment` | لحظة «ابدأ الهجوم» — مالتقطتش في FYxAQQljiu8 | FYxAQQljiu8 |
-| `footprint_rounding_ours` | القاعدة: Math.round ما عدا الكسر ٠٫٥ بالظبط بينزل لتحت ⇒ 160÷64 = 2٫5 → 2×2 · مقاس الـart الحقيقي لكل واحد من الستة مباني لسه مش محسوم | تعارض مفتوح: الملف بيقول المصفاة art ١٠٠×١٢٨ px (2×2) وإن الـ3×3 كان استنتاج منّا · رسالة البناء بتقول الأبنية ١٦٠ بكسل بقت 2×2 · محتاج مقاس الـart لكل مبنى · docs/data-map-pending.md (مرفق 2026-12-17) |
 | `hud_1300_1000_meaning` | معنى «1,300 / 1,000» في الهود | ملخص الإقفال |
 | `param1_param2_unknown` | param1/param2 (٣٢ و١) في _-3xl — مش هنخمّن | ?-3xl? · ملخص الإقفال |
 
-## 🔁 تصحيح — رقم اتفحص واتغير (9)
+## 🔁 تصحيح — رقم اتفحص واتغير (10)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -148,6 +147,7 @@
 | `correction_white_grid_112x52` | «الشبكة البيضا = عرض الخانة ١١٢×٥٢» — الرقم صح ومعناه غلط: مش شبكة بناء | ملخص إقفال المحلل 2026-12-17 |
 | `correction_za_video_overlay` | zA_cGaxirAU عند ١٠٤ و١٢٠ ث «دايرة مدى» — غلط، ده overlay إنزال/بناء | ملخص إقفال المحلل 2026-12-17 |
 | `correction_zw9_cheat_engine` | zw9vrULTQNI «كارت مدى» — غلط، ده فيديو Cheat Engine 6.2 | ملخص إقفال المحلل 2026-12-17 |
+| `footprint_rounding` | محاولة انحراف اتشالت ورجعنا لقاعدة الأصل: Math.round عادي · الثكنات هي المبنى الوحيد اللي عنده footprintPx (١٦٠×١٦٠) ⇒ 160÷64 = 2٫5 → 3×3 · صفر انحراف | المصفاة كانت 3×3 رقم مكتوب بالإيد في economy.json مش من قاعدة التقريب؛ التصادم مع المصنع الحديدي نتيجة الرقم الغلط واتصلح بـ2×2 من الـart ١٠٠×١٢٨ · الست مبانى على مواضعها من TUTORIAL.pcode:665 · الحلقة بقت ٣٨ حيطة لأنها مشتقة · قرار المنسّق 2026-12-17 |
 | `wall_bbox_width_conflict` | الاستنتاج القديم 8×8 خلية → نصف قطر 409.6 غلط · الصح: صندوق الحافة 10×10 خلية وعرض الصندوق 576 = 18 × 32 | src/data/baseRing.ts:54–57 · :61–62 · src/sim/attack.ts:30–32 · الـ٩ هي maxX−minX مش عدد خلايا — عدد الخلايا 10 |
 
 ## 🆕 مش في الأصل من أساسه (0)
@@ -166,7 +166,7 @@
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `base_paving_box` | صندوق الرصف = حلقة الحيطة الأصلية (START_LAYOUT · ٢٨ خلية) مش صندوق المبانى · المضلع بيمشي في مراكز خلايا الحلقة | المنسّق 14:23 · src/render/scene.ts buildBasePaving · docs/data-map-pending.md (مرفق 2026-12-17) |
-| `base_ring_margin_cells` | BASE_RING_MARGIN_CELLS = 2 · صندوق المباني 11..16 × 9..14 = 6×6 · صندوق الحافة 9..18 × 7..16 = 10×10 · ٣٦ خلية = 2×10 + 2×10 − 4 · والحيطان ٣٦ كمان | src/data/baseRing.ts:18 (الهامش) · :54–57 (صندوق الحافة) · :61–62 (٣٦ = محيط) · :38 (برج الدفاع outsideBase فمش داخل في أي قياس) · tests/base-ring.test.ts · قاعدة: محمد «الاسوار ما ينفعش تتحط على المبنى، تتحط حوالين المبنى» (FROM_USER) · الكود OUR_ADDITION · ٣٦ حيطة في التخطيط الأصلي · الـ٢٨ خلية في economy.json مبقوش مستخدمين · docs/data-map-pending.md (مرفق 2026-12-17) |
+| `base_ring_margin_cells` | BASE_RING_MARGIN_CELLS = 2 · صندوق المباني 11..16 × 9..14 = 6×6 · الحلقة = محيط الصندوق مكبّر ٢ خلية ⇒ ٣٨ حيطة (مشتقة مش ثابت) · الـ٣٦ كان على صندوق 10×10 قبل رجوع الثكنات 3×3 | src/data/baseRing.ts:18 (الهامش) · :38 (outsideBase) · tests/base-ring.test.ts · قاعدة محمد: الاسوار ما ينفعش تتحط على المبنى تتحط حوالين المبنى · الكود OUR_ADDITION · docs/data-map-pending.md |
 | `bottom_bar_height` | شريط أوامر ٦٨ بكسل · كروت البناء في بانل منفصل فوقه | شريط الأصل رفيع؛ إحنا فتحنا الكروت عند الطلب |
 | `defense_mode_unit_movement` | أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا | نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع |
 | `deploy_inside_circle_rejected` | الدوس جوّه الدايرة = صفر وحدات + رسالة رفض · برّاها = وحدة واحدة والعدّاد 1/250 | تنفيذ لقاعدة attack_protection_circle (FROM_USER) · رسالة المنسّق 2026-12-17 14:44 (ملخص البناء: وضع الهجوم — مرحلة أولى) |
@@ -176,7 +176,7 @@
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
 | `offline_attack_simulation` | محاكاة الهجوم أثناء الغياب مش متنفذة | الأصل بيشغّلها على السيرفر فمش في أي ملف عميل |
-| `oil_refinery_footprint` | مصفاة البترول 2×2 من الـart (OilPump/lv1/top.1.png ١٠٠×١٢٨ px ÷ 64 = 1٫56×2 والكسر ٠٫٥ بينزل لتحت) — الـ3×3 كان استنتاج منّا | src/data/economy.json footprintNote · المنسّق 14:31 · docs/data-map-pending.md (مرفق 2026-12-17) |
+| `oil_refinery_footprint` | مصفاة البترول 2×2 من الـart (OilPump/lv1/top.1.png ١٠٠×١٢٨ px ÷ 64 = 1٫56×2) — الـ3×3 كان رقم مكتوب بالإيد مش من قاعدة التقريب | src/data/economy.json footprintNote · المنسّق 14:31 · docs/data-map-pending.md (مرفق 2026-12-17) |
 | `our_map_size` | خريطتنا ٢٠٤٨ × ١٠٢٤ بكسل = ٣٢×٣٢ خانة × (٦٤ عرض · ٣٢ ارتفاع) — ١٠٢٤ خانة | src/sim/constants.ts:7–12 (MAP_W=32 · MAP_H=32 · TILE_W=64 · TILE_H=32) — تصحيح: كان ١٥٣٦ (٢٤×٦٤) · المقارنة بالأصل ٤٠٠٠×٢٣٢٠: العرض ٥١٫٢٪ · الارتفاع ٤٤٫١٪ (أرقام بلا استنتاج) |
 | `our_map_size_correction` | تصحيح our_map_size: ١٥٣٦ → ٢٠٤٨ عرضًا (و١٠٢٤ ارتفاعًا) | src/sim/constants.ts:7 MAP_W = 32 · :8 MAP_H = 32 · :11 TILE_W = 64 · :12 TILE_H = 32 ⇒ 32×64 = ٢٠٤٨ عرضًا و32×32 = ١٠٢٤ ارتفاعًا · الـ١٥٣٦ كان ٢٤×٦٤ ومحدش رجّعه بعد ما MAP_W اتظبط |
 | `outside_base_buildings` | المبنى المعلّم outsideBase (برج الدفاع) بيتجاهل في قياس صندوق القاعدة فمش بيشد الحلقة ولا الرصف | المنسّق 14:37 · src/data/baseRing.ts · docs/data-map-pending.md (مرفق 2026-12-17) |
