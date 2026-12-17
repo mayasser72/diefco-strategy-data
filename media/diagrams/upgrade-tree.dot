@@ -1,0 +1,68 @@
+digraph G {
+  graph [rankdir=LR, fontname="DejaVu Sans", bgcolor="white", pad=0.3, nodesep=0.4, ranksep=0.8];
+  node  [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#444444"];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#666666"];
+
+  HQ [label="مركز القيادة\nالمستوى يحدد: السكان والتقنية وعدد المباني", fillcolor="#ffe6b3"];
+
+  subgraph cluster_res {
+    label="الموارد"; fontsize=12; color="#bbbbbb"; style="rounded,dashed";
+    POWER [label="محطة كهرباء\nتنتج الطاقة", fillcolor="#d9f2d9"];
+    STEEL [label="مسبك الحديد\nينتج الحديد", fillcolor="#d9f2d9"];
+    OIL   [label="بئر النفط\nينتج النفط", fillcolor="#d9f2d9"];
+    WARE  [label="المخازن\nسقف التخزين وهدف النهب", fillcolor="#d9f2d9"];
+    GOLD  [label="الذهب\nمصدره غير موثّق", fillcolor="#f2f2f2"];
+  }
+
+  subgraph cluster_army {
+    label="الجيش"; fontsize=12; color="#bbbbbb"; style="rounded,dashed";
+    BARRACK [label="ثكنة\nتنتج تسع وحدات مشاة", fillcolor="#dbe9f7"];
+    FACTORY [label="مصنع المركبات\nينتج ثماني مركبات", fillcolor="#dbe9f7"];
+    AIR     [label="قيادة جوية\nتنتج الطائرات (ستة أنواع موثقة)", fillcolor="#dbe9f7"];
+    RECYC   [label="مصنع التخريد\nاسترجاع خمسة وسبعين بالمئة", fillcolor="#dbe9f7"];
+  }
+
+  subgraph cluster_upg {
+    label="الترقية"; fontsize=12; color="#bbbbbb"; style="rounded,dashed";
+    CAMP [label="أكاديمية التدريب\nترقية المشاة", fillcolor="#f7e1d7"];
+    LAB  [label="مركز التطوير\nترقية المركبات والتقنية", fillcolor="#f7e1d7"];
+  }
+
+  subgraph cluster_def {
+    label="الدفاع"; fontsize=12; color="#bbbbbb"; style="rounded,dashed";
+    MG  [label="برج الرشاش\nالمدى ثلاث مئة وخمسة وأربعون\nالضرر ألفان وثماني مئة وعشرون في الثانية\nأرض وجو", fillcolor="#f7d7d7"];
+    PAT [label="باتريوت\nالمدى أربع مئة وثمانية وتسعون\nالضرر سبع مئة وخمسة وستون في الثانية\nأرض فقط", fillcolor="#f7d7d7"];
+    BUNKER [label="دشمة", fillcolor="#f7d7d7"];
+    MINE   [label="مصنع الألغام\nواحد عند المستوى الثالث\nاثنان عند المستوى الأقصى", fillcolor="#f7d7d7"];
+    WALL   [label="سور وأكياس رمل\nفايدته اتلغت في تحديث ألفين وتلاتاشر", fillcolor="#f7d7d7"];
+  }
+
+  U_INF  [label="تسع وحدات مشاة", fillcolor="#ffffff"];
+  U_VEH  [label="ثماني مركبات", fillcolor="#ffffff"];
+  U_AIR  [label="ستة أنواع طائرات", fillcolor="#ffffff"];
+
+  HQ -> POWER; HQ -> STEEL; HQ -> OIL; HQ -> WARE; HQ -> BARRACK;
+  HQ -> FACTORY; HQ -> CAMP; HQ -> LAB; HQ -> MG; HQ -> PAT; HQ -> BUNKER; HQ -> WALL;
+  HQ -> AIR [label="المستوى غير موثّق", style=dashed];
+  HQ -> MINE [label="المستوى الثالث", color="#cc0000", fontcolor="#cc0000"];
+
+  POWER -> MG [label="نقص الطاقة يقلل الضرر", style=dashed];
+  POWER -> PAT [label="نقص الطاقة يقلل الضرر", style=dashed];
+  POWER -> STEEL [label="نقص الطاقة يقلل الإنتاج", style=dashed];
+  POWER -> OIL [label="نقص الطاقة يقلل الإنتاج", style=dashed];
+
+  STEEL -> WARE; OIL -> WARE;
+  WARE -> GOLD [label="غير موثّق", style=dashed];
+
+  BARRACK -> U_INF; FACTORY -> U_VEH; AIR -> U_AIR; FACTORY -> RECYC;
+  CAMP -> U_INF [label="النجوم", style=dashed];
+  LAB -> U_VEH [label="النجوم", style=dashed];
+  LAB -> U_AIR [label="استنتاج", style=dashed];
+
+  STEEL -> U_INF [label="تكلفة", style=dotted];
+  OIL -> U_INF [label="تكلفة", style=dotted];
+  STEEL -> U_VEH [label="تكلفة", style=dotted];
+  OIL -> U_VEH [label="تكلفة", style=dotted];
+  STEEL -> U_AIR [label="تكلفة", style=dotted];
+  OIL -> U_AIR [label="تكلفة", style=dotted];
+}

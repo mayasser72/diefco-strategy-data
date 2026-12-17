@@ -1,0 +1,690 @@
+{
+ "meta": {
+  "title": "شجرة الترقية والاعتماد",
+  "generated": "2026-12-17",
+  "diagram": "media/diagrams/upgrade-tree.png",
+  "rules": [
+   "كل رقم معاه مصدر وتاريخ",
+   "غير موثّق مكتوبة حرفيًا",
+   "المحسوم لازم يكون معاه صورة"
+  ],
+  "counts": {
+   "units": 23,
+   "confirmed": 21,
+   "single_source": 1,
+   "no_card": 1,
+   "unit_cost_documented": 21,
+   "unit_buildtime_documented": 21,
+   "unit_level_required_documented": 0,
+   "building_numbers_documented": 0
+  }
+ },
+ "nodes": [
+  {
+   "id": "hq",
+   "zh": "基地",
+   "ar": "مركز القيادة",
+   "unlocks": "السكان + عدد المباني + الترقيات",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة — الأرقام غير موثّقة"
+  },
+  {
+   "id": "power_plant",
+   "zh": "发电厂",
+   "ar": "محطة كهرباء",
+   "unlocks": "الطاقة",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة — الأرقام غير موثّقة"
+  },
+  {
+   "id": "steel_mill",
+   "zh": "炼铁厂",
+   "ar": "مسبك الحديد",
+   "unlocks": "الحديد",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة — الأرقام غير موثّقة"
+  },
+  {
+   "id": "oil_well",
+   "zh": "油井",
+   "ar": "بئر النفط",
+   "unlocks": "النفط",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة — الأرقام غير موثّقة"
+  },
+  {
+   "id": "warehouse",
+   "zh": "仓库",
+   "ar": "المخازن",
+   "unlocks": "سقف التخزين + هدف النهب",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة — الأرقام غير موثّقة"
+  },
+  {
+   "id": "barracks",
+   "zh": "兵营",
+   "ar": "ثكنة",
+   "unlocks": "9 مشاة",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "مؤكد (الإنتاج)"
+  },
+  {
+   "id": "war_factory",
+   "zh": "战车工厂",
+   "ar": "مصنع المركبات",
+   "unlocks": "8 مركبات",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "مؤكد (الإنتاج)"
+  },
+  {
+   "id": "air_hq",
+   "zh": "空指部",
+   "ar": "قيادة جوية",
+   "unlocks": "6 أنواع طائرات",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الإنتاج مؤكد — مستوى الفتح غير موثّق"
+  },
+  {
+   "id": "training",
+   "zh": "训练营",
+   "ar": "أكاديمية التدريب",
+   "unlocks": "نجوم المشاة",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة"
+  },
+  {
+   "id": "lab",
+   "zh": "作战实验室",
+   "ar": "مركز التطوير",
+   "unlocks": "نجوم المركبات + التقنية",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوظيفة مؤكدة"
+  },
+  {
+   "id": "recycler",
+   "zh": "回收工厂",
+   "ar": "مصنع التخريد",
+   "unlocks": "استرجاع 75%",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "مصدر واحد"
+  },
+  {
+   "id": "mg_tower",
+   "zh": "机枪塔",
+   "ar": "برج الرشاش",
+   "unlocks": "دفاع أرض+جو",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الأرقام مرجّحة (3 مصادر نصية)"
+  },
+  {
+   "id": "patriot",
+   "zh": "爱国者",
+   "ar": "باتريوت",
+   "unlocks": "دفاع أرض (جو بعد 10★)",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "مصدر واحد"
+  },
+  {
+   "id": "bunker",
+   "zh": "碉堡",
+   "ar": "دشمة",
+   "unlocks": "دفاع",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "الوجود مؤكد — الأرقام غير موثّقة"
+  },
+  {
+   "id": "wall",
+   "zh": "围墙/沙袋",
+   "ar": "سور وأكياس رمل",
+   "unlocks": "اتلغت فايدته في تحديث 2013",
+   "level": null,
+   "cost": null,
+   "time": null,
+   "conf": "مؤكد"
+  },
+  {
+   "id": "mine_factory",
+   "zh": "地雷工厂",
+   "ar": "مصنع الألغام",
+   "unlocks": "1 لغز عند مستوى 3 · 2 عند الأقصى",
+   "level": 3,
+   "cost": null,
+   "time": null,
+   "conf": "مرجّح"
+  }
+ ],
+ "edges": [
+  {
+   "from": "hq",
+   "to": "power_plant",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "steel_mill",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "oil_well",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "warehouse",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "barracks",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "war_factory",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "air_hq",
+   "type": "unlock",
+   "conf": "مستوى الفتح غير موثّق"
+  },
+  {
+   "from": "hq",
+   "to": "training",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "lab",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "mg_tower",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "patriot",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "bunker",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "wall",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "hq",
+   "to": "mine_factory",
+   "type": "unlock",
+   "conf": "مرجّح (المستوى 3)"
+  },
+  {
+   "from": "power_plant",
+   "to": "mg_tower",
+   "type": "supply",
+   "conf": "نقص الطاقة بيقلل الضرر — مؤكد"
+  },
+  {
+   "from": "power_plant",
+   "to": "patriot",
+   "type": "supply",
+   "conf": "نقص الطاقة بيقلل الضرر — مؤكد"
+  },
+  {
+   "from": "power_plant",
+   "to": "steel_mill",
+   "type": "supply",
+   "conf": "نقص الطاقة بيقلل الإنتاج — مؤكد"
+  },
+  {
+   "from": "power_plant",
+   "to": "oil_well",
+   "type": "supply",
+   "conf": "نقص الطاقة بيقلل الإنتاج — مؤكد"
+  },
+  {
+   "from": "steel_mill",
+   "to": "warehouse",
+   "type": "store",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "oil_well",
+   "to": "warehouse",
+   "type": "store",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "warehouse",
+   "to": "gold",
+   "type": "produce",
+   "conf": "غير موثّق"
+  },
+  {
+   "from": "barracks",
+   "to": "infantry_units",
+   "type": "produce",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "war_factory",
+   "to": "vehicle_units",
+   "type": "produce",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "air_hq",
+   "to": "air_units",
+   "type": "produce",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "war_factory",
+   "to": "recycler",
+   "type": "unlock",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "training",
+   "to": "infantry_units",
+   "type": "upgrade_stars",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "lab",
+   "to": "vehicle_units",
+   "type": "upgrade_stars",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "lab",
+   "to": "air_units",
+   "type": "upgrade_stars",
+   "conf": "استنتاج — مفيش مصدر"
+  },
+  {
+   "from": "steel_mill",
+   "to": "units_cost",
+   "type": "cost",
+   "conf": "مؤكد"
+  },
+  {
+   "from": "oil_well",
+   "to": "units_cost",
+   "type": "cost",
+   "conf": "مؤكد"
+  }
+ ],
+ "units": [
+  {
+   "id": "rifleman",
+   "zh": "步枪兵",
+   "ar": "المشاة",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 358,
+   "oil": 717,
+   "build_time_s": 8,
+   "pop": 10,
+   "level_required": null,
+   "source_card": "src_8star_inf_rifleman_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "mg",
+   "zh": "机枪兵",
+   "ar": "لواء الزحافات",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 2196,
+   "oil": 3765,
+   "build_time_s": 57,
+   "pop": 20,
+   "level_required": null,
+   "source_card": "src_8star_inf_mg_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "artillery",
+   "zh": "炮兵",
+   "ar": "لواء الصواريخ",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 1612,
+   "oil": 2867,
+   "build_time_s": 240,
+   "pop": 25,
+   "level_required": null,
+   "source_card": "src_8star_inf_artillery_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "flamer",
+   "zh": "喷火兵",
+   "ar": "لواء النار",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 2350,
+   "oil": 7166,
+   "build_time_s": 288,
+   "pop": 30,
+   "level_required": null,
+   "source_card": "src_8star_inf_flamer_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "terrorist",
+   "zh": "恐怖分子",
+   "ar": "قناص الدبابة",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 17916,
+   "oil": 28665,
+   "build_time_s": 960,
+   "pop": 20,
+   "level_required": null,
+   "source_card": "src_8star_inf_terrorist_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "sniper",
+   "zh": "狙击手",
+   "ar": "قناص",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 5020,
+   "oil": 7166,
+   "build_time_s": 1440,
+   "pop": 80,
+   "level_required": null,
+   "source_card": "src_8star_sniper_juxia_20120705.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "robot",
+   "zh": "恐怖机器人",
+   "ar": null,
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 28700,
+   "oil": 62900,
+   "build_time_s": 4320,
+   "pop": 80,
+   "level_required": null,
+   "source_card": "src_8star_robot_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "medic",
+   "zh": "医生",
+   "ar": "الملكة",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 17916,
+   "oil": 28665,
+   "build_time_s": 1200,
+   "pop": 120,
+   "level_required": null,
+   "source_card": "src_8star_inf_medic_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "engineer",
+   "zh": "工程师",
+   "ar": "بشمهندس",
+   "cls": "infantry",
+   "building": "ثكنة (兵营)",
+   "gold": 17916,
+   "oil": 28665,
+   "build_time_s": 5760,
+   "pop": 120,
+   "level_required": null,
+   "source_card": "src_8star_inf_engineer_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "lighttrack",
+   "zh": "轻型履带车",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 4392,
+   "oil": 7530,
+   "build_time_s": 420,
+   "pop": 30,
+   "level_required": null,
+   "source_card": "src_8star_lighttrack_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "rocketjeep",
+   "zh": "火箭越野车",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 1612,
+   "oil": 6538,
+   "build_time_s": 336,
+   "pop": 40,
+   "level_required": null,
+   "source_card": "src_8star_rocketjeep_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "antiair",
+   "zh": "防空车",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 5020,
+   "oil": 13075,
+   "build_time_s": 840,
+   "pop": 60,
+   "level_required": null,
+   "source_card": "src_8star_antiair_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "grizzly",
+   "zh": "灰熊坦克",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 12550,
+   "oil": 20430,
+   "build_time_s": 1350,
+   "pop": 80,
+   "level_required": null,
+   "source_card": "src_8star_grizzly_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "v3",
+   "zh": "V3火箭车",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 5375,
+   "oil": 16344,
+   "build_time_s": 1260,
+   "pop": 65,
+   "level_required": null,
+   "source_card": "src_8star_v3_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "rhino",
+   "zh": "犀牛坦克",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 25099,
+   "oil": 40861,
+   "build_time_s": 2520,
+   "pop": 100,
+   "level_required": null,
+   "source_card": "src_8star_rhino_juxia_20120629.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "killer",
+   "zh": "坦克杀手",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 50300,
+   "oil": 62900,
+   "build_time_s": 5040,
+   "pop": 120,
+   "level_required": null,
+   "source_card": "src_8star_killer_manmankan_20130307.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "tianqi",
+   "zh": "天启坦克",
+   "ar": null,
+   "cls": "vehicle",
+   "building": "مصنع المركبات (战车工厂)",
+   "gold": 470700,
+   "oil": 627500,
+   "build_time_s": 10080,
+   "pop": 250,
+   "level_required": null,
+   "source_card": "src_8star_tianqi_manmankan_20130307.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "intruder",
+   "zh": "入侵者战机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": 4392,
+   "oil": 7530,
+   "build_time_s": 960,
+   "pop": 20,
+   "level_required": null,
+   "source_card": "src_8star_intruder_manmankan_20130307.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "wzhi",
+   "zh": "武装直升机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": 25099,
+   "oil": 40861,
+   "build_time_s": 960,
+   "pop": 35,
+   "level_required": null,
+   "source_card": "src_8star_wzhi_manmankan_20130307.jpg",
+   "conf": "single_source"
+  },
+  {
+   "id": "nighthawk",
+   "zh": "夜鹰直升机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": 37649,
+   "oil": 61291,
+   "build_time_s": 6840,
+   "pop": 60,
+   "level_required": null,
+   "source_card": "src_8star_nighthawk_07073_20120928.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "thunder",
+   "zh": "雷霆战机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": null,
+   "oil": null,
+   "build_time_s": null,
+   "pop": null,
+   "level_required": null,
+   "source_card": null,
+   "conf": "no_card"
+  },
+  {
+   "id": "blackhawk",
+   "zh": "黑鹰战机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": 125497,
+   "oil": 408608,
+   "build_time_s": 8640,
+   "pop": 220,
+   "level_required": null,
+   "source_card": "src_8star_blackhawk_manmankan_20130307.jpg",
+   "conf": "confirmed"
+  },
+  {
+   "id": "tiger",
+   "zh": "虎式攻击机",
+   "ar": null,
+   "cls": "air",
+   "building": "قيادة جوية (空指部)",
+   "gold": null,
+   "oil": null,
+   "build_time_s": null,
+   "pop": 260,
+   "level_required": null,
+   "source_card": "src_8star_tiger_07073_20121128.jpg",
+   "conf": "confirmed"
+  }
+ ]
+}
