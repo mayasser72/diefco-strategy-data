@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 73 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 173 صف).
+**العدد: 76 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 176 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 173 صف = 180 اسم ميزة = 180 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 180 ميزة يبقى بيعدّ صح، وأي حد يقول «180 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 176 صف = 183 اسم ميزة = 183 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 183 ميزة يبقى بيعدّ صح، وأي حد يقول «183 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 9793f89` · `synced_at = 2026-12-17T15:09:35Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 4b83cb1` · `synced_at = 2026-12-17T15:15:42Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (73)
+## ✅ أصلي — من اللعبة (76)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -50,15 +50,18 @@
 | `engine_fire_rate_conversion` | إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7) | ?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `fire_rate_meaning` | fireRate = الفاصل بالفريمات بين الطلقات جوّه المخزن (مش مضاعف ضرر) · نفس معامل 10/7: int(fireRate/0.7) فريم · fireRate = 1 ⇒ int(1/0.7) = 1 ⇒ _frame % 1 == 0 دايمًا ⇒ بتضرب كل فريم (أسرع معدل ممكن) | client.swf · jadyzem/Midic.as:12687: this._frame.Get() % int(this.locyq.Get() / (Mec.caji.Get() / 10)) · 1180/2310: this.locyq.Set(GetProperty("fireRate")) · الحلقة: طلقة → _fired++ → لو أقل من clipSize تفضل، ولما تخلص wofal بيتظبط بـreloadTime |
+| `footprint_units_pixels` | `_footprint` = مستطيلات **بيكسل**، بتتضاف على إحداثيات المبنى البكسلية قبل تسجيلها: `Pededo.rygijoq(new Rectangle(fp.x + _mc.x, fp.y + _mc.y, fp.width, fp.height), ...)` — Pyn.as:7045 · وشبكة الإشغال **إيزومترية ووحدة الخانة = ١ بيكسل**: `Jozed.qukom(x,y) = Point(int(x*0.5 + y), int(y - x*0.5))` — riwe/Jozed.as:1618 | client.swf · jadyzem/Pyn.as:7045 · vyny/Pededo.as:193 (rygijoq) و951 (vajy → Jozed.qukom) · riwe/Jozed.as:1618 · **مفيش قسمة على 5 ولا 64 في المسار** |
 | `group_camp_deploy_cap` | Group camp 46: deploy_cap 3000·4000·5000 وstorage_air 1500·2000·2800 · مركز القيادة 14 storage_air 250·320·510 | RedWar_buildingData_zh_CN.tsv الأعمدة 25 و26 لصفوف 46 و14 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `isometric_k` | k = 0.55 (أيزومترك ٢:١) | تحقق مستقل: ميل خطوط شبكة البلاطات في zA_cGaxirAU @104s = 0.515 · 0.536 · 0.588 |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
+| `map_pixel_bounds_original` | حدود الخريطة في الأصل: صورة الخريطة ٤٠٠٠ × ٢٠٠٠ بكسل (new BitmapData(4000,2000) · MAP.as:918) ومتمركزة على ٠ (g.x = -4000*0.5 · g.y = -2000*0.5) · حدود اللعب من onMap2: نصف العرض = _GROUND.width*0.5 = 2000 · نصف الارتفاع = _GROUND.height*0.5 + 160 = 1160 · ⇒ x ∈ [−2000,+2000] وy ∈ [−1160,+1160] · **الـ2320 = مدى y (2000 + 320 إزاحة) مش مقاس صورة** | client.swf · vyny/MAP.as (نسخة بأسماء مُعاد تسميتها) سطر 918 و763 · onMap2 في MAP · **مقابل**: our_map_size = 2048×1024 بكسل = 32×32 خانة × (64×32) — ده تصميمنا إحنا مش الأصل · «3000×3000» مش موجودة في الكلاينت (لا MAP.as ولا config.xml ولا جداول الداتا) |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
 | `minedata_table` | ٦ مستويات · شروط ترقية + تكلفة صنع | data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv |
 | `mission_table_exists` | ١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة | RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml |
 | `mordor_reinforcement_system` | تعزيزات مودور: كارت من متجر الأوسمة · ١٠٠٠ معنوية و٦٠ دقيقة للكارت · سقف ٩٩٬٠٠٠ · أقصى ٩٩ كارت · معسكر مودور مينفعش يتحتل · الدعم مش باين غير لصاحبه | countryNPC_desc (٧ بنود) · countryNPC_* = ١٥ مفتاح · q2_hint بيشاور على قاعدة فيلق مودور |
+| `no_tile_grid_original` | الأصل مفيهوش خانات بلاط: صفر نتائج لـ`grid`/`tile`/`cellSize`/`cellW`/`cellH` في MAP.as، وصفر لـ180/90/108 في Pededo.as · الإحداثيات بيكسل متصل متمركز على ٠ · **الـ64×32 والـ«٥ وحدات» و«3000×3000» مش من الكلاينت** — الـ64×32 من تصميمنا (our_map_size) · الـ5 مرجّح إنها خطوة عيّنات في دالة تصادم عند البناء، مش مقاس خانة — **غير مؤكدة** | client.swf · vyny/MAP.as (grep grid\|tile\|cellSize → صفر) · vyny/Pededo.as (grep 180\|108\|90 → صفر) · **مفتوح**: دالة التصادم بتاعة البناء نفسها (اللي فيها 180×90 · 90×180 · 108×108 حسب تحليل البناء) مش لاقيها في الكلاسات المصدّرة |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
 | `npc_faction_names` | ٦ أسماء: npc0 地狱犬 · npc1 铁血部落 · npc2 魔多军团 · npc3 黑寡妇 · npc4 游牧民族 · npc5 神圣十字军 | data/lang/zh_CN_2026102901.txt:530–535 (npc0_name…npc5_name) — متجاورة في بلوك واحد |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
@@ -258,4 +261,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (173 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (176 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
