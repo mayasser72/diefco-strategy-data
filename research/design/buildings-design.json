@@ -1,0 +1,429 @@
+{
+ "meta": {
+  "title": "أرقام المباني والاقتصاد — تصميم مقترح",
+  "generated": "2026-12-17",
+  "rules": [
+   "كل صف معلّم: موثّق / تصميم مقترح",
+   "أرقام اللعبة الأصلية غير موثّقة — صفر بانل بناء في 12 فيديو"
+  ]
+ },
+ "upgrade_multipliers": {
+  "steel_oil": 1.6,
+  "gold": 1.8,
+  "time": 1.5,
+  "max_level": "= مستوى مركز القيادة"
+ },
+ "start": {
+  "steel": 600,
+  "oil": 800,
+  "gold": 500,
+  "base_steel_per_min": 30,
+  "base_oil_per_min": 30
+ },
+ "documented_rows": [
+  {
+   "building": "مختبر الكهرومغناطيسية",
+   "action": "ترقية إلى قلب الفولاذ Lv.3",
+   "gold": 3000000,
+   "food": {
+    "need": "4.1B",
+    "have": "88.0M"
+   },
+   "oil": {
+    "need": "25.6M",
+    "have": "17.6M"
+   },
+   "special_steel": {
+    "need": "23.8K",
+    "have": "1.2K"
+   },
+   "solid_battery": {
+    "need": "16.5M",
+    "have": "320.0K"
+   },
+   "blueprint": "0/10",
+   "req": "يفتح عند وصول مختبر الكهرومغناطيسية إلى قلب الفولاذ Lv.3",
+   "source": "BEfAW5FUmoY 110s",
+   "conf": "موثّق",
+   "note": "نسخة مختلفة — اقتصاد بالمليارات، مرجع مقياس فقط"
+  }
+ ],
+ "hq_ladder": [
+  {
+   "level": 1,
+   "steel": 0,
+   "oil": 0,
+   "time_s": 0,
+   "unlocks": null
+  },
+  {
+   "level": 2,
+   "steel": 400,
+   "oil": 300,
+   "time_s": 90,
+   "unlocks": "المخازن · الثكنة · الدشمة"
+  },
+  {
+   "level": 3,
+   "steel": 900,
+   "oil": 700,
+   "time_s": 240,
+   "unlocks": "أكاديمية التدريب · مصنع الألغام"
+  },
+  {
+   "level": 4,
+   "steel": 2000,
+   "oil": 1600,
+   "time_s": 480,
+   "unlocks": "مصنع المركبات"
+  },
+  {
+   "level": 5,
+   "steel": 4200,
+   "oil": 3400,
+   "time_s": 900,
+   "unlocks": "مركز التطوير · مصنع التخريد"
+  },
+  {
+   "level": 6,
+   "steel": 8500,
+   "oil": 7000,
+   "time_s": 1800,
+   "unlocks": "قيادة جوية"
+  },
+  {
+   "level": 7,
+   "steel": 17000,
+   "oil": 14000,
+   "time_s": 3600,
+   "unlocks": "باتريوت"
+  },
+  {
+   "level": 8,
+   "steel": 34000,
+   "oil": 28000,
+   "time_s": 7200,
+   "unlocks": "سقف سكان أعلى + ٣ أبراج إضافية"
+  },
+  {
+   "level": 9,
+   "steel": 68000,
+   "oil": 56000,
+   "time_s": 14400,
+   "unlocks": "—"
+  },
+  {
+   "level": 10,
+   "steel": 136000,
+   "oil": 112000,
+   "time_s": 28800,
+   "unlocks": "اللغز التاني · باتريوت أرض+جو"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "hq",
+   "zh": "基地",
+   "ar": "مركز القيادة",
+   "steel": 0,
+   "oil": 0,
+   "gold": 0,
+   "time_s": 0,
+   "hq_required": 1,
+   "effect": "سقف السكان + عدد المباني + فتح الترقيات",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "power",
+   "zh": "发电厂",
+   "ar": "محطة كهرباء",
+   "steel": 150,
+   "oil": 100,
+   "gold": 0,
+   "time_s": 30,
+   "hq_required": 1,
+   "effect": "+20 طاقة لكل مستوى",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "steel",
+   "zh": "炼铁厂",
+   "ar": "مسبك الحديد",
+   "steel": 120,
+   "oil": 60,
+   "gold": 0,
+   "time_s": 40,
+   "hq_required": 1,
+   "effect": "+60 حديد/د لكل مستوى (+35% لكل مستوى)",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "oil",
+   "zh": "油井",
+   "ar": "بئر النفط",
+   "steel": 100,
+   "oil": 80,
+   "gold": 0,
+   "time_s": 45,
+   "hq_required": 1,
+   "effect": "+55 نفط/د لكل مستوى (+35% لكل مستوى)",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "ware",
+   "zh": "仓库",
+   "ar": "المخازن",
+   "steel": 300,
+   "oil": 200,
+   "gold": 0,
+   "time_s": 90,
+   "hq_required": 2,
+   "effect": "+2,500 سقف لكل مورد لكل مستوى",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "barracks",
+   "zh": "兵营",
+   "ar": "ثكنة",
+   "steel": 250,
+   "oil": 150,
+   "gold": 0,
+   "time_s": 75,
+   "hq_required": 2,
+   "effect": "تفتح تدريب المشاة",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "mg",
+   "zh": "机枪塔",
+   "ar": "برج الرشاش",
+   "steel": 180,
+   "oil": 90,
+   "gold": 0,
+   "time_s": 25,
+   "hq_required": 1,
+   "effect": "دفاع أرض+جو",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "bunker",
+   "zh": "碉堡",
+   "ar": "دشمة",
+   "steel": 220,
+   "oil": 120,
+   "gold": 0,
+   "time_s": 40,
+   "hq_required": 2,
+   "effect": "دفاع أرض",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "wall",
+   "zh": "围墙",
+   "ar": "سور وأكياس رمل",
+   "steel": 40,
+   "oil": 10,
+   "gold": 0,
+   "time_s": 8,
+   "hq_required": 1,
+   "effect": "حاجز — لكل قطعة",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "training",
+   "zh": "训练营",
+   "ar": "أكاديمية التدريب",
+   "steel": 450,
+   "oil": 300,
+   "gold": 50,
+   "time_s": 120,
+   "hq_required": 3,
+   "effect": "ترقية نجوم المشاة",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "mine",
+   "zh": "地雷工厂",
+   "ar": "مصنع الألغام",
+   "steel": 500,
+   "oil": 350,
+   "gold": 0,
+   "time_s": 150,
+   "hq_required": 3,
+   "effect": "لغز واحد عند المستوى 3 · اتنين عند 10",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "factory",
+   "zh": "战车工厂",
+   "ar": "مصنع المركبات",
+   "steel": 700,
+   "oil": 450,
+   "gold": 100,
+   "time_s": 180,
+   "hq_required": 4,
+   "effect": "تفتح إنتاج المركبات",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "lab",
+   "zh": "作战实验室",
+   "ar": "مركز التطوير",
+   "steel": 950,
+   "oil": 650,
+   "gold": 150,
+   "time_s": 220,
+   "hq_required": 5,
+   "effect": "ترقية نجوم المركبات والتقنية",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "recycler",
+   "zh": "回收工厂",
+   "ar": "مصنع التخريد",
+   "steel": 800,
+   "oil": 550,
+   "gold": 100,
+   "time_s": 200,
+   "hq_required": 5,
+   "effect": "استرجاع 75% من التكلفة",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "air",
+   "zh": "空指部",
+   "ar": "قيادة جوية",
+   "steel": 1800,
+   "oil": 1300,
+   "gold": 300,
+   "time_s": 360,
+   "hq_required": 6,
+   "effect": "تفتح إنتاج الطائرات",
+   "source": "تصميم مقترح"
+  },
+  {
+   "id": "patriot",
+   "zh": "爱国者",
+   "ar": "باتريوت",
+   "steel": 1400,
+   "oil": 1000,
+   "gold": 250,
+   "time_s": 300,
+   "hq_required": 7,
+   "effect": "دفاع أرض (وبيبقى أرض+جو بعد 10★)",
+   "source": "تصميم مقترح"
+  }
+ ],
+ "first_10_min": [
+  {
+   "t": 30,
+   "building": "power",
+   "steel_left": 465,
+   "oil_left": 715
+  },
+  {
+   "t": 70,
+   "building": "steel",
+   "steel_left": 365,
+   "oil_left": 675
+  },
+  {
+   "t": 115,
+   "building": "oil",
+   "steel_left": 332,
+   "oil_left": 618
+  },
+  {
+   "t": 140,
+   "building": "mg",
+   "steel_left": 190,
+   "oil_left": 563
+  },
+  {
+   "t": 369,
+   "building": "hq2",
+   "steel_left": 134,
+   "oil_left": 587
+  },
+  {
+   "t": 521,
+   "building": "barracks",
+   "steel_left": 112,
+   "oil_left": 653
+  }
+ ],
+ "reach": [
+  {
+   "level": 2,
+   "steel": 400,
+   "oil": 300,
+   "build_s": 90,
+   "wait_min": 0.2,
+   "cum_min": 1.7
+  },
+  {
+   "level": 3,
+   "steel": 900,
+   "oil": 700,
+   "build_s": 240,
+   "wait_min": 0.2,
+   "cum_min": 5.7
+  },
+  {
+   "level": 4,
+   "steel": 2000,
+   "oil": 1600,
+   "build_s": 480,
+   "wait_min": 0.3,
+   "cum_min": 13.8
+  },
+  {
+   "level": 5,
+   "steel": 4200,
+   "oil": 3400,
+   "build_s": 900,
+   "wait_min": 0.5,
+   "cum_min": 29.0
+  },
+  {
+   "level": 6,
+   "steel": 8500,
+   "oil": 7000,
+   "build_s": 1800,
+   "wait_min": 0.8,
+   "cum_min": 59.3
+  },
+  {
+   "level": 7,
+   "steel": 17000,
+   "oil": 14000,
+   "build_s": 3600,
+   "wait_min": 1.3,
+   "cum_min": 119.8
+  },
+  {
+   "level": 8,
+   "steel": 34000,
+   "oil": 28000,
+   "build_s": 7200,
+   "wait_min": 2.2,
+   "cum_min": 240.7
+  },
+  {
+   "level": 9,
+   "steel": 68000,
+   "oil": 56000,
+   "build_s": 14400,
+   "wait_min": 3.8,
+   "cum_min": 482.3
+  },
+  {
+   "level": 10,
+   "steel": 136000,
+   "oil": 112000,
+   "build_s": 28800,
+   "wait_min": 6.7,
+   "cum_min": 965.2
+  }
+ ]
+}
