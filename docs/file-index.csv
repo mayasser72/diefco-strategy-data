@@ -1424,7 +1424,7 @@ data/lang-units.csv,14987,٢٢٧ مفتاح وحدات (٣٤ وصف فاضي ف�
 data/unit-dps-by-level.csv,72672,ضرر/ثانية لكل وحدة لكل مستوى — ١٢ عمود × 1422 صف · dps = damage×clipSize×40÷cycle_frames (٤٠ fps من هيدر الـSWF),شغل المحلل (المستلم 2026-12-17 12:18) + data/units-full.csv,docs/analysis/combat-formula.md,متحلل · sha256=8f9a89444e60e33104c12cc10fe6e3f8cbd9aacf098e9a89f39fd6bff36632f1
 docs/nidaa-plan-v3.4.pdf,1926529,وثيقة التخطيط نسخة ٣٫٤ (النهائية) — ١٢ صفحة · المرجع ٢٨ بيشاور على v3.3,ملف من المحلل (المستلم 2026-12-17 12:24),docs/analysis/DATA-MAP.md · data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,متحلل · sha256=eeee1cf15e0142a0b7b98857e18022af77abd56bccb06eaa25e8fea7baf08cd8
 data/building-reencode-check.csv,1163,مقارنة بكسل ببكسل للـ١١ ملف غير المطابق بالـSHA — ١١/١١ مطابقة (فرق ترميز P مقابل RGBA),art/buildings/ + assets/buildings/buildings/ (نسخة البناء),docs/analysis/building-art-gap.md,متحلل
-data/data-index.csv,25467,الفهرس الآلي الكامل — كل ملف داتا/تحليل في الريبو بنوعه وصفوفه وأعمدته ومصدره,مصادر متعددة,docs/DATA-INDEX.md,متحلل
-docs/DATA-INDEX.md,24122,فهرس الداتا الواحد — «فين الرقم ده؟» + جداول الخام والمشتق والتحليل,data/data-index.csv,docs/analysis/DATA-MAP.md,متحلل
+data/data-index.csv,75719,الفهرس الآلي الكامل — كل ملف نصي/داتا في الريبو (MD/CSV/TSV/JSON) + مجلدات الأصول,git ls-files,docs/DATA-INDEX.md,متحلل
+docs/DATA-INDEX.md,20508,فهرس الداتا الواحد — «فين الرقم ده؟» + كل الجداول والتحليلات والأصول,data/data-index.csv,docs/analysis/DATA-MAP.md,متحلل
 docs/analysis/numbers-ledger.md,8168,سجل الأرقام — كل رقم اتقال ومعه الملف والعمود والأمر والتاريخ,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/verification-log.md,15159,سجل التحقق — القسم ٠ = قاعدة الأصول النهائية (قرار محمد ١٢:٤٥) + حالة رابعة «قرار»,وكيل الجروب (المستلم 2026-12-17 12:50),docs/analysis/numbers-ledger.md,متحلل · sha256=a11a02b1aa70b1c6202148313259f5e43d617a84c0bb32c6bbb343e4955aef21
