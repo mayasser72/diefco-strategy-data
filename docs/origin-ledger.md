@@ -2,13 +2,16 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 36 أصلي · 8 مش متأكدين · 3 من محمد · 2 مش في إيدينا · 12 مننا** (المجموع 61).
+**العدد: 37 أصلي · 8 مش متأكدين · 3 من محمد · 3 مش في إيدينا · 13 مننا** (المجموع 64).
 
 
-> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **الحاجة موجودة في اللعبة بس مش في إيدينا (سيرفر أو ملف بيرجّع ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (36)
+> 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع.
+
+
+## ✅ أصلي — من اللعبة (37)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -37,6 +40,7 @@
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
+| `tower_range_by_level` | مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠) | data/building-stats.csv (181 صف × 8 أعمدة) |
 | `tower_range_is_radius` | مدى البرج نصف قطر من مركز المبنى مش من حرفه | ?_-1il?:5154–5200 — width = range×2 · height = range÷0.707 |
 | `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
 | `unit_direction_count` | the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols | src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447) |
@@ -70,18 +74,20 @@
 | `battle_duration` | مدة المعركة ٣٠٠ ثانية (٥ دقايق) | محمد · رسالة نصية 2026-12-17 13:35 · خاص `160530670` |
 | `pvp_offline_rule` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · رسالة صوتية 2026-12-17 13:35 · جروب `4294969794` |
 
-## 🚫 مش في إيدينا — مش في اللعبة (2)
+## 🚫 مش في إيدينا — مش في اللعبة (3)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `enemy_base_layout` | تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600) | pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة |
 | `mission_content` | محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف | CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة» |
+| `protection_circle_value` | قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين | string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر |
 
-## 🔧 مننا — إضافة (12)
+## 🔧 مننا — إضافة (13)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `defense_mode_unit_movement` | أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا | نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع |
+| `enemy_base_layout_generated` | تخطيط قاعدة العدو اللي هنعمله — بديل عن تخطيط السيرفر غير المتاح | مفيش مصدر أصلي (enemy_base_layout = NOT_AVAILABLE) فالتخطيط ده اختيارنا |
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
 | `our_map_size` | خريطتنا ٢٤×٢٤ تايل × ٦٤ = ١٥٣٦ بكسل — أصغر ٢٫٦× من الأصل في العرض | المقارنة مع map_dimensions — والسرعة اتصححت بالمعايرة بدل ما الخريطة تتكبّر |
@@ -96,4 +102,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (61 صف × ٤ أعمدة).
+**المصدر الخام:** `docs/origin-ledger.csv` (64 صف × ٤ أعمدة).

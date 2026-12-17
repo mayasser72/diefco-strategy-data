@@ -60,3 +60,6 @@ enemy_base_layout,"تخطيط قاعدة العدو سيرفر — مفيش عم
 client_class_coverage,٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب,ORIGINAL,data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq?
 protection_circle,دائرة حماية القاعدة في العميل باسم ordercircle — الفحص والرفض في الكود، والقيمة من السيرفر,ORIGINAL,?_-3Oi?:499 · 501 · 527 · 7356–7362 · 25320–25347 — نداءات _-0fB بـ٣ أرچومنت = صفر
 tower_range_is_radius,مدى البرج نصف قطر من مركز المبنى مش من حرفه,ORIGINAL,?_-1il?:5154–5200 — width = range×2 · height = range÷0.707
+tower_range_by_level,مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠),ORIGINAL,data/building-stats.csv (181 صف × 8 أعمدة)
+enemy_base_layout_generated,تخطيط قاعدة العدو اللي هنعمله — بديل عن تخطيط السيرفر غير المتاح,OUR_ADDITION,مفيش مصدر أصلي (enemy_base_layout = NOT_AVAILABLE) فالتخطيط ده اختيارنا
+protection_circle_value,قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين,NOT_AVAILABLE,string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر
