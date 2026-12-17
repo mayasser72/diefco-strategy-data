@@ -5,6 +5,8 @@
 > **المرجع الأول للنموذج (إزاي اللعبة شغالة وكل حقيقة من فين): `docs/DATA-MAP.md`.**
 > **والمرجع للأرقام (كل رقم ومعاه أمره وتاريخه): `docs/analysis/numbers-ledger.md`.**
 
+**السجل مقسوم لجزئين عشان كل جزء يتحقق منه بالكامل:** **`verification-log.md` = الأساسيات (١→٢٠) · `verification-log-npcdef.md` = الـNPC والنموذج (٢١→٤٤).** **السبب: ملف ٨٤ ألف بايت أكبر من إن أداة التحقق تقراه كله، وملف مش متحقق منه مش ملف.**
+
 **بصمة `DATA-MAP.md` — أي نسخة جاية تتقارن بالأرقام دي:**
 
 | السطور | البايت | sha256 | الكوميت |
@@ -17,7 +19,8 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **878** | **84,034** | `a06202d5e791005a5e284bc0ee92f98b497addffcb158e8e738db261f49e1d23` | أقسام ٢٤–٤٤ · وضعين مش وضع · ملف اللغة متحمّل |
+| `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
+| `docs/verification-log-npcdef.md` | **577** | **57,453** | `da64e9ccafc15b0863cacd3a895cef9a3b4db23ae3c4c820afbd4c4d61b4b113` | **الجزء ٢ — الأقسام ٢١→٤٤:** الـNPC · الموجات · الثوابت · النموذج · ملف اللغة |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
