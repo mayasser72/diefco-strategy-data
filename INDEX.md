@@ -151,3 +151,27 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 - **٥ مباني في `BuildingRes.dat` مالهم فن** على الـCDN.
 - **مصدر `tower_base_*` / `tower_head_*` مش مثبت** — محتاج تأكيد من فكّ الـSWF.
 - **تعارض `resource`**: `resource-list.txt` بيعلّم الـ١٦٥ كلهم `[SRV]`، والتقرير بيقول ١٢٢ سيرفر و٤٣ مضمّن — محتاج تقاطع.
+
+## ملفات محلل الشجرة (٢٠٢٦-١٢-١٧)
+
+١٥ ملف وصلوا من المحلل واترفعوا زي ما هم. كلهم مسجّلين في `docs/file-index.csv`.
+
+| المسار | بايت | إيه هو |
+|---|---|---|
+| `docs/analysis/id-links.md` | 10,933 | مستند الربط: <id> بـ type_id (نسخة مكمّلة) |
+| `data/deps-building-to-building.csv` | 15,085 | تبعيات مبنى→مبنى |
+| `data/deps-research-to-building.csv` | 47,271 | تبعيات بحث→مبنى |
+| `data/unit-sounds.csv` | 3,892 | أصوات الوحدات |
+| `data/units-full.csv` | 101,391 | جدول الوحدات الكامل |
+| `data/unit-type-ids.csv` | 24,849 | معرّفات أنواع الوحدات (١٨٨ صف) |
+| `docs/analysis/asset-map.md` | 3,657 | خريطة الأصول |
+| `docs/analysis/ui-panels.md` | 2,686 | لوحات الواجهة |
+| `data/building-hit-clips.csv` | 1,861 | مقاطع إصابة المباني |
+| `data/asset-symbols.csv` | 23,200 | رموز الأصول |
+| `data/ui-panels.csv` | 56,098 | جدول لوحات الواجهة |
+| `docs/analysis/pve-structure.md` | 3,598 | بنية PvE |
+| `data/pve-missions.csv` | 549,973 | مهام PvE |
+| `data/pve-placements.csv` | 8,330 | توزيعات PvE |
+| `data/pve-army-position.csv` | 147,372 | مواضع جيوش PvE |
+
+**ملاحظة:** `docs/analysis/id-links.md` اترفع بالنسخة المكمّلة (١٠٬٩٣٣ بايت) وبتحل محل النسخة الأولى (٩٬٠٣٥ بايت).

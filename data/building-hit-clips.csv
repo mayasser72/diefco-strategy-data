@@ -1,0 +1,49 @@
+building_id,building_name,character_id,symbol_name,in_buildingData
+1,Metal Factory,1434,building1hit,yes
+2,Oil Pump,1187,building2hit,yes
+3,Metal Storage,1222,building3hit,yes
+4,Oil Storage,1309,building4hit,yes
+5,Mine Factory,1194,building5hit,yes
+6,Power Plant,1427,building6hit,yes
+9,Junkyard,1125,building9hit,yes
+10,Blueprints,1389,building10hit,yes
+11,War Room,1180,building11hit,yes
+12,SPARE,1135,building12hit,yes
+13,Airfield,1385,building13hit,yes
+14,Command Center,1414,building14hit,yes
+17,Wall,1420,building17hit,yes
+18,SPARE,1139,building18hit,yes
+19,Go-Go Bar,1441,building19hit,yes
+20,Mortar Tower,1329,building20hit,yes
+21,Gun Turret,1249,building21hit,yes
+22,Bunker,1201,building22hit,yes
+23,Laser Cannon,1131,building23hit,yes
+24,Light Mine,1206,building24hit,yes
+25,Tesla Coil,1143,building25hit,yes
+26,Academy,1260,building26hit,yes
+28,Radio Tower,1253,building28hit,yes
+29,Barracks,1229,building29hit,yes
+30,War Factory,1320,building30hit,yes
+31,Tech Center,1376,building31hit,yes
+40,Scrap Metal,1443,building40hit,yes
+42,War Room,1242,building42hit,yes
+45,SlaveRoom,1278,building45hit,yes
+46,Group camp,1396,building46hit,yes
+47,Tower of Pisa,1289,building47hit,yes
+48,Eiffel,1378,building48hit,yes
+49,BigBen,1287,building49hit,yes
+50,Liberty,1262,building50hit,yes
+51,RedSquare,1158,building51hit,yes
+52,StateBuilding,1127,building52hit,yes
+53,LaserTower,1322,building53hit,yes
+55,Trap,1311,building55hit,yes
+56,Heroes Center,1153,building56hit,yes
+57,RedSquare,1160,building57hit,yes
+58,StateBuilding,1264,building58hit,yes
+59,War College,1236,building59hit,yes
+60,French Cannon,1271,building60hit,yes
+61,Trap Factory,1285,building61hit,yes
+62,Standstill Trap,1334,building62hit,yes
+64,Arms Center,1173,building64hit,yes
+65,Guild,1448,building65hit,yes
+66,The tree,1445,building66hit,yes
