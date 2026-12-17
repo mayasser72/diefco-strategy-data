@@ -11,9 +11,9 @@ building5_description,5,description,生产可以遍布整个基地的地雷,
 building5_name,5,name,地雷工厂,Mine Factory
 building6_description,6,description,发电厂为基地的所有行动，生产，防御提供源源不断的能量。,
 building6_name,6,name,发电厂,Power Plant
-building7_description,7,description,,
+building7_description,7,description,فاضية في المصدر,
 building7_name,7,name,地雷,MINE
-building8_description,8,description,,
+building8_description,8,description,فاضية في المصدر,
 building8_name,8,name,SPARE,SPARE
 building9_description,9,description,从报废的战车中回收资源,
 building9_name,9,name,战车回收站,Junkyard
@@ -21,19 +21,19 @@ building10_description,10,description,Gives you the ability to quickly modify yo
 building10_name,10,name,Blueprints,Blueprints
 building11_description,11,description,"The War Room is where intelligence data is analyzed post-recon, the hard calls are made and ideal strike locations are determined. Upgrade the War Room to extend your battlefield front, increasing your sphere of influence.",
 building11_name,11,name,间谍卫星,War Room
-building12_description,12,description,,
+building12_description,12,description,فاضية في المصدر,
 building12_name,12,name,SPARE,SPARE
 building13_description,13,description,飞机和直升机均在空指部生产。升级以提升生产速度。,
 building13_name,13,name,空指部,Airfield
 building14_description,14,description,指挥中心是基地中所有活动的核心。升级后可以解锁新的建筑，升级现有建筑，增强防御力量以及提升资源生产速度。,
 building14_name,14,name,指挥中心,Command Center
-building15_description,15,description,,
+building15_description,15,description,فاضية في المصدر,
 building15_name,15,name,SPARE,SPARE
-building16_description,16,description,,
+building16_description,16,description,فاضية في المصدر,
 building16_name,16,name,SPARE,SPARE
 building17_description,17,description,使用沙袋来巩固您的基地，保护主要建筑物并为敌人设置障碍。您可以升级沙袋为混凝土和金属。,
 building17_name,17,name,围墙,Wall
-building18_description,18,description,,
+building18_description,18,description,فاضية في المصدر,
 building18_name,18,name,空位,SPARE
 building19_description,19,description,零散的敌军很容易被作战演习室的诱饵勾引而攻击您的基地。我们利用他们来检验您的防御是否稳固。当您需要停止的时候可以随时让他们撤退。,
 building19_name,19,name,作战演习室,Go-Go Bar
@@ -61,23 +61,23 @@ building30_description,30,description,战车工厂可量产战车单位。升级
 building30_name,30,name,战车工厂,War Factory
 building31_description,31,description,作战实验室研发新型的战车和飞机。升级以研发更高级的战车和飞机。,
 building31_name,31,name,作战实验室,Tech Center
-building32_description,32,description,,
+building32_description,32,description,فاضية في المصدر,
 building32_name,32,name,SPARE,
 building33_description,33,description,Defend your base with the Long Range Strike Tower. Upgraded Towers produce advanced projectiles that unleash hell on enemy terrain. ,
 building33_name,33,name,Long Range Strike,
 building34_description,34,description,The Repair Shop repairs units PLACEHOLDER,
 building34_name,34,name,Repair Shop,
-building35_description,35,description,,
+building35_description,35,description,فاضية في المصدر,
 building35_name,35,name,SPARE,
-building36_description,36,description,,
+building36_description,36,description,فاضية في المصدر,
 building36_name,36,name,SPARE,
-building37_description,37,description,,
+building37_description,37,description,فاضية في المصدر,
 building37_name,37,name,SPARE,
-building38_description,38,description,,
+building38_description,38,description,فاضية في المصدر,
 building38_name,38,name,SPARE,
-building39_description,39,description,,
+building39_description,39,description,فاضية في المصدر,
 building39_name,39,name,SPARE,
-building40_description,40,description,,
+building40_description,40,description,فاضية في المصدر,
 building40_name,40,name,报废汽车,Scrap Metal
 building41_description,41,description,<font color = '#FFCC00'>VIP专享特权</font>，即日起在红警大战VIP生效内可花费勋章进行建造。,
 building41_name,41,name,VIP机枪塔,Yellow_Gnu
