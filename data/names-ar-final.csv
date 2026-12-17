@@ -14,7 +14,7 @@ building7_name,地雷,714,لغم أرضي,internal
 unit7_name,爆破兵,825,مفرقع,internal
 building8_name,SPARE,722,تجنيب,official_2017
 unit8_name,工程师,827,مهندس,official_2017
-building9_name,战车回收站,729,عربة سلة المحذوفات,official_2017
+building9_name,战车回收站,729,ساحة خردة الدبابات,official_2017_corrected
 unit9_name,医生,829,طبيب,official_2017
 building10_name,Blueprints,739,مخططات,internal
 unit10_name,轻型履带车,831,مركبة مجنزرة خفيفة,official_2017
@@ -52,7 +52,7 @@ building26_name,步兵训练营,750,معسكر تدريب المشاة,official_
 unit26_name,雷霆战机,863,مقاتلة الرعد,official_2017
 building27_name,Outpost Command Center,758,مركز قيادة موقع متقدم,internal
 unit27_name,黑鹰战机,865,مقاتلة بلاك هوك,official_2017
-building28_name,无线电接收器,765,جهاز إستقبال,official_2017
+building28_name,无线电接收器,765,جهاز استقبال لاسلكي,official_2017_corrected
 unit28_name,恐怖机器人,867,طائرات بدون طيار,official_2017
 building29_name,兵营,774,ثكنة,official_2017
 unit29_name,虎式攻击机,869,طائرة هجومية نمر,internal
@@ -77,7 +77,7 @@ unit38_name,中国对空特种兵,887,قوات خاصة صينية مضادة ل
 building39_name,SPARE,744,تجنيب,official_2017
 building40_name,报废汽车,752,سيارات خردة,internal
 building41_name,VIP机枪塔,768,برج رشاش VIP,internal
-building42_name,配件中心,766,مركز الملحقات,internal
+building42_name,配件中心,766,مركز الأسلحة,internal
 unit42_name,末日天启坦克,889,دبابة القيامة النهائية,internal
 building43_name,佯攻对地导弹,770,صواريخ أرض-أرض وهمية,internal
 unit43_name,雷神机甲,891,روبوت ثور,internal
