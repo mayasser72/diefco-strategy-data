@@ -17,7 +17,9 @@ agents-batch2-2026-12-17/09-movement-animation.md,MD,—,—,وكيل 9 — ال
 agents-batch2-2026-12-17/10-conflicts-evidence.md,MD,—,—,وكيل 10 — مراجعة التعارضات والأدلة (2026-12-17),,3689
 agents-batch2-2026-12-17/README.md,MD,—,—,تقارير وكلاء Muse العشرة — الدفعة الثانية (قرارات، 2026-12-17),,2527
 animation-analysis-2026-12-16.md,MD,—,—,تحليل الأنيميشن والحركة — نداء الحرب الأصلية (فيسبوك 2012),,16043
+art/,مجلد أصول,256,—,"256 ملف غير نصي · 9,210,401 بايت",,9210401
 art/units/manifest.json,JSON,26,8,AAGun · Challenger · Cobra · Flamethrower · HeavyGunner · Hercules · Humvee · Interceptor,,4262
+audio/,مجلد أصول,340,—,"340 ملف غير نصي · 7,572,109 بايت",,7572109
 audio/sfx-catalog.csv,CSV,337,7,library · sound_id · original_name · file · duration_s · bytes · sha12,,26949
 blocked-screens-2026-12-16.md,MD,—,—,فحص الشاشات المحجوبة في تدقيق الجاهزية — 2026-12-16 ليلًا,,17472
 blocked-web-search-2026-12-16.md,MD,—,—,بحث خارج المحلي عن فريمات الحسم الباقية — 2026-12-16 ليلًا,,6885
@@ -53,6 +55,7 @@ data/building-names.csv,CSV,66,6,id · name_en · name_zh · translation_ar_ours
 data/building-reencode-check.csv,CSV,11,11,building · file · w · h · repo_bytes · site_bytes · repo_mode · site_mode · pixels_equal · sha256_repo,,1163
 data/building-sprite-status.csv,CSV,66,5,id · name_en · spritePath · source · httpStatus,,3809
 data/building_data.json,JSON,66,8,1 · 2 · 3 · 4 · 5 · 6 · 7 · 8,,122544
+data/class-coverage.csv,CSV,583,5,package · classes · decompiled · missing · pct,,12891
 data/data-index.csv,CSV,103,8,path · kind · rows · cols · source · used_by · status · note,,25467
 data/deps-building-to-building.csv,CSV,548,7,building_id · building_name · level · requires_type · requires_count · requires_level · requires_name,,15085
 data/deps-research-to-building.csv,CSV,940,11,techId · level · name · techCenterLevel · userLevel · costHonor · costCredit · arg1 · arg2 · fightPoint,,47271
@@ -182,10 +185,14 @@ defenses/twin-cannon-tower.md,MD,—,—,برج مدفعية مزدوج الما
 defenses/wall-sandbags.md,MD,—,—,السور / أكياس الرمل,,3320
 deploy-linking-2-2026-12-16.md,MD,—,—,بحث ربط الوحدات الـ14 في الفيديوهات الجديدة — «نداء الحرب» الأصلية (فيسبوك 2012 فقط),,19392
 deploy-linking-2026-12-16.md,MD,—,—,ربط الوحدات من لحظات النشر المعزولة — «نداء الحرب» الأصلية (فيسبوك 2012 فقط),,12331
+design/,مجلد أصول,1,—,"1 ملف غير نصي · 114,292 بايت",,114292
+docs/,مجلد أصول,13,—,"13 ملف غير نصي · 5,079,408 بايت",,5079408
 docs/DATA-INDEX.md,MD,—,—,DATA-INDEX — فهرس الداتا الواحد,,24122
+docs/DATA-MAP.md,MD,—,—,DATA-MAP — خريطة الداتا الكاملة,,18882
 docs/README.md,MD,—,—,docs — التوثيق والمراجع,,1850
-docs/analysis/DATA-MAP.md,MD,—,—,DATA-MAP — خريطة الداتا الكاملة,,8796
+docs/analysis/DATA-MAP.md,MD,—,—,DATA-MAP — انتقل,,277
 docs/analysis/README.md,MD,—,—,تحليل كود اللعبة — الفهرس,,4785
+docs/analysis/ai-and-waves.md,MD,—,—,خريطة الكلاسات · الذكاء الاصطناعي · الموجات,,13042
 docs/analysis/asset-map.md,MD,—,—,خريطة الأصول: كل مفتاح مرئي/مسموع في العميل,,4491
 docs/analysis/building-art-gap.md,MD,—,—,الفن مقابل الداتا — إيه الناقص (٢٠٢٦-١٢-١٧ · نسخة مصحّحة),,9430
 docs/analysis/building-damage-audit.md,MD,—,—,تدقيق الحزمة — مبنى ضد نسخته المتضررة (الجولة الأولى ٢٠٢٦-١٢-١٧),,2496
@@ -193,6 +200,7 @@ docs/analysis/building-footprint.md,MD,—,—,مقاس الأرض (footprint) �
 docs/analysis/combat-formula.md,MD,—,—,معادلة الضرر — من كود اللعبة نفسه (pcode),,6473
 docs/analysis/combat-model.md,MD,—,—,معادلات القتال: جدول الضرر ضد التدريع موجود — في عمود واحد,,5874
 docs/analysis/foreign-keys.md,MD,—,—,خريطة المفاتيح الأجنبية (من الجداول نفسها، قيمة بقيمة),,7256
+docs/analysis/game-states.md,MD,—,—,حالات اللعبة (GLOBAL._mode) — سقالة سير اللعب,,3832
 docs/analysis/game-tree.md,MD,—,—,تحليل شجرة اللعبة من كود client.swf,,24168
 docs/analysis/heroes.md,MD,—,—,الأبطال: الـ42 وحدة اللي مش في أي جدول جيش — فين بتظهر,,4470
 docs/analysis/id-links.md,MD,—,—,ربط المعرّفات: `<id>` ↔ `type_id` (أصوات · صور · طلق),,10933
@@ -272,6 +280,7 @@ mechanics/unit-classes.md,MD,—,—,فئات الوحدات | Unit Classes,,175
 mechanics/upgrade-development.md,MD,—,—,الترقية والتطوير — ميكانيكا تنفيذية (نداء الحرب الأصلية، فيسبوك 2012),,8367
 mechanics/upgrade.md,MD,—,—,الترقية | Upgrade,,1180
 mechanics/victory-defeat.md,MD,—,—,شرط النصر والهزيمة — ميكانيكا تنفيذية (نداء الحرب الأصلية، فيسبوك 2012),,5671
+media/,مجلد أصول,107,—,"107 ملف غير نصي · 41,048,029 بايت",,41048029
 media/frames/FRAMES-INDEX.md,MD,—,—,فهرس الفريمات الموحد — نداء الحرب الأصلية,,1272833
 media/frames/cards/report.md,MD,—,—,تجربة سحب فريمات كروت الوحدات بدقة أصلية + تكديس — 2026-12-16,,4544
 media/frames/index.md,MD,—,—,فريمات نداء الحرب (نسخة فيسبوك 2012) — فهرس الاستخراج,,8387
@@ -283,6 +292,7 @@ new-videos-analysis-2026-12-16.md,MD,—,—,تحليل الفيديوهات غ�
 procedures/youtube-panel-extraction.md,MD,—,—,طريقة استخراج بانلز اللعب من فيديوهات يوتيوب,,4397
 readiness-recount-2026-12-16.md,MD,—,—,إعادة عدّ جاهزية التنفيذ بعد فتح المحجوب — 2026-12-16 ليلًا,,28393
 readiness-recount2-2026-12-16.md,MD,—,—,إعادة عدّ الجاهزية بالمقام المصحح بعد المحجوب الـ28 — 2026-12-16 ليلًا,,10140
+research/,مجلد أصول,188,—,"188 ملف غير نصي · 14,175,958 بايت",,14175958
 research/Defense-AR.md,MD,—,—,مراجعة القوائم والدفاعات,,3061
 research/Evidence-AR.md,MD,—,—,نداء الحرب | مراجعة التقدم وشروط الفتح,,4465
 research/Infantry-AR.md,MD,—,—,سجل المشاة في نسخة فيسبوك,,2745
@@ -424,6 +434,7 @@ research/waves/README.md,MD,—,—,Waves,,661
 research/waves/waves-source.json,JSON,8,8,meta · sources · events · air_by_wave · timing · conflicts · gaps · method_note,,48671
 resource-card-analysis-2026-12-16.md,MD,—,—,بطاقة اللاعب والموارد وشريط «لتر» البرتقالي — تحليل بالقياس (2026-12-16),,10082
 review-instinct-json-2026-12-16.md,MD,—,—,مراجعة ملفات Instinct الثلاثة JSON — 2026-12-16 ليلًا,,9201
+source/,مجلد أصول,7,—,"7 ملف غير نصي · 14,295,281 بايت",,14295281
 sources-index-2026-12-16.md,MD,—,—,فهرس المصادر والفيديوهات — نداء الحرب الأصلية (فيسبوك 2012),,49033
 sources.md,MD,—,—,المصادر,,21653
 spy-shop-scan-2026-12-16.md,MD,—,—,مسح قمر التجسس وتبويبي المتجر (النفط/القاعدة) — 2026-12-16,,13748
@@ -507,10 +518,3 @@ units/vehicles/wheeled-cannon-vehicle-card.md,MD,—,—,مركبة بعجلات
 unlock-conditions-2026-12-16.md,MD,—,—,شروط فتح الكروت والمباني والمستويات — «نداء الحرب» الأصلية (فيسبوك 2012),,29411
 web-videos-deep-2026-12-16.md,MD,—,—,فحص دقيق لفيديوهات الويب الجديدة — 2026-12-16 ليلًا,,11181
 web-videos-search-2026-12-16.md,MD,—,—,بحث خارج المحلي عن فيديوهات نشر/قاعدة جديدة — 2026-12-16 ليلًا,,6901
-art/,مجلد أصول,256,—,"256 ملف غير نصي · 9,210,401 بايت",,9210401
-audio/,مجلد أصول,340,—,"340 ملف غير نصي · 7,572,109 بايت",,7572109
-design/,مجلد أصول,1,—,"1 ملف غير نصي · 114,292 بايت",,114292
-docs/,مجلد أصول,13,—,"13 ملف غير نصي · 5,079,408 بايت",,5079408
-media/,مجلد أصول,107,—,"107 ملف غير نصي · 41,048,029 بايت",,41048029
-research/,مجلد أصول,188,—,"188 ملف غير نصي · 14,175,958 بايت",,14175958
-source/,مجلد أصول,7,—,"7 ملف غير نصي · 14,295,281 بايت",,14295281
