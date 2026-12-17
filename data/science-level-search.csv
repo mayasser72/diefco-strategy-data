@@ -1,0 +1,13 @@
+field,name_in_client_code,in_any_swf_table,values_in_client,note
+recruitlandlevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+recruitairlevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+attacklandlevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+extrahonorlevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+exttimelevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+redtimelevel,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+extres,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+redres,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+addbuildhp,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+addgunattack,yes,no,no,اسم الحقل موجود في رسالة بروتوكول (Vaha.as) بس القيمة بتيجي من السيرفر
+addmissileatk,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
+minewarfare,no,no,no,اسم الحقل مش موجود في أي كود أو جدول عندنا
