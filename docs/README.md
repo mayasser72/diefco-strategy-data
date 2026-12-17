@@ -36,6 +36,10 @@
 | `evidence/map-dimensions-and-retreat-button.txt` | **265** | **8,177** | `d9562d2e820632ec3954397d0e74a9c9aabf6a631024bb5c3482d5cc2b525085` | مفيش تايلات · ٤٠٠٠×٢٣٢٠ · زر الانسحاب type=4 |
 | `docs/analysis/missions-and-army-tables.md` | **90** | **5,209** | `24c59152d5825764bc14ba8a0bbfd4283bd0ea4d3a16c7b4e4aa5f70f1fd2f23` | المهمات (غير متاحة) + جداول جيش العدو |
 | `evidence/drone-pass-4tp.txt` | **228** | **7,370** | `db9a31b51f3e8aedee57ecaed005f89729833e2017777dba4c706fe9bda9fc91` | `_-4TP()` توزيع الطائرات — أقرب مبنى · ٤ هرتز |
+| `docs/analysis/protection-circle.md` | **79** | **4,432** | `a5330d19f1d8441954c07a73eaa80f95bcd728a6200e339066c0a10e7b7e67e8` | دائرة الحماية ordercircle + فحص بايت ABC |
+| `evidence/protection-circle-and-tower-range.txt` | **142** | **5,300** | `9bc9f9f86931ab90290ff132fd9987c430592937646e4f1289b9a4ee7c364f0c` | ordercircle · مدى نصف قطر · مستويات |
+| `evidence/activitydata-6ga-11z.txt` | **127** | **4,091** | `c3e669bd0e40b6060607a84d20e587730066c2c3c57d6ad174241df331255885` | `_-6Ga` أفضل نتيجة · `_-11Z` محاولات متبقية |
+| `evidence/class-coverage-and-enemy-base.txt` | **61** | **4,674** | `7b9a7294eea1da95ea30e7e49e44790e618487473852d5c2bde1f02ded081182` | ٣١٨٣/٤٤٣٦ · قاعدة العدو نقطة واحدة |
 | `data/lang/zh_CN_2026102901.txt` | **١٠٬١٣٤ مفتاح** | **1,113,051** | `078bfe85c84d6abdcd34aa9dbebd4abe204d9503d69f21f02382d23bc047f78f` | ملف اللغة الكامل من `redwar-cdn.sincetimes.com` — هو اللي حسم النموذج (§٤٤) |
 | `docs/analysis/tick-and-time-scale.md` | **160** | **11,264** | `058e8a9fcc3ec0d82ea258fa1259371d08f21f71bd545e740c03c6085ab1683a` | محرّك الزمن: ٤٠ fps · Tick ٢٥ms · معدلات ٤٠/١٠/٤ |
 
