@@ -1,5 +1,17 @@
 # تحليل شجرة اللعبة من كود client.swf
 
+## مسارات المصدر والمخرج
+
+| البند | المسار |
+|---|---|
+| الملف الخام اللي اشتغلت عليه | `source/client.swf` (12,120,873 بايت · CWS/zlib · SWF v11) |
+| ملفات مساندة | `source/config.xml` · `source/dll.xml` |
+| الجداول المستخرجة | `data/swf-tables/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس بايتات الـSWF: هيدر 4 بايت + GBK + tabs) |
+| نسخة UTF-8 | `data/swf-tables-utf8/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس المحتوى بترميز UTF-8) |
+| المخرج | `docs/analysis/game-tree.md` |
+| الأمر/السكربت | `docs/analysis/scripts/README.md` (FFDec: `-dumpAS3` و`-export binaryData` + Python لتحليل الـABC والجداول) |
+| ملفات اتولدت من التحليل ده | `docs/analysis/classes-tree.txt` · `tables-schema.md` · `building-deps.txt` · `resource-list.txt` · `docs/column-mapping.md` · `docs/diff-vs-swf.md` · `docs/spare-rows.md` · `docs/defenses-sources.md` · `docs/server-tables.md` |
+
 **المصدر:** `client.swf` (12,120,873 بايت · CWS/zlib · SWF v11 · 21,120,610 بايت بعد فك الضغط · 5,659 tag · إطار واحد fps=40).
 **الملفات المساندة:** `dll.xml` (385 لوحة UI) · `config.xml` (app name="Thor" platform="[qzoneuu]" version="2.1.8").
 **قاعدة العمل:** كل رقم/اسم تحت ده مأخوذ من الملف نفسه، والمسار مكتوب جنبه. أي حاجة مش مثبتة من الكود مكتوب عليها «مش واضح من الكود» وليه.
@@ -172,10 +184,11 @@ Drone (type 0) → Worker (1) → Rifleman (2, group 1, storage 10)
 
 ### 3-ب) جداول/موديولات بتُطلب من السيرفر (مش في الـSWF)
 
-`config.xml` → `<url name="resource">` فيه **165 مدخل** بصيغة `name:version`، وده سجل الجداول اللي العميل بيطلبها من `storageURL`. **منهم 43 بس مضمّنين في الـSWF** (اللي فوق)؛ الباقي بييجي من الشبكة.
-قايمة الـ165 كاملة مع علامة `[SWF]` / `[SRV]` لكل واحد: **`resource_list.txt`**.
+`config.xml` → `<url name="resource">` فيه **165 مدخل** بصيغة `name:version`، وده سجل الموديولات/الجداول اللي العميل بيطلبها من `storageURL`.
+**تصحيح:** فحص الأسماء واحد واحد لقى **صفر تقاطع** بين الـ165 والـ43 جدول المضمّنين — المجموعتين منفصلتين (43 محلي + 165 من الشبكة = 208 اسم). مفيش أي جدول من الـ165 جوه الـSWF.
+قايمة الـ165 كاملة: **`resource_list.txt`**.
 
-أمثلة من اللي **[SRV] فقط** (دي اللي لسه مش عندنا): `activeList:2026080401, admiral:2014090201, boss:2013040101, BossStage:2023033001, blackMarket:2024031201, bigRebate:2022120601, vip:2016112201, vipAward:2022102101, words:2013062501, xiangou:2016040502, youli:2013121703, …` (122 مدخل).
+أمثلة (كلها من الشبكة، مش عندنا): `activeList:2026080401, admiral:2014090201, boss:2013040101, BossStage:2023033001, blackMarket:2024031201, bigRebate:2022120601, vip:2016112201, vipAward:2022102101, words:2013062501, xiangou:2016040502, youli:2013121703, …` (**165 مدخل**).
 **مش واضح من الكود** شكل أي واحد منهم (XML؟ TSV؟) — العميل بيقراه وقت التشغيل من الشبكة، ومفيش نسخة منه في الـSWF.
 
 **دليل من الـABC إن الكود بيستخدم الجداول بالاسم ده:** في constant pool الـABC (75,765 نص) موجودة النصوص `buildingData` · `_buildingData` · `armyData` · `_armyData` · `armyDataList` · `techData` · `skillInfo` · `buildingData_zh_CN` · `armyData_zh_CN` · `npcDefBase` · `npcDefArmy` · وأسماء الـ43 جدول بصيغة `RedWar_<name>_zh_CN`، ومعاها `getDefinitionByName` — يعني التحميل بيتم بالاسم من الـSymbolClass مش بمسار ملف.

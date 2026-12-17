@@ -1,5 +1,15 @@
 # مطابقة الأعمدة: شغلنا مقابل جداول client.swf
 
+## مسارات المصدر والمخرج
+
+| البند | المسار |
+|---|---|
+| الملف الخام اللي اشتغلت عليه | `data/swf-tables-utf8/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس المحتوى بترميز UTF-8) |
+| داتا المقارنة (شغلنا) | وصلتني كمرفقات: `building_levels-9e84d4bb.csv` · `units-eee5124b.csv` · `units_levels-6995dd8b.csv` · `defenses-19242746.csv` — **مساراتها في الريبو مش موجودة/مش متأكدة** |
+| المخرج | `docs/column-mapping.md` |
+| الأمر/السكربت | `docs/analysis/scripts/compare_columns.py` + `docs/analysis/scripts/README.md` |
+| ملفات اتولدت من التحليل ده | `docs/diff-vs-swf.md` (نِسَب التطابق وأرقام الفروق) |
+
 المقارنة **قيمة بقيمة** على كل صف، مش بالاسم. نسبة التطابق = عدد الخلايا المتطابقة ÷ عدد الصفوف. الأعمدة اللي مالهاش مصدر مكتوب عليها «من عندنا».
 
 ## building_levels.csv ↔ RedWar_buildingData_zh_CN (0 صف)

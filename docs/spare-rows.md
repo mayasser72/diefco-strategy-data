@@ -1,5 +1,14 @@
 # صفوف SPARE / الفاضية في RedWar_buildingData_zh_CN
 
+## مسارات المصدر والمخرج
+
+| البند | المسار |
+|---|---|
+| الملف الخام اللي اشتغلت عليه | `data/swf-tables/RedWar_buildingData_zh_CN.tsv` |
+| المخرج | `docs/spare-rows.md` |
+| الأمر/السكربت | `docs/analysis/scripts/compare_columns.py` (نفس قارئ الجدول) · الخطوات في `docs/analysis/scripts/README.md` |
+| ملفات اتولدت من التحليل ده | `docs/analysis/building-deps.txt` (66 سطر · كل المباني بليفلها الأول) |
+
 المصدر: `buildingData` (DefineBinaryData id=5193). الأعمدة: id, name, type, size, tutstage, group, order, costs.
 
 | id | name | type | size | tutstage | group | order | costs |

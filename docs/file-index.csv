@@ -2,7 +2,7 @@ path,bytes,what,raw_source,analyzed_in,status
 ANALYSIS-BATCH-2026-12-16.md,106109,ملف في الريبو,شغل المشروع,—,متحلل
 ANALYSIS-BATCH-2026-12-17.md,7480,ملف في الريبو,شغل المشروع,—,متحلل
 ANALYSIS-TEMPLATE.md,7184,ملف في الريبو,شغل المشروع,—,متحلل
-INDEX.md,11847,ملف في الريبو,شغل المشروع,—,متحلل
+INDEX.md,14767,ملف في الريبو,شغل المشروع,—,متحلل
 README.md,5538,ملف في الريبو,شغل المشروع,—,متحلل
 _index.md,3419,ملف في الريبو,شغل المشروع,—,متحلل
 agents-batch2-2026-12-17/01-top-bar-ui.md,3413,ملف في الريبو,شغل المشروع,—,متحلل
@@ -258,343 +258,343 @@ audio/bgm_PVE.mp3,397608,موسيقى/تراك خام,CDN + بيلد المشر�
 audio/bgm_PVP.mp3,591123,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
 audio/build_loop.wav,88244,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
 audio/build_ready.wav,44144,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
-audio/sfx/attack_bullet_single.mp3,1664,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_bullet_spray.mp3,1976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_flame.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_flameend.mp3,3744,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit1.mp3,2912,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit10.mp3,2184,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit11.mp3,1976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit12.mp3,2080,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit2.mp3,2600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit3.mp3,2184,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit7.mp3,2808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit8.mp3,3016,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_hit9.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_laser_charge.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_laser_fire.mp3,4264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missile.mp3,3224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_1.mp3,6344,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_2.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_3.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_4.mp3,5096,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_5.mp3,4576,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_missilehit_6.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_mortar.mp3,1456,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_rifle.mp3,2808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_rifle2.mp3,2600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_rifle3.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_shell_1.mp3,1352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_shell_2.mp3,936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_shell_3.mp3,1352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_shell_4.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_shell_5.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_sniper.mp3,3328,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_sniper2.mp3,2912,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/attack_tankshell1.mp3,2704,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/bunker_enter.mp3,1768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/bunker_exit.mp3,1768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/bunkerdoor_close.mp3,3536,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/bunkerdoor_open.mp3,3952,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/music_GOGO.mp3,30290,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/music_base_1.mp3,444851,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/music_base_2.mp3,189150,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/music_base_3.mp3,629029,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/music_base_4.mp3,211770,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/scrap_unit.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/scrap_unit_short.mp3,8840,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_beep.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc1.mp3,8008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc2.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc3.mp3,3120,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc4.mp3,3536,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc5.mp3,3224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc6.mp3,3432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_cc7.mp3,14248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/tut_text.mp3,728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_click.mp3,936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_close.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_drone.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_drone_2.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_drone_move.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_error.mp3,1664,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_open.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_over.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_promotion_drumroll.mp3,4160,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_attackersapproaching.mp3,31008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_attackersapproaching.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_attackersspotted.mp3,26829,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_attackersspotted.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_constructioncomplete.mp3,32680,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_constructioncomplete.wav.mp3,14560,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_credits.mp3,29337,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_credits.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_diamonds.mp3,40204,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_diamonds.wav.mp3,21008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_iloveyou.mp3,21813,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_iloveyou.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_missedyou1.mp3,29337,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_missedyou1.wav.mp3,12272,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_notenoughmetal.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_notenoughoil.mp3,26829,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_notenoughoil.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_notenoughroom.mp3,23067,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_notenoughroom.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_overdrivedisabled.mp3,31844,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_overdrivedisabled.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_overdriveenabled.mp3,32680,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_overdriveenabled.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_powercritical.mp3,30173,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_powercritical.wav.mp3,13520,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_powerlow.mp3,25575,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_powerlow.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise1.mp3,33934,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise1.wav.mp3,17264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise2.mp3,25157,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise2.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise3.mp3,25575,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_praise3.wav.mp3,15392,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_underattack.mp3,23903,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_underattack.wav.mp3,11024,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_upgradecomplete.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_welcomeback.mp3,23903,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_voice_welcomeback.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_warning1.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_warning2.mp3,4472,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_warning3.mp3,624,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_worker1.mp3,31271,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_worker2.mp3,23338,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_worker3.mp3,37959,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/ui_worker4.mp3,26672,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_1.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_10.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_11.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_12.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_13.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_2.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_3.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_4.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_5.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_6.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_7.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_8.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_11_9.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_1.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_10.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_2.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_3.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_4.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_5.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_6.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_7.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_8.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_12_9.wav.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_10.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_11.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_2.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_3.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_4.wav.mp3,11856,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_5.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_6.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_13_9.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_1.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_2.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_3.wav.mp3,4784,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_4.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_5.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_6.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_7.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_14_8.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_2.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_3.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_4.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_5.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_6.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_7.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_8.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_15_9.wav.mp3,5824,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_1.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_10.wav.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_11.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_2.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_3.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_4.wav.mp3,12896,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_5.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_6.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_7.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_8.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_16_9.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_1.wav.mp3,19552,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_10.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_11.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_2.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_3.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_4.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_5.wav.mp3,13312,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_6.wav.mp3,14976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_7.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_8.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_17_9.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_1.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_2.wav.mp3,14768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_3.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_4.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_5.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_6.wav.mp3,5824,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_7.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_18_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_2.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_3.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_4.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_5.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_6.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_7.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_8.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_19_9.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_2.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_3.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_4.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_5.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_6.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_7.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_20_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_1.wav.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_10.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_2.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_3.wav.mp3,17472,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_4.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_5.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_6.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_8.wav.mp3,6448,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_21_9.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_2.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_3.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_4.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_5.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_6.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_7.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_24_9.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_1.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_2.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_3.wav.mp3,16224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_4.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_5.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_6.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_8.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_25_9.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_1.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_10.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_11.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_2.wav.mp3,12272,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_3.wav.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_4.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_5.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_6.wav.mp3,15808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_7.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_8.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_26_9.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_1.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_10.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_11.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_2.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_3.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_4.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_5.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_6.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_7.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_8.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_27_9.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_28_1.wav.mp3,27248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_28_2.wav.mp3,20176,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_28_3.wav.mp3,21632,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_28_4.wav.mp3,15392,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_28_5.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_10.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_2.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_3.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_4.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_5.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_6.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_7.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_8.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_2_9.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_1.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_2.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_3.wav.mp3,23088,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_4.wav.mp3,14708,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_5.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_3_6.wav.mp3,13312,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_1.wav.mp3,12896,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_10.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_11.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_2.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_3.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_4.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_5.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_6.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_7.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_8.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_4_9.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_1.wav.mp3,29952,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_2.wav.mp3,19344,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_3.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_4.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_5.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_6.wav.mp3,24752,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_5_7.wav.mp3,16848,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_1.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_10.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_11.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_12.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_2.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_3.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_4.wav.mp3,22048,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_5.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_6.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_7.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_8.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_6_9.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_7_2.wav.mp3,23088,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_7_3.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_7_4.wav.mp3,19968,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_7_5.wav.mp3,11024,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_7_6.wav.mp3,17056,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_1.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_2.wav.mp3,17264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_3.wav.mp3,19136,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_4.wav.mp3,21008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_5.wav.mp3,16848,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_8_6.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_1.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_10.wav.mp3,4368,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_11.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_2.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_3.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_4.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_5.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_6.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_7.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_8.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_9_9.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_buggy.mp3,24128,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_chopper1.mp3,38064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_chopper2.mp3,24752,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_humvee.mp3,27248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_jet.mp3,25584,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_tank1.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_tank2.mp3,25584,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
-audio/sfx/units_move_tank3.mp3,24336,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_bullet_single.mp3,1664,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_bullet_spray.mp3,1976,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_flame.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_flameend.mp3,3744,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit1.mp3,2912,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit10.mp3,2184,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit11.mp3,1976,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit12.mp3,2080,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit2.mp3,2600,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit3.mp3,2184,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit7.mp3,2808,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit8.mp3,3016,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit9.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_laser_charge.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_laser_fire.mp3,4264,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missile.mp3,3224,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_1.mp3,6344,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_2.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_3.mp3,5616,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_4.mp3,5096,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_5.mp3,4576,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_6.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_mortar.mp3,1456,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle.mp3,2808,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle2.mp3,2600,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle3.mp3,2496,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_1.mp3,1352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_2.mp3,936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_3.mp3,1352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_4.mp3,1248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_5.mp3,1248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_sniper.mp3,3328,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_sniper2.mp3,2912,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_tankshell1.mp3,2704,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunker_enter.mp3,1768,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunker_exit.mp3,1768,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunkerdoor_close.mp3,3536,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunkerdoor_open.mp3,3952,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_GOGO.mp3,30290,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_1.mp3,444851,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_2.mp3,189150,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_3.mp3,629029,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_4.mp3,211770,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/scrap_unit.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/scrap_unit_short.mp3,8840,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_beep.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc1.mp3,8008,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc2.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc3.mp3,3120,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc4.mp3,3536,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc5.mp3,3224,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc6.mp3,3432,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc7.mp3,14248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_text.mp3,728,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_click.mp3,936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_close.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone_2.mp3,2288,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone_move.mp3,5616,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_error.mp3,1664,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_open.mp3,2496,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_over.mp3,1248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_promotion_drumroll.mp3,4160,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersapproaching.mp3,31008,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersapproaching.wav.mp3,14352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersspotted.mp3,26829,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersspotted.wav.mp3,13936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_constructioncomplete.mp3,32680,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_constructioncomplete.wav.mp3,14560,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_credits.mp3,29337,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_credits.wav.mp3,12064,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_diamonds.mp3,40204,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_diamonds.wav.mp3,21008,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_iloveyou.mp3,21813,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_iloveyou.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_missedyou1.mp3,29337,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_missedyou1.wav.mp3,12272,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughmetal.wav.mp3,9984,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughoil.mp3,26829,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughoil.wav.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughroom.mp3,23067,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughroom.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdrivedisabled.mp3,31844,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdrivedisabled.wav.mp3,14352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdriveenabled.mp3,32680,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdriveenabled.wav.mp3,14144,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powercritical.mp3,30173,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powercritical.wav.mp3,13520,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powerlow.mp3,25575,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powerlow.wav.mp3,13936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise1.mp3,33934,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise1.wav.mp3,17264,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise2.mp3,25157,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise2.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise3.mp3,25575,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise3.wav.mp3,15392,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_underattack.mp3,23903,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_underattack.wav.mp3,11024,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_upgradecomplete.wav.mp3,12064,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_welcomeback.mp3,23903,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_welcomeback.wav.mp3,13936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning1.mp3,2496,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning2.mp3,4472,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning3.mp3,624,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker1.mp3,31271,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker2.mp3,23338,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker3.mp3,37959,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker4.mp3,26672,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_1.wav.mp3,10192,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_10.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_11.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_12.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_13.wav.mp3,9568,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_2.wav.mp3,10192,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_3.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_4.wav.mp3,10400,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_5.wav.mp3,11440,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_6.wav.mp3,9984,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_7.wav.mp3,10816,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_8.wav.mp3,16432,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_9.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_1.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_10.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_2.wav.mp3,10816,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_3.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_4.wav.mp3,8112,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_5.wav.mp3,8944,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_6.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_7.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_8.wav.mp3,5200,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_9.wav.mp3,5616,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_1.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_10.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_11.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_2.wav.mp3,15600,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_3.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_4.wav.mp3,11856,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_5.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_6.wav.mp3,6240,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_7.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_8.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_9.wav.mp3,6032,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_1.wav.mp3,9568,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_2.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_3.wav.mp3,4784,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_4.wav.mp3,6240,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_5.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_6.wav.mp3,6240,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_7.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_8.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_1.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_2.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_3.wav.mp3,13104,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_4.wav.mp3,13728,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_5.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_6.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_7.wav.mp3,4992,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_8.wav.mp3,5200,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_9.wav.mp3,5824,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_1.wav.mp3,15600,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_10.wav.mp3,5616,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_11.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_2.wav.mp3,8944,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_3.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_4.wav.mp3,12896,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_5.wav.mp3,9360,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_6.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_7.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_8.wav.mp3,9152,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_9.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_1.wav.mp3,19552,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_10.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_11.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_2.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_3.wav.mp3,9984,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_4.wav.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_5.wav.mp3,13312,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_6.wav.mp3,14976,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_7.wav.mp3,6032,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_8.wav.mp3,7072,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_9.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_1.wav.mp3,16432,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_2.wav.mp3,14768,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_3.wav.mp3,10816,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_4.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_5.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_6.wav.mp3,5824,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_7.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_8.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_1.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_2.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_3.wav.mp3,11232,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_4.wav.mp3,9984,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_5.wav.mp3,9776,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_6.wav.mp3,9152,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_7.wav.mp3,8112,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_8.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_9.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_1.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_2.wav.mp3,12064,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_3.wav.mp3,7072,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_4.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_5.wav.mp3,8736,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_6.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_7.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_8.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_1.wav.mp3,18720,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_10.wav.mp3,9984,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_2.wav.mp3,13104,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_3.wav.mp3,17472,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_4.wav.mp3,14144,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_5.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_6.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_7.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_8.wav.mp3,6448,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_9.wav.mp3,7072,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_1.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_2.wav.mp3,10816,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_3.wav.mp3,9776,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_4.wav.mp3,9776,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_5.wav.mp3,6240,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_6.wav.mp3,8112,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_7.wav.mp3,7488,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_8.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_9.wav.mp3,8736,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_1.wav.mp3,15600,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_2.wav.mp3,8736,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_3.wav.mp3,16224,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_4.wav.mp3,12064,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_5.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_6.wav.mp3,9568,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_7.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_8.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_9.wav.mp3,9360,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_1.wav.mp3,13728,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_10.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_11.wav.mp3,11440,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_2.wav.mp3,12272,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_3.wav.mp3,18720,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_4.wav.mp3,11648,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_5.wav.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_6.wav.mp3,15808,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_7.wav.mp3,7072,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_8.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_9.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_1.wav.mp3,4992,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_10.wav.mp3,6240,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_11.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_2.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_3.wav.mp3,8736,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_4.wav.mp3,10400,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_5.wav.mp3,6656,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_6.wav.mp3,8736,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_7.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_8.wav.mp3,9152,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_9.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_1.wav.mp3,27248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_2.wav.mp3,20176,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_3.wav.mp3,21632,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_4.wav.mp3,15392,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_5.wav.mp3,16640,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_1.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_10.wav.mp3,8112,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_2.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_3.wav.mp3,11440,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_4.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_5.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_6.wav.mp3,10192,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_7.wav.mp3,9152,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_8.wav.mp3,6864,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_9.wav.mp3,8944,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_1.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_2.wav.mp3,14352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_3.wav.mp3,23088,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_4.wav.mp3,14708,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_5.wav.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_6.wav.mp3,13312,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_1.wav.mp3,12896,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_10.wav.mp3,8320,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_11.wav.mp3,8528,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_2.wav.mp3,12688,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_3.wav.mp3,9360,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_4.wav.mp3,13104,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_5.wav.mp3,7280,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_6.wav.mp3,11232,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_7.wav.mp3,7904,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_8.wav.mp3,9776,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_9.wav.mp3,4992,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_1.wav.mp3,29952,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_2.wav.mp3,19344,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_3.wav.mp3,16432,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_4.wav.mp3,14144,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_5.wav.mp3,16432,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_6.wav.mp3,24752,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_7.wav.mp3,16848,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_1.wav.mp3,16640,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_10.wav.mp3,10400,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_11.wav.mp3,10816,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_12.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_2.wav.mp3,13936,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_3.wav.mp3,14352,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_4.wav.mp3,22048,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_5.wav.mp3,14144,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_6.wav.mp3,7696,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_7.wav.mp3,6032,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_8.wav.mp3,11232,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_9.wav.mp3,11232,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_2.wav.mp3,23088,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_3.wav.mp3,16640,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_4.wav.mp3,19968,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_5.wav.mp3,11024,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_6.wav.mp3,17056,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_1.wav.mp3,16640,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_2.wav.mp3,17264,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_3.wav.mp3,19136,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_4.wav.mp3,21008,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_5.wav.mp3,16848,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_6.wav.mp3,11440,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_1.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_10.wav.mp3,4368,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_11.wav.mp3,5200,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_2.wav.mp3,6032,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_3.wav.mp3,10608,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_4.wav.mp3,9360,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_5.wav.mp3,13728,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_6.wav.mp3,7072,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_7.wav.mp3,5200,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_8.wav.mp3,6032,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_9.wav.mp3,5408,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_buggy.mp3,24128,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_chopper1.mp3,38064,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_chopper2.mp3,24752,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_humvee.mp3,27248,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_jet.mp3,25584,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank1.mp3,18720,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank2.mp3,25584,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank3.mp3,24336,صوت لعبة (mp3),CDN sounds/*.v13.swf,INDEX.md (الصوت),خام
 blocked-screens-2026-12-16.md,17472,ملف في الريبو,شغل المشروع,—,متحلل
 blocked-web-search-2026-12-16.md,6885,ملف في الريبو,شغل المشروع,—,متحلل
 blocked20-web-2026-12-16.md,7829,ملف في الريبو,شغل المشروع,—,متحلل
@@ -619,139 +619,97 @@ card-field-linking-2026-12-16.md,30592,ملف في الريبو,شغل المش�
 conflicts-addendum-new-videos-2026-12-16.md,4928,ملف في الريبو,شغل المشروع,—,متحلل
 conflicts-resolution-2026-12-16.md,68146,ملف في الريبو,شغل المشروع,—,متحلل
 conflicts.md,8960,ملف في الريبو,شغل المشروع,—,متحلل
-data/ConstTrapData_zh_CN.tsv,1098,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/ExplodeTrapData_zh_CN.tsv,1191,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/GveBuffData_zh_CN.tsv,237,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/HeroBeyong_zh_CN.tsv,15225,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/HeroFusion_zh_CN.tsv,8796,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/MilitarySoulBaseData_zh_CN.tsv,1159,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/MilitarySoulLevelInfoData_zh_CN.tsv,5590,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/MilitarySoulSkillData_zh_CN.tsv,27721,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/MilitarySoulSkillLevleData_zh_CN.tsv,655,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/RegionCityData_zh_CN.tsv,1304,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/WCSkillData_zh_CN.tsv,4005,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/WCStrategyData_zh_CN.tsv,10084,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/WeaponJammerData_zh_CN.tsv,19054,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/admiralBuffData_zh_CN.tsv,6761,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/admiralData_zh_CN.tsv,23163,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/admiralTrainUpgrade_zh_CN.tsv,2186,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/armyData_zh_CN.tsv,127390,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/armyGrade_zh_CN.tsv,1051,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/bookData_zh_CN.tsv,6770,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/buffData_zh_CN.tsv,807,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/buildingData_zh_CN.tsv,75051,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/buildingEnhance_zh_CN.tsv,591,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/buildingRemould_zh_CN.tsv,1042,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/building_data.json,122544,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
-data/building_levels.csv,39445,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
-data/emblemData_zh_CN.tsv,19116,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/equipmentData_zh_CN.tsv,29492,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/equipmentStrength_zh_CN.tsv,236,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/fightPoint_zh_CN.tsv,707,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/guildTech_zh_CN.tsv,10970,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/heroData_zh_CN.tsv,10327,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/heroSkillInfo_zh_CN.tsv,13651,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/mineData_zh_CN.tsv,1074,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/npcDefArmy_zh_CN.tsv,8439,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/npcDefBase_zh_CN.tsv,369653,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/npcGroupCustom_zh_CN.tsv,2890,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/officerRight_zh_CN.tsv,2342,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/propertyUpgrade_zh_CN.tsv,27311,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/pveArmyPosition_zh_CN.tsv,147925,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/pvpNpcArenaArmy_zh_CN.tsv,58453,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/sArmy_zh_CN.tsv,13690,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/skillInfo_zh_CN.tsv,29392,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv,1094,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv,1187,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv,233,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv,15221,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv,8792,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv,1155,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5586,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv,27717,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,651,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv,1300,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv,4001,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv,10080,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv,19050,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv,6757,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv,23159,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv,2182,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,127386,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv,1047,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv,6766,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv,803,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,75047,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv,587,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv,1038,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv,19112,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv,29488,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv,232,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv,703,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv,10966,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv,10323,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv,13647,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv,1070,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv,8435,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,369649,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv,2886,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv,2338,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv,27307,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,147921,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58449,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv,13686,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv,29388,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_techData_zh_CN.tsv,134069,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv,20892,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv,3523,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
-data/swf-tables/RedWar_ConstTrapData_zh_CN.tsv,921,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_ExplodeTrapData_zh_CN.tsv,984,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_GveBuffData_zh_CN.tsv,200,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_HeroBeyong_zh_CN.tsv,15101,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_HeroFusion_zh_CN.tsv,8104,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_MilitarySoulBaseData_zh_CN.tsv,1018,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5523,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_MilitarySoulSkillData_zh_CN.tsv,23852,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,647,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_RegionCityData_zh_CN.tsv,1153,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_WCSkillData_zh_CN.tsv,3878,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_WCStrategyData_zh_CN.tsv,9936,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_WeaponJammerData_zh_CN.tsv,17165,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_admiralBuffData_zh_CN.tsv,5355,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_admiralData_zh_CN.tsv,19384,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_admiralTrainUpgrade_zh_CN.tsv,2149,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_armyData_zh_CN.tsv,126006,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_armyGrade_zh_CN.tsv,974,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_bookData_zh_CN.tsv,5929,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_buffData_zh_CN.tsv,698,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_buildingData_zh_CN.tsv,74531,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_buildingEnhance_zh_CN.tsv,556,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_buildingRemould_zh_CN.tsv,911,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_emblemData_zh_CN.tsv,17002,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_equipmentData_zh_CN.tsv,28350,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_equipmentStrength_zh_CN.tsv,208,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_fightPoint_zh_CN.tsv,566,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_guildTech_zh_CN.tsv,10900,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_heroData_zh_CN.tsv,9937,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_heroSkillInfo_zh_CN.tsv,12055,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_mineData_zh_CN.tsv,898,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_npcDefArmy_zh_CN.tsv,8419,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_npcDefBase_zh_CN.tsv,369463,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_npcGroupCustom_zh_CN.tsv,2699,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_officerRight_zh_CN.tsv,1793,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_propertyUpgrade_zh_CN.tsv,26800,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_pveArmyPosition_zh_CN.tsv,147791,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58319,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_sArmy_zh_CN.tsv,12944,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_skillInfo_zh_CN.tsv,25502,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_techData_zh_CN.tsv,116148,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_weaponComponentData_zh_CN.tsv,19620,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/swf-tables/RedWar_weaponComponentGroup_zh_CN.tsv,3007,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
-data/techData_zh_CN.tsv,134073,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/units.csv,91655,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
-data/units_levels.csv,105525,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
-data/weaponComponentData_zh_CN.tsv,20896,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
-data/weaponComponentGroup_zh_CN.tsv,3527,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/building_data.json,122544,داتا مباني مهيكلة (json مشتق),data/swf-tables/,docs/column-mapping.md,مشتق
+data/derived/building_levels.csv,39445,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
+data/derived/defenses.csv,11225,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
+data/derived/units.csv,87889,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
+data/derived/units_levels.csv,105525,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
+data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv,1094,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv,1187,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv,233,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv,15221,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv,8792,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv,1155,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5586,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv,27717,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,651,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv,1300,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv,4001,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv,10080,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv,19050,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv,6757,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv,23159,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv,2182,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,127386,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv,1047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv,6766,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv,803,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,75047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv,587,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv,1038,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv,19112,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv,29488,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv,232,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv,703,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv,10966,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv,10323,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv,13647,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv,1070,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv,8435,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,369649,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv,2886,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv,2338,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv,27307,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,147921,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58449,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv,13686,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv,29388,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_techData_zh_CN.tsv,134069,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv,20892,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv,3523,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/swf-tables/RedWar_ConstTrapData_zh_CN.tsv,921,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_ExplodeTrapData_zh_CN.tsv,984,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_GveBuffData_zh_CN.tsv,200,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_HeroBeyong_zh_CN.tsv,15101,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_HeroFusion_zh_CN.tsv,8104,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_MilitarySoulBaseData_zh_CN.tsv,1018,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5523,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_MilitarySoulSkillData_zh_CN.tsv,23852,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,647,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_RegionCityData_zh_CN.tsv,1153,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_WCSkillData_zh_CN.tsv,3878,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_WCStrategyData_zh_CN.tsv,9936,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_WeaponJammerData_zh_CN.tsv,17165,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_admiralBuffData_zh_CN.tsv,5355,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_admiralData_zh_CN.tsv,19384,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_admiralTrainUpgrade_zh_CN.tsv,2149,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_armyData_zh_CN.tsv,126006,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_armyGrade_zh_CN.tsv,974,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_bookData_zh_CN.tsv,5929,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_buffData_zh_CN.tsv,698,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_buildingData_zh_CN.tsv,74531,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_buildingEnhance_zh_CN.tsv,556,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_buildingRemould_zh_CN.tsv,911,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_emblemData_zh_CN.tsv,17002,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_equipmentData_zh_CN.tsv,28350,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_equipmentStrength_zh_CN.tsv,208,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_fightPoint_zh_CN.tsv,566,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_guildTech_zh_CN.tsv,10900,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_heroData_zh_CN.tsv,9937,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_heroSkillInfo_zh_CN.tsv,12055,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_mineData_zh_CN.tsv,898,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_npcDefArmy_zh_CN.tsv,8419,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_npcDefBase_zh_CN.tsv,369463,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_npcGroupCustom_zh_CN.tsv,2699,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_officerRight_zh_CN.tsv,1793,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_propertyUpgrade_zh_CN.tsv,26800,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_pveArmyPosition_zh_CN.tsv,147791,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58319,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_sArmy_zh_CN.tsv,12944,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_skillInfo_zh_CN.tsv,25502,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_techData_zh_CN.tsv,116148,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_weaponComponentData_zh_CN.tsv,19620,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
+data/swf-tables/RedWar_weaponComponentGroup_zh_CN.tsv,3007,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
 defense-identity-scan-2026-12-16.md,9451,ملف في الريبو,شغل المشروع,—,متحلل
 defenses-dual-review-2026-12-17.md,6246,ملف في الريبو,شغل المشروع,—,متحلل
 defenses/_index.md,7694,ملف في الريبو,شغل المشروع,—,متحلل
@@ -776,17 +734,18 @@ deploy-linking-2026-12-16.md,12331,ملف في الريبو,شغل المشرو�
 design/diefco-plan.pdf,1677237,ملف في الريبو,شغل المشروع,—,متحلل
 design/plan-source.html,114292,ملف في الريبو,شغل المشروع,—,متحلل
 docs/README.md,1850,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/analysis/README.md,3598,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/DATA-MAP.md,8077,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/README.md,4785,تحليل كود اللعبة,client.swf,—,متحلل
 docs/analysis/building-deps.txt,5344,تحليل كود اللعبة,client.swf,—,متحلل
 docs/analysis/classes-tree.txt,119887,تحليل كود اللعبة,client.swf,—,متحلل
-docs/analysis/game-tree.md,22978,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/game-tree.md,24168,تحليل كود اللعبة,client.swf,—,متحلل
 docs/analysis/resource-list.txt,6956,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/scripts/README.md,3192,سكربت مقارنة الأعمدة,شغل المشروع,docs/column-mapping.md,مربوط
+docs/analysis/scripts/compare_columns.py,8609,سكربت مقارنة الأعمدة,شغل المشروع,docs/column-mapping.md,مربوط
 docs/analysis/tables-schema.md,16070,تحليل كود اللعبة,client.swf,—,متحلل
-docs/building-deps.txt,5344,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/classes-tree.txt,119887,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/column-mapping.md,3841,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/defenses-sources.md,2105,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/diff-vs-swf.md,7824,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/column-mapping.md,4641,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/defenses-sources.md,2770,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/diff-vs-swf.md,8629,توثيق/تحليل,شغل المشروع,—,متحلل
 docs/frames/fb2012_air_units_QMEvVDQvKE8_136s.png,455243,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
 docs/frames/fb2012_ground_units_QMEvVDQvKE8_132s.png,584034,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
 docs/frames/fb_academy_card_y2ffMGLzff4_44s_4x.png,670399,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
@@ -798,11 +757,8 @@ docs/frames/fb_hud_top_pO1WKBHbIBk_22s_2x.png,278449,فريم مرجعي من ف
 docs/frames/fb_mega_card_2ipgS69ms18_2x.png,682838,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
 docs/origin-measurements.json,6371,توثيق/تحليل,شغل المشروع,—,متحلل
 docs/origin-measurements.md,4599,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/server-resource-list.txt,3231,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/server-tables.md,15283,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/spare-rows.md,1358,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/swf-report.md,23107,توثيق/تحليل,شغل المشروع,—,متحلل
-docs/tables-schema.md,16070,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/server-tables.md,15851,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/spare-rows.md,1904,توثيق/تحليل,شغل المشروع,—,متحلل
 dual-review-instinct-2026-12-16.md,18346,ملف في الريبو,شغل المشروع,—,متحلل
 dual-review-repo-texts-2026-12-16.md,33989,ملف في الريبو,شغل المشروع,—,متحلل
 economy/_index.md,4824,ملف في الريبو,شغل المشروع,—,متحلل
@@ -1306,9 +1262,9 @@ research/waves/README.md,661,بحث/تحليل,شغل المشروع + مصاد�
 research/waves/waves-source.json,48671,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
 resource-card-analysis-2026-12-16.md,10082,ملف في الريبو,شغل المشروع,—,متحلل
 review-instinct-json-2026-12-16.md,9201,ملف في الريبو,شغل المشروع,—,متحلل
-source/client.swf,12120873,ملف اللعبة الرئيسي (CWS/zlib · SWF v11),CDN res/20120522,docs/swf-report.md · docs/analysis/game-tree.md,متحلل
-source/config.xml,38938,إعدادات التطبيق (Thor 2.1.8) + ٣٨٣ موديول أصول,CDN res/20120522/config,docs/analysis/resource-list.txt,متحلل
-source/config/BuildingRes.dat,27888,خريطة فن كل مبنى (baseurl + إزاحات top/yinying/donghua لكل مستوى),CDN res/20120522/config/BuildingRes.dat,INDEX.md,متحلل
+source/client.swf,12120873,ملف اللعبة الرئيسي (CWS/zlib · SWF v11),CDN res/20120522,docs/analysis/game-tree.md,متحلل
+source/config.xml,38938,إعدادات التطبيق (Thor 2.1.8) + ٣٨٣ موديول,CDN res/20120522/config,docs/analysis/resource-list.txt,متحلل
+source/config/BuildingRes.dat,27888,خريطة فن كل مبنى (٢٧ baseurl),CDN res/20120522/config/BuildingRes.dat,INDEX.md,متحلل
 source/dll.xml,398598,تعريف ٣٨٥ بانل واجهة,CDN res/20120522/config,docs/analysis/game-tree.md,متحلل
 sources-index-2026-12-16.md,49033,ملف في الريبو,شغل المشروع,—,متحلل
 sources.md,21653,ملف في الريبو,شغل المشروع,—,متحلل

@@ -7,14 +7,18 @@
 
 ## خريطة الداتا
 
-- **داتا خام**: `source/` (٤ ملفات) · `art/` (٢٣٦ ملف) · `audio/` (٣٤٢ ملف) · `data/` (١٣٣ ملف)
-- **تحليل**: `docs/analysis/` (٦ ملفات) + `docs/swf-report.md` · `tables-schema.md` · `classes-tree.txt` · `building-deps.txt` · `spare-rows.md` · `server-tables.md`
-- **ربط**: `docs/column-mapping.md` (مطابقة الأعمدة) + `docs/diff-vs-swf.md` (جدول الفروق) + `data/building_levels.csv` · `units.csv` · `units_levels.csv`
+- **داتا خام**: `source/` (٤ ملفات) · `art/` (٢٣٦ ملف) · `audio/` (٣٤٢ ملف) · `data/` (٩١ ملف)
+- **تحليل**: `docs/analysis/` (٩ ملفات) + `docs/spare-rows.md` · `server-tables.md` · `defenses-sources.md`
+- **ربط**: `docs/column-mapping.md` + `docs/diff-vs-swf.md` + `data/derived/` (٤ ملفات) + `docs/analysis/scripts/`
 - **شجرة اللعبة**: `docs/analysis/game-tree.md` + `docs/analysis/building-deps.txt`
 
-**الحالات الأربعة:** `خام` (ملف لعبة زي ما هو) · `متفكك` (اتفك لعناصره) · `متحلل` (فيه تحليل مكتوب) · `مربوط` (داخل في التنفيذ).
+**الخريطة الكاملة:** [`docs/analysis/DATA-MAP.md`](docs/analysis/DATA-MAP.md) — تربط كل مرحلة باللي بعدها.
 
-**الفهرس الكامل ملف-بملف:** [`docs/file-index.csv`](docs/file-index.csv) — **١٬٣٩٦ صف**، بالستة أعمدة: المسار · الحجم · إيه ده · المصدر الخام · اتحلل في · الحالة.
+**تعريف «مربوط»:** الملف اللي **داخل في البيلد فعلاً** وبيتحمّل وقت التشغيل (زي `public/assets/`). لحد دلوقتي **صفر** ملفات في الريبو داخلة البيلد — اللي في `data/derived/` **مشتق** مش مربوط، ومسجّل كده.
+
+**الحالات:** `خام` (ملف لعبة زي ما هو) · `متفكك` (اتفك لعناصره) · `متحلل` (فيه تحليل مكتوب) · `مشتق` (مستخرج/محوّل من الأصل) · `مربوط` (داخل في البيلد فعلاً).
+
+**الفهرس الكامل ملف-بملف:** [`docs/file-index.csv`](docs/file-index.csv) — **١٬٣٥٣ صف**، بالستة أعمدة: المسار · الحجم · إيه ده · المصدر الخام · اتحلل في · الحالة.
 
 | الحالة | عدد الملفات |
 |---|---|
@@ -70,36 +74,48 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 
 كلهم اتأكدوا بـ`ffprobe` (مدة + بت ريت) — **صفر ملف صفر أو غير مقروء**. الخمسة الأصلية للموسيقى كلها موجودة: `music_base_1…4` + `music_GOGO`.
 
-## ٤) الجداول (`data/` — ١٣٣ ملف)
+## ٤) الجداول (`data/` — ٩١ ملف)
+
+**المرجع الوحيد للجداول هو `data/swf-tables/`** (بايتات أصلية من الـSWF). مفيش مرجع تاني.
 
 | المسار | الحجم | إيه ده | من فين (المصدر الخام) | اتحلل في | حالته |
 |---|---|---|---|---|---|
-| `data/swf-tables/` (٤٣) | — | الجداول الـ٤٣ مفكوكة من الـSWF بالترميز الأصلي | `DefineBinaryData` ids **5168–5212** داخل `client.swf` | `docs/analysis/tables-schema.md` · `docs/diff-vs-swf.md` | **متفكك** |
-| `data/swf-tables-utf8/` (٤٣) | — | نفس الـ٤٣ محوّلين UTF-8 | مفكوك من `client.swf` | `docs/analysis/tables-schema.md` | **متحلل** |
-| `data/*.tsv` (٤٣) | — | جداول لعبة خام (GBK · tabs) | CDN `res/20120522` | `docs/analysis/tables-schema.md` | **متحلل** |
-| `data/building_data.json` | 122,544 بايت | داتا المباني مهيكلة | مستخرج من جداول الأصل | `docs/column-mapping.md` | **مربوط** |
-| `data/building_levels.csv` | **٥٧٥ صف** | كل مبنى × كل مستوى (صحة · معدن · نفط · وقت · متطلبات · سعة · إنتاج · إصلاح) | مستخرج من `RedWar_buildingData` | `docs/column-mapping.md` · `docs/diff-vs-swf.md` | **مربوط** |
-| `data/units.csv` | **١٨٨ صف** | الوحدات (صحة · سرعة · ضرر · مدى · معدل نار · تكلفة · متطلبات) | مستخرج من `RedWar_armyData` | `docs/column-mapping.md` | **مربوط** |
-| `data/units_levels.csv` | **١٬٤٨٤ صف** | كل وحدة × كل مستوى | مستخرج من جداول الأصل | `docs/column-mapping.md` | **مربوط** |
+| `data/swf-tables/` (٤٣) | — | **المرجع القانوني** — الـ٤٣ جدول بايتات أصلية من الـSWF | `DefineBinaryData` ids **5168–5212** داخل `client.swf` | `docs/analysis/tables-schema.md` · `docs/diff-vs-swf.md` | **متفكك** |
+| `data/swf-tables-utf8/` (٤٣) | — | نفس الـ٤٣ محوّلين UTF-8 (نسخة مشتقة معلّمة) | `data/swf-tables/` | `docs/analysis/tables-schema.md` | **متحلل** |
+| `data/building_data.json` | 122,544 بايت | داتا المباني مهيكلة (مشتق) | `data/swf-tables/RedWar_buildingData_zh_CN.tsv` | `docs/column-mapping.md` | **متحلل** |
+| `data/derived/building_levels.csv` | 39,445 بايت | كل مبنى × كل مستوى (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` · `docs/diff-vs-swf.md` | **مشتق** |
+| `data/derived/units.csv` | 87,889 بايت | الوحدات (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` | **مشتق** |
+| `data/derived/units_levels.csv` | 105,525 بايت | كل وحدة × كل مستوى (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` | **مشتق** |
+| `data/derived/defenses.csv` | 11,225 بايت | الدفاعات (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` · `docs/defenses-sources.md` | **مشتق** |
+
+**اتشال (تكرار):** الـ٤٣ `data/*_zh_CN.tsv` (نفس محتوى `data/swf-tables/` باسم مختلف) + `data/building_levels.csv` · `units.csv` · `units_levels.csv` (بقوا في `data/derived/`). **مرجع واحد، مش اتنين.**
 
 **نتيجة الفروق** (`docs/diff-vs-swf.md`): **٦١ خلية** قيمتها مختلفة عن الـSWF من أصل **٣٬٣٦٢ خلية** مفحوصة.
 
-## ٥) التحليل والتوثيق (`docs/` — ٢٨ ملف)
+## ٥) التحليل والتوثيق (`docs/` — ٢٧ ملف)
+
+**النسخة القانونية للتحليل في `docs/analysis/`.** مفيش نسخة تانية في `docs/` الجذر.
 
 | المسار | الحجم | إيه ده | من فين (المصدر الخام) | اتحلل في | حالته |
 |---|---|---|---|---|---|
-| `docs/analysis/game-tree.md` | 23 كيلو | التقرير الكامل لتحليل `client.swf` | `source/client.swf` | — | **متحلل** |
-| `docs/analysis/classes-tree.txt` | 120 كيلو | ٤٬٤٣٦ class في ٥٨٣ package (٥٬٠٤٣ سطر) | الـABC داخل `client.swf` | — | **متحلل** |
-| `docs/analysis/tables-schema.md` | 16 كيلو | مخطط الـ٤٣ جدول (id · صفوف · أعمدة · أسماء الأعمدة) | الـSWF | — | **متحلل** |
-| `docs/analysis/building-deps.txt` | 5.3 كيلو | شجرة اعتماد المباني من `buildingData` | الـSWF | — | **متحلل** |
+| `docs/analysis/DATA-MAP.md` | 8 كيلو | **خريطة الداتا الكاملة** — كل مرحلة واللي بعدها | كل الريبو | — | **متحلل** |
+| `docs/analysis/README.md` | 4.8 كيلو | فهرس التحليل + الخلاصة | — | — | **متحلل** |
+| `docs/analysis/game-tree.md` | 24 كيلو | التقرير الكامل لتحليل `client.swf` | `source/client.swf` | — | **متحلل** |
+| `docs/analysis/classes-tree.txt` | 120 كيلو | ٤٬٤٣٦ class في ٥٨٣ package | الـABC داخل `client.swf` | — | **متحلل** |
+| `docs/analysis/tables-schema.md` | 16 كيلو | مخطط الـ٤٣ جدول (id · صفوف · أعمدة) | `data/swf-tables/` | — | **متحلل** |
+| `docs/analysis/building-deps.txt` | 5.3 كيلو | شجرة اعتماد المباني | `RedWar_buildingData` | — | **متحلل** |
 | `docs/analysis/resource-list.txt` | 7 كيلو | ١٦٥ مدخل `resource` من `config.xml` | `source/config.xml` | — | **متحلل** |
-| `docs/analysis/README.md` | 3.6 كيلو | فهرس التحليل | — | — | **متحلل** |
-| `docs/column-mapping.md` | — | مطابقة أعمدة شغلنا مقابل جداول الـSWF (قيمة بقيمة) | `data/*.csv` × الـSWF | — | **مربوط** |
-| `docs/diff-vs-swf.md` | — | جدول الفروق (٦١ خلية مختلفة من ٣٬٣٦٢) | `data/*.csv` × الـSWF | — | **مربوط** |
-| `docs/frames/` (٩) | 4.4 ميجا | فريمات مرجعية من فيديوهات اللعبة الأصلية (اسم الفيديو + التوقيت) | فيديوهات اللعبة | `docs/origin-measurements.md` | **متحلل** |
+| `docs/analysis/scripts/compare_columns.py` + `README.md` | 8.6 كيلو | سكربت مقارنة الأعمدة قيمة-بقيمة (قابل لإعادة التشغيل) | `data/derived/` × `data/swf-tables/` | — | **مربوط** |
+| `docs/column-mapping.md` | 4.6 كيلو | مطابقة أعمدة شغلنا مقابل جداول الـSWF | `data/derived/` × الـSWF | — | **متحلل** |
+| `docs/diff-vs-swf.md` | 8.6 كيلو | جدول الفروق (٦١ خلية من ٣٬٣٦٢) | `data/derived/` × الـSWF | — | **متحلل** |
+| `docs/defenses-sources.md` | 2.8 كيلو | مصادر أرقام الدفاعات | الـSWF + المصادر الخارجية | — | **متحلل** |
+| `docs/server-tables.md` | 15.8 كيلو | الجداول اللي بتُطلب من السيرفر | `source/config.xml` | — | **متحلل** |
+| `docs/spare-rows.md` | 1.9 كيلو | صفوف SPARE اللي لازم تتشال | `RedWar_buildingData` | — | **متحلل** |
+| `docs/frames/` (٩) | 4.4 ميجا | فريمات مرجعية من فيديوهات اللعبة الأصلية | فيديوهات اللعبة | `docs/origin-measurements.md` | **متحلل** |
 | `docs/origin-measurements.json` · `.md` | — | قياسات عناصر الواجهة بالبكسل | الفريمات | — | **متحلل** |
-| `docs/swf-report.md` · `tables-schema.md` · `classes-tree.txt` · `building-deps.txt` · `spare-rows.md` · `server-tables.md` · `server-resource-list.txt` · `defenses-sources.md` | — | تقارير تحليل الكود والدفاعات | الـSWF + `dll.xml` | — | **متحلل** |
-| `docs/file-index.csv` | — | **الفهرس الكامل ملف-بملف** (١٬٣٩٦ صف) | كل الريبو | — | **مربوط** |
+| `docs/file-index.csv` | — | **الفهرس الكامل ملف-بملف** (١٬٣٥٣ صف) | كل الريبو | — | **متحلل** |
+
+**اتشال (تكرار):** `docs/swf-report.md` · `docs/classes-tree.txt` · `docs/tables-schema.md` · `docs/building-deps.txt` · `docs/server-resource-list.txt` — النسخ القانونية في `docs/analysis/`.
 
 ## ٦) البحث (`research/` — ٣٢٧ ملف)
 

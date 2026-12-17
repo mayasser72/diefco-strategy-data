@@ -1,5 +1,15 @@
 # من فين بييجي كل عمود في defenses.csv
 
+## مسارات المصدر والمخرج
+
+| البند | المسار |
+|---|---|
+| الملف الخام اللي اشتغلت عليه | `data/swf-tables/RedWar_buildingData_zh_CN.tsv` · `RedWar_mineData_zh_CN.tsv` · `RedWar_ConstTrapData_zh_CN.tsv` · `RedWar_ExplodeTrapData_zh_CN.tsv` |
+| داتا المقارنة (شغلنا) | `defenses-19242746.csv` (115 صف) |
+| المخرج | `docs/defenses-sources.md` |
+| الأمر/السكربت | `docs/analysis/scripts/compare_columns.py` + `docs/analysis/scripts/README.md` |
+| ملفات اتولدت من التحليل ده | `docs/diff-vs-swf.md` (عمود `requires`/`cost_other` بتاع defenses) |
+
 | عمود defenses.csv | مصدره في SWF | الدليل |
 |---|---|---|
 | `id` | `buildingData.id` | مفتاح |
