@@ -1450,5 +1450,5 @@ docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — ات�
 docs/README.md,4315,ابدأ من هنا + evidence/ + للعرض لمحمد,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
 docs/analysis/numbers-ledger.md,15969,سجل الأرقام + الاتجاهات (نهائي) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,4132,الأصل مقابل اللي مننا — ٣٣ صف × ٤ أعمدة (نسخة الباني 114a321),الباني, docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,4972,الأصل مقابل اللي مننا — Markdown مرتب بالحالة · HTML مهرّب, docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,4132,34 صف × 4 أعمدة — الأصل مقابل اللي مننا (نسخة الباني 114a321),الباني,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,4970,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (17 أصلي · 8 مش متأكد · 9 مننا),docs/origin-ledger.csv,docs/README.md,متحلل

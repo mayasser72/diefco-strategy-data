@@ -59,4 +59,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (٣٣ صف × ٤ أعمدة: `feature · value · status · source`).
+**المصدر الخام:** `docs/origin-ledger.csv` (34 صف × ٤ أعمدة: `feature · value · status · source`).
