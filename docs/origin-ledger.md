@@ -2,22 +2,22 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 57 أصلي · 12 مش متأكدين · 16 من محمد · 9 مش في إيدينا · 36 مننا** (المجموع 153 صف).
+**العدد: 60 أصلي · 12 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 158 صف).
 
 
-> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 153 صف = 160 اسم ميزة = 160 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 160 ميزة يبقى بيعدّ صح، وأي حد يقول «160 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 158 صف = 165 اسم ميزة = 165 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 165 ميزة يبقى بيعدّ صح، وأي حد يقول «165 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 43a1431` · `synced_at = 2026-12-17T12:57:36Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 1b1ddd3` · `synced_at = 2026-12-17T13:00:03Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (57)
+## ✅ أصلي — من اللعبة (60)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -29,6 +29,7 @@
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_cost_and_time_all_24` | كل الـ٢٤ مبنى عندهم صفوف مستويات | data/building-costs.csv |
+| `building_count_limit` | عمود 指挥中心对应数量(quantity) = حد عدد المباني · الفهرس بتاع تقدّم مركز القيادة مش مستوى المبنى | دليل: الحيطة 17 عندها 6 قيم 40·50·60·70·80·80 وmax_level = 4 · Bunker 0·1·1·2·2·2 · LaserTower 0·0·0·2·3·4 |
 | `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
 | `card_dps_formula` | dps = int((damage × clipSize × 40) ÷ (fireRate × clipSize + reloadTime)) — fireRate/reloadTime خام، صفر تحويل | ?-6uc?/?_-57K?.pcode:8341–8455 (clipSize :8352 · fireRate :8368 · reloadTime :8397 · المعادلة :8443–8455) · evidence/dps-formula-card-vs-engine.txt |
@@ -41,6 +42,7 @@
 | `enemy_units_source` | وحدات العدو بتتبني من armyData (188 صف · 59 عمود) مش من sArmy — تغطية enemyId في sArmy ٢٧/٤٤ | تقاطع sArmy.type مع npcDefArmy.enemyId · الـ١٧ الناقصين: 39,40,41,63–72,74,76,77,78 |
 | `engine_fire_rate_conversion` | إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7) | ?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
+| `group_camp_deploy_cap` | Group camp 46: deploy_cap 3000·4000·5000 وstorage_air 1500·2000·2800 · مركز القيادة 14 storage_air 250·320·510 | RedWar_buildingData_zh_CN.tsv الأعمدة 25 و26 لصفوف 46 و14 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `isometric_k` | k = 0.55 (أيزومترك ٢:١) | تحقق مستقل: ميل خطوط شبكة البلاطات في zA_cGaxirAU @104s = 0.515 · 0.536 · 0.588 |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
@@ -77,6 +79,7 @@
 | `unit_targeting / unit_targeting_precision` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision |
 | `wall_segment_width` | سُمك البلوكة ١٨٪ من المبنى · والبلوكة بتاخد الـ٦٤ بكسل بتوع الخانة بالطول | مقاس من الفريم الأصلي _base2_half: الحيطة ~١٢ بكسل والمبنى اللي جنبها ~٦٧ بكسل (١٢÷٦٧ = ١٨٪) |
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
+| `wave_defense_mode` | وضع الدفاع من الموجات مبني: state.wave + SPEC_WAVES 80 موجة + startBattle/endBattle + أبراج + عدّاد 0/80 — الناقص داتا مش بناء | الكود · الناقص: موجات 3 و4 و10 مفيش تكوين و5 و7 و8 أعدادهم مجهولة — docs/unknowns.md U-027 |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
 ## ⚠️ أصلي بس محتاج تأكيد (12)
@@ -117,10 +120,11 @@
 | `pvp_offline_rule / attack_while_offline` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · صوتية 13:35 · جروب 4294969794 · alias: attack_while_offline |
 | `wall_entity_requirement` | السور كيان حقيقي: شكله بيتغير مع قوته · درعه بيتغير · قوته تابعة لدرعه ومستواه · قابل للتحريك والإزالة والتدمير | محمد — مسجل بس مش مبني · رسالة المنسّق 2026-12-17 14:44 (ملخص البناء: وضع الهجوم — مرحلة أولى) |
 
-## 🚫 مش في إيدينا — مش في اللعبة (9)
+## 🚫 مش في إيدينا — مش في اللعبة (10)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
+| `building_count_index_map` | الخريطة بين فهرس quantity ومستوى مركز القيادة | مسجّلة كده مش مخترعة |
 | `bunker_combat_stats` | إحصائيات ضرب البنكر (22) مش موجودة في الداتا: صف المصدر فيه range وhp بس — مفيش damage ولا rate | RedWar_buildingData_zh_CN.tsv عمود 28 لصف البنكر · src/data/spec/tower-stats.json v2 |
 | `enemy_base_layout` | تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600) | pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة |
 | `mission_content` | محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف | CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة» |
@@ -184,6 +188,12 @@
 |---|---|---|
 | `bunker_state` | البنكر (22) معرّف في economy.json باسم دشمة رشاشات وله أرت · locked true · cost 0 · footprint 2×2 · maxLevel null ⇒ مقفول عندنا مش مبني | src/data/economy.json · سقف الأصل ٥ مستويات (tower_max_levels) ومش مسجّل عندنا · المنسّق 2026-12-17 |
 
+## 🧮 رقم شغّال من عندنا — مش قيمة أصلية (1)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `protection_circle_ratio` | النسبة 1.6 مش من الكود — رقم شغّال مش قيمة أصلية · ordercircle فيه مركز وقطر Number والقطر من السيرفر | فريم واحد FYxAQQljiu8 @2s: قاعدة بالسور 775 px وقطر 1218 px → 1.57 → اتقرّب 1.6 |
+
 ## 🔓 بند مفتوح محتاج شغل (0)
 
 | الميزة | القيمة | المصدر / السبب |
@@ -233,4 +243,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (153 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (158 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
