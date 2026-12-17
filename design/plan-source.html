@@ -1,0 +1,256 @@
+<html dir='rtl' lang='ar'><head><meta charset='utf-8'><style>
+@page { size: A4; margin: 14mm 12mm 16mm 12mm; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans Arabic","Noto Naskh Arabic",sans-serif; direction: rtl; text-align: right;
+       color:#1c2430; font-size:10.5pt; line-height:1.75; margin:0; }
+h1 { font-size:26pt; margin:0 0 4px; color:#0f2f4f; letter-spacing:-.3px; }
+h2 { font-size:16pt; color:#0f2f4f; margin:26px 0 8px; padding-bottom:6px; border-bottom:3px solid #d8a13a; page-break-after:avoid; }
+h3 { font-size:12.5pt; color:#1b4d78; margin:16px 0 6px; page-break-after:avoid; }
+p { margin:6px 0; }
+.lead { font-size:11.5pt; color:#37475a; }
+.cover { border-top:10px solid #0f2f4f; padding-top:18px; margin-bottom:10px; }
+.meta { color:#5a6b7d; font-size:9.5pt; }
+table { width:100%; border-collapse:collapse; margin:8px 0 14px; font-size:9pt; page-break-inside:auto; }
+th { background:#0f2f4f; color:#fff; padding:5px 6px; text-align:right; font-weight:600; font-size:9pt; }
+td { padding:4px 6px; border-bottom:1px solid #e3e8ee; vertical-align:top; }
+tr:nth-child(even) td { background:#f7f9fb; }
+tr { page-break-inside:avoid; }
+.num { font-variant-numeric:tabular-nums; direction:ltr; text-align:left; unicode-bidi:embed; }
+.badge { display:inline-block; padding:1px 6px; border-radius:9px; font-size:8pt; font-weight:700; white-space:nowrap; }
+.b-ok { background:#d6f0dd; color:#146b32; }
+.b-ds { background:#fdecc8; color:#8a5a00; }
+.b-pr { background:#d9e8fb; color:#1b4d78; }
+.b-no { background:#eceff3; color:#5a6b7d; }
+.note { background:#f4f7fa; border-right:4px solid #d8a13a; padding:8px 10px; margin:10px 0; font-size:9.5pt; }
+.warn { background:#fdf1f1; border-right:4px solid #c0392b; padding:8px 10px; margin:10px 0; font-size:9.5pt; }
+.ok { background:#f0f8f2; border-right:4px solid #2e8b57; padding:8px 10px; margin:10px 0; font-size:9.5pt; }
+.kpi { display:flex; gap:8px; margin:12px 0; }
+.kpi div { flex:1; background:#0f2f4f; color:#fff; border-radius:8px; padding:10px; text-align:center; }
+.kpi b { display:block; font-size:19pt; line-height:1.2; }
+.kpi span { font-size:8.5pt; opacity:.85; }
+img.diagram { width:100%; border:1px solid #dde3ea; border-radius:6px; margin:8px 0; }
+.small { font-size:9pt; color:#4a5a6b; }
+ul { margin:6px 0 6px 0; padding-right:20px; }
+li { margin:3px 0; }
+.toc { columns:2; column-gap:24px; font-size:10pt; }
+.toc div { margin:3px 0; }
+.pb { page-break-before:always; }
+thead{display:table-header-group;}
+.note,.ok,.warn{page-break-inside:avoid;}
+h3+table{page-break-before:avoid;}
+</style></head><body>
+<div class='cover'>
+<h1>ديفكو — وثيقة تخطيط اللعبة</h1>
+<p class='lead'>تحليل لعبة نداء الحرب (红警大战) الصينية 2012–2013، وتحويله لمواصفات بناء قابلة للتنفيذ.</p>
+<p class='meta'>الإصدار 1.0 · 17 ديسمبر 2026 · وثيقة داخلية</p>
+</div>
+<div class='kpi'>
+<div><b>23</b><span>وحدة موثّقة</span></div>
+<div><b>21</b><span>منها مؤكد بكارت</span></div>
+<div><b>16</b><span>مبنى بالهيكل الكامل</span></div>
+<div><b>11</b><span>موجة دفاع موثّقة</span></div>
+</div>
+<div class='note'><b>قاعدة الوثيقة:</b> كل رقم جنبه وسم. <b>موثّق</b> = مقروء من كارت أو بانل أصلي أو مصدر نصي بتاريخه. <b>تصميم مقترح</b> = رقم صمّمناه للعبتنا. <b>مرجّح</b> = مصادر نصية من غير صورة. <b>غير موثّق</b> = مفيش مصدر، والخلية بتفضل فاضية. مفيش رقم من غير وسم.</div>
+<h2>المحتويات</h2><div class='toc'>
+<div><b>1. نظرة عامة</b></div>
+<div><b>2. المباني</b></div>
+<div><b>3. الاقتصاد</b></div>
+<div><b>4. الوحدات</b></div>
+<div><b>5. الموجات والمواجهات</b></div>
+<div><b>6. الميكانيكا الموثّقة</b></div>
+<div><b>7. اللي موثّق واللي مصمّم</b></div>
+<div><b>8. الفجوات المفتوحة</b></div>
+</div>
+<h2 class='pb'>1. نظرة عامة</h2>
+<p><b>اللعبة:</b> لعبة استراتيجية حربية على المتصفح (نسخة QQ الصينية 红警大战)، اللاعب بيملك قاعدة ويبنيها ويطوّرها، ويدافع عنها ضد موجات أعداء، ويهجم على قواعد لاعبين تانيين.</p>
+<h3>الحلقة الأساسية</h3>
+<ul>
+<li><b>ابنِ</b> — مبانٍ بتفتح وحدات وترقيات، وبتنتج موارد (حديد ونفط).</li>
+<li><b>درّب</b> — وحدات مشاة ومركبات وطائرات، وارفع نجومها من الأكاديمية ومركز التطوير.</li>
+<li><b>دافِع</b> — حدث دفاع بموجات متتالية، الأعداء بيستهدفوا نقاط النيران الأول ومركز القيادة بعدها <span class="badge b-ok">موثّق</span>.</li>
+<li><b>اهجم</b> — نهب الموارد من قواعد الخصوم؛ المخازن هي هدف النهب <span class="badge b-ok">موثّق</span>.</li>
+</ul>
+<h3>مين اللاعب</h3>
+<p>لاعب استراتيجية على الموبايل/المتصفح، بيحب التخطيط والترقية على المدى الطويل، وبيعمل جلسات قصيرة (5–15 دقيقة) كتير في اليوم. المنحنى مصمّم عشان يخلّص المستوى الأقصى في حوالي <b>يومين لعب فعلي</b> — مش في ساعة، ومش في شهر.</p>
+<div class='note'><b>نطاق الوثيقة:</b> الهيكل والميكانيكا والأرقام. الرسومات والأصوات مش جزء منها.</div>
+<h2 class='pb'>2. المباني</h2>
+<p>16 مبنى، كلهم في شجرة واحدة جذرها مركز القيادة. المستوى الأقصى لأي مبنى = مستوى مركز القيادة، ومستوى القيادة هو اللي بيفتح المباني الجديدة.</p>
+<table><thead><tr><th>#</th><th>المبنى</th><th>حديد</th><th>نفط</th><th>ذهب</th><th>وقت البناء</th><th>مستوى القيادة</th><th>بيعمل إيه</th><th>المصدر</th></tr></thead><tbody>
+<tr><td class='num'>1</td><td><b>مركز القيادة</b> <span class='small'>基地</span></td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0ث</td><td class='num'>1</td><td>سقف السكان + عدد المباني + فتح الترقيات</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>2</td><td><b>محطة كهرباء</b> <span class='small'>发电厂</span></td><td class='num'>150</td><td class='num'>100</td><td class='num'>0</td><td class='num'>30ث</td><td class='num'>1</td><td>+20 طاقة لكل مستوى</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>3</td><td><b>مسبك الحديد</b> <span class='small'>炼铁厂</span></td><td class='num'>120</td><td class='num'>60</td><td class='num'>0</td><td class='num'>40ث</td><td class='num'>1</td><td>+60 حديد/د لكل مستوى (+35% لكل مستوى)</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>4</td><td><b>بئر النفط</b> <span class='small'>油井</span></td><td class='num'>100</td><td class='num'>80</td><td class='num'>0</td><td class='num'>45ث</td><td class='num'>1</td><td>+55 نفط/د لكل مستوى (+35% لكل مستوى)</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>5</td><td><b>المخازن</b> <span class='small'>仓库</span></td><td class='num'>300</td><td class='num'>200</td><td class='num'>0</td><td class='num'>90ث</td><td class='num'>2</td><td>+2,500 سقف لكل مورد لكل مستوى</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>6</td><td><b>ثكنة</b> <span class='small'>兵营</span></td><td class='num'>250</td><td class='num'>150</td><td class='num'>0</td><td class='num'>75ث</td><td class='num'>2</td><td>تفتح تدريب المشاة</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>7</td><td><b>برج الرشاش</b> <span class='small'>机枪塔</span></td><td class='num'>180</td><td class='num'>90</td><td class='num'>0</td><td class='num'>25ث</td><td class='num'>1</td><td>دفاع أرض+جو</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>8</td><td><b>دشمة</b> <span class='small'>碉堡</span></td><td class='num'>220</td><td class='num'>120</td><td class='num'>0</td><td class='num'>40ث</td><td class='num'>2</td><td>دفاع أرض</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>9</td><td><b>سور وأكياس رمل</b> <span class='small'>围墙</span></td><td class='num'>40</td><td class='num'>10</td><td class='num'>0</td><td class='num'>8ث</td><td class='num'>1</td><td>حاجز — لكل قطعة</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>10</td><td><b>أكاديمية التدريب</b> <span class='small'>训练营</span></td><td class='num'>450</td><td class='num'>300</td><td class='num'>50</td><td class='num'>120ث</td><td class='num'>3</td><td>ترقية نجوم المشاة</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>11</td><td><b>مصنع الألغام</b> <span class='small'>地雷工厂</span></td><td class='num'>500</td><td class='num'>350</td><td class='num'>0</td><td class='num'>150ث</td><td class='num'>3</td><td>لغز واحد عند المستوى 3 · اتنين عند 10</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>12</td><td><b>مصنع المركبات</b> <span class='small'>战车工厂</span></td><td class='num'>700</td><td class='num'>450</td><td class='num'>100</td><td class='num'>180ث</td><td class='num'>4</td><td>تفتح إنتاج المركبات</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>13</td><td><b>مركز التطوير</b> <span class='small'>作战实验室</span></td><td class='num'>950</td><td class='num'>650</td><td class='num'>150</td><td class='num'>220ث</td><td class='num'>5</td><td>ترقية نجوم المركبات والتقنية</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>14</td><td><b>مصنع التخريد</b> <span class='small'>回收工厂</span></td><td class='num'>800</td><td class='num'>550</td><td class='num'>100</td><td class='num'>200ث</td><td class='num'>5</td><td>استرجاع 75% من التكلفة</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>15</td><td><b>قيادة جوية</b> <span class='small'>空指部</span></td><td class='num'>1,800</td><td class='num'>1,300</td><td class='num'>300</td><td class='num'>360ث</td><td class='num'>6</td><td>تفتح إنتاج الطائرات</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>16</td><td><b>باتريوت</b> <span class='small'>爱国者</span></td><td class='num'>1,400</td><td class='num'>1,000</td><td class='num'>250</td><td class='num'>300ث</td><td class='num'>7</td><td>دفاع أرض (وبيبقى أرض+جو بعد 10★)</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+</tbody></table>
+<h3>منحنى الترقية</h3>
+<table><thead><tr><th>البند</th><th>المعامل لكل مستوى</th><th>مثال: ثكنة من 1★ لـ5★</th><th>المصدر</th></tr></thead><tbody><tr><td>الحديد والنفط</td><td class='num'>×1.6</td><td>من 250 لـ 1,638 حديد</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>الذهب</td><td class='num'>×1.8</td><td>من 0 لـ 0 (مفيش ذهب في الثكنة)</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>الوقت</td><td class='num'>×1.5</td><td>من 75ث لـ 380ث</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr></tbody></table>
+<h3>لادر مركز القيادة</h3>
+<table><thead><tr><th>المستوى</th><th>حديد</th><th>نفط</th><th>وقت البناء</th><th>بيفتح</th><th>المصدر</th></tr></thead><tbody>
+<tr><td class='num'>1</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0ث</td><td>—</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>2</td><td class='num'>400</td><td class='num'>300</td><td class='num'>90ث</td><td>المخازن · الثكنة · الدشمة</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>3</td><td class='num'>900</td><td class='num'>700</td><td class='num'>240ث</td><td>أكاديمية التدريب · مصنع الألغام</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>4</td><td class='num'>2,000</td><td class='num'>1,600</td><td class='num'>480ث</td><td>مصنع المركبات</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>5</td><td class='num'>4,200</td><td class='num'>3,400</td><td class='num'>900ث</td><td>مركز التطوير · مصنع التخريد</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>6</td><td class='num'>8,500</td><td class='num'>7,000</td><td class='num'>1800ث</td><td>قيادة جوية</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>7</td><td class='num'>17,000</td><td class='num'>14,000</td><td class='num'>3600ث</td><td>باتريوت</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>8</td><td class='num'>34,000</td><td class='num'>28,000</td><td class='num'>7200ث</td><td>سقف سكان أعلى + ٣ أبراج إضافية</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>9</td><td class='num'>68,000</td><td class='num'>56,000</td><td class='num'>14400ث</td><td>—</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>10</td><td class='num'>136,000</td><td class='num'>112,000</td><td class='num'>28800ث</td><td>اللغز التاني · باتريوت أرض+جو</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+</tbody></table>
+<h3>اختبار أول 10 دقايق — محاكاة بالثانية</h3>
+<p>البداية: حديد 600 · نفط 800 · ذهب 500 · إنتاج مركز القيادة 30 حديد/د + 30 نفط/د.</p>
+<table><thead><tr><th>الثانية</th><th>المبنى</th><th>حديد باقي</th><th>نفط باقي</th><th>المصدر</th></tr></thead><tbody>
+<tr><td class='num'>30</td><td>محطة كهرباء</td><td class='num'>465</td><td class='num'>715</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>70</td><td>مسبك الحديد</td><td class='num'>365</td><td class='num'>675</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>115</td><td>بئر النفط</td><td class='num'>332</td><td class='num'>618</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>140</td><td>برج الرشاش</td><td class='num'>190</td><td class='num'>563</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>369</td><td>مركز القيادة ← 2</td><td class='num'>134</td><td class='num'>587</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>521</td><td>ثكنة</td><td class='num'>112</td><td class='num'>653</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+</tbody></table>
+<div class='ok'><b>النتيجة:</b> 6 مبانٍ في أول 8 دقايق و41 ثانية — اللاعب بيبدأ يلعب فورًا، والقرار الأول (كهرباء ← مسبك ← بئر ← رشاش) بيبان في أول دقيقتين.</div>
+<h3>شجرة الاعتماد</h3><img class='diagram' src='file:///tmp/tree/upgrade-tree.png'>
+<h3>الصف الموثّق الوحيد — بانل أصلي</h3>
+<table><thead><tr><th>المبنى</th><th>المستوى الحالي</th><th>ريادة المستوى</th><th>شرط الترقية</th><th>ذهب</th><th>طعام</th><th>نفط</th><th>فولاذ خاص</th><th>بطارية صلبة</th><th>مخطط</th><th>المصدر</th></tr></thead><tbody><tr><td>مختبر الكهرومغناطيسية <span class='small'>(تبويبات: مختبر المكافحة الإلكتروني · مختبر حاملات الغضب)</span></td><td class='num'>14</td><td class='num'>420%</td><td>«يفتح عند وصول مختبر الكهرومغناطيسية إلى قلب الفولاذ Lv.3»</td><td class='num'>3,000,000</td><td class='num'>4.1B / 88.0M</td><td class='num'>25.6M / 17.6M</td><td class='num'>23.8K / 1.2K</td><td class='num'>16.5M / 320.0K</td><td class='num'>0/10</td><td><span class="badge b-ok">موثّق</span> <span class='small'>BEfAW5FUmoY @1:50</span></td></tr></tbody></table>
+<div class='note'>الصف ده <b>موثّق</b> لأنه مقروء من بانل أصلي — لكنه من <b>نسخة أحدث</b> (اقتصاد بالمليارات وموارد مش موجودة في نسخة 2012)، فبيتاخد <b>كمرجع مقياس</b> مش كرقم يتنقل. <b>عمود المصدر صارم:</b> «موثّق» للحاجة المقروءة من الأصل بس، وأي رقم مش مقروء بثقة يبقى «محجوب» أو «تصميم مقترح».<br><b>تنبيه:</b> المقطع 194–266ث في نفس الفيديو <b>بيت مزادات</b> (أسعار أصناف بالذهب) — مش تكاليف بناء، ومستخدمش كمصدر.</div>
+<h2>3. الاقتصاد</h2>
+<table><thead><tr><th>المورد</th><th>المصدر</th><th>المصروف</th><th>الحالة</th></tr></thead><tbody><tr><td><b>حديد</b></td><td>مسبك الحديد + مركز القيادة (30/د)</td><td>بناء المباني وترقياتها</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td><b>نفط</b></td><td>بئر النفط + مركز القيادة (30/د)</td><td>المباني + تدريب كل الوحدات</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td><b>ذهب</b></td><td>المعارك (150/انتصار + 25 لكل مبنى) + المتجر</td><td>تدريب الوحدات + مبانٍ متقدمة</td><td><span class="badge b-ds">تصميم مقترح</span> · وجود المتجر <span class="badge b-ok">موثّق</span></td></tr><tr><td><b>طاقة</b></td><td>محطة الكهرباء (20 لكل مستوى)</td><td>تشغيل الأبراج والمصانع</td><td>الأثر <span class="badge b-ok">موثّق</span></td></tr></tbody></table>
+<h3>الإنتاج في الدقيقة</h3>
+<table><thead><tr><th>المبنى</th><th>مستوى 1</th><th>مستوى 3</th><th>مستوى 5</th><th>مستوى 7</th><th>مستوى 10</th><th>المصدر</th></tr></thead><tbody><tr><td>مسبك الحديد (حديد/د)</td><td class='num'>60</td><td class='num'>102</td><td class='num'>144</td><td class='num'>186</td><td class='num'>249</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>بئر النفط (نفط/د)</td><td class='num'>55</td><td class='num'>93.5</td><td class='num'>132</td><td class='num'>170.5</td><td class='num'>228.2</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>مركز القيادة (حديد/د)</td><td class='num'>30</td><td class='num'>30</td><td class='num'>30</td><td class='num'>30</td><td class='num'>30</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>محطة الكهرباء (طاقة)</td><td class='num'>20</td><td class='num'>60</td><td class='num'>100</td><td class='num'>140</td><td class='num'>200</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr><tr><td>المخازن (سقف لكل مورد)</td><td class='num'>2,500</td><td class='num'>8,100</td><td class='num'>26,244</td><td class='num'>85,031</td><td class='num'>496,000</td><td><span class="badge b-ds">تصميم مقترح</span></td></tr></tbody></table>
+<h3>الوقت للوصول لكل مستوى قيادة</h3>
+<table><thead><tr><th>المستوى</th><th>حديد</th><th>نفط</th><th>وقت البناء</th><th>انتظار الموارد</th><th>الوصول التراكمي</th><th>المصدر</th></tr></thead><tbody>
+<tr><td class='num'>2</td><td class='num'>400</td><td class='num'>300</td><td class='num'>90ث</td><td class='num'>~0.2 د</td><td class='num'><b>~1.7 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>3</td><td class='num'>900</td><td class='num'>700</td><td class='num'>240ث</td><td class='num'>~0.2 د</td><td class='num'><b>~5.7 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>4</td><td class='num'>2,000</td><td class='num'>1,600</td><td class='num'>480ث</td><td class='num'>~0.3 د</td><td class='num'><b>~13.8 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>5</td><td class='num'>4,200</td><td class='num'>3,400</td><td class='num'>900ث</td><td class='num'>~0.5 د</td><td class='num'><b>~29.0 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>6</td><td class='num'>8,500</td><td class='num'>7,000</td><td class='num'>1800ث</td><td class='num'>~0.8 د</td><td class='num'><b>~59.3 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>7</td><td class='num'>17,000</td><td class='num'>14,000</td><td class='num'>3600ث</td><td class='num'>~1.3 د</td><td class='num'><b>~119.8 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>8</td><td class='num'>34,000</td><td class='num'>28,000</td><td class='num'>7200ث</td><td class='num'>~2.2 د</td><td class='num'><b>~240.7 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>9</td><td class='num'>68,000</td><td class='num'>56,000</td><td class='num'>14400ث</td><td class='num'>~3.8 د</td><td class='num'><b>~482.3 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+<tr><td class='num'>10</td><td class='num'>136,000</td><td class='num'>112,000</td><td class='num'>28800ث</td><td class='num'>~6.7 د</td><td class='num'><b>~965.2 دقيقة</b></td><td><span class="badge b-ds">تصميم مقترح</span></td></tr>
+</tbody></table>
+<div class='note'><b>تصحيح مسجّل:</b> الرقم 717 هو تكلفة نفط <b>المشاة</b> (358 ذهب + 717 نفط)، مش الرشاش (2,196 ذهب + 3,765 نفط). الاتنين من كروت 8★ — juxia 2012-06-29. التصميم كله مبني على 717 = مشاة عشان أول تدريب يبقى في متناول اللاعب في أول دقيقة.</div>
+<h3>ليه أرقامنا مصمّمة — الدليل</h3>
+<p>بانل ترقية أصلي (مختبر الكهرومغناطيسية) بيطلب <b>3,000,000 ذهب</b> وطعام 4.1 مليار ونفط 25.6 مليون وفولاذ خاص 23.8 ألف. اقتصاد اللعبة الأصلية <b>بالمليارات</b>، ووحدتنا الأساسية <b>بالمئات</b>. النقل الحرفي مستحيل رياضيًا — عشان كده أرقام المباني تصميم، وموسومة كده في كل صف.</p>
+<h2>4. الوحدات</h2>
+<p>23 وحدة موثّقة: 9 مشاة + 8 مركبات + 6 طائرات. 21 منها مؤكدة بكارت 8★، واحدة بمصدر واحد، وواحدة مفيش لها كارت.</p>
+<table><thead><tr><th>الوحدة</th><th>الاسم العربي</th><th>الفئة</th><th>صحة</th><th>سرعة</th><th>مدى</th><th>هجوم</th><th>سكان</th><th>ذهب</th><th>نفط</th><th>وقت</th><th>الحالة</th></tr></thead><tbody>
+<tr><td>步枪兵</td><td>المشاة</td><td>مشاة</td><td class='num'>518</td><td class='num'>1.0</td><td class='num'>288</td><td class='num'>78/ث</td><td class='num'>10</td><td class='num'>358</td><td class='num'>717</td><td class='num'>8ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>机枪兵</td><td>لواء الزحافات</td><td>مشاة</td><td class='num'>634</td><td class='num'>0.9</td><td class='num'>238</td><td class='num'>194/ث</td><td class='num'>20</td><td class='num'>2,196</td><td class='num'>3,765</td><td class='num'>57ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>炮兵</td><td>لواء الصواريخ</td><td>مشاة</td><td class='num'>432</td><td class='num'>0.8</td><td class='num'>265</td><td class='num'>171/ث</td><td class='num'>25</td><td class='num'>1,612</td><td class='num'>2,867</td><td class='num'>240ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>喷火兵</td><td>لواء النار</td><td>مشاة</td><td class='num'>691</td><td class='num'>1.5</td><td class='num'>140</td><td class='num'>1,266/ث</td><td class='num'>30</td><td class='num'>2,350</td><td class='num'>7,166</td><td class='num'>288ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>恐怖分子</td><td>قناص الدبابة</td><td>مشاة</td><td class='num'>1,152</td><td class='num'>1.7</td><td class='num'>40</td><td class='num'>10,000</td><td class='num'>20</td><td class='num'>17,916</td><td class='num'>28,665</td><td class='num'>960ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>狙击手</td><td>قناص</td><td>مشاة</td><td class='num'>518</td><td class='num'>0.6</td><td class='num'>400</td><td class='num'>214/ث</td><td class='num'>80</td><td class='num'>5,020</td><td class='num'>7,166</td><td class='num'>1,440ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>恐怖机器人</td><td>غير موثّق</td><td>مشاة</td><td class='num'>2,880</td><td class='num'>1.0</td><td class='num'>315</td><td class='num'>440/ث</td><td class='num'>80</td><td class='num'>28,700</td><td class='num'>62,900</td><td class='num'>4,320ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>医生</td><td>الملكة</td><td>مشاة</td><td class='num'>622</td><td class='num'>1.2</td><td class='num'>50</td><td class='num'>38</td><td class='num'>120</td><td class='num'>17,916</td><td class='num'>28,665</td><td class='num'>1,200ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>工程师</td><td>بشمهندس</td><td>مشاة</td><td class='num'>691</td><td class='num'>1.2</td><td class='num'>50</td><td class='num'>76</td><td class='num'>120</td><td class='num'>17,916</td><td class='num'>28,665</td><td class='num'>5,760ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>轻型履带车</td><td>غير موثّق</td><td>مركبات</td><td class='num'>648</td><td class='num'>1.1</td><td class='num'>230</td><td class='num'>229/ث</td><td class='num'>30</td><td class='num'>4,392</td><td class='num'>7,530</td><td class='num'>420ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>火箭越野车</td><td>غير موثّق</td><td>مركبات</td><td class='num'>576</td><td class='num'>1.8</td><td class='num'>327</td><td class='num'>259/ث</td><td class='num'>40</td><td class='num'>1,612</td><td class='num'>6,538</td><td class='num'>336ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>防空车</td><td>غير موثّق</td><td>مركبات</td><td class='num'>1,440</td><td class='num'>1.2</td><td class='num'>310</td><td class='num'>226/ث</td><td class='num'>60</td><td class='num'>5,020</td><td class='num'>13,075</td><td class='num'>840ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>灰熊坦克</td><td>غير موثّق</td><td>مركبات</td><td class='num'>2,736</td><td class='num'>1.0</td><td class='num'>339</td><td class='num'>501/ث</td><td class='num'>80</td><td class='num'>12,550</td><td class='num'>20,430</td><td class='num'>1,350ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>V3火箭车</td><td>غير موثّق</td><td>مركبات</td><td class='num'>1,368</td><td class='num'>0.85</td><td class='num'>399</td><td class='num'>342/ث</td><td class='num'>65</td><td class='num'>5,375</td><td class='num'>16,344</td><td class='num'>1,260ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>犀牛坦克</td><td>غير موثّق</td><td>مركبات</td><td class='num'>3,906</td><td class='num'>0.9</td><td class='num'>351</td><td class='num'>1,194/ث</td><td class='num'>100</td><td class='num'>25,099</td><td class='num'>40,861</td><td class='num'>2,520ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>坦克杀手</td><td>غير موثّق</td><td>مركبات</td><td class='num'>5,469</td><td class='num'>0.8</td><td class='num'>363</td><td class='num'>2,038/ث</td><td class='num'>120</td><td class='num'>50,300</td><td class='num'>62,900</td><td class='num'>5,040ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>天启坦克</td><td>غير موثّق</td><td>مركبات</td><td class='num'>17,188</td><td class='num'>0.8</td><td class='num'>375</td><td class='num'>4,185/ث</td><td class='num'>250</td><td class='num'>470,700</td><td class='num'>627,500</td><td class='num'>10,080ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>入侵者战机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>317</td><td class='num'>6.0</td><td class='num'>300</td><td class='num'>346</td><td class='num'>20</td><td class='num'>4,392</td><td class='num'>7,530</td><td class='num'>960ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>武装直升机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>576</td><td class='num'>1.3</td><td class='num'>290</td><td class='num'>462/ث</td><td class='num'>35</td><td class='num'>25,099</td><td class='num'>40,861</td><td class='num'>960ث</td><td><span class="badge b-pr">مصدر واحد</span></td></tr>
+<tr><td>夜鹰直升机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>1,152</td><td class='num'>1.6</td><td class='num'>315</td><td class='num'>466/ث</td><td class='num'>60</td><td class='num'>37,649</td><td class='num'>61,291</td><td class='num'>6,840ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>雷霆战机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>864</td><td class='num'>12.0</td><td class='num'>600</td><td class='num'>1,372</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—ث</td><td><span class="badge b-no">مفيش كارت</span></td></tr>
+<tr><td>黑鹰战机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>3,920</td><td class='num'>20.0</td><td class='num'>475</td><td class='num'>1,382</td><td class='num'>220</td><td class='num'>125,497</td><td class='num'>408,608</td><td class='num'>8,640ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>虎式攻击机</td><td>غير موثّق</td><td>طائرات</td><td class='num'>6,500</td><td class='num'>1.4</td><td class='num'>315</td><td class='num'>1,800/ث</td><td class='num'>260</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—ث</td><td><span class="badge b-ok">موثّق</span></td></tr>
+</tbody></table>
+<div class='note'><b>قاعدة المدى:</b> كل المديات في اللعبة بين 40 و400، والاستثناء الوحيد برج 爱国者 بمدى 498. أي «مدى» بالآلاف هو ضرر مش مدى.</div>
+<h3>منحنى نجوم برج الرشاش</h3>
+<table><thead><tr><th>النجوم</th><th>1★</th><th>4★</th><th>9★</th><th>10★</th><th>المصدر</th></tr></thead><tbody><tr><td>المدى</td><td class='num'>300</td><td class='num'>315</td><td class='num'>340</td><td class='num'>345</td><td>3 مصادر نصية <span class="badge b-pr">مرجّح</span></td></tr><tr><td>الضرر/ث</td><td class='num' colspan='4'>2,820 عند 9★</td><td>مصدر واحد <span class="badge b-pr">مصدر واحد</span></td></tr></tbody></table>
+<h3>ملاحظة الطائرات</h3>
+<p>سرعات الطائرات النفّاثة (6 · 12 · 20) على مقاس مختلف عن الأرضي (0.6–1.8) — على الأغلب بتقيس زمن دورة الطلعة مش سرعة الحركة. <b>مستخدمش في أي حساب حركة</b> <span class="badge b-pr">مرجّح</span>.</p>
+<h2 class='pb'>5. الموجات والمواجهات</h2>
+<p>حدث الدفاع: موجات متتالية، وكل موجة لازم كل أعدائها يموتوا عشان تتحسب ناجحة <span class="badge b-ok">موثّق</span>.</p>
+<table><thead><tr><th>الموجة</th><th>التكوين</th><th>الاتجاهات</th><th>المصدر</th></tr></thead><tbody>
+<tr><td class='num'>1</td><td>المشاة ×10</td><td>—</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>2</td><td>المشاة ×14</td><td>—</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>5</td><td>المشاة · لواء النار · قناص</td><td>—</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>6</td><td>المشاة ×20 · 轻型履带车 ×5 · لواء الزحافات ×10</td><td>شمال · جنوب</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>7</td><td>火箭越野车 · 轻型履带车 · لواء الصواريخ ×20</td><td>—</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>8</td><td>火箭越野车 ×10 · 灰熊坦克 ×5 · المشاة · لواء الزحافات ×20</td><td>—</td><td class='small'>manmankan 72 (2013-03-07)</td></tr>
+<tr><td class='num'>9</td><td>火箭越野车 ×10 · قناص ×10 · V3火箭车 ×5 · 灰熊坦克 ×5 · 犀牛坦克 ×10</td><td>الساعة 9</td><td class='small'>manmankan 72 + juxia 54515</td></tr>
+<tr><td class='num'>11</td><td>灰熊坦克 ×10 · V3火箭车 ×5 · لواء الزحافات ×10 · 灰熊坦克 ×10</td><td>شمال</td><td class='small'>juxia 57276 (2012-08-31)</td></tr>
+<tr><td class='num'>12</td><td>犀牛坦克 ×10 · لواء الزحافات ×10 · 武装直升机 ×10 · 犀牛坦克 ×10 · لواء الزحافات ×10</td><td>شمال غرب · شمال · جنوب غرب</td><td class='small'>juxia 57276 (2012-08-31)</td></tr>
+<tr><td class='num'>13</td><td>V3火箭车 ×20 · 犀牛坦克 ×10 · 夜鹰直升机 ×5 · لواء الزحافات ×10</td><td>bottom-right · top-right · شمال</td><td class='small'>juxia 57276 (2012-08-31)</td></tr>
+<tr><td class='num'>14</td><td>坦克杀手 ×10 · 夜鹰直升机 ×10 · قناص الدبابة ×10 · لواء الزحافات ×20 · 坦克杀手 ×10</td><td>شمال غرب · شمال · جنوب غرب</td><td class='small'>juxia 57276 (2012-08-31)</td></tr>
+</tbody></table>
+<div class='warn'><b>تعارض مفتوح (ت-5):</b> عدد الموجات الكلي متعارض: 30 (07073 2013-06-28) · 34 (uc129) · 50 (juxia 2013-04-23). مسجّل كتعارض، مش محلول بالتخمين.</div>
+<h3>جدول مضاعفات الضرر (20 وحدة × 4 أنواع أهداف)</h3>
+<p>المصدر: juxia 73822 — 2013-01-02. ست مستويات: 100% · 80% · 60% · 40% · 20% · 0% (0% معناها مفيش ضرر خالص).</p>
+<table><thead><tr><th>الوحدة</th><th>ضد مشاة</th><th>ضد دبابات</th><th>ضد طيران</th><th>ضد مباني</th><th>المصدر</th></tr></thead><tbody>
+<tr><td>步枪兵</td><td class='num'>100%</td><td class='num'>20%</td><td class='num'>20%</td><td class='num'>20%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>机枪兵</td><td class='num'>100%</td><td class='num'>40%</td><td class='num'>40%</td><td class='num'>40%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>炮兵</td><td class='num'>20%</td><td class='num'>80%</td><td class='num'>0%</td><td class='num'>80%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>喷火兵</td><td class='num'>100%</td><td class='num'>60%</td><td class='num'>0%</td><td class='num'>60%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>恐怖分子</td><td class='num'>100%</td><td class='num'>80%</td><td class='num'>0%</td><td class='num'>60%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>狙击手</td><td class='num'>100%</td><td class='num'>20%</td><td class='num'>0%</td><td class='num'>20%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>恐怖机器人</td><td class='num'>100%</td><td class='num'>60%</td><td class='num'>100%</td><td class='num'>20%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>入侵者战机</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>武装直升机</td><td class='num'>100%</td><td class='num'>20%</td><td class='num'>0%</td><td class='num'>20%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>夜鹰直升机</td><td class='num'>100%</td><td class='num'>60%</td><td class='num'>0%</td><td class='num'>40%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>雷霆战机</td><td class='num'>100%</td><td class='num'>60%</td><td class='num'>0%</td><td class='num'>80%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>黑鹰战机</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>轻型履带车</td><td class='num'>100%</td><td class='num'>40%</td><td class='num'>0%</td><td class='num'>20%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>火箭越野车</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>防空车</td><td class='num'>100%</td><td class='num'>60%</td><td class='num'>60%</td><td class='num'>60%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>灰熊坦克</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>V3火箭车</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>犀牛坦克</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>坦克杀手</td><td class='num'>20%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+<tr><td>天启坦克</td><td class='num'>100%</td><td class='num'>100%</td><td class='num'>0%</td><td class='num'>100%</td><td><span class="badge b-ok">موثّق</span></td></tr>
+</tbody></table>
+<h2>6. الميكانيكا الموثّقة</h2>
+<table><thead><tr><th>الميكانيكا</th><th>التفصيل</th><th>المصدر</th></tr></thead><tbody>
+<tr><td><b>سعة القوات</b></td><td>السقف ظاهر على الشاشة: «سعة القوات الارضية 610» — الرقم بيتقاس بـ 160/610 و300/610</td><td class='small'>بانل المعسكر — S1H_wRb2pZU 16ث و20ث</td></tr>
+<tr><td><b>أثر نقص الطاقة</b></td><td>نقص الطاقة بيقلل ضرر الأبراج وإنتاج المصانع</td><td class='small'>جداول 2012-2013</td></tr>
+<tr><td><b>استرجاع التخريد</b></td><td>75% من التكلفة عند تخريد مبنى أو وحدة</td><td class='small'>ui-and-menus.md — مصدر واحد</td></tr>
+<tr><td><b>السور في الدفاع</b></td><td>تحديث 2013 عطّل فايدته الدفاعية (بقى ديكور)</td><td class='small'>07073 713265 · 2013-06-28</td></tr>
+<tr><td><b>استهداف الأعداء</b></td><td>بيستهدفوا نقاط النيران الأول، ومركز القيادة بعدها؛ ومن الموجة 10 بيستهدفوا المخزن</td><td class='small'>manmankan 72 · juxia 54515</td></tr>
+<tr><td><b>شرط نجاح الموجة</b></td><td>الموجة ما بتتحسبش ناجحة غير لما كل أعدائها يموتوا</td><td class='small'>uc129 9763</td></tr>
+<tr><td><b>باتريوت أرض/جو</b></td><td>أرض فقط في الأساس، وبيبقى أرض+جو بعد ترقية المستوى 10</td><td class='small'>5068 22618</td></tr>
+<tr><td><b>الانتحاري</b></td><td>10000 ضرر في انفجار واحد، مش في الثانية (الكارت مفيهوش ختم «في الثانية»)</td><td class='small'>كارت + juxia 52337 · 2012-07-24</td></tr>
+<tr><td><b>كروت الأيقونات</b></td><td>الأيقونات الأربعة مؤشر فئة مش كود رقمي (مطابقة 20/20 للجو والمركبات، 15/15 للمشاة)</td><td class='small'>card-icons.md</td></tr>
+<tr><td><b>سرعة الطائرات</b></td><td>النفّاثة على مقاس مختلف — متستخدمش في حساب حركة</td><td class='small'>air-units.md</td></tr>
+</tbody></table>
+<h2>7. اللي موثّق واللي مصمّم</h2>
+<table><thead><tr><th>البند</th><th>الحالة</th><th>المصدر</th></tr></thead><tbody>
+<tr><td>بيانات 23 وحدة (صحة/مدى/هجوم/تكلفة/وقت)</td><td>21 مؤكد · 1 مصدر واحد · 1 مفيش كارت</td><td class='small'>كروت 8★ — juxia 2012-06-29 · manmankan 2013 · 5068</td></tr>
+<tr><td>مدى وضرر الأبراج</td><td>مرجّح (نصي، مفيش صورة للبرج)</td><td class='small'>07073 684032 · 5068 19415</td></tr>
+<tr><td>جدول مضاعفات الضرر</td><td><span class="badge b-ok">موثّق</span></td><td class='small'>juxia 73822 · 2013-01-02</td></tr>
+<tr><td>تكوين 11 موجة</td><td>موثّق (بعض الأعداد ناقصة)</td><td class='small'>manmankan 72 · juxia 57276 · 54515</td></tr>
+<tr><td>عدد الموجات الكلي</td><td>متعارض — مفتوح</td><td class='small'>30/34/50</td></tr>
+<tr><td>مبانٍ: هيكل ووظائف</td><td><span class="badge b-ok">موثّق</span></td><td class='small'>فريمات + جداول</td></tr>
+<tr><td>مبانٍ: تكلفة ووقت ومستوى</td><td><span class="badge b-ds">تصميم مقترح</span></td><td class='small'>—</td></tr>
+<tr><td>اقتصاد المباني (إنتاج/سقف/منحنى)</td><td><span class="badge b-ds">تصميم مقترح</span></td><td class='small'>—</td></tr>
+<tr><td>صف موثّق واحد في المباني</td><td>مختبر الكهرومغناطيسية — 3,000,000 ذهب</td><td class='small'>BEfAW5FUmoY 110ث</td></tr>
+<tr><td>أسماء عربية للوحدات</td><td>5 مؤكد · 3 مرجّح · 1 غير مقروء</td><td class='small'>فريمات عربية</td></tr>
+<tr><td>مستوى الفتح لكل وحدة</td><td>غير موثّق (0/23)</td><td class='small'>—</td></tr>
+</tbody></table>
+<h2 class='pb'>8. الفجوات المفتوحة</h2>
+<table><thead><tr><th>الفجوة</th><th>اللي محتاجينه عشان تتقفل</th></tr></thead><tbody>
+<tr><td><b>أرقام بناء المباني في اللعبة الأصلية</b></td><td>صفر بانل بناء في 12 فيديو و57 فريم. الأرقام هنا تصميم مقترح — مش منقولة.</td></tr>
+<tr><td><b>المستوى المطلوب لكل وحدة (0/23)</b></td><td>بانل وحدة فيه شرط مستوى، أو أيقونة قفل برقم مستوى. مش موجود في أي فريم.</td></tr>
+<tr><td><b>عدد الموجات الكلي (ت-5)</b></td><td>مصدر رابع مستقل، أو صورة من شاشة نهاية الحدث.</td></tr>
+<tr><td><b>أسماء عربية كاملة للوحدات</b></td><td>فريم 1280×720 لبانل إنتاج مفتوح؛ اللي عندنا 640×480 والاسم 6 بكسل.</td></tr>
+<tr><td><b>كارت مصوّر للأبراج</b></td><td>كارت برج الرشاش أو باتريوت بصورة — 5068 صورهم مش مؤرشفة.</td></tr>
+<tr><td><b>منحنى نجوم باتريوت</b></td><td>مفيش مصدر؛ عندنا رقم واحد فقط.</td></tr>
+<tr><td><b>سرعة الطائرات (مقاس)</b></td><td>قياس من فيديو: عبور مسافة معروفة، أو توثيق من المصدر.</td></tr>
+<tr><td><b>الخانة التاسعة في الأكاديمية</b></td><td>فريم أعلى دقة — الاسم غير مقروء في الفريمين المعروفين.</td></tr>
+</tbody></table>
+<div class='warn'><b>تنبيه أمانة:</b> أي رقم في الوثيقة دي من غير وسم صريح، افترض إنه تصميم مقترح لحد ما يتراجع. الأرقام الموثّقة كلها مسجّلة في الريبو مع مصدرها وتاريخها.</div>
+</body></html>
