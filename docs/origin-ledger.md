@@ -2,13 +2,13 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 17 أصلي · 8 مش متأكدين · 9 مننا** (المجموع 34).
+**العدد: 19 أصلي · 8 مش متأكدين · 8 مننا** (المجموع 35).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (17)
+## ✅ أصلي — من اللعبة (19)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -29,6 +29,8 @@
 | `unit_fire_rate` | 40 Hz frame counters with overshoot carried | the client's own fire cycle |
 | `unit_move` | straight line to the target | ?_-6XM?:5553-5582 |
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
+| `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
+| `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
 ## ⚠️ أصلي بس مش متأكد (8)
 
@@ -43,7 +45,7 @@
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 
-## 🔧 مننا — إضافة (9)
+## 🔧 مننا — إضافة (8)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -54,9 +56,8 @@
 | `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
 | `storage_start` | 12,000 | the server held it |
 | `war_college_gate` | blocks unit level-up until built | the sourced role is a 6-strategy research tree, not a building |
-| `wave_count` | 11 | maxWave = npcList.length from the server; 11 is our list |
 | `wave_gold` | 150 per cleared wave | no reward column read yet |
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (34 صف × ٤ أعمدة: `feature · value · status · source`).
+**المصدر الخام:** `docs/origin-ledger.csv` (35 صف × ٤ أعمدة: `feature · value · status · source`) — نسخة الباني `162001a`.

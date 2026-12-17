@@ -23,7 +23,8 @@ building_description,shown untranslated,ORIGINAL,data/lang-buildings.csv buildin
 unit_cost_time_hp_damage,per level,ORIGINAL,data/derived/units_levels.csv (1484 rows)
 unit_range_speed,per level,ORIGINAL,armyData columns 14 and 12
 unit_fire_rate,40 Hz frame counters with overshoot carried,ORIGINAL,the client's own fire cycle
-wave_count,11,OUR_ADDITION,maxWave = npcList.length from the server; 11 is our list
+wave_count,80,ORIGINAL,"npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json"
+wave_schedule,each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s),ORIGINAL,npcDefArmy_zh_CN.tsv time column
 wave_gold,150 per cleared wave,OUR_ADDITION,no reward column read yet
 start_balance,"10,000 iron / 10,000 oil",OUR_ADDITION,the server held the opening balance
 storage_start,"12,000",OUR_ADDITION,the server held it
