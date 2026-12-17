@@ -1431,7 +1431,7 @@ data/class-coverage.csv,12891,تغطية الكلاسات لكل باقة (583 �
 data/building-production.csv,944,إنتاج المباني — 24 صف × 7 أعمدة · مبنيين بس (Metal Factory · Oil Pump) · produce ÷ cycle × 3600,data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/DATA-INDEX.md,متحلل
 data/unit-type-ids-named.csv,1488,٦٠ ثابت نوع وحدة مسمّى من الكود — 60/60 موجودين في units-full,كود AS3 (pcode),data/units-full.csv,متحلل
 docs/DATA-MAP.md,33150,خريطة الداتا الكاملة — المرجع الأول للنموذج · §7 + §8.1–§8.13 (271 سطر · 33,150 بايت · نسخة الباني cbe227f1 + قرار النسخ التلاتة + قاعدة عمود armyData),الباني + docs/analysis/numbers-ledger.md,docs/DATA-INDEX.md,متحلل
-docs/verification-log.md,22797,سجل التحقق — ١٩ قسم · ١٨ = تصحيحات المدقق,وكيل الجروب + وكيل الداتا,docs/analysis/numbers-ledger.md,متحلل
+docs/verification-log.md,52739,حالة كل حقيقة — نسخة ١٣:٢٢ (أقسام ٢٤–٣٤) + §35 مراجعة وكيل الداتا + §18-ب المستعادة,evidence/model-evidence.txt,docs/README.md,متحلل
 data/building-costs.csv,31610,تكاليف المباني — 569×8 · 51 مبنى · مستويات 1..45 (أقصى 45 مش 27),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/verification-log.md,متحلل
 data/building-stats.csv,6303,إحصائيات المبانى القتالية — 181×8 · 11 مبنى · مستويات 1..45 · buildingData عمود stats (1-based 29 / 0-based 28),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/analysis/numbers-ledger.md,متحلل
 data/building-fire-buildings.csv,624,المبانى الـ11 اللي بتضرب — أرقامها وكلاسها وسطر Fire,كود AS3 + buildingData,data/building-stats.csv,متحلل
@@ -1452,3 +1452,4 @@ docs/origin-ledger.csv,4330,35 صف × 4 أعمدة — الأصل مقابل ا
 docs/origin-ledger.md,5206,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (19 أصلي · 8 مش متأكد · 8 مننا),docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
+evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل

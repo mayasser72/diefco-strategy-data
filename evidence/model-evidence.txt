@@ -1,0 +1,305 @@
+==================================================================
+MODEL EVIDENCE — Red War client.swf (FFDec pcode export)
+source SWF: client-42f5b7f9.swf   |  pcode tree: /tmp/pcode/scripts/
+export command: java -Xmx1500m -jar ffdec.jar -format script:pcode -export script /tmp/pcode <swf>
+==================================================================
+
+### [1] ?_-0Ua?/FightingData.pcode   lines 16-60
+###     battle state = self vs enemy + fight type constants
+------------------------------------------------------------------
+   {
+      
+      public static var FightRecFrom:int;
+      
+      private static var _FightRec:§_-6iY§;
+      
+      public static var FightEnd:*;
+      
+      public static const PROVINGGROUND:int = 13;
+      
+      public static const MATERIALPLUNDERING:int = 16;
+      
+      public static var _teamEnemy:TeamFightData;
+      
+      public static var _teamSelf:TeamFightData;
+      
+      public static var _admiralSelf:Vector.<TeamAdmiralData>;
+      
+      public static var _admiralEmeny:Vector.<TeamAdmiralData>;
+      
+      public static var _countryBuffSelf:Vector.<§_-6k6§>;
+      
+      public static var _countryBuffEnemy:Vector.<§_-6k6§>;
+      
+      public static var _resBuffSelf:ResourceBuffData;
+      
+      public static var _resBuffEnemy:ResourceBuffData;
+      
+      public static var _skillSelf:Vector.<WCSkillOptData>;
+      
+      public static var _skillEnenmy:Vector.<WCSkillOptData>;
+      
+      public static var _WCDefSelf:Boolean = false;
+      
+      public static var _WCDefEnenmy:Boolean = false;
+      
+      public static var _selfGD:Array;
+      
+      public static var _enemyGD:Array;
+      
+      public static var _selfArtillery:Array;
+      
+      public static var _enemyArtillery:Array;
+      
+      method
+
+### [2] ?_-4uB?/?_-41g?.pcode   lines 230-250 and 350-390
+###     PROVING GROUND (training): teams set from your own data, FightRecFrom = 13
+------------------------------------------------------------------
+                     pushfalse
+                     callproperty QName(PackageNamespace(""),"getUserData"), 2
+                     setproperty QName(PackageNamespace(""),"_teamEmeny")
+                     getlocal 4
+                     dup
+                     iftrue ofs010b
+                     pop
+                     getlocal3
+                     convert_b
+            ofs010b:
+                     iffalse ofs0121
+                     getlex QName(PackageNamespace("_-75o"),"ProvingGroundFightBaseData")
+                     getlex QName(PackageNamespace("_-75o"),"ProvingGroundFightBaseData")
+                     getlocal2
+                     getproperty QName(PackageNamespace(""),"_-7BW")
+                     pushtrue
+                     callproperty QName(PackageNamespace(""),"getUserData"), 2
+                     setproperty QName(PackageNamespace(""),"_teamSelf")
+            ofs0121:
+                     getlex QName(PackageNamespace("_-75o"),"ProvingGroundFightBaseData")
+                     jump ofs0130
+   .....
+                        pop
+                        convert_i
+               ofs0044:
+                        getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                        getlex QName(PackageNamespace("_-75o"),"ProvingGroundFightBaseData")
+                        getproperty QName(PackageNamespace(""),"_teamEmeny")
+                        setproperty QName(PackageNamespace(""),"_teamEnemy")
+                        getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                        getlex QName(PackageNamespace("_-75o"),"ProvingGroundFightBaseData")
+                        getproperty QName(PackageNamespace(""),"_teamSelf")
+                        setproperty QName(PackageNamespace(""),"_teamSelf")
+                        getlocal2
+                        dup
+                        iftrue ofs0063
+                        pop
+                        getlocal2
+                        convert_b
+               ofs0063:
+                        iffalse ofs007f
+                        getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                        getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                        getproperty QName(PackageNamespace(""),"PROVINGGROUND")
+                        setproperty QName(PackageNamespace(""),"FightRecFrom")
+                        getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                        callpropvoid QName(PackageNamespace(""),"resetActionStep"), 0
+                        getlex QName(PackageNamespace("_-3db"),"_-54b")
+                        callpropvoid QName(PackageNamespace(""),"start"), 0
+               ofs007f:
+                        returnvoid
+                     end ; code
+                  end ; body
+               end ; method
+            }
+            
+            public static function endFight() : void
+            {
+               trait method QName(PackageNamespace(""),"endFight")
+                  flag FINAL
+                  dispid 5
+                  method
+                     name null
+
+### [3] ?_-2ID?/?_-3Oi?.pcode   lines 25821-25851   (deployCap)
+------------------------------------------------------------------
+                                                                                                getlocal 6
+                                                                                                pushbyte 1
+                                                                                                getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                add
+                                                                                                getlex QName(PackageNamespace("com.sincetimes.redwar.game"),"GLOBAL")
+                                                                                                getproperty QName(PackageNamespace(""),"_buildingProps")
+                                                                                                getlocal 5
+                                                                                                getproperty QName(PackageNamespace(""),"_type")
+                                                                                                decrement
+                                                                                                getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                getproperty Multiname("deployCap",[PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                getlocal 5
+                                                                                                getproperty QName(PackageNamespace(""),"_lvl")
+                                                                                                callproperty QName(PackageNamespace(""),"Get"), 0
+                                                                                                decrement
+                                                                                                getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                getlex QName(PackageNamespace("com.sincetimes.redwar.game"),"GLOBAL")
+                                                                                                getproperty QName(PackageNamespace(""),"_buildingProps")
+                                                                                                getlocal 5
+                                                                                                getproperty QName(PackageNamespace(""),"_type")
+                                                                                                decrement
+                                                                                                getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                getproperty Multiname("storageAir",[PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                getlocal 5
+                                                                                                getproperty QName(PackageNamespace(""),"_lvl")
+                                                                                                callproperty QName(PackageNamespace(""),"Get"), 0
+                                                                                                decrement
+                                                                                                getproperty MultinameL([PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS")])
+                                                                                                add
+                                                                                                ifnge ofs014d
+                                                                                                getlocal 10
+
+### [4] ?_-3BT?/NPCDefActivePanel.pcode   lines 1440-1520
+###     leftTime_tf (time)  vs  count_tf (count)  +  min(_-1rw(), maxWave)
+------------------------------------------------------------------
+                                                         pushbyte 0
+                                                         setlocal 6
+                                                         getlex QName(ProtectedNamespace("_-7Wm"),"_mc")
+                                                         pushnull
+                                                         ifne ofs0028
+                                                         getlocal 8
+                                                         iftrue ofs0040
+                                                         returnvoid
+                                                ofs0028:
+                                                         getlex QName(ProtectedNamespace("_-7Wm"),"_mc")
+                                                         getproperty Multiname("leftTime_tf",[PrivateNamespace("*","1258"),PrivateNamespace("*","1928"),PackageNamespace(""),PackageNamespace("_-3BT"),PackageInternalNs("_-3BT"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-5Wv"),StaticProtectedNs("_-5Wv"),StaticProtectedNs("_-7Wm"),StaticProtectedNs("_-3QB"),StaticProtectedNs("flash.events:EventDispatcher")])
+                                                         getlex QName(PackageNamespace("com.sincetimes.redwar.game.utils"),"Locales")
+                                                         pushstring "npcDefActiveLeftTime"
+                                                         pushstring "v1"
+                                                         getlocal1
+                                                         newobject 1
+                                                         callproperty QName(PackageNamespace(""),"Get"), 2
+                                                         setproperty Multiname("htmlText",[PrivateNamespace("*","1258"),PrivateNamespace("*","1928"),PackageNamespace(""),PackageNamespace("_-3BT"),PackageInternalNs("_-3BT"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-5Wv"),StaticProtectedNs("_-5Wv"),StaticProtectedNs("_-7Wm"),StaticProtectedNs("_-3QB"),StaticProtectedNs("flash.events:EventDispatcher")])
+                                                ofs0040:
+                                                         getlex QName(ProtectedNamespace("_-7Wm"),"_mc")
+                                                         getproperty Multiname("count_tf",[PrivateNamespace("*","1258"),PrivateNamespace("*","1928"),PackageNamespace(""),PackageNamespace("_-3BT"),PackageInternalNs("_-3BT"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-5Wv"),StaticProtectedNs("_-5Wv"),StaticProtectedNs("_-7Wm"),StaticProtectedNs("_-3QB"),StaticProtectedNs("flash.events:EventDispatcher")])
+                                                         getlex QName(PackageNamespace("com.sincetimes.redwar.game.utils"),"Locales")
+                                                         pushstring "npcDefActiveLeftCount"
+                                                         pushstring "v1"
+                                                         getlocal2
+                                                         newobject 1
+                                                         callproperty QName(PackageNamespace(""),"Get"), 2
+                                                         setproperty Multiname("htmlText",[PrivateNamespace("*","1258"),PrivateNamespace("*","1928"),PackageNamespace(""),PackageNamespace("_-3BT"),PackageInternalNs("_-3BT"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-5Wv"),StaticProtectedNs("_-5Wv"),StaticProtectedNs("_-7Wm"),StaticProtectedNs("_-3QB"),StaticProtectedNs("flash.events:EventDispatcher")])
+                                                         getlocal 8
+                                                         dup
+                                                         iffalse ofs0062
+                                                         pop
+                                                         getlocal1
+                                                         convert_b
+                                                ofs0062:
+                                                         iftrue ofs0118
+                                                         getlex QName(PackageNamespace("_-md"),"_-4xm")
+                                                         getproperty QName(PackageNamespace(""),"_-6-o")
+                                                         pushnull
+                                                         ifeq ofs00d7
+                                                         getlocal 8
+                                                         iftrue ofs014d
+                                                         getlex QName(PackageNamespace(""),"Math")
+                                                         getlex QName(PackageNamespace("_-md"),"_-4xm")
+                                                         callproperty QName(PackageNamespace(""),"_-1rw"), 0
+                                                         getlex QName(PackageNamespace("_-md"),"_-4xm")
+                                                         getproperty QName(PackageNamespace(""),"_-6-o")
+                                                         getproperty QName(PackageNamespace(""),"maxWave")
+                                                         callproperty QName(PackageNamespace(""),"min"), 2
+                                                         convert_i
+                                                         getlocal 7
+                                                         iffalse ofs0108
+                                                         setlocal 6
+                                                         getlocal 8
+                                                         iftrue ofs00b4
+                                                         getlocal 4
+                                                         getlocal 6
+                                                         getlocal 7
+                                                         dup
+                                                         iftrue ofs00ac
+                                                         pop
+                                                         getlocal0
+                                                         convert_b
+                                                ofs00ac:
+                                                         iffalse ofs00ee
+                                                         ifngt ofs00d3
+                                                ofs00b4:
+                                                         getlocal 6
+                                                         getlocal 7
+                                                         jump ofs00c6
+                                                         declocal_i 4
+                                                         inclocal 4
+                                                         instanceof
+                                                         declocal 3
+                                                         declocal_i 6
+                                                         instanceof
+                                                ofs00c6:
+                                                         iffalse ofs0107
+                                                         convert_i
+                                                         setlocal 4
+                                                         getlocal 7
+
+### [5] ?_-3db?/?_-54b?.pcode   lines 1000-1060
+###     FightRecFrom dispatch: 11 -> _-5X7.endFight() | 13 -> _-41g.endFight() | 14 -> _-6tB._-5o8()
+------------------------------------------------------------------
+                              getlex QName(PackageNamespace("_-3EC"),"_-7KK")
+                              callpropvoid QName(PackageNamespace(""),"endFight"), 0
+                              jump ofs0279
+                     ofs01d5:
+                              getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                              getproperty QName(PackageNamespace(""),"FightRecFrom")
+                              pushbyte 11
+                              ifne ofs01f8
+                              getlocal3
+                              dup
+                              iftrue ofs01e9
+                              pop
+                              getlocal2
+                              convert_b
+                     ofs01e9:
+                              iffalse ofs025e
+                     ofs01ed:
+                              getlex QName(PackageNamespace("com.sincetimes.redwar.game.jsonPanel.bossWar.Control"),"_-5X7")
+                              callpropvoid QName(PackageNamespace(""),"endFight"), 0
+                     ofs01f4:
+                              jump ofs0279
+                     ofs01f8:
+                              getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                              getproperty QName(PackageNamespace(""),"FightRecFrom")
+                              getlocal3
+                              iffalse ofs0267
+                     ofs0202:
+                              getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                              getproperty QName(PackageNamespace(""),"PROVINGGROUND")
+                              ifne ofs0221
+                              getlocal3
+                              iffalse ofs025e
+                              getlex QName(PackageNamespace("_-4uB"),"_-41g")
+                              callpropvoid QName(PackageNamespace(""),"endFight"), 0
+                              getlocal3
+                              iffalse ofs0237
+                              jump ofs0279
+                     ofs0221:
+                              getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                              getproperty QName(PackageNamespace(""),"FightRecFrom")
+                     ofs0226:
+                              pushbyte 14
+                              jump ofs0233
+                              checkfilter
+                              convert_b
+                              increment_i
+                              bitxor
+                              rshift
+                              kill 2
+                     ofs0233:
+                              ifne ofs0243
+                     ofs0237:
+                              getlex QName(PackageNamespace("_-68J"),"_-6tB")
+                              callpropvoid QName(PackageNamespace(""),"_-5o8"), 0
+                     ofs023f:
+                              jump ofs0279
+                     ofs0243:
+                              getlex QName(PackageNamespace("_-0Ua"),"FightingData")
+                              getproperty QName(PackageNamespace(""),"FightRecFrom")
+                              getlocal2
+                              iftrue ofs0267
