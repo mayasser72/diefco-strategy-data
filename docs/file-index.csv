@@ -1377,3 +1377,6 @@ docs/analysis/combat-model.md,5874,نموذج القتال,شغل المشروع
 docs/analysis/reference-map.md,4747,خريطة المراجع,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=b72cc6f20e88ae2921213e4e76713c6a207a8cc9e4f855784257acaaa347873f
 docs/analysis/foreign-keys.md,7256,المفاتيح الأجنبية (نسخة محدّثة ٧٬٢٥٦),شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=e59d818534a69e94a5041de65e7031fe976a4d944047e8f2d32c9f8f8c9c8e89
 docs/analysis/asset-map.md,4491,خريطة الأصول (نسخة محدّثة ٤٬٤٩١),شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=09ad7af2a3c69b978292223900fd75faaa4c102baeca304902908d0a77339a13
+data/building-damage-audit.csv,2533,جدول تدقيق: ١٩ مبنى × سليم/متضرر/مهدوم,شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=31e36a8c416a66b393b6e19b50b013b7282f723607050d3c752f2a43ca16f85b
+docs/analysis/building-damage-audit.md,2496,تدقيق الحزمة — الجولة الأولى,شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=a25e0d63275d6bed3f7966ed5a4f387c60c5e4b93b8ac9065786ca9b956f55e6
+docs/analysis/building-damage-sheet.png,357084,شريحة مقارنة بصرية (١٩ صف),شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=3f089ec11403301c2188653ece28d83a8ec50d751fadda38519807db2c22e08e
