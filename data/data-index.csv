@@ -1,0 +1,104 @@
+path,kind,rows,cols,source,used_by,status,note
+data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv,جدول SWF خام (UTF-8),6,5,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,等级Level(lv) | 名称(name) | 说明(description) | 升级所需条件(upgrade) | 制造所需条件(cost)
+data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv,جدول SWF خام (UTF-8),6,5,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,等级Level(lv) | 名称(name) | 说明(description) | 升级所需条件(upgrade) | 制造所需条件(cost)
+data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv,جدول SWF خام (UTF-8),2,6,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 类型 1:会长使用 2:排行第一使用(type) | 持续时间 单位秒(cdTime) | 增加攻击力 百分比(attPer) | 名称(name) | (icon)
+data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv,جدول SWF خام (UTF-8),14,12,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 英雄名称(name) | 信物id(letterId) | 超越最大等级(maxLevel) | 超越需要信物数量(lightenLetter) | 获得超越点(transPoint)
+data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv,جدول SWF خام (UTF-8),33,17,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 技能名称(name) | 描述(description) | 最大等级(maxLevel) | 所在技能栏阶数(step) | 上阵英雄阶数(heroStep)
+data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv,جدول SWF خام (UTF-8),2,15,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(ID) | 军魂名称(name) | 军魂描述(description) | 军魂最高等级(SoulLevMax) | 技能最大等级(SkillLevMax) | 激活军魂需要点数(SoulActive)
+data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,جدول SWF خام (UTF-8),160,11,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(ID) | 对应军魂ID(soulID) | 军魂等级(lev) | 升级消耗的军魂点(levCost) | 该等级增加勇气值(Courage) | 该等级增加魅力值(Charm)
+data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv,جدول SWF خام (UTF-8),240,16,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,id(id) | 技能名称(name) | 技能描述(desc) | 品质(quality) | 作用部队对象(effGroup)[1-步兵2-坦克3-飞机4-陆地英雄5-空中英雄] | 作用建筑对象(effBuilding)
+data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,جدول SWF خام (UTF-8),40,5,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,id(id) | 品质1(Quality1) | 品质2(Quality2) | 品质3(Quality3) | 品质4(Quality4)
+data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv,جدول SWF خام (UTF-8),16,11,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,城市ID(id) | 城市名称(cityName) | 所属国家ID(countryId) | 级别[0:都城1:大城2:小城](cityLevel) | 可否被占领(canSlave) | 可否恢复士气(canAddMorale)
+data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv,جدول SWF خام (UTF-8),18,8,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 类型(type)1护盾 2伤害 3连击 | 等级(level)数组形式同战略对齐 | 加成千分比(bonusPer) | 升级所需熟练度(upgradeExp) | 每次训练增加的熟练度(addExp)
+data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv,جدول SWF خام (UTF-8),24,10,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 类型(type)1攻击 2暴击 3生命 4加速 5对坦克伤害 6减伤 | 加成千分比(bonusPer) | 等级一级指挥官等级影响的所有战略等级为一个数组(level) | 升级所需道具1id(itemID1) | 道具1数量(itemNum1)
+data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv,جدول SWF خام (UTF-8),105,17,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 配件名称(name) | 描述(description) | 图片(url) | 组别(group) | 品质[1白2绿3蓝4紫5橙6红7核心](quality)
+data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv,جدول SWF خام (UTF-8),20,7,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,将领ID(id) | 名称(name) | 描述(description) | 名将buff类型[1：攻击，2：护盾](buff) | buff效果[十万分比](effect) | 持续时间(time)
+data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv,جدول SWF خام (UTF-8),133,29,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,将领ID(id) | 名称(name) | 国家(country) | 军衔(militaryRank) | 描述(description) | 头像(url)
+data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv,جدول SWF خام (UTF-8),51,6,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,等级(level) | 下一培养等级需要将魂数(maxCount) | 每级增加属性(add) | 每阶段增加属性() | 每阶段增加的属性(addper) | 分界线(divide)
+data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,جدول SWF خام (UTF-8),188,59,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,单位类型(type) | 是否有效(useable) | 组类型(group)【1为步兵、2为坦克、3为飞机、4为地面英雄、5为空中英雄】 | 名字(name) | 注释(unuse) | 昵称(nickname)
+data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv,جدول SWF خام (UTF-8),15,13,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,流水ID(id) | 突破兵种(type) | 突破等阶(grade) | 需要道具ID(itemid) | 突破需要道具数量(itemcount) | 安全转移需要道具数量(safeitemcount)
+data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv,جدول SWF خام (UTF-8),35,16,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 书籍名称(name) | 描述(description) | 图片(url) | 品质[1白2绿3蓝4紫5橙6红](quality) | 组别[1勇气2魅力3战略4统御5勇气魅力6勇气战略7勇气统御8战略魅力9魅力统御10战略统御11全面](group)
+data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv,جدول SWF خام (UTF-8),8,7,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,编号(ID) | 建筑类型(TypeId) | 建筑名称(Name) | 建筑效果(BuffTf) | 所有效果等级加成(BuffData) | 兵种类型(UnitType)
+data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,جدول SWF خام (UTF-8),66,46,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,编号(id) | (cycle)_客户端 | 不明(sale)_客户端 | 注释(unuse) | 名字(name) | 修复时间(repairTime)
+data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv,جدول SWF خام (UTF-8),9,10,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,"ID(id) | 类型(type) | 强化类型[1 初级,2中级,3高级](boosttype) | 勋章消耗(credit) | 等级限制(levellimit) | 持续时间[秒](second)"
+data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv,جدول SWF خام (UTF-8),10,15,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID[建筑ID*100+改造等级](id) | 建筑ID(buildId) | 改造等级(level) | 建筑需要达到星级(reqBuildLevel) | 需要科技等级之和(reqTechCount) | 是否对空(canAir)
+data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv,جدول SWF خام (UTF-8),135,29,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 徽记名称(name) | 描述(description) | 图片(url) | 组别(group) | 等级(level)
+data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv,جدول SWF خام (UTF-8),144,29,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,id(id) | 装备名称(name) | 图片(pic) | 品质(quality) | 类型(type) | 勇气(atk)
+data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv,جدول SWF خام (UTF-8),3,6,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,流水ID(id) | 强化等级(strengthLv) | 增加属性(abilityAdd) | 增加相性(toAbilityAdd) | 增加属性百分比(abilityAddPer) | 增加相性百分比(toAbilityAddPer)
+data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv,جدول SWF خام (UTF-8),22,3,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 说明(desc) | 属性价值(value)
+data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv,جدول SWF خام (UTF-8),10,9,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,科技ID(id) | 科技名称(name) | 科技图标(icon) | 说明(desc) | 等级类型[1:15级2:80级](maxLevelType) | 科技经验值(exp)
+data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv,جدول SWF خام (UTF-8),42,42,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,英雄ID(id) | 名称(name) | 描述(description) | 头像(url_small) | 头像(url_circle) | 头像(url_big)
+data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv,جدول SWF خام (UTF-8),56,25,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,技能ID(id) | 技能名称(name) | 技能类型(type)1英雄技能 2被动合作技能 3主动合作技能 | 合作技能需要的协作英雄(assisHero) | 组别(group) | 技能品质(quality)暂留
+data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv,جدول SWF خام (UTF-8),6,5,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,等级Level(lv) | 名称(name) | 说明(description) | 升级所需条件(upgrade) | 制造所需条件(cost)
+data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv,جدول SWF خام (UTF-8),291,7,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 所属NPC(npc) | 兵种/建筑ID(enemyId) | 数量(count) | 起始位置x(x) | 起始位置y(y)
+data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,جدول SWF خام (UTF-8),835,88,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,活动ID(id) | 名字(name) | 每天最大次数(maxCount) | 最低等级(reqLevel) | 开启时间(startDay) | 开启时间(startTime)
+data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv,جدول SWF خام (UTF-8),30,20,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,流水ID(id) | 军团ID(groupID) | NPCID(npcID) | 描述(description) | 等级(level) | 战斗力(battleValue)
+data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv,جدول SWF خام (UTF-8),17,12,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,权限ID(id) | 获取方式(getMethod) | 描述(desc) | 权限类型[0被动1主动](actuateType) | 恢复国战士气(addMorale) | 增加士气上限(addMoraleMax)
+data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv,جدول SWF خام (UTF-8),20,15,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,id(id) | 改造名称(name) | 改造描述(desc) | 作用对象(effGroup)[1-步兵2-坦克3-飞机4-陆地英雄5-空中英雄] | 作用组别(abiId)[1-加攻击力2-加血量3-加射程4-加速度5-加转向速度6-加对飞机克制7-加对坦克克制8-加对建筑克制9-加对步兵克制10-加伤害防御11-加暴击防御12-加暴击伤害13-加暴击14-加对英雄克制15-加对飞机防御16-加对坦克防御17-加对步兵防御18-加对英雄防御] | 属性加成前端显示(front)
+data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,جدول SWF خام (UTF-8),2358,24,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(snid) | ID(id) | 兵种ID(type) | 兵种数量(num) | 等级(level) | 星级(grade)
+data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,جدول SWF خام (UTF-8),1235,24,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(snid) | ID(id) | 兵种ID(type) | 兵种数量(num) | 等级(level) | 星级(grade)
+data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv,جدول SWF خام (UTF-8),127,15,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 兵种ID(type) | 注释(unuse) | 是否能放入战略兵营(canEnterBarracks)【1可以0不可以】 | 兵是否满血才能放入战略兵营(mustBeFullBlood)【1是0不是】 | 兵是否满血才能移出战略兵营(fullToOut)【1是0不是】
+data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv,جدول SWF خام (UTF-8),222,21,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 技能名称(name) | 组别(group) | 技能品质(quality) | 技能等级(level) | 技能图标[1生命2射程3伤害4速度5转向](skillIcon)
+data/swf-tables-utf8/RedWar_techData_zh_CN.tsv,جدول SWF خام (UTF-8),940,18,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,idx(id) | 科技ID(techId) | 科技等级(level) | 荣誉值(costHonor) | 勋章(costCredit) | 打折(discount)
+data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv,جدول SWF خام (UTF-8),88,36,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 配件名称(name) | 描述(description) | 图片(url) | 品质[1白2绿3蓝4紫5橙6红7核心](quality) | 组别[15全面](group)
+data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv,جدول SWF خام (UTF-8),24,11,source/client.swf · DefineBinaryData,data/derived/* · docs/analysis/tables-schema.md,خام,ID(id) | 组别(group)[1-步兵2-坦克3-飞机4-英雄] | 配件等级(componentLv) | 作用类型(effType)[1-兵种2-整体效果] | 作用对象(effId)[如果作用类型为1，填写兵种type，多个用逗号隔开；如果作用类型为整体效果，填写作用对象的类型，多个用逗号隔开，1-步兵2-坦克3-飞机4-陆地英雄5-空中英雄] | 能力id(abiId)[1-生命值上限2-射程3-伤害4-最大移动速度5-转向角速度6-对飞机克制7-对坦克克制8-对建筑克制9-对步兵克制]
+data/derived/building_levels.csv,جدول مشتق,575,12,data/swf-tables-utf8/,docs/analysis/* · الباني,مشتق,id · name · level · hp · metal · oil · other · build_time_sec
+data/derived/defenses.csv,جدول مشتق,115,17,data/swf-tables-utf8/,docs/analysis/* · الباني,مشتق,id · name · type · level · hp · damage · range · rate
+data/derived/units.csv,جدول مشتق,188,23,data/swf-tables-utf8/,docs/analysis/* · الباني,مشتق,type_id · name · group · useable · pop · hp · speed · damage
+data/derived/units_levels.csv,جدول مشتق,1484,12,data/swf-tables-utf8/,docs/analysis/* · الباني,مشتق,type_id · name · group · level · hp · damage · cost_metal · cost_oil
+data/asset-symbols.csv,جدول تحليلي,700,3,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,character_id · symbol_name · category
+data/building-art-gap.csv,جدول تحليلي,66,9,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,data_id · name · type · art_folder · art_files · art_state · spare · has_base
+data/building-damage-audit.csv,جدول تحليلي,19,12,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,path · base_size · has_damaged · has_destroyed · damaged_size · damaged_dims_match · damaged_diff · damaged_bbox
+data/building-footprint-code.csv,جدول تحليلي,66,6,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,id · name · size · rect · source · notes
+data/building-hit-clips.csv,جدول تحليلي,48,5,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,building_id · building_name · character_id · symbol_name · in_buildingData
+data/building-names.csv,جدول تحليلي,66,6,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,id · name_en · name_zh · translation_ar_ours · spare · name_en_source
+data/building-reencode-check.csv,جدول تحليلي,11,11,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,building · file · w · h · repo_bytes · site_bytes · repo_mode · site_mode
+data/building-sprite-status.csv,جدول تحليلي,66,5,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,id · name_en · spritePath · source · httpStatus
+data/deps-building-to-building.csv,جدول تحليلي,548,7,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,building_id · building_name · level · requires_type · requires_count · requires_level · requires_name
+data/deps-research-to-building.csv,جدول تحليلي,940,11,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,techId · level · name · techCenterLevel · userLevel · costHonor · costCredit · arg1
+data/foreign-keys.csv,جدول تحليلي,22,7,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,from_table · from_column · to_table · to_column · distinct_values · match_pct · note
+data/lang-buildings.csv,جدول تحليلي,133,5,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,key · id · field · zh · en_from_building_data
+data/lang-ui.csv,جدول تحليلي,2064,2,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,key · zh
+data/lang-units.csv,جدول تحليلي,227,4,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,key · id · field · zh
+data/projectile-data-code.csv,جدول تحليلي,53,12,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,type_int · armorType1 · armorType2 · armorType3 · armorType4 · splashRadius · maxHealth · damageType_int
+data/pve-army-position.csv,جدول تحليلي,2358,24,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,snid · id · type · num · level · grade · pecatk · pecatkph
+data/pve-missions.csv,جدول تحليلي,835,10,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,mission_id · name · maxCount · reqLevel · startDay · startTime · endDay · endTime
+data/pve-placements.csv,جدول تحليلي,291,7,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,row_id · npc · enemyId · count · x · y · time
+data/table-classes.csv,جدول تحليلي,43,4,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,define_binary_data_id · table_asset · as3_class · abc_index
+data/ui-panels.csv,جدول تحليلي,385,14,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,panel_id · name · width · height · close · frame · button · view_src
+data/unit-dps-by-level.csv,جدول تحليلي,1422,12,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,type · name · group · level · damage · clipSize · fireRate · reloadTime
+data/unit-names.csv,جدول تحليلي,136,3,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,id · name_zh · translation_ar_ours
+data/unit-sounds.csv,جدول تحليلي,26,4,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,type_id · unit_name · sound_files · count
+data/unit-type-ids.csv,جدول تحليلي,188,16,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,type_id · name · nickname · group · training_building · pop · cost_metal_L1 · cost_oil_L1
+data/units-full.csv,جدول تحليلي,188,32,مصادر متعددة (انظر docs/analysis),الباني · التحليل,متحلل,type_id · name · group · useable · storage · requires · maxSpeed · productionCostR1
+data/air-units.json,JSON,13,6,data/swf-tables-utf8/,الباني,متحلل,_file · _version · _supersedes · _source · units · sixthAirUnit
+data/building_data.json,JSON,66,6,data/swf-tables-utf8/,الباني,متحلل,1 · 2 · 3 · 4 · 5 · 6
+docs/file-index.csv,فهرس/قائمة,1425,6,مصادر متعددة,—,متحلل,path · bytes · what · raw_source · analyzed_in · status
+docs/nidaa-units-tree-v7.csv,فهرس/قائمة,605,8,مصادر متعددة,—,متحلل,﻿category · entity · field · value · dependency · source
+docs/analysis/DATA-MAP.md,تحليل مكتوب,—,—,—,—,متحلل,# DATA-MAP — خريطة الداتا الكاملة
+docs/analysis/README.md,تحليل مكتوب,—,—,—,—,متحلل,# تحليل كود اللعبة — الفهرس
+docs/analysis/asset-map.md,تحليل مكتوب,—,—,—,—,متحلل,# خريطة الأصول: كل مفتاح مرئي/مسموع في العميل
+docs/analysis/building-art-gap.md,تحليل مكتوب,—,—,—,—,متحلل,# الفن مقابل الداتا — إيه الناقص (٢٠٢٦-١٢-١٧ · نسخة مصحّحة)
+docs/analysis/building-damage-audit.md,تحليل مكتوب,—,—,—,—,متحلل,# تدقيق الحزمة — مبنى ضد نسخته المتضررة (الجولة الأولى ٢٠٢٦-١٢-١٧)
+docs/analysis/building-footprint.md,تحليل مكتوب,—,—,—,—,متحلل,# مقاس الأرض (footprint) لكل مبنى — من الكود، مش من الداتا
+docs/analysis/combat-formula.md,تحليل مكتوب,—,—,—,—,متحلل,# معادلة الضرر — من كود اللعبة نفسه (pcode)
+docs/analysis/combat-model.md,تحليل مكتوب,—,—,—,—,متحلل,# معادلات القتال: جدول الضرر ضد التدريع موجود — في عمود واحد
+docs/analysis/foreign-keys.md,تحليل مكتوب,—,—,—,—,متحلل,# خريطة المفاتيح الأجنبية (من الجداول نفسها، قيمة بقيمة)
+docs/analysis/game-tree.md,تحليل مكتوب,—,—,—,—,متحلل,# تحليل شجرة اللعبة من كود client.swf
+docs/analysis/heroes.md,تحليل مكتوب,—,—,—,—,متحلل,# الأبطال: الـ42 وحدة اللي مش في أي جدول جيش — فين بتظهر
+docs/analysis/id-links.md,تحليل مكتوب,—,—,—,—,متحلل,# ربط المعرّفات: `<id>` ↔ `type_id` (أصوات · صور · طلق)
+docs/analysis/language-search.md,تحليل مكتوب,—,—,—,—,متحلل,# البحث عن ملف/بناء اللغة العربية — الحصيلة (٢٠٢٦-١٢-١٧)
+docs/analysis/name-conflicts.md,تحليل مكتوب,—,—,—,—,متحلل,# تعارضات الأسماء (٢٠٢٦-١٢-١٧)
+docs/analysis/pve-map-source.md,تحليل مكتوب,—,—,—,—,متحلل,# مصدر بيانات الخريطة/التضاريس لمهام PvE
+docs/analysis/pve-structure.md,تحليل مكتوب,—,—,—,—,متحلل,# بنية PvE: المهمات ← مستويات الصعوبة ← قواعد الـNPC ← الجيش
+docs/analysis/reference-map.md,تحليل مكتوب,—,—,—,—,متحلل,# خريطة الريفيرنس: كل عنصر في فريم ٢٠١٢ ← مصدره في الداتا
+docs/analysis/table-consumers.md,تحليل مكتوب,—,—,—,—,متحلل,# مستهلك كل جدول: 43/43 جدول ليه كلاس في الـABC
+docs/analysis/tables-schema.md,تحليل مكتوب,—,—,—,—,متحلل,# جداول البيانات المضمّنة في client.swf
+docs/analysis/ui-panels.md,تحليل مكتوب,—,—,—,—,متحلل,# شجرة شاشات الواجهة من `dll.xml`
+source/client.swf,أصل أصلي,12120873,—,اللعبة الأصلية,كل حاجة,خام,
+source/config.xml,أصل أصلي,38938,—,اللعبة الأصلية,كل حاجة,خام,
+source/config/BuildingRes.dat,أصل أصلي,27888,—,اللعبة الأصلية,كل حاجة,خام,
+source/dll.xml,أصل أصلي,398598,—,اللعبة الأصلية,كل حاجة,خام,
+source/lang/zh_CN_2026102901.txt,أصل أصلي,1113051,—,اللعبة الأصلية,كل حاجة,خام,
+source/maps/GuildBattleMap.swf,أصل أصلي,531914,—,اللعبة الأصلية,كل حاجة,خام,
+source/maps/PVEBattleMap.swf,أصل أصلي,64019,—,اللعبة الأصلية,كل حاجة,خام,
