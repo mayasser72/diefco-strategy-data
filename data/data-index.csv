@@ -195,7 +195,7 @@ deploy-linking-2026-12-16.md,MD,—,—,ربط الوحدات من لحظات ا
 design/,مجلد أصول,1,—,"1 ملف غير نصي · 114,292 بايت",,114292
 docs/,مجلد أصول,13,—,"13 ملف غير نصي · 5,079,408 بايت",,5079408
 docs/DATA-INDEX.md,MD,—,—,DATA-INDEX — فهرس الداتا الواحد,,24122
-docs/DATA-MAP.md,MD,—,—,خريطة الداتا — §1–§8.6,,21597
+docs/DATA-MAP.md,MD,403,—,خريطة الداتا — §1–§8.6,,52657
 docs/README.md,MD,—,—,docs — التوثيق والمراجع,,1850
 docs/analysis/DATA-MAP.md,MD,—,—,DATA-MAP — انتقل,,277
 docs/analysis/README.md,MD,—,—,تحليل كود اللعبة — الفهرس,,4785
@@ -229,8 +229,8 @@ docs/diff-vs-swf.md,MD,—,—,جدول الفروق: شغلنا الحالي م
 docs/file-index.csv,CSV,1429,6,path · bytes · what · raw_source · analyzed_in · status,,187498
 docs/nidaa-units-tree-v7.csv,CSV,605,8,﻿category · entity · field · value · dependency · source · status · note,,207331
 docs/nidaa-units-tree-v7.json,JSON,14,8,title · note · row_count · status_counts · videos · rows · version · corrections,,293149
-docs/origin-ledger.csv,CSV,33,4,الأصل مقابل اللي مننا — ٣٣ صف × ٤ أعمدة,,3676
-docs/origin-ledger.md,MD,—,—,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),,4530
+docs/origin-ledger.csv,CSV,75,4,الأصل مقابل اللي مننا — ٧٥ صف × ٤ أعمدة,,13761
+docs/origin-ledger.md,MD,117,—,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),,15371
 docs/origin-measurements.json,JSON,4,4,note · frames · measurements · gaps,,6371
 docs/origin-measurements.md,MD,—,—,قياسات الأصل — بالبكسل من الفريم,,4599
 docs/server-tables.md,MD,—,—,جداول/موديولات بيطلبها العميل من السيرفر (165 مدخل),,15851
