@@ -1,0 +1,106 @@
+# ?_-2ID?/?_-7WD?.pcode — how sprite frame index is computed
+# 365-400 = manifest keys read | 1350-1360 = _-4tM array | 1440-1460 = index from frame NAME
+# 2480-2510 = lookup [animation][direction-1][frame-1]
+=== 365-400 ===
+                  getproperty Multiname("moverows",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_-55r")
+                  getlocal 5
+                  iffalse ofs0298
+                  getlocal0
+                  getlocal2
+                  getproperty Multiname("firerows",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_-7Px")
+                  getlocal 5
+                  dup
+                  iftrue ofs012d
+                  pop
+                  getlocal3
+                  convert_b
+         ofs012d:
+                  iffalse ofs0164
+         ofs0131:
+                  getlocal0
+                  getlocal2
+                  getproperty Multiname("cols",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_-1EN")
+                  getlocal 5
+                  iffalse ofs0164
+                  getlocal0
+                  jump ofs014e
+                  inclocal_i 4
+                  greaterthan
+                  declocal 4
+                  bitxor
+                  inclocal_i 2
+                  convert_u
+         ofs014e:
+                  getlocal2
+                  getproperty Multiname("rows",[PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                  initproperty QName(PackageNamespace(""),"_-6da")
+                  getlocal 4
+=== 1350-1360 ===
+                                       getlocal0
+                                       findpropstrict QName(PackageNamespace(""),"Array")
+                                       getlocal1
+                                       getproperty QName(PackageNamespace(""),"_-3Xc")
+                                       getproperty QName(PackageNamespace(""),"length")
+                                       constructprop QName(PackageNamespace(""),"Array"), 1
+                                       setproperty QName(PrivateNamespace("*","647"),"_-4tM")
+                                       getlocal 8
+                                       dup
+                                       iffalse ofs0043
+                                       pop
+=== 1440-1460 ===
+                              ofs00d3:
+                                       callproperty QName(PackageNamespace(""),"int"), 1
+                                       convert_i
+                                       setlocal 6
+                                       getlocal 8
+                                       iftrue ofs00f3
+                                       getlocal0
+                                       getproperty QName(PrivateNamespace("*","647"),"_-1oU")
+                                       getlocal 6
+                                       getlocal 5
+                                       setproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                       getlocal 7
+                                       iffalse ofs00f3
+                              ofs00f1:
+                                       inclocal_i 2
+                              ofs00f3:
+                                       getlocal2
+                                       getlocal1
+                                       getproperty QName(PackageNamespace(""),"_-3Xc")
+                                       getproperty QName(PackageNamespace(""),"length")
+                                       iflt ofs0094
+=== 2480-2510 ===
+                                             jump ofs0247
+                                    ofs021d:
+                                             getlocal0
+                                             getproperty QName(PackageNamespace(""),"_-1E-")
+                                             iftrue ofs0247
+                                             getlocal 11
+                                             iftrue ofs0285
+                                             getlocal0
+                                             getproperty QName(PrivateNamespace("*","647"),"_-4tM")
+                                             pushbyte 0
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             getlocal2
+                                             decrement
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             getlocal 9
+                                             decrement
+                                             getproperty MultinameL([PrivateNamespace("*","647"),PackageNamespace(""),PrivateNamespace("*","1438"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-498"),StaticProtectedNs("_-498")])
+                                             returnvalue
+                                             getlocal 11
+                                             iftrue ofs0247
+                                    ofs0247:
+                                             getlocal0
+                                             getproperty QName(PrivateNamespace("*","647"),"_-4tM")
+                                             getlocal 10
+                                             iffalse ofs0366
+                                             getlocal 5
+                                             getlocal 10
+                                             dup
+                                             iftrue ofs025d
+                                             pop
+                                             getlocal3

@@ -247,6 +247,10 @@ economy/oil.md,MD,—,—,«النفط»,,5621
 economy/protection.md,MD,—,—,«الحماية» / «الحماية اليومية»,,4980
 economy/resources.md,MD,—,—,الموارد | Resources,,2044
 economy/speedup.md,MD,—,—,تسريع / إنهاء فوري,,3681
+evidence/sprite-frame-index-from-names.txt,TXT,—,—,دليل كود: رقم الفريم من الاسم (?_-7WD?:365-400 · 1350-1360 · 1440-1460 · 2480-2510),دليل,7328
+evidence/sprite-sheets.md,MD,—,—,ملخّص بنية شيتات الوحدات — الصفوف مش اتجاهات,دليل,4069
+evidence/target-selection-FindUintTargets.txt,TXT,—,—,دليل كود: FindUintTargets — اختيار الهدف (?_-17q?:1521-1560 · 1645-1665),دليل,3220
+evidence/units-list-fill-and-remove.txt,TXT,—,—,دليل كود: _units — تعريف وتهيئة وpush (16640-16660) وsplice (22010-22022),دليل,4829
 ground-names-2026-12-17.md,MD,—,—,حسم الاسمين التقريبيين في شبكة «قوات أرضية» (2026-12-17),,6250
 icon-measurements-2026-12-16.md,MD,—,—,قياسات الأيقونات وعناصر الواجهة بالبكسل — «نداء الحرب» (فيسبوك 2012),,27239
 implementation-readiness-2026-12-16.md,MD,—,—,تدقيق جاهزية التنفيذ من القالب — 2026-12-16 ليلًا,,34552

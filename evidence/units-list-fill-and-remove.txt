@@ -1,0 +1,59 @@
+# ?_-3Oi?.pcode — the _units list: declaration, init, push (spawn), splice (death)
+# 455 = declaration | 1525-1540 = init | 16640-16660 = push inside _-3mR | 22010-22022 = splice
+=== 455 ===
+      public static var _units:Vector.<§_-6XM§>;
+=== 1525-1540 ===
+               getlex Multiname("Vector",[PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS"),PackageNamespace("__AS3__.vec")])
+               getlex QName(PackageNamespace("_-1Qv"),"_-4Th")
+               applytype 1
+               construct 0
+               setproperty QName(PackageNamespace(""),"_-4Xs")
+      ofs0986:
+               findproperty QName(PackageNamespace(""),"_units")
+               getlex Multiname("Vector",[PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS"),PackageNamespace("__AS3__.vec")])
+               getlex QName(PackageNamespace("_-2ID"),"_-6XM")
+               applytype 1
+               construct 0
+               setproperty QName(PackageNamespace(""),"_units")
+               findproperty QName(PackageNamespace(""),"_-5yy")
+               getlex Multiname("Vector",[PrivateNamespace("*","30"),PackageNamespace(""),PrivateNamespace("*","48"),PackageNamespace("_-2ID"),PackageInternalNs("_-2ID"),Namespace("http://adobe.com/AS3/2006/builtin"),ProtectedNamespace("_-ZS"),StaticProtectedNs("_-ZS"),PackageNamespace("__AS3__.vec")])
+               getlex QName(PackageNamespace("_-2ID"),"_-6XM")
+               applytype 1
+=== 16640-16660 ===
+                                       ofs00ce:
+                                                iffalse ofs0302
+                                                jump ofs04a2
+                                       ofs00d6:
+                                                label
+                                                getlex QName(PackageNamespace(""),"_units")
+                                                getlocal 15
+                                                callpropvoid QName(Namespace("http://adobe.com/AS3/2006/builtin"),"push"), 1
+                                                getlex QName(PackageNamespace("com.sincetimes.redwar.game"),"GLOBAL")
+                                                getproperty QName(PackageNamespace(""),"_mode")
+                                                getlocal 18
+                                                dup
+                                                iffalse ofs00ed
+                                                pop
+                                                getlocal0
+                                                convert_b
+                                       ofs00ed:
+                                                iftrue ofs0165
+                                                pushstring "pveFight"
+                                                ifne ofs0111
+                                                getlocal 18
+=== 22010-22022 ===
+                                                                     getlocal3
+                                                                     callpropvoid QName(PrivateNamespace("*","30"),"_-8j"), 1
+                                                            ofs037a:
+                                                                     getlocal3
+                                                                     callpropvoid QName(PackageNamespace(""),"Clear"), 0
+                                                                     getlex QName(PackageNamespace(""),"_units")
+                                                                     getlocal2
+                                                                     pushbyte 1
+                                                                     callpropvoid QName(Namespace("http://adobe.com/AS3/2006/builtin"),"splice"), 2
+                                                                     getlocal 25
+                                                                     dup
+                                                                     iftrue ofs0393
+                                                                     pop
+=== 16492 (spawner signature) ===
+                                 public static function §_-3mR§(param1:Number, param2:Number, param3:int, param4:int, param5:Boolean = false, param6:Point = null, param7:Boolean = false, param8:int = 0, param9:int = -1, param10:Array = null, param11:§_-3vD§ = null, param12:int = 0, param13:int = -1) : §_-6XM§

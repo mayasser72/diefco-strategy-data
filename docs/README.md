@@ -20,3 +20,13 @@
 **وكمان:** `data/battle-engine-api.csv` (٦٠ دالة محرك المعركة بأرقام سطورها) · `docs/analysis/tutorial-and-starting-base.md` (**القاعدة الابتدائية ٢٦ عنصر + أعلام `blockattackingbuildings` و`nurfenemy`**) · `docs/analysis/building-combat.md` (تسلسل الطلق · مؤشر المدى بيضاوي · Tesla بالصوت) · `docs/analysis/ai-and-waves.md` (الذكاء الاصطناعي + الحركة خط مستقيم · صفر A*) · `docs/analysis/game-states.md` · `data/class-coverage.csv` (٥٨٣ صف · تغطية الكلاسات).
 
 **بعدهم:** `docs/analysis/md-audit.md` — إيه حالي وإيه مرجعي وإيه متجاوَز في الـ٣١٨ ملف.
+---
+
+## `evidence/` — أدلة من الكود (مقاطع pcode حرفية)
+
+| الملف | إيه اللي فيه | الأسطر |
+|---|---|---|
+| `evidence/target-selection-FindUintTargets.txt` | اختيار الهدف في الوحدة: التوقيع والمتغيرات + اللف على `_units` | `?_-17q?` **١٥٢١–١٥٦٠** و**١٦٤٥–١٦٦٥** |
+| `evidence/units-list-fill-and-remove.txt` | `_units` — التعريف · التهيئة · `push` عند التوليد · `splice` عند الموت | `?_-3Oi?` **٤٥٥ · ١٥٢٥–١٥٤٠ · ١٦٦٤٠–١٦٦٦٠ · ٢٢٠١٠–٢٢٠٢٢ · ١٦٤٩٢** |
+| `evidence/sprite-frame-index-from-names.txt` | إزاي رقم الفريم بيتحسب من الاسم | `?_-7WD?` **٣٦٥–٤٠٠ · ١٣٥٠–١٣٦٠ · ١٤٤٠–١٤٦٠ · ٢٤٨٠–٢٥١٠** |
+| `evidence/sprite-sheets.md` | بنية شيتات الوحدات: **الصفوف مش اتجاهات** | ملخّص |

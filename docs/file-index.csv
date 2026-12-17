@@ -1438,7 +1438,11 @@ data/building-fire-buildings.csv,624,المبانى الـ11 اللي بتضرب
 docs/analysis/building-combat.md,4380,قتال المبانى — Fire→fire2→super.Fire · فوهة +35,+35 · الضرر في نظام المقذوفات · مؤشر المدى بيضاوي (×2 · ÷0.707),كود AS3 (pcode) + data/building-stats.csv,data/building-fire-buildings.csv,متحلل
 data/tutorial-base-layout.csv,928,القاعدة الابتدائية — 26×10 · 6 مبانى + 20 حيط · إحداثيات و rally,TUTORIAL.pcode:665,docs/analysis/tutorial-and-starting-base.md,متحلل
 docs/analysis/tutorial-and-starting-base.md,4046,القاعدة الابتدائية + التعليم + أعلام blockattackingbuildings/nurfenemy + سقف 80 موجة,TUTORIAL.pcode,data/tutorial-base-layout.csv,متحلل
-docs/README.md,2267,ابدأ من هنا,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
 data/battle-engine-api.csv,5296,خريطة محرك المعركة — 60 دالة · name فاضي = getter/setter والاسم في signature,كود AS3 (pcode),docs/analysis/numbers-ledger.md,متحلل
 docs/analysis/numbers-ledger.md,13112,سجل الأرقام + قاعدة نسخة البناء + الاصطلاحات + القاعدة الابتدائية + تمييز FindUintTargets/FindTargets + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
-data/data-index.csv,84502,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
+evidence/target-selection-FindUintTargets.txt,3220,دليل كود: FindUintTargets — اختيار الهدف (?_-17q?:1521-1560 · 1645-1665),كود AS3 (pcode export),docs/README.md,دليل
+evidence/units-list-fill-and-remove.txt,4829,دليل كود: _units — تعريف وتهيئة وpush (16640-16660) وsplice (22010-22022),كود AS3 (pcode export),docs/README.md,دليل
+evidence/sprite-frame-index-from-names.txt,7328,دليل كود: رقم الفريم من الاسم (?_-7WD?:365-400 · 1350-1360 · 1440-1460 · 2480-2510),كود AS3 (pcode export),docs/README.md,دليل
+evidence/sprite-sheets.md,4069,ملخّص بنية شيتات الوحدات — الصفوف مش اتجاهات,كود AS3 (pcode export),docs/README.md,دليل
+docs/README.md,3238,ابدأ من هنا + قسم evidence/,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
+data/data-index.csv,85147,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل

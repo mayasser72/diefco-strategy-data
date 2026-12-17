@@ -1,0 +1,67 @@
+# ?_-17q?.pcode — FindUintTargets (target selection)
+# source: /downloads/client-42f5b7f9.swf -> FFDec pcode export
+# lines 1521-1560 (signature + locals) and 1645-1665 (the loop over _-3Oi._units)
+=== 1521-1560 ===
+                  private function FindUintTargets(param1:§_-6XM§, param2:int) : §_-6iu§
+                  {
+                     trait method QName(PrivateNamespace("*","1274"),"FindUintTargets")
+                        dispid 0
+                        method
+                           name null
+                           param QName(PackageNamespace("_-2ID"),"_-6XM")
+                           param QName(PackageNamespace(""),"int")
+                           returns QName(PackageNamespace("_-2gn"),"_-6iu")
+                           
+                           body
+                              maxstack 7
+                              localcount 16
+                              initscopedepth 4
+                              maxscopedepth 5
+                              
+                              code
+                                 pushfalse
+                                 pushtrue
+                                 swap
+                                 jump ofs0010
+                                 getlocal0
+                                 inclocal_i 14
+                                 nextvalue
+                                 inclocal 8
+                                 subtract_i
+                                 declocal 9
+                        ofs0010:
+                                 setlocal 14
+                                 setlocal 15
+                                 getlocal0
+                                 pushscope
+                                 pushnan
+                                 setlocal3
+                                 pushfalse
+                                 setlocal 4
+                                 pushnull
+                                 coerce QName(PackageNamespace("_-2ID"),"_-6XM")
+                                 setlocal 5
+                                 pushnull
+
+=== 1645-1665 ===
+                                 callpropvoid QName(PackageNamespace(""),"Set"), 1
+                        ofs00cf:
+                                 pushbyte 0
+                        ofs00d1:
+                                 setlocal 12
+                                 getlex QName(PackageNamespace("_-2ID"),"_-3Oi")
+                                 getproperty QName(PackageNamespace(""),"_units")
+                                 coerce_a
+                                 setlocal 13
+                                 jump ofs0bc0
+                        ofs00df:
+                                 label
+                                 getlocal 13
+                                 getlocal 12
+                                 nextvalue
+                                 coerce QName(PackageNamespace("_-2ID"),"_-6XM")
+                                 setlocal 5
+                                 pushfalse
+                                 setlocal 4
+                                 getlocal 5
+                                 getproperty QName(PackageNamespace(""),"_-55I")
