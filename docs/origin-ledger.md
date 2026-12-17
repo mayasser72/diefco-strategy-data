@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 83 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 183 صف).
+**العدد: 84 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 184 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 183 صف = 190 اسم ميزة = 190 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 190 ميزة يبقى بيعدّ صح، وأي حد يقول «190 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 184 صف = 191 اسم ميزة = 191 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 191 ميزة يبقى بيعدّ صح، وأي حد يقول «191 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = fc45b21` · `synced_at = 2026-12-17T15:52:32Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = afbf4bd` · `synced_at = 2026-12-17T15:53:29Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (83)
+## ✅ أصلي — من اللعبة (84)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -97,6 +97,7 @@
 | `unit_facing_angle` | plain screen angle, no second 1.414214 / -45 | dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7]) |
 | `unit_facing_source` | the intended step, not a rendered delta | ?_-6XM?:5553-5582 (straight-line move toward the order) |
 | `unit_fire_rate` | 40 Hz frame counters with overshoot carried | the client's own fire cycle |
+| `unit_id_class_name_map` | خريطة الوحدات (id · اسم الكلاس في الكود · صيني armyData عمود 名字 · إنجليزي عمود 注释 · عربي رسمي): 2 UNIT_FOOT_RIFLE 步枪兵 Grunt = حامل بندقية · 3 UNIT_FOOT_SAW 机枪兵 Ripper = مشاة البحرية · 5 UNIT_FOOT_FLAME 喷火兵 Torch = قاذف اللهب · 6 UNIT_FOOT_SNIPER 狙击手 Ghost = قناص · 7 UNIT_FOOT_BOMBER 爆破兵 Boomer = إرهابي (language.txt صينيها 恐怖分子) · 9 UNIT_FOOT_MEDIC 医生 Doc = طبيب · 10 UNIT_VEHICLE_TANKDRONE 轻型履带车 Little Dog = مركبة مجنزرة خفيفة · 11 UNIT_VEHICLE_BUGGY 火箭越野车 Jack Rabbit = مركبة الصاروخ · 12 UNIT_VEHICLE_HUMVEE 防空车 Badger = مركبة الدفاع الجوي · 14 UNIT_VEHICLE_TANK1 灰熊坦克 Loki = دبابات الدب · 15 UNIT_VEHICLE_TANK2 犀牛坦克 Grendel = دبابة وحيد القرن · 16 UNIT_VEHICLE_TANK3 坦克杀手 Armadillo = قاتل الدبابة · **تصحيحات مهمة**: rhino = TANK2 (id 15) مش TANK3 · `UNIT_VEHICLE_ANTIAIR` = id 18 وصينيها «无效» وunit18_name فاضي ⇒ وحدة ملغية · `UNIT_VEHICLE_ROCKETBUGGY` مش في الجدول المخبوز، والوحدة المقابلة اسمها UNIT_VEHICLE_BUGGY (id 11) · **المطابقة بالرقم شغالة من 2 لـ29 بس** — فوق كده ٥١ من ٧٠ صف مش متطابقين (unit30 في language.txt = 精英步枪兵 مقابل armyData 30 = 基洛夫飞艇) | data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv (عمودا 名字 و注释) · data/official-names-ar.csv (language.txt عمود ar) · jadyzem/Sokavimi.as (اسم الكلاس ← id) · تحقق آلي: ٩ من ١٠ مطابقة بالصيني في النطاق 2..29 |
 | `unit_move` | straight line to the target | ?_-6XM?:5553-5582 |
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
 | `unit_targeting / unit_targeting_precision` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision |
@@ -268,4 +269,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (183 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (184 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
