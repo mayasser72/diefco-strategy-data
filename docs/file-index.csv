@@ -1446,8 +1446,8 @@ evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,103377,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,99472,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,104846,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,100914,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
