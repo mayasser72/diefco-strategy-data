@@ -251,3 +251,16 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 
 التفاصيل: `docs/analysis/building-art-gap.md` · `data/building-art-gap.csv`
 
+
+## `footprintStatus` — عُرف التسجيل (٢٠٢٦-١٢-١٧)
+
+`file-index.csv` فاضل **٦ أعمدة** زي ما هو (مفيش عمود سابع، عشان أي أداة بتقراه ماتتكسرش). حالة الأرض بتتكتب **آخر عمود `status`** كده:
+
+- `footprintStatus=KNOWN` — المقاس من الكود/الفريم (مصدر موثّق).
+- `footprintStatus=SUBSTITUTE` — المبنى والفن موجودين بس **مقاس الأرض مش موثّق** (كليب فاضي في الفريم).
+- `footprintStatus=NONE` — مفيش فن ولا مقاس.
+
+**المبانٍ الأربعة الجديدة (`SlaveRoom` · `HeroesCenter` · `WarCollege` · `Trap`) = `SUBSTITUTE`** — الفن أصلي وموجود، بس الـfootprint بيتقاس من فريم اللعبة مش من السبرايت، ومفيش رقم مخترع.
+
+**ملاحظة على `building-footprint.md`:** جدوله فيه **٨٢ سطر** بـ**٦٧ id فريد**، و**٧ ids مكررة** (20 · 30 · 40 · 45 · 55 · 56 · 59) = ١٥ سطر مكرر. مسجّل زي ما هو، مش مصحّح من عندنا.
+
