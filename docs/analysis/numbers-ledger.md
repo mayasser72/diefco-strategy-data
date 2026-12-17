@@ -135,3 +135,8 @@ cycle_frames = clipSize × interval_frames + reload_frames
 **القاعدة:** أي إشارة لعمود في `buildingData` تتكتب **بالاسم** (`stats`) + **الاصطلاح**. **رقم لوحده = مصدر لبس.**
 
 **تحقق متقاطع:** `data/building-stats.csv` (١٨١ صف · ١١ مبنى) بيطلّع نفس أرقام الـDPS اللي حسبتها من العمود الخام: **Gun Turret 800 · Mortar 175 · French Cannon 1750 · LaserTower 758.7** — تطابق تام.
+
+## ي) اصطلاح: مؤشر المدى **بيضاوي** مش دايرة
+
+`docs/analysis/building-combat.md`: `width = range × 2` · `height = range ÷ 0.707` (cos ٤٥°) → **البيضاوي في الإسقاط الأيزومتريك**.
+**تصحيح اصطلاح:** `research/gameplay/attack-2012-video.md` سطر ٤٦ بيقول «دائرة المدى» — **الوصف ده فضفاض**؛ الشكل بيضاوي زي ما `ui/ui-spec.md` سطر ١٢٧ قال. **مفيش قياس اتعمل على دايرة، فمفيش تعارض رقمي — تعارض تسمية بس.**
