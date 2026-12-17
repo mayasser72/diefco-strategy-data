@@ -1355,7 +1355,7 @@ docs/analysis/id-links.md,10933,مستند الربط: <id> بـ type_id (نسخ
 data/deps-building-to-building.csv,15085,تبعيات مبنى→مبنى,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/deps-research-to-building.csv,47271,تبعيات بحث→مبنى,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/unit-sounds.csv,3892,أصوات الوحدات,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
-data/units-full.csv,101779,جدول الوحدات الكامل — ٣٢ عمود × ١٨٨ صف · clipSize = armyData عمود ١٦ (fireRate ١٧ · reloadTime ١٨ · damage ١٩),data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,docs/analysis/DATA-MAP.md · docs/column-mapping.md,متحلل · sha256=2e299b39b8e288fdb2522fb766016db98e424ae2caacc2ce34d5508d46ea0fb8
+data/units-full.csv,101779,جدول الوحدات الكامل — ٣٢ عمود × ١٨٨ صف · عمود damage لسه المصفوفة الخام ١٠ قيم (المستوى ١ = الخانة الأولى بعد الفراغ) · عمود clipSize مضموم من armyData باسمه في الهيدر (fill-in تعداد clipSize) مش برقم,data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,docs/analysis/DATA-MAP.md · docs/analysis/tables-schema.md,متحلل · sha256=2e299b39b8e288fdb2522fb766016db98e424ae2caacc2ce34d5508d46ea0fb8
 data/unit-type-ids.csv,24849,معرّفات أنواع الوحدات (١٨٨ صف),شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 docs/analysis/asset-map.md,3657,خريطة الأصول,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 docs/analysis/ui-panels.md,2686,لوحات الواجهة,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
@@ -1422,3 +1422,4 @@ data/building-sprite-status.csv,3809,حالة كل سبرايت مبنى: sprite
 data/lang-buildings.csv,11608,١٣٣ مفتاح مباني (١٣ وصف فاضي في المصدر — موسوم),source/lang/zh_CN_2026102901.txt,docs/analysis/name-conflicts.md,متحلل · sha256=72d1d1c32d3ec07e03a7924295ae5a360b572864e1ac18ad02ede93decf3b450
 data/lang-units.csv,14987,٢٢٧ مفتاح وحدات (٣٤ وصف فاضي في المصدر — موسوم),source/lang/zh_CN_2026102901.txt,docs/analysis/name-conflicts.md,متحلل · sha256=10ce7b5e94da23ae6bdcf7b51e136117274daec7e3f7a8e6cf2968d2f78a59c5
 docs/nidaa-plan-v3.pdf,1774104,وثيقة التخطيط نسخة ٣٫٠ — ١٢ صفحة · ١١ قسم · ١٨ جدول · ١١٢ صف موسوم,ملف من المحلل (المستلم 2026-12-17 12:18),docs/analysis/DATA-MAP.md,متحلل · sha256=df4a5b3c2e8978a1c50dd9445b8914296fb9873fd6af325a11ab8ee6fc0230b7
+data/unit-dps-by-level.csv,72672,ضرر/ثانية لكل وحدة لكل مستوى — ١٢ عمود × 1422 صف · dps = damage×clipSize×40÷cycle_frames (٤٠ fps من هيدر الـSWF),شغل المحلل (المستلم 2026-12-17 12:18) + data/units-full.csv,docs/analysis/combat-formula.md,متحلل · sha256=8f9a89444e60e33104c12cc10fe6e3f8cbd9aacf098e9a89f39fd6bff36632f1
