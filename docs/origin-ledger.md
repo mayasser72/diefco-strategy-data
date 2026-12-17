@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 61 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 161 صف).
+**العدد: 63 أصلي · 13 مش متأكدين · 16 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 163 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 161 صف = 168 اسم ميزة = 168 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 168 ميزة يبقى بيعدّ صح، وأي حد يقول «168 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 163 صف = 170 اسم ميزة = 170 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 170 ميزة يبقى بيعدّ صح، وأي حد يقول «170 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 14aa1c1` · `synced_at = 2026-12-17T13:39:23Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = b6a4e91` · `synced_at = 2026-12-17T13:44:17Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (61)
+## ✅ أصلي — من اللعبة (63)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -70,6 +70,7 @@
 | `tower_max_levels` | 7 MINE 1 · 20 Mortar 45 · 21 Gun Turret 45 · 22 Bunker 5 · 23 Laser Cannon 10 · 25 Tesla Coil 10 · 41 Yellow_Gnu 20 · 43 Mortar 1 · 44 Gun Turret 1 · 53 LaserTower 12 · 54 Mortar 20 · 60 French Cannon 12 · special: 28 Radio Tower 1 · 47 Tower of Pisa 12 | data/building_data.json عمود max_level (مفكوك من RedWar_buildingData_zh_CN.tsv) · كل صف نوعه tower + الاثنين special · سقف ٥ موجود فعلًا (Bunker 22) فملاحظة «مفيش برج سقفه ٥» كانت غلط |
 | `tower_range_by_level` | مدى كل برج لكل مستوى — ١٨١ صف · ١١ مبنى بيضرب (Mortar Tower 20: ٣٥٠→٥٢٣ · Gun Turret 21: ٣٠٠→٣٩٠) | data/building-stats.csv (181 صف × 8 أعمدة) |
 | `tower_range_is_radius` | مدى البرج نصف قطر من مركز المبنى مش من حرفه | ?_-1il?:5154–5200 — width = range×2 · height = range÷0.707 |
+| `trap_factory_cost_ladder` | Trap Factory 61 (陷阱制造厂) — سلّم الترقية كامل: r1/r2 = 5,000,000 / 10,000,000 / 15,000,000 / 22,000,000 / 30,000,000 / 40,000,000 (الاتنين بنفس القيمة) · الوقت = 69,120 / 124,416 / 223,949 / 403,108 / 725,594 / 1,306,069 ثانية · يطلب مركز قيادة 3 ثم 4 ثم 5 ثم 6 · أعلى تكلفة مستوى أول في الجدول بفارق 16.7× عن التالي (45 SlaveRoom = 300,000) · السلّم متسق (~×1.8 كل مستوى) فمش خلية مزحوتة | data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv · صف id=61 · العمود 14 (1-based) = 升级相关:r1金属,r2石油,r3其他物品,time升级时间单位秒,re(costs) · مفيش 300,000 في أي عمود تاني في الصف ده — الـ300,000 بتاعة الصف 45 |
 | `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
 | `unit_direction_count` | the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols | src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447) |
 | `unit_facing_angle` | plain screen angle, no second 1.414214 / -45 | dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7]) |
@@ -79,6 +80,7 @@
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
 | `unit_targeting / unit_targeting_precision` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision |
 | `wall_segment_width` | سُمك البلوكة ١٨٪ من المبنى · والبلوكة بتاخد الـ٦٤ بكسل بتوع الخانة بالطول | مقاس من الفريم الأصلي _base2_half: الحيطة ~١٢ بكسل والمبنى اللي جنبها ~٦٧ بكسل (١٢÷٦٧ = ١٨٪) |
+| `warfactory_barracks_cost_ratio` | مصنع الحرب 30 = الثكنات 29 × 1.2 على الموردين في التلات مستويات: 2100/840→2520/1008 · 5800/2320→6960/2784 · 16000/6400→19200/7680 · الوقت مش ×1.2 (300→60 · 3600→3600 · 7200→7200) | data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv · صفوف 29 و30 · العمود 14 (costs) · علاقة بين المبنىين دول بس — مفيش مبنى تالت بيمشي على النسبة (Tech Center وArms Center الاتنين 20000/8000 بالظبط، Academy 12000/4800) |
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_defense_mode` | وضع الدفاع من الموجات مبني: state.wave + SPEC_WAVES 80 موجة + startBattle/endBattle + أبراج + عدّاد 0/80 — الناقص داتا مش بناء | الكود · الناقص: موجات 3 و4 و10 مفيش تكوين و5 و7 و8 أعدادهم مجهولة — docs/unknowns.md U-027 |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
@@ -246,4 +248,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (161 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (163 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
