@@ -208,3 +208,13 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 
 **الأدلة:** `config.xml` فيه `locale=zh_CN` ومفيش أي مسار لغة · `dll.xml` فيه ٣ URLs بس · `client.swf` فيه ١٣٠ `zh_CN` و٨٦ جدول مضمّن و`ar_SA` مرة واحدة كتوكن و**صفر نص عربي** · ٤ هوستات جديدة في الـSWF الروسي كلها `dns=none` · Wayback = **٥٠٣ Temporarily Offline**.
 
+
+## بلوك ٧ من المحلل (٢٠٢٦-١٢-١٧)
+
+| المسار | بايت | إيه هو |
+|---|---|---|
+| `docs/analysis/combat-model.md` | 5,874 | نموذج القتال |
+| `docs/analysis/reference-map.md` | 4,747 | خريطة المراجع |
+| `docs/analysis/foreign-keys.md` | 7,256 | المفاتيح الأجنبية (نسخة محدّثة ٧٬٢٥٦) |
+| `docs/analysis/asset-map.md` | 4,491 | خريطة الأصول (نسخة محدّثة ٤٬٤٩١) |
+

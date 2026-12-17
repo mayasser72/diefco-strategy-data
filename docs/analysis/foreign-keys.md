@@ -72,3 +72,29 @@
 | `heroSkillInfo` | `heroId` (العمود اللي كان المفروض يربط البطل بمهارته — فاضي!) |
 
 **تصحيح لمعلومة سابقة:** كنت كتبت في `pve-structure.md` إن `pveArmyPosition.id` = معرّف المهمة. **ده غلط** — الاحتواء 0.5% بس، فالـ`id` ده مساحة تانية. اتصلح في الملف.
+
+## 4) تسويات لأسئلة كانت مفتوحة
+
+### أ) `npcGroupCustom.npcID` — مساحة أرقام رابعة (سيرفر)
+
+| القياس | القيمة |
+|---|---|
+| صفوف | **30** |
+| `npcID` فريدة | **27**، كلها في المدى **4009–4081** |
+| `groupID` | **3 قيم بس: 7 · 8 · 9** |
+| تطابق مع أي جدول في الـSWF | **صفر** (`heroData` · `armyData` · `skillInfo` · `equipmentData` · `bookData` · `emblemData` · `MilitarySoulSkillData`) |
+| أعمدة | `id · groupID · npcID · description · level · battleValue · customOrder · addAttack · addHP · addRange · addMoveSpeed · addTurnSpeed · addPlaneHarm · addTankHarm · addRankerHarm · metal · oil · awardID · experience · npcIcon` |
+| مدى البيانات | `level` 10–30 · `battleValue` 50,000–220,000 · الوصف: **军团散兵** (مشاة الفيلق) · **军团精英** (نخبة الفيلق) |
+
+**الخلاصة:** دي **مجموعات NPC مخصصة لحرب الفيلق/الجيلد** (`军团` = فيلق) ببفات جاهزة. الـ`npcID` بيشاور على تعريف NPC في **جدول سيرفر** (مدى 4000) **مش موجود في العميل**. دليل من نصوص الـABC: `NPCGroupCustomData` · `NPCGroupActiveData` · `NPCGroupSetData` · `NPCGroupPanel` · `getNpcGroupActive` · `getNpcCustomDataById`.
+
+### ب) إزاي البطل بيتربط بمهارته — `heroData.skillId` (مش `heroSkillInfo.heroId`)
+
+| الربط | النتيجة |
+|---|---|
+| `heroData.skillId → skillInfo.id` | **42/42 = 100%** |
+| `heroData.skillId1 → skillInfo.id` | **11/11 = 100%** |
+| `heroData.skillId2 → skillInfo.id` | **3/3 = 100%** |
+| `heroSkillInfo.heroId` | **فاضي في 57/57 صف** — عمود ميت |
+
+**الخلاصة:** الربط بيتم **من ناحية البطل** (`heroData.skillId*`)، و`heroSkillInfo` جدول مهارات بلا مفتاح بطل. أي كود بيربط من `heroSkillInfo.heroId` هيلاقي فاضي.
