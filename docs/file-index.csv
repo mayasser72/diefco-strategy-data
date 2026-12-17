@@ -1380,3 +1380,4 @@ docs/analysis/asset-map.md,4491,خريطة الأصول (نسخة محدّثة �
 data/building-damage-audit.csv,2533,جدول تدقيق: ١٩ مبنى × سليم/متضرر/مهدوم,شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=31e36a8c416a66b393b6e19b50b013b7282f723607050d3c752f2a43ca16f85b
 docs/analysis/building-damage-audit.md,2496,تدقيق الحزمة — الجولة الأولى,شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=a25e0d63275d6bed3f7966ed5a4f387c60c5e4b93b8ac9065786ca9b956f55e6
 docs/analysis/building-damage-sheet.png,357084,شريحة مقارنة بصرية (١٩ صف),شغل المشروع (فحص الحزمة),docs/analysis/building-damage-audit.md,متحلل · sha256=3f089ec11403301c2188653ece28d83a8ec50d751fadda38519807db2c22e08e
+# ملاحظة: سطور source/air/* و data/air-*.csv اتشالت في cacdc6c. أي نسخة منها في تاريخ الريبو عند 66853ad **متجاهلة** — نسخ الموبايل مرفوضة بأمر محمد. مش داتا.
