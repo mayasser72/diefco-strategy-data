@@ -1,0 +1,67 @@
+id,name_en,name_zh,translation_ar_ours,spare,name_en_source
+1,Metal Factory,金属冶炼厂,مصنع صهر المعادن,لا,buildingData
+2,Oil Pump,油井,بئر نفط,لا,buildingData
+3,Metal Storage,金属仓库,مخزن معادن,لا,buildingData
+4,Oil Storage,石油仓库,مخزن بترول,لا,buildingData
+5,Mine Factory,地雷工厂,مصنع ألغام,لا,buildingData
+6,Power Plant,发电厂,محطة كهرباء,لا,buildingData
+7,MINE,地雷,لغم أرضي,لا,buildingData
+8,SPARE,SPARE,— (SPARE),نعم,buildingData
+9,Junkyard,战车回收站,ساحة تشليح المركبات,لا,buildingData
+10,Blueprints,Blueprints,مخططات (Blueprints),لا,buildingData
+11,War Room,间谍卫星,قمر تجسس,لا,buildingData
+12,SPARE,SPARE,— (SPARE),نعم,buildingData
+13,Airfield,空指部,قيادة جوية,لا,buildingData
+14,Command Center,指挥中心,مركز قيادة,لا,buildingData
+15,SPARE,SPARE,— (SPARE),نعم,buildingData
+16,SPARE,SPARE,— (SPARE),نعم,buildingData
+17,Wall,围墙,سور,لا,buildingData
+18,SPARE,空位,خانة فاضية,نعم,buildingData
+19,Go-Go Bar,作战演习室,غرفة المناورات القتالية,لا,buildingData
+20,Mortar Tower,爱国者对地导弹,صاروخ أرضي باتريوت,لا,buildingData
+21,Gun Turret,机枪塔,برج رشاش,لا,buildingData
+22,Bunker,机枪碉堡,دشمة رشاش,لا,buildingData
+23,Laser Cannon,Laser Cannon,مدفع ليزر,لا,buildingData
+24,Light Mine,地雷,لغم أرضي,لا,buildingData
+25,Tesla Coil,Tesla Coil,ملف تسلا,لا,buildingData
+26,Academy,步兵训练营,معسكر تدريب مشاة,لا,buildingData
+27,Outpost Command Center,Outpost Command Center,مركز قيادة متقدم,لا,buildingData
+28,Radio Tower,无线电接收器,مستقبل لاسلكي,لا,buildingData
+29,Barracks,兵营,ثكنة,لا,buildingData
+30,War Factory,战车工厂,مصنع مركبات,لا,buildingData
+31,Tech Center,作战实验室,مختبر حربي,لا,buildingData
+32,,SPARE,— (SPARE),نعم,lang
+33,,Long Range Strike,ضربة بعيدة المدى,لا,lang
+34,,Repair Shop,ورشة إصلاح,لا,lang
+35,,SPARE,— (SPARE),نعم,lang
+36,,SPARE,— (SPARE),نعم,lang
+37,,SPARE,— (SPARE),نعم,lang
+38,,SPARE,— (SPARE),نعم,lang
+39,,SPARE,— (SPARE),نعم,lang
+40,Scrap Metal,报废汽车,سيارة تالفة,لا,buildingData
+41,Yellow_Gnu,VIP机枪塔,برج رشاش VIP,لا,buildingData
+42,War Room,配件中心,مركز قطع الغيار,لا,buildingData
+43,Mortar Tower,佯攻对地导弹,صاروخ أرضي إلهائي,لا,buildingData
+44,Gun Turret,佯攻机枪塔,برج رشاش إلهائي,لا,buildingData
+45,SlaveRoom,战俘营,معسكر أسرى حرب,لا,buildingData
+46,Group camp,集团军营,ثكنة فيلق,لا,buildingData
+47,Tower of Pisa,比萨斜塔,برج بيزا المائل,لا,buildingData
+48,Eiffel,埃菲尔铁塔,برج إيفل,لا,buildingData
+49,BigBen,大本钟,بيج بن,لا,buildingData
+50,Liberty,女神像,تمثال الحرية,لا,buildingData
+51,RedSquare,红场,الميدان الأحمر,لا,buildingData
+52,StateBuilding,帝国大厦,إمباير ستيت,لا,buildingData
+53,LaserTower,光棱塔,برج موشوري,لا,buildingData
+54,Mortar Tower,VIP导弹塔,برج صواريخ VIP,لا,buildingData
+55,Trap,战车控制器,وحدة تحكم المركبات,لا,buildingData
+56,Heroes Center,英雄中心,مركز الأبطال,لا,buildingData
+57,RedSquare,万磁陀螺,الدوامة المغناطيسية,لا,buildingData
+58,StateBuilding,英雄徽章雕塑,تمثال شارة الأبطال,لا,buildingData
+59,War College,战争学院,كلية الحرب,لا,buildingData
+60,French Cannon,法国巨炮,المدفع الفرنسي,لا,buildingData
+61,Trap Factory,陷阱制造厂,مصنع الفخاخ,لا,buildingData
+62,Standstill Trap,静止陷阱,فخ التجميد,لا,buildingData
+63,Blast Trap,爆炸陷阱,فخ الانفجار,لا,buildingData
+64,Arms Center,军备研究所,معهد التسليح,لا,buildingData
+65,Guild,公会建筑,مبنى النقابة,لا,buildingData
+66,The tree,实景树,شجرة ديكور,لا,buildingData
