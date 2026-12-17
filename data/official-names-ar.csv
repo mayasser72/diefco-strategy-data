@@ -1,0 +1,159 @@
+kind,language_key,zh_CN,en,ar,ar_len
+building,building1_name,金属冶炼厂,Metal Smelter,مصهر المعادن,12
+building,building10_name,基座,Platform,قاعدة,5
+building,building11_name,间谍卫星,Spy Satellite,قمر التجسس,10
+building,building12_name,防御实验室,Defense Lab,مختبرالدفاع,11
+building,building13_name,空指部,Airforce Center,مركز التحكم,11
+building,building14_name,指挥中心,Command Center,مركز القيادة,12
+building,building15_name,SPARE,SPARE,تجنيب,5
+building,building151_name,联盟指挥中心,Alliance Command Center,مركز قيادة التحالف,18
+building,building152_name,联盟无线电,Alliance Radio,اذاعة التحالف,13
+building,building153_name,联盟间谍卫星,Alliance Spy Satellite,تجسس تحالف القمر الصناعي,24
+building,building154_name,联盟仓库,Alliance Storage,مخزون التحالف,13
+building,building155_name,联盟英雄祭坛,Alliance Hero's Altar,مذبح تحالف الابطال,18
+building,building156_name,联盟作战实验室,Alliance Tech Center,مركز تحالف التكنولوجيا,22
+building,building157_name,联盟训练营,Alliance Academy,اكاديمية التحالف,16
+building,building158_name,联盟英雄基座,Alliance Hero Base,قاعدة تحالف البطل,17
+building,building159_name,联盟防御实验室,Alliance Defense Lab,مختبر الدفاع,12
+building,building16_name,SPARE,SPARE,تجنيب,5
+building,building17_name,围墙,Wall,جدران,5
+building,building18_name,空位,Space,وقت الفراغ,10
+building,building19_name,作战演习室,Drill Room,غرفة المكافحة,13
+building,building2_name,油井,Oil Pump,آبار النفط,10
+building,building20_name,飞毛腿对地导弹,Scud Missile,صواريخ سكود,11
+building,building21_name,机枪塔,Gun Turret,برج المدفع,10
+building,building22_name,机枪碉堡,Bunker,مخبئ المدفع,11
+building,building23_name,光棱塔,Prism Tower,برج البﻻزمة,11
+building,building24_name,地雷,Mine,منجم,4
+building,building26_name,步兵训练营,Academy,معسكر تدريب المشاة,18
+building,building28_name,无线电接收器,Radio Receiver,جهاز إستقبال,12
+building,building29_name,兵营,Barrack,ثكنة,4
+building,building3_name,金属仓库,Metal Storage,مستودع المعادن,14
+building,building30_name,战车工厂,War Factory,مصنع الحرب,10
+building,building31_name,作战实验室,Battle Lab,مختبر المعركة,13
+building,building35_name,SPARE,SPARE,تجنيب,5
+building,building36_name,SPARE,SPARE,تجنيب,5
+building,building37_name,SPARE,SPARE,تجنيب,5
+building,building38_name,SPARE,SPARE,تجنيب,5
+building,building39_name,SPARE,SPARE,تجنيب,5
+building,building4_name,石油仓库,Oil Storage,مستودع النفط,12
+building,building40_name,报废金属,Scrap metal,الغاء المعدن,12
+building,building42_name,武器中心,Weapons Center,مركز الأسلحة,12
+building,building43_name,英雄底座,Hero Base,منصة البطل,10
+building,building44_name,英雄祭坛,Hero's Altar,مذبح البطل,10
+building,building45_name,英雄竞技场, Hero Arena ,ساحة البطل,10
+building,building48_name,水晶矿,Credits Mine,عمﻻت المنجم,11
+building,building49_name,直升机库,Helipad,مهبط الطائرات,13
+building,building5_name,地雷工厂,Mine Factory,مصنع الألغام,12
+building,building6_name,发电厂,Power Plant,محطة الكهرباء,13
+building,building7_name,铀仓库,Uranium Storage,مستودعاليورانيوم,16
+building,building8_name,SPARE,SPARE,تجنيب,5
+building,building9_name,战车回收站,Recycling Center,عربة سلة المحذوفات,18
+unit,unit10_name,轻型履带车,Light Tracked Vehicle,مركبة مجنزرة خفيفة,18
+unit,unit11_name,火箭越野车,Rocket Buggy,مركبة الصاروخ,13
+unit,unit12_name,防空车,Flak Track,مركبة الدفاع الجوي,18
+unit,unit13_name,V3火箭车,V3 Launcher,السيارة الصاروخية V3,20
+unit,unit14_name,灰熊坦克,Grizzly Tank,دبابات الدب,11
+unit,unit15_name,犀牛坦克,Rhino Tank,دبابة وحيد القرن,16
+unit,unit16_name,坦克杀手,Tank Buster,قاتل الدبابة,12
+unit,unit2_name,步枪兵,Rifleman,حامل بندقية,11
+unit,unit21_name,天启坦克,Apocalypse Tank,دبابة نهاية العالم,18
+unit,unit22_name,基诺夫飞艇,Kirov Airship,منطاد جونوفو,12
+unit,unit23_name,武装直升机,Gunship,هليكوبتر حربية,14
+unit,unit24_name,夜鹰直升机,Nighthawk Helicopter,هليكوبتر البومة,15
+unit,unit26_name,雷霆战机,Thunderbolt,مقاتلة الرعد,12
+unit,unit27_name,黑鹰战机,Blackeagle,مقاتلة بلاك هوك,15
+unit,unit28_name,恐怖机器人,Terror Drone,طائرات بدون طيار,16
+unit,unit3_name,机枪兵,Marine,مشاة البحرية,12
+unit,unit30_name,精英步枪兵,Elite Rifleman,Elite Rifleman,14
+unit,unit31_name,精英机枪兵,Elite Marine,Elite Marine,12
+unit,unit32_name,精英炮兵,Elite Artillery,Elite Artillery,15
+unit,unit33_name,精英喷火兵,Elite Flame Thrower,Elite Flame Thrower,19
+unit,unit34_name,精英狙击手,Elite Sniper,Elite Sniper,12
+unit,unit35_name,精英恐怖分子,Elite Terrorist,Elite Terrorist,15
+unit,unit38_name,精英恐怖机器人,Elite Terror Drone,Elite Terror Drone,18
+unit,unit39_name,精英轻型履带车,Elite Light Tracked Vehicle,Elite Light Tracked Vehicle,27
+unit,unit4_name,炮兵,Artillery,المدفعية,8
+unit,unit40_name,精英火箭越野车,Elite Rocket Buggy,Elite Rocket Buggy,18
+unit,unit41_name,精英防空车,Elite Flak Track,Elite Flak Track,16
+unit,unit42_name,精英V3火箭车,Elite V3 Launcher,Elite V3 Launcher,17
+unit,unit43_name,精英灰熊坦克,Elite Grizzly Tank,Elite Grizzly Tank,18
+unit,unit44_name,精英犀牛坦克,Elite Rhino Tank,Elite Rhino Tank,16
+unit,unit45_name,精英坦克杀手,Elite Tank Buster,Elite Tank Buster,17
+unit,unit46_name,精英天启坦克,Elite Apocalypse Tank,Elite Apocalypse Tank,21
+unit,unit47_name,精英基诺夫飞艇,Elite Kirov Airship,Elite Kirov Airship,19
+unit,unit48_name,精英武装直升机,Elite Gunship,Elite Gunship,13
+unit,unit49_name,精英夜鹰直升机,Elite Nighthawk Helicopter,Elite Nighthawk Helicopter,26
+unit,unit5_name,喷火兵,Flame Thrower,قاذف اللهب,10
+unit,unit50_name,机枪塔,Gun Turret,برج المدفع,10
+unit,unit51_name,飞毛腿对地导弹,Scud Missile,صواريخ سكود إلى الأرض,21
+unit,unit52_name,等离子炮,Plasma Cannon,مدافع أيون,10
+unit,unit53_name,火箭炮,Rocket Fire,صاروخ,5
+unit,unit6_name,狙击手,Sniper,قناص,4
+unit,unit6000_name,盖尔,Gail,سجن,3
+unit,unit6001_name,巨人,Giant,عملاق,5
+unit,unit6002_name,石像鬼,Gargoyle,شخص بشع الوجه,13
+unit,unit6003_name,暴风赤红,Crimson Typhoon,IronStorm,9
+unit,unit6004_name,维京机甲,Viking,الاسكندنافي,11
+unit,unit6005_name,海盗船,Corsair,قرصان,5
+unit,unit6006_name,SCV,SCV,SCV,3
+unit,unit6007_name,行星堡垒,Fortress,قلعة الكواكب,12
+unit,unit6008_name,兰博,Rambom,عشوائي,6
+unit,unit6009_name,狂热者,Zealot,المتعصبون,9
+unit,unit6010_name,大脚,Bigfoot,قدم كبيرة,9
+unit,unit6011_name,美国队长,,,0
+unit,unit6012_name,战隼,Falcon,Falcon,6
+unit,unit6013_name,鬼王机甲,Mech G,Mech G,6
+unit,unit6014_name,雷神之锤,Quake,Quake,5
+unit,unit6015_name,收割者,Reaper,Reaper,6
+unit,unit6016_name,蜘蛛侠,,,0
+unit,unit6017_name,憎恶,Abomination,Abomination,11
+unit,unit6018_name,无畏者,Warrior,Warrior,7
+unit,unit6019_name,幽灵射手,Ghost sniper,Ghost sniper,12
+unit,unit6020_name,重装战士,Gun warrior,Gun warrior,11
+unit,unit6021_name,光梭,Light shuttle,Light shuttle,13
+unit,unit6022_name,利齿,Fangs,Fangs,5
+unit,unit6023_name,瓦尔基里,Valkyrie,Valkyrie,8
+unit,unit6024_name,狼人,Werewolf,Werewolf,8
+unit,unit6025_name,异形,Alien,Alien,5
+unit,unit6026_name,强袭,Catamount,Catamount,9
+unit,unit6027_name,蓝翔,Stormrage,Stormrage,9
+unit,unit6028_name,铁皮,Ironhide,Ironhide,8
+unit,unit6029_name,黑寡妇,Widowmaker,Widowmaker,10
+unit,unit6030_name,闪电侠,The Flash,The Flash,9
+unit,unit6031_name,终结者,Terminator,Terminator,10
+unit,unit6032_name,空中之主,Uranus,Uranus,6
+unit,unit6901_name,充能器α,Plasma α,البلازما  α,11
+unit,unit6902_name,充能器β,Plasma β,البلازما β,10
+unit,unit6903_name,充能器γ,Plasma γ,البلازما  γ,11
+unit,unit7_name,恐怖分子,Terrorist,إرهابي,6
+unit,unit70_name,精英雷霆战机,Elite Thunderbolt,Elite Thunderbolt,17
+unit,unit71_name,精英黑鹰战机,Elite Blackeagle,Elite Blackeagle,16
+unit,unit72_name,受感染平民,Zombie,Zombie,6
+unit,unit73_name,受感染士兵,Zombie,Zombie,6
+unit,unit74_name,喷射僵尸,Zombie,Zombie,6
+unit,unit75_name,自爆者,Zombie,Zombie,6
+unit,unit76_name,自爆兵,Zombie,Zombie,6
+unit,unit77_name,僵尸堡垒,Zombie,Zombie,6
+unit,unit78_name,僵尸战车,Zombie,Zombie,6
+unit,unit79_name,僵尸飞艇,Zombie,Zombie,6
+unit,unit8_name,工程师,Engineer,مهندس,5
+unit,unit80_name,僵尸飞机,Zombie,Zombie,6
+unit,unit81_name,圣诞市民,Christmas,Christmas,9
+unit,unit82_name,圣诞士兵,Christmas,Christmas,9
+unit,unit83_name,圣诞喷火,Christmas,Christmas,9
+unit,unit84_name,圣诞自爆,Christmas,Christmas,9
+unit,unit85_name,圣诞自爆慢,Christmas,Christmas,9
+unit,unit86_name,圣诞坦克,Christmas,Christmas,9
+unit,unit87_name,圣诞坦克慢,Christmas,Christmas,9
+unit,unit88_name,圣诞飞艇,Christmas,Christmas,9
+unit,unit89_name,圣诞飞机,Christmas,Christmas,9
+unit,unit9_name,医生,Medic,طبيب,4
+unit,unit90_name,闪蝶,Morpho,Morpho,6
+unit,unit91_name,眼镜蛇,Cobra,Cobra,5
+unit,unit6033_name,齐天大圣,Monkey Lord,Monkey Lord,11
+unit,unit101_name,导弹401,,,0
+unit,unit102_name,导弹402,,,0
+unit,unit103_name,导弹403,,,0
+unit,unit104_name,导弹404,,,0
+building,building50_name,炮舰,,,0
