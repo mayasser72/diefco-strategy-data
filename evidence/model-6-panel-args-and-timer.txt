@@ -1,0 +1,71 @@
+==================================================================
+MODEL EVIDENCE [6] — what the panel arguments really are
+?_-md?/?_-4xm?.pcode  (caller)  ->  ?_-3BT?/NPCDefActivePanel.pcode:1406 _-4VJ
+==================================================================
+
+PANEL SIGNATURE (callee): ?_-3BT?/NPCDefActivePanel.pcode:1406
+  _-4VJ(param1:String, param2:int, param3:int, param4:int, param5:int) : void
+  => leftTime_tf <- local1 = param1 = String  (pre-formatted, NOT computed here)
+  => count_tf    <- local2 = param2 = int     (computed by the caller)
+
+--- timer : it is an INT, not an object ---
+?_-md?/?_-4xm?.pcode:86   private static var timer:int;
+  4437  findproperty QName(PrivateNamespace("*","513"),"timer")
+  4438  pushbyte 0
+  4439  setproperty QName(PrivateNamespace("*","513"),"timer")
+  4613  findproperty QName(PrivateNamespace("*","513"),"timer")
+  4614  getlocal1
+  4615  setproperty QName(PrivateNamespace("*","513"),"timer")
+  5023  getproperty QName(PrivateNamespace("*","513"),"timer")
+  5043  getlocal2
+  5044  getlocal3
+  5045  setproperty QName(PrivateNamespace("*","513"),"timer")
+  => timer is reset to 0 (4437-4439), set from a parameter (4613-4615),
+     decremented by 1 (5031-5045). It is a UI counter, not a duration.
+
+--- param2 (count_tf) = maxCount - activityData._-3eG ---
+  5526  getlex _-6-o
+  5527  getproperty maxCount
+  5528  getlex activityData
+  5529  getlocal3
+  5530  iftrue ofs01cc
+  5531  pushnull
+  5532  ifeq ofs01e1
+  5533  getlex activityData
+  5535  getproperty _-3eG
+  5536  getlocal3
+  5537  dup
+  5538  iffalse ofs01d8
+  5539  pop
+  5540  getlocal0
+  5541  convert_b
+  5543  iftrue ofs01e3
+  5545  coerce_a
+  5546  jump ofs01e4
+  5548  pushbyte 0
+  5550  coerce_a
+  5552  subtract
+  5554  convert_i
+  5556  setslot 4
+  => npcDefBase.maxCount (col 3, 每天最大次数) minus activityData._-3eG
+     = REMAINING daily attempts. This is what count_tf shows.
+
+--- activityData = protocol message ?_-0gI (server) ---
+?_-0yv?/NPCDefBaseData.pcode:10 uses dataList; activityData class:
+?_-md?/?_-4xm?.pcode:62   public static var activityData:_-0gI;
+com/sincetimes/redwar/game/comnunicate/protocol/?_-0gI?.pcode getters:
+  _-3J7:Boolean  _-78X:Boolean  _-6ZN:Boolean  _-6Ga:int  _-3sN:Boolean
+  _-3eG:int      _-1Yk:Boolean  _-11Z:int
+  => _-3eG = used count (int). Semantics of _-6Ga / _-11Z not read yet.
+
+--- 'wave' IS used in the client (locale keys) ---
+  2470  pushstring "npcDefWaveError"
+  2572  pushstring "npcDefWaveFirstFail"
+  npcDefWaveError     fires when getNPCDataById(npcDefBase.npcID) returns null
+                      (?_-4xm?.pcode:2453-2477)
+  npcDefWaveFirstFail fires on first-fail condition (?_-4xm?.pcode:2567-2579)
+
+--- CONCLUSION ---
+Battle/event DURATION is NOT computed in the client panel.
+leftTime arrives as a String parameter from ?_-4xm?, whose source is
+activityData = protocol message ?_-0gI (server). Duration source = NOT FOUND.

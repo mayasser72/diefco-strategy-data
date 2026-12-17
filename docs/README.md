@@ -9,7 +9,7 @@
 
 | السطور | البايت | sha256 | الكوميت |
 |---|---|---|---|
-| **273** | **33,995** | `c5e4f1201ef5e9e10d42e22c5030216b7e5be9ce2f36b59af6ce2f6e08d4c59c` | `02e74e8` + تصحيح `_-1rw()` (§٤١) |
+| **274** | **34,285** | `e6eb823fca7fbd0b07eccd6431456d07ff149654db2e890782e0d9bf13c9262a` | `02e74e8` + تصحيح `_-1rw()` + المدة = السيرفر |
 
 **لو السطور قلت أو الـsha256 اتغير من غير ما حد يقول — يبقى فيه حاجة اتشالت.**
 
@@ -17,11 +17,12 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **745** | **67,218** | `7e43816187db0fa7fe2253dfaac736ad5b5640ffb13d4a320d15ae5529e99696` | أقسام ٢٤–٤١ · مالك الملف وكيل الداتا · معيار الحالة §٤٠ · [4] مقفولة |
+| `docs/verification-log.md` | **780** | **70,514** | `4b054ca00778686edef8a96c6018cf56d0d97b81e829cec77ceafbd1ee19e531` | أقسام ٢٤–٤٢ · مالك الملف وكيل الداتا · المدة = السيرفر |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
 | `evidence/model-4c-enclosing-method.txt` | **110** | **3,152** | `426d626ccab49da05bce0ee902913ce56ea36d6699f4d0b5bd784f4c5a75c968` | توقيع `_-4VJ` (local2=param2) + مسار الـ`min` لـ`best_tf` + `NPC_TOTAL_AMOUNT` |
+| `evidence/model-6-panel-args-and-timer.txt` | **71** | **2,930** | `47f984cf3d1cf3f1bf557cf71e15164b8df63fd3369fa75e3b4fb24614f5b019` | `timer:int` · `count_tf = maxCount − _-3eG` · `leftTime_tf` = `param1:String` · `activityData` = `_-0gI` |
 
 | # | الملف | ليه |
 |---|---|---|

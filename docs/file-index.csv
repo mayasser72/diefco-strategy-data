@@ -1453,6 +1453,7 @@ docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP 
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-4b-count-tf.txt,2797,سطور ١٤٤٠–١٥٣٠ — كتابة count_tf/leftTime_tf بـhtmlText · Math.min(_-1rw(),maxWave) → setlocal 6,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-constants.txt,9090,٨ أقسام ثوابت مسماة بقيمها وأسطر تعريفها — أنواع المعارك · _-1rw · فئات الوحدات · مبانى · وقت · مانيفست · ٦٠ ثابت وحدة · قاعدة الكتابة,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/DATA-MAP.md,33995,خريطة الداتا الكاملة — المرجع الأول للنموذج · §7 + §8.1–§8.13 + تصحيح _-1rw (§٤١),docs/verification-log.md,docs/DATA-INDEX.md,متحلل
+docs/DATA-MAP.md,34285,خريطة الداتا الكاملة — المرجع الأول للنموذج · المدة = السيرفر · _-1rw §٤١,docs/verification-log.md,docs/DATA-INDEX.md,متحلل
 evidence/model-4c-enclosing-method.txt,3152,توقيع _-4VJ @1406 (local2=param2) + مسار min→local6→local4→best_tf + NPC_TOTAL_AMOUNT + أرجومنت timer,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/verification-log.md,67218,حالة كل حقيقة — مالك الملف وكيل الداتا · أقسام ٢٤–٤١ · [4] مقفولة · _-1rw متحقق جزئيًا,evidence/model-4c-enclosing-method.txt,docs/README.md,متحلل
+docs/verification-log.md,70514,حالة كل حقيقة — مالك الملف وكيل الداتا · أقسام ٢٤–٤٢ · المدة = السيرفر · _-1rw متحقق جزئيًا,evidence/model-6-panel-args-and-timer.txt,docs/README.md,متحلل
+evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + timer:int + count_tf=maxCount−_-3eG + المدة من السيرفر,client-42f5b7f9.swf,docs/verification-log.md,دليل
