@@ -68,6 +68,7 @@
 | **٧٥** | خلية `en_from_building_data` فاضية = **٦٧ صف وصف + ٨ صفوف اسم** | `sum(1 for r in rows if not r['en_from_building_data'].strip())` |
 | **١٤٨٤** | صفوف `data/derived/units_levels.csv` = **١٤٤×١٠ + ٤٤×١** | `len(...)` + `Counter(len(v) for v in by_unit.values())` |
 | **١٤٢٢** | صفوف `data/unit-dps-by-level.csv` | `len(...)` |
+| **٦/٦ · ٢٤/٢٤** | كل قيم `fireRate`/`reloadTime` المميزة مطابقة لصيغة الكود | `int(fireRate×10/7)` · `int(reloadTime×10/7)` |
 
 ### صيغة dps الوحدات — مؤكدة على ١٤٢٢ صف
 ```
@@ -108,4 +109,5 @@ cycle_frames = clipSize × interval_frames + reload_frames
 - **الأسماء العربية الرسمية:** اللعبة العربية **مش موجودة** — ١٬٧٦٣ مسار CDN جرّبناهم كلهم ٤٠٤، وWayback رجع ٥٠٣. أي اسم عربي عندنا = **`translation_ar_ours`**، مش اسم اللعبة.
 - **`can_hit_air`** للوحدات الجوية: **`null` في المصدر** لكل الوحدات الجوية.
 - **صحة الأبطال (٤٢ وحدة، ids 1100–1141):** **فاضية في المصدر** — مش صفر.
-- **معامل تحويل الإطارات** (`interval_frames` · `reload_frames`، معامل ~١٫٤) في `unit-dps-by-level.csv`: **جاي من قراءة كود المحلل، مش من `armyData`** — مش قادر أتحقق منه من الجداول لوحدي.
+- **معامل تحويل الإطارات:** كان مفتوح — **اتقفل بالتحقق المتقاطع.** الكود: `interval = max(1,int(fireRate×10/7))` · `reload = int(reloadTime×10/7)`.
+  **فحصت كل قيمة مميزة في `unit-dps-by-level.csv`:** `interval` **٦/٦** مطابقة · `reload` **٢٤/٢٤** مطابقة · **صفر مخالف.** الصيغة مؤكدة من الداتا ومن الكود في نفس الوقت.

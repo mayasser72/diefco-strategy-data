@@ -1427,3 +1427,4 @@ data/building-reencode-check.csv,1163,مقارنة بكسل ببكسل للـ١�
 data/data-index.csv,25467,الفهرس الآلي الكامل — كل ملف داتا/تحليل في الريبو بنوعه وصفوفه وأعمدته ومصدره,مصادر متعددة,docs/DATA-INDEX.md,متحلل
 docs/DATA-INDEX.md,24122,فهرس الداتا الواحد — «فين الرقم ده؟» + جداول الخام والمشتق والتحليل,data/data-index.csv,docs/analysis/DATA-MAP.md,متحلل
 docs/analysis/numbers-ledger.md,8168,سجل الأرقام — كل رقم اتقال ومعه الملف والعمود والأمر والتاريخ,data/data-index.csv,docs/DATA-INDEX.md,متحلل
+docs/verification-log.md,14122,سجل التحقق — ١٢ قسم · كل رقم بدليله وحالته · من وكيل الجروب,وكيل الجروب (المستلم 2026-12-17 12:49),docs/analysis/numbers-ledger.md,متحلل · sha256=cf2d122e5d58a5f6da5374f03c33050d494fccbc143bbcc95b54667919516e27
