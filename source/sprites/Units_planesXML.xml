@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker http://texturepacker.com-->
+<!-- $TexturePacker:SmartUpdate:61f350c1103224ada1ff2c3bad6baab9$ -->
+<TextureAtlas imagePath="planes.png">
+    <SubTexture name="Cobra (1)" x="323" y="344" width="95" height="51" frameX="-16" frameY="-7" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (10)" x="650" y="98" width="93" height="61" frameX="-10" frameY="-5" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (11)" x="652" y="160" width="91" height="61" frameX="-14" frameY="-5" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (12)" x="609" y="328" width="79" height="57" frameX="-23" frameY="-8" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (13)" x="554" y="160" width="97" height="55" frameX="-15" frameY="-6" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (14)" x="539" y="50" width="107" height="47" frameX="-6" frameY="-7" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (15)" x="221" y="270" width="101" height="41" frameX="-4" frameY="-13" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (16)" x="591" y="222" width="101" height="47" frameX="-12" frameY="-11" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (17)" x="419" y="343" width="87" height="51" frameX="-17" frameY="-6" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (18)" x="591" y="270" width="89" height="57" frameX="-17" frameY="-2" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (19)" x="308" y="396" width="93" height="61" frameX="-12" frameY="0" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (2)" x="110" y="399" width="87" height="57" frameX="-18" frameY="-2" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (20)" x="574" y="390" width="83" height="59" frameX="-14" frameY="0" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (21)" x="98" y="457" width="93" height="53" frameX="-8" frameY="-4" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (22)" x="917" y="2" width="105" height="47" frameX="-6" frameY="-10" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (23)" x="791" y="57" width="103" height="43" frameX="-10" frameY="-10" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (24)" x="507" y="340" width="101" height="49" frameX="-8" frameY="-8" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (25)" x="460" y="158" width="93" height="59" frameX="-8" frameY="-5" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (26)" x="415" y="283" width="87" height="59" frameX="-13" frameY="-7" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (27)" x="612" y="450" width="85" height="59" frameX="-17" frameY="-7" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (28)" x="556" y="98" width="93" height="61" frameX="-16" frameY="-4" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (29)" x="2" y="457" width="95" height="53" frameX="-14" frameY="-8" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (3)" x="402" y="396" width="85" height="61" frameX="-16" frameY="0" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (30)" x="681" y="278" width="103" height="43" frameX="-5" frameY="-10" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (31)" x="198" y="418" width="109" height="47" frameX="-4" frameY="-9" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (32)" x="647" y="52" width="99" height="45" frameX="-12" frameY="-11" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (4)" x="460" y="98" width="95" height="59" frameX="-8" frameY="0" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (5)" x="442" y="458" width="91" height="51" frameX="-10" frameY="-5" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (6)" x="689" y="379" width="101" height="41" frameX="-10" frameY="-13" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (7)" x="429" y="50" width="109" height="47" frameX="-4" frameY="-8" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (8)" x="917" y="50" width="103" height="49" frameX="-6" frameY="-8" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Cobra (9)" x="693" y="222" width="85" height="55" frameX="-14" frameY="-9" frameWidth="113" frameHeight="69"/>
+    <SubTexture name="Copter Drones (1)" x="785" y="277" width="67" height="48" frameX="-10" frameY="-3" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (10)" x="936" y="286" width="77" height="42" frameX="-6" frameY="-8" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (11)" x="786" y="422" width="75" height="46" frameX="-7" frameY="-4" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (12)" x="936" y="372" width="71" height="42" frameX="-9" frameY="-7" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (13)" x="744" y="152" width="79" height="48" frameX="-5" frameY="-1" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (14)" x="853" y="284" width="69" height="44" frameX="-9" frameY="-6" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (15)" x="744" y="101" width="79" height="50" frameX="-5" frameY="-2" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (16)" x="534" y="458" width="77" height="50" frameX="-5" frameY="-2" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (17)" x="904" y="100" width="79" height="46" frameX="-3" frameY="-5" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (18)" x="904" y="194" width="77" height="46" frameX="-4" frameY="-7" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (19)" x="936" y="460" width="69" height="44" frameX="-8" frameY="-9" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (2)" x="862" y="422" width="73" height="46" frameX="-7" frameY="-7" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (20)" x="824" y="150" width="79" height="46" frameX="-4" frameY="-7" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (21)" x="863" y="368" width="67" height="44" frameX="-11" frameY="-8" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (22)" x="904" y="147" width="77" height="46" frameX="-7" frameY="-6" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (23)" x="936" y="329" width="75" height="42" frameX="-8" frameY="-9" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (24)" x="779" y="238" width="71" height="38" frameX="-9" frameY="-11" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (25)" x="111" y="361" width="79" height="36" frameX="-5" frameY="-11" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (26)" x="863" y="241" width="69" height="42" frameX="-10" frameY="-8" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (27)" x="272" y="466" width="73" height="44" frameX="-8" frameY="-6" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (28)" x="367" y="159" width="77" height="52" frameX="-7" frameY="0" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (29)" x="936" y="415" width="69" height="44" frameX="-10" frameY="-4" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (3)" x="824" y="101" width="79" height="48" frameX="-3" frameY="-5" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (30)" x="380" y="108" width="79" height="50" frameX="-5" frameY="-1" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (31)" x="791" y="373" width="71" height="48" frameX="-8" frameY="-4" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (32)" x="777" y="326" width="75" height="46" frameX="-6" frameY="-6" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (4)" x="936" y="241" width="65" height="44" frameX="-11" frameY="-9" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (5)" x="192" y="466" width="79" height="44" frameX="-4" frameY="-8" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (6)" x="862" y="469" width="71" height="40" frameX="-9" frameY="-12" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (7)" x="786" y="469" width="75" height="40" frameX="-8" frameY="-11" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (8)" x="824" y="197" width="79" height="40" frameX="-6" frameY="-9" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Copter Drones (9)" x="853" y="329" width="63" height="38" frameX="-13" frameY="-9" frameWidth="89" frameHeight="56"/>
+    <SubTexture name="Raptor (1)" x="198" y="361" width="101" height="56" frameX="-24" frameY="-16" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (10)" x="503" y="281" width="87" height="58" frameX="-34" frameY="-13" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (11)" x="698" y="421" width="87" height="56" frameX="-31" frameY="-13" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (12)" x="689" y="322" width="87" height="56" frameX="-28" frameY="-17" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (13)" x="215" y="312" width="107" height="48" frameX="-25" frameY="-25" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (14)" x="266" y="108" width="113" height="50" frameX="-30" frameY="-23" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (15)" x="803" y="2" width="113" height="54" frameX="-31" frameY="-18" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (16)" x="111" y="251" width="109" height="52" frameX="-25" frameY="-17" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (2)" x="415" y="218" width="87" height="64" frameX="-30" frameY="-16" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (3)" x="488" y="395" width="85" height="62" frameX="-34" frameY="-20" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (4)" x="503" y="218" width="87" height="62" frameX="-35" frameY="-17" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (5)" x="111" y="304" width="103" height="56" frameX="-25" frameY="-15" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (6)" x="141" y="140" width="113" height="54" frameX="-11" frameY="-17" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (7)" x="255" y="159" width="111" height="52" frameX="-7" frameY="-20" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (8)" x="278" y="59" width="113" height="48" frameX="-14" frameY="-25" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Raptor (9)" x="346" y="458" width="95" height="52" frameX="-32" frameY="-21" frameWidth="153" frameHeight="98"/>
+    <SubTexture name="Thunderbolt (1)" x="141" y="75" width="124" height="64" frameX="-11" frameY="-21" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (2)" x="2" y="326" width="108" height="72" frameX="-15" frameY="-20" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (3)" x="2" y="247" width="108" height="78" frameX="-25" frameY="-16" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (4)" x="2" y="79" width="138" height="70" frameX="-12" frameY="-18" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (5)" x="2" y="2" width="138" height="76" frameX="-19" frameY="-27" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (6)" x="2" y="150" width="108" height="96" frameX="-32" frameY="-12" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (7)" x="141" y="2" width="136" height="72" frameX="-14" frameY="-30" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Thunderbolt (8)" x="278" y="2" width="150" height="56" frameX="-7" frameY="-32" frameWidth="168" frameHeight="130"/>
+    <SubTexture name="Wing Drones (1)" x="2" y="399" width="107" height="57" frameX="-11" frameY="-3" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (2)" x="323" y="278" width="91" height="65" frameX="-25" frameY="-4" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (3)" x="111" y="195" width="109" height="55" frameX="-20" frameY="-4" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (4)" x="429" y="2" width="129" height="47" frameX="-3" frameY="-12" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (5)" x="221" y="212" width="101" height="57" frameX="-28" frameY="-10" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (6)" x="323" y="212" width="91" height="65" frameX="-22" frameY="-2" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (7)" x="687" y="2" width="115" height="49" frameX="-9" frameY="-15" frameWidth="137" frameHeight="73"/>
+    <SubTexture name="Wing Drones (8)" x="559" y="2" width="127" height="47" frameX="-9" frameY="-8" frameWidth="137" frameHeight="73"/>
+</TextureAtlas>
