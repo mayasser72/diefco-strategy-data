@@ -1,0 +1,25 @@
+building_id,name,level,produce,cycle_sec,per_hour,capacity
+1,Metal Factory,1,9,15.0,2160,10800
+1,Metal Factory,2,11,15.0,2640,14520
+1,Metal Factory,3,15,15.0,3600,21600
+1,Metal Factory,4,21,15.0,5040,32760
+1,Metal Factory,5,29,15.0,6960,48720
+1,Metal Factory,6,39,15.0,9360,74880
+1,Metal Factory,7,51,15.0,12240,110160
+1,Metal Factory,8,65,15.0,15600,156000
+1,Metal Factory,9,81,15.0,19440,213840
+1,Metal Factory,10,99,15.0,23760,285120
+1,Metal Factory,11,125,15.0,30000,420000
+1,Metal Factory,12,167,15.0,40080,640000
+2,Oil Pump,1,9,15.0,2160,10800
+2,Oil Pump,2,11,15.0,2640,14520
+2,Oil Pump,3,15,15.0,3600,21600
+2,Oil Pump,4,21,15.0,5040,32760
+2,Oil Pump,5,29,15.0,6960,48720
+2,Oil Pump,6,39,15.0,9360,74880
+2,Oil Pump,7,51,15.0,12240,110160
+2,Oil Pump,8,65,15.0,15600,156000
+2,Oil Pump,9,81,15.0,19440,213840
+2,Oil Pump,10,99,15.0,23760,285120
+2,Oil Pump,11,125,15.0,30000,420000
+2,Oil Pump,12,167,15.0,40080,640000
