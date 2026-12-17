@@ -28,6 +28,7 @@
 | `evidence/model-6-panel-args-and-timer.txt` | **71** | **2,930** | `47f984cf3d1cf3f1bf557cf71e15164b8df63fd3369fa75e3b4fb24614f5b019` | `timer:int` · `count_tf = maxCount − _-3eG` · `leftTime_tf` = `param1:String` · `activityData` = `_-0gI` |
 | `evidence/model-7-maxcount-and-locale.txt` | **53** | **2,343** | `e0509b93457ef0214436748da734718143ff722d82e67248add589d4e89a25a1` | `maxCount=3`/`reqLevel=12` ×٨٣٥ · مفيش تكلفة · 403 على ملف اللغة |
 | `evidence/model-8-speed-and-damage.txt` | **140** | **3,727** | `946ef645e196747c2637317f1e72821e6206e06522fc4b03780e5e9189b9ab81` | معادلات السرعة والضرر والطلق + حساب DPS لوحدتين |
+| `docs/analysis/combat-formula.md` | **204** | **12,864** | `6810adf6091b3aec701b02c916e1489388e7139dc3ac5f07ac8eca0b0e6698ce` | **معادلة الضرر + معادلتا الـDPS:** الكارت بلا تحويل · المحرك `int(x×10/7)` |
 | `evidence/dps-formula-card-vs-engine.txt` | **188** | **6,038** | `76a116a26757158bca43fdfd99cb6e5267134fa5b6458fe64ba17a57684791b9` | **معادلتا الـDPS بالسطر:** الكارت بلا تحويل · المحرك `int(x×10/7)` · الفرق +٤٢٫٩٪ أصلي |
 | `evidence/secnum-and-speed-factor.txt` | **520** | **14,177** | `ee1b3e7a4b743a95f839e114d88c57cf071da6cf486fd989094ffea82de13884` | نفي معامل السرعة: SecNum تشويش · `_-33h` كود ميت · الخريطة scale 1.0 |
 | `evidence/move-call-sites-and-target-finder.txt` | **200** | **5,958** | `3b33ba0efb78530291ebfff3f23afed192dc4d8ebcf9b3104450f9738e6ddc45` | `Move()` مكان واحد · `_-4V0()` باحثة الهدف ١٠ هرتز · الحركة = maxSpeed×40 |
