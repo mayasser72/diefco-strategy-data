@@ -162,6 +162,7 @@ data/swf-tables/RedWar_techData_zh_CN.tsv,TSV,?,0,,أرشيف البايتات �
 data/swf-tables/RedWar_weaponComponentData_zh_CN.tsv,TSV,?,0,,أرشيف البايتات الأصلية — ميتقراش منه,19620
 data/swf-tables/RedWar_weaponComponentGroup_zh_CN.tsv,TSV,?,0,,أرشيف البايتات الأصلية — ميتقراش منه,3007
 data/table-classes.csv,CSV,43,4,define_binary_data_id · table_asset · as3_class · abc_index,,5134
+data/tutorial-base-layout.csv,CSV,26,10,obj_id · type_id · name · X · Y · level_pr · cP · st · rCP · rally,,928
 data/ui-panels.csv,CSV,385,14,panel_id · name · width · height · close · frame · button · view_src · topbtn_flag · topbtn_type,,56098
 data/unit-dps-by-level.csv,CSV,1422,12,type · name · group · level · damage · clipSize · fireRate · reloadTime · interval_frames · reload_frames,,72672
 data/unit-names.csv,CSV,136,3,id · name_zh · translation_ar_ours,,6722
@@ -219,6 +220,7 @@ docs/analysis/reference-map.md,MD,—,—,خريطة الريفيرنس: كل ع
 docs/analysis/scripts/README.md,MD,—,—,إعادة التشغيل — أوامر توليد كل ملف من `source/client.swf`,,3192
 docs/analysis/table-consumers.md,MD,—,—,مستهلك كل جدول: 43/43 جدول ليه كلاس في الـABC,,2772
 docs/analysis/tables-schema.md,MD,—,—,جداول البيانات المضمّنة في client.swf,,16070
+docs/analysis/tutorial-and-starting-base.md,MD,—,—,القاعدة الابتدائية ٢٦ عنصر · تسلسل التعليم · blockattackingbuildings و nurfenemy · سقف ٨٠ موجة,,4046
 docs/analysis/ui-panels.md,MD,—,—,شجرة شاشات الواجهة من `dll.xml`,,2686
 docs/column-mapping.md,MD,—,—,مطابقة الأعمدة: شغلنا مقابل جداول client.swf,,4641
 docs/defenses-sources.md,MD,—,—,من فين بييجي كل عمود في defenses.csv,,2770

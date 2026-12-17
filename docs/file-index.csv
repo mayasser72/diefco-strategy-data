@@ -1436,6 +1436,8 @@ data/building-costs.csv,31610,تكاليف المباني — 569×8 · 51 مب�
 data/building-stats.csv,6303,إحصائيات المبانى القتالية — 181×8 · 11 مبنى · مستويات 1..45 · buildingData عمود stats (1-based 29 / 0-based 28),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/analysis/numbers-ledger.md,متحلل
 data/building-fire-buildings.csv,624,المبانى الـ11 اللي بتضرب — أرقامها وكلاسها وسطر Fire,كود AS3 + buildingData,data/building-stats.csv,متحلل
 docs/analysis/building-combat.md,4380,قتال المبانى — Fire→fire2→super.Fire · فوهة +35,+35 · الضرر في نظام المقذوفات · مؤشر المدى بيضاوي (×2 · ÷0.707),كود AS3 (pcode) + data/building-stats.csv,data/building-fire-buildings.csv,متحلل
-docs/README.md,2011,ابدأ من هنا — ١٢ ملف + الملفات الجديدة, docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
-docs/analysis/numbers-ledger.md,11107,سجل الأرقام + قاعدة نسخة البناء + اصطلاح الأعمدة + اصطلاح مؤشر المدى + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
-data/data-index.csv,84027,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
+data/tutorial-base-layout.csv,928,القاعدة الابتدائية — 26×10 · 6 مبانى + 20 حيط · إحداثيات و rally,TUTORIAL.pcode:665,docs/analysis/tutorial-and-starting-base.md,متحلل
+docs/analysis/tutorial-and-starting-base.md,4046,القاعدة الابتدائية + التعليم + أعلام blockattackingbuildings/nurfenemy + سقف 80 موجة,TUTORIAL.pcode,data/tutorial-base-layout.csv,متحلل
+docs/README.md,2169,ابدأ من هنا,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
+docs/analysis/numbers-ledger.md,12190,سجل الأرقام + قاعدة نسخة البناء + الاصطلاحات + القاعدة الابتدائية + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
+data/data-index.csv,84354,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
