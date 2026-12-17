@@ -1,0 +1,366 @@
+{
+ "AAGun": {
+  "file": "sheet_AAGun.png",
+  "sheet": [
+   1200,
+   248
+  ],
+  "cols": 14,
+  "rows": 4,
+  "frame": [
+   85.71,
+   62.0
+  ],
+  "frames": 56
+ },
+ "Challenger": {
+  "file": "sheet_Challenger.png",
+  "sheet": [
+   2080,
+   336
+  ],
+  "cols": 16,
+  "rows": 4,
+  "frame": [
+   130.0,
+   84.0
+  ],
+  "frames": 64
+ },
+ "Cobra": {
+  "file": "sheet_Cobra.png",
+  "sheet": [
+   3616,
+   276
+  ],
+  "cols": 32,
+  "rows": 3,
+  "frame": [
+   113.0,
+   92.0
+  ],
+  "frames": 96
+ },
+ "Flamethrower": {
+  "file": "sheet_Flamethrower.png",
+  "sheet": [
+   1984,
+   240
+  ],
+  "cols": 32,
+  "rows": 5,
+  "frame": [
+   62.0,
+   48.0
+  ],
+  "frames": 160
+ },
+ "HeavyGunner": {
+  "file": "sheet_HeavyGunner.png",
+  "sheet": [
+   1984,
+   260
+  ],
+  "cols": 32,
+  "rows": 5,
+  "frame": [
+   62.0,
+   52.0
+  ],
+  "frames": 160
+ },
+ "Hercules": {
+  "file": "sheet_Hercules.png",
+  "sheet": [
+   2624,
+   910
+  ],
+  "cols": 32,
+  "rows": 14,
+  "frame": [
+   82.0,
+   65.0
+  ],
+  "frames": 448
+ },
+ "Humvee": {
+  "file": "sheet_Humvee.png",
+  "sheet": [
+   1120,
+   268
+  ],
+  "cols": 16,
+  "rows": 4,
+  "frame": [
+   70.0,
+   67.0
+  ],
+  "frames": 64
+ },
+ "Interceptor": {
+  "file": "sheet_Interceptor.png",
+  "sheet": [
+   992,
+   192
+  ],
+  "cols": 14,
+  "rows": 2,
+  "frame": [
+   70.86,
+   96.0
+  ],
+  "frames": 28
+ },
+ "Jammer": {
+  "file": "sheet_Jammer.png",
+  "sheet": [
+   896,
+   184
+  ],
+  "cols": 8,
+  "rows": 1,
+  "frame": [
+   112.0,
+   184.0
+  ],
+  "frames": 8
+ },
+ "LaserTank1": {
+  "file": "sheet_LaserTank1.png",
+  "sheet": [
+   1760,
+   320
+  ],
+  "cols": 16,
+  "rows": 4,
+  "frame": [
+   110.0,
+   80.0
+  ],
+  "frames": 64
+ },
+ "Magnet": {
+  "file": "sheet_Magnet.png",
+  "sheet": [
+   1120,
+   280
+  ],
+  "cols": 1,
+  "rows": 1,
+  "frame": [
+   1120.0,
+   280.0
+  ],
+  "frames": 1
+ },
+ "Medic.v2": {
+  "file": "sheet_Medic.v2.png",
+  "sheet": [
+   1344,
+   205
+  ],
+  "cols": 32,
+  "rows": 4,
+  "frame": [
+   42.0,
+   51.25
+  ],
+  "frames": 128
+ },
+ "MegaTank": {
+  "file": "sheet_MegaTank.png",
+  "sheet": [
+   2256,
+   332
+  ],
+  "cols": 16,
+  "rows": 4,
+  "frame": [
+   141.0,
+   83.0
+  ],
+  "frames": 64
+ },
+ "Paladin": {
+  "file": "sheet_Paladin.png",
+  "sheet": [
+   1440,
+   248
+  ],
+  "cols": 15,
+  "rows": 4,
+  "frame": [
+   96.0,
+   62.0
+  ],
+  "frames": 60
+ },
+ "Raptor": {
+  "file": "sheet_Raptor.png",
+  "sheet": [
+   1224,
+   392
+  ],
+  "cols": 8,
+  "rows": 4,
+  "frame": [
+   153.0,
+   98.0
+  ],
+  "frames": 32
+ },
+ "Razorback": {
+  "file": "sheet_Razorback.png",
+  "sheet": [
+   1360,
+   292
+  ],
+  "cols": 24,
+  "rows": 3,
+  "frame": [
+   56.67,
+   97.33
+  ],
+  "frames": 72
+ },
+ "Rhino": {
+  "file": "sheet_Rhino.png",
+  "sheet": [
+   7680,
+   67
+  ],
+  "cols": 64,
+  "rows": 1,
+  "frame": [
+   120.0,
+   67.0
+  ],
+  "frames": 64
+ },
+ "Rifleman": {
+  "file": "sheet_Rifleman.png",
+  "sheet": [
+   2560,
+   330
+  ],
+  "cols": 32,
+  "rows": 6,
+  "frame": [
+   80.0,
+   55.0
+  ],
+  "frames": 192
+ },
+ "RocketBuggy": {
+  "file": "sheet_RocketBuggy.png",
+  "sheet": [
+   1184,
+   244
+  ],
+  "cols": 15,
+  "rows": 4,
+  "frame": [
+   78.93,
+   61.0
+  ],
+  "frames": 60
+ },
+ "RocketLauncher": {
+  "file": "sheet_RocketLauncher.png",
+  "sheet": [
+   2144,
+   378
+  ],
+  "cols": 32,
+  "rows": 6,
+  "frame": [
+   67.0,
+   63.0
+  ],
+  "frames": 192
+ },
+ "Sniper": {
+  "file": "sheet_Sniper.png",
+  "sheet": [
+   2144,
+   392
+  ],
+  "cols": 36,
+  "rows": 7,
+  "frame": [
+   59.56,
+   56.0
+  ],
+  "frames": 252
+ },
+ "SuicideBomber": {
+  "file": "sheet_SuicideBomber.png",
+  "sheet": [
+   1696,
+   255
+  ],
+  "cols": 33,
+  "rows": 5,
+  "frame": [
+   51.39,
+   51.0
+  ],
+  "frames": 165
+ },
+ "Tanya": {
+  "file": "sheet_Tanya.png",
+  "sheet": [
+   2560,
+   330
+  ],
+  "cols": 52,
+  "rows": 5,
+  "frame": [
+   49.23,
+   66.0
+  ],
+  "frames": 260
+ },
+ "Tech.v2": {
+  "file": "sheet_Tech.v2.png",
+  "sheet": [
+   1568,
+   235
+  ],
+  "cols": 32,
+  "rows": 5,
+  "frame": [
+   49.0,
+   47.0
+  ],
+  "frames": 160
+ },
+ "Thunderbolt": {
+  "file": "sheet_Thunderbolt.png",
+  "sheet": [
+   2240,
+   188
+  ],
+  "cols": 16,
+  "rows": 2,
+  "frame": [
+   140.0,
+   94.0
+  ],
+  "frames": 32
+ },
+ "UH60Chopper": {
+  "file": "sheet_UH60Chopper.png",
+  "sheet": [
+   3680,
+   204
+  ],
+  "cols": 32,
+  "rows": 1,
+  "frame": [
+   115.0,
+   204.0
+  ],
+  "frames": 32
+ }
+}
