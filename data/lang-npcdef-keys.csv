@@ -1,0 +1,39 @@
+key,value,value_len
+npcDefActiveLeftCount,"<font color=""#FFCC33"">剩余挑战次数:</font>#v1#次",41
+npcDefActiveLeftTime,"<font color=""#FFCC33"">剩余时间:</font>#v1#",38
+npcDefActivePanelAdBtn,详情,2
+npcDefActivePanelEndBtn,放弃防守,4
+npcDefActivePanelEndLeft,重新挑战,4
+npcDefActivePanelEndRight,放弃并结算,5
+npcDefActivePanelEndTip,指挥官，您是否要放弃本次挑战？<br>1、重新挑战：防守次数不减少<br>2、放弃并结算：获得当前成功防守波数的奖励,58
+npcDefActivePanelStartBtn,开始防守,4
+npcDefAdWindowDescBtn,"<font color=""#FFCC33"">?基地保卫战说明</font>",37
+npcDefAdWindowDescContent,1、活动期间，玩家共有3次挑战机会。每次点击“开始防守”将会消耗1次机会。<br>2、开始防守后，每隔一段时间一波会有敌军入侵，共80波。战斗期间玩家须连续消灭出现的敌军，不能移动、升级建筑和生产部队。<br>3、战斗中如果己方指挥中心被摧毁则挑战结束。挑战结束之后玩家根据成功防守的波数获得奖励。<br>4.每成功防守一定关卡可以获得1次抽奖机会，完成60波可以获得全部13次机会；通过60波获得1个特殊兵种宝箱，1个军魂宝箱；通过70波可额外获得1个神将碎片自选宝箱，选择获得一个神将碎片。通过80波再额外获得1个神将碎片自选宝箱，选择获得一个神将碎片。<br>5、只有完全歼灭某一波的所有敌军才算作成功防守这一波，注意不要遗漏之前波次的敌军单位。<br>6、在基地保卫战过程中玩家如果要放弃防守，可以选择消耗此次挑战机会换取相应奖励，或者放弃获得的奖励而不消耗挑战机会。<br>7、在基地保卫战过程中，玩家因意外情况掉线不会损失挑战机会，但需要重新挑战。<br>8、开启61-70波需要军衔保卫战高阶指挥官。通关征战70关后自动升级为保卫战高级指挥官。<br>9、开启71-80波需要军衔保卫战特级指挥官。通关征战80关后自动升级为保卫战特级指挥官。,528
+npcDefAdWindowTime,活动时间：每周日 10:00至23:59,20
+npcDefBestMission,#v1#波,5
+npcDefCurrentMission,#v1#波,5
+npcDefEndNoRewardBest,历史最好成绩:#v1#波,12
+npcDefEndNoRewardCurrent,#v1#波,5
+npcDefEndNoRewardGetBtn,全部领取,4
+npcDefEndNoRewardLeftCount,剩余抽奖次数:#v1#次,12
+npcDefEndNoRewardTip1,恭喜您获得以下基础奖励：,12
+npcDefEndNoRewardTip2,您成功防守的波数太少，没能获得抽奖资格,19
+npcDefEndRewardActiveEnd,活动结束,4
+npcDefEndRewardBest,#v1#波,5
+npcDefEndRewardGetCount,#v1#次,5
+npcDefEndRewardHasChange,还有抽奖次数！,7
+npcDefEndRewardLeftToRefresh,#v1#秒后洗牌,8
+npcDefError1,无此NPC或时间不符,10
+npcDefError2,指挥官，您本期基地保卫战挑战机会已经用完。,21
+npcDefError3,操作类型错误 ,7
+npcDefError4,数据不一致 ,6
+npcDefError5,玩家正在战斗中,7
+npcDefError6,战斗数据错误,6
+npcDefError7,指挥官，您的抽奖次数已经用完,14
+npcDefMissionLastTime,"剩余时间倒计时<font color=""#FFCC33"">#v1#秒</font>",41
+npcDefMissionLeftTime,"距下一波出兵还剩<font color=""#FFCC33"">#v1#秒</font>",42
+npcDefPlayerTitleHighDesc,通关征战80关，基地保卫战可以挑战80波,20
+npcDefPlayerTitleMidDesc,通关征战70关，基地保卫战可以挑战70波,20
+npcDefTitle,基地保卫战,5
+npcDefWaveError,npc数据缺失！,8
+npcDefWaveFirstFail,防守失败，请重新挑战！,11

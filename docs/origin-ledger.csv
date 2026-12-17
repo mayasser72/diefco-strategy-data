@@ -34,3 +34,5 @@ hud_click_guard,HUD clicks never reach the map,OUR_ADDITION,the bug was ours; th
 camera_edge_scroll,,ORIGINAL-UNCONFIRMED,no line in the client cited yet
 building_stats_table,,ORIGINAL-UNCONFIRMED,data/building-stats.csv (181 rows) not yet compared against our figures
 npc_wave_data,,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV"
+defense_mode_rules,لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر,ORIGINAL,data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢)
+defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع

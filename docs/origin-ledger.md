@@ -2,13 +2,16 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 19 أصلي · 8 مش متأكدين · 8 مننا** (المجموع 35).
+**العدد: 20 أصلي · 8 مش متأكدين · 9 مننا** (المجموع 37).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (19)
+> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** صف **`defense_mode_rules`** من نص اللعبة نفسها — **الدفاع بلا تحريك وحدات ولا ترقية ولا إنتاج**. **وأي حركة وحدات في وضع الدفاع = `OUR_ADDITION` (صف `defense_mode_unit_movement`).**
+
+
+## ✅ أصلي — من اللعبة (20)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -16,6 +19,7 @@
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
+| `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
@@ -45,10 +49,11 @@
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 
-## 🔧 مننا — إضافة (8)
+## 🔧 مننا — إضافة (9)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
+| `defense_mode_unit_movement` | أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا | نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع |
 | `food_from_warehouse` | 36/min | no food production row exists in the data |
 | `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
 | `pathfinding` | A* on a 32x32 grid, only when the straight line is blocked | the original has no pathfinding; its collision behaviour is unreadable from the code |
@@ -60,4 +65,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (35 صف × ٤ أعمدة: `feature · value · status · source`) — نسخة الباني `162001a`.
+**المصدر الخام:** `docs/origin-ledger.csv` (37 صف × ٤ أعمدة: `feature · value · status · source`) — نسخة الباني `162001a` + صفّين من وكيل الداتا.
