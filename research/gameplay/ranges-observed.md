@@ -1,3 +1,5 @@
+> ⚠️ **متجاوَز — البديل:** `data/units-full.csv (عمود attackRange)`
+
 # المديات المرصودة | Observed ranges
 
 - المصدر: [MlUPZrKSN9E «قتال نداء الحرب»](https://www.youtube.com/watch?v=MlUPZrKSN9E) — قناة Adel Hejazi (BooTeR LiByA) — 2012 — 1276×720 — مدة ٣:٣٤.
