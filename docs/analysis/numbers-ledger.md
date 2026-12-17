@@ -196,3 +196,21 @@ cycle_frames = clipSize × interval_frames + reload_frames
 **نتيجة سلبية مسجّلة (مهمة):** **أسماء الفريمات مش موجودة في أي حاجة عندنا** — الشيتات PNG خارجية (`?_-7WD?:1252–1298`) · **صفر metadata في الـ٢٦ شيت** · **صفر ذكر لـ`Hercules` في `-dumpSWF`**. **«مش معروف» نتيجة مش فشل.**
 
 **وبيانه للـledger:** `docs/origin-ledger.csv` = **٣٣ صف** · **١٨ `ORIGINAL` · ٦ `ORIGINAL-UNCONFIRMED` · ٩ `OUR_ADDITION`** (مش ١٥/٥/١٣).
+
+## ع) كروت شريط البناء — ١٦ على الشاشة، ٢٤ في الكود (و«١٢» رقم غلط)
+
+**من الباندل المنشور `main-B-ARzOt2.js` (نسخة ١٩ · كوميت `39167cd`):**
+
+| الرقم | إيه هو | الأمر |
+|---|---|---|
+| **٢٤** | مبانى في مصفوفة `buildings:[…]` | مطابقة أقواس على الباندل |
+| **٧** | مقفولين (`locked:!0`): `airport · tech_center · bunker · slave_room · heroes_center · war_college · trap` | نفس المصفوفة |
+| **١** | مبنى موجود من الأول (`startsBuilt`): `command_center` | نفس المصفوفة |
+| **١٦** | **اللي في الشريط** = ٢٤ − ٧ − ١ | والـDOM بيقول ١٦ كارت، كلهم `disabled:false` |
+
+**⚠️ تصحيح:** «١٢ مبنى في الشريط» — **رقم غلط**. **١٦ على الشاشة، ٢٤ في الكود.** **اللي كشفه: عدّ الكروت من الـDOM + قراءة المصفوفة.**
+
+## ف) القاعدة الابتدائية — ٢٦ عنصر مؤكدة من الكود
+
+**`startLayout` في الباندل: `wall: 20` · `command_center` · `steel_mill` · `oil_refinery` · `power_plant` · `barracks` · `war_room` = ٢٦.**
+**ونص `startLayoutNote` في الكود:** «ORIGINAL positions: TUTORIAL.pcode:665, 26 objects · Map cell = round(sourceX/64 + 13) · **the +13 offset is OUR_ADDITION** · **The 20 walls sit on the four lines the source gives**».
