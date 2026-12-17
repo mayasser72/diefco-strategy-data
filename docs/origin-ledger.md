@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 46 أصلي · 10 مش متأكدين · 14 من محمد · 4 مش في إيدينا · 21 مننا** (المجموع 95 صف).
+**العدد: 50 أصلي · 10 مش متأكدين · 14 من محمد · 4 مش في إيدينا · 21 مننا** (المجموع 99 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,18 +11,19 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 95 صف = 102 اسم ميزة = 102 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 102 ميزة يبقى بيعدّ صح، وأي حد يقول «102 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 99 صف = 106 اسم ميزة = 106 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 106 ميزة يبقى بيعدّ صح، وأي حد يقول «106 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = eb823d0` · `synced_at = 2026-12-17T12:02:31Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = bcc72ff` · `synced_at = 2026-12-17T12:03:47Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (46)
+## ✅ أصلي — من اللعبة (50)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
 | `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
+| `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_cost_and_time_all_24` | كل الـ٢٤ مبنى عندهم صفوف مستويات | data/building-costs.csv |
@@ -34,12 +35,14 @@
 | `drone_building_assignment / drone_targeting` | الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز | ?_-3Oi?:20587 · 20751–20945 · 22853–22863 · alias: drone_targeting |
 | `enemy_army_composition` | pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات | data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv |
 | `enemy_stat_bonuses / wave_difficulty_columns` | ١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition وpvpNpcArenaArmy — صعوبة الموجات من هنا · ومولّد الموجات لسه مش بيقراها | الأعمدة ٧–٢٤ · alias: wave_difficulty_columns |
+| `enemy_units_source` | وحدات العدو بتتبني من armyData (188 صف · 59 عمود) مش من sArmy — تغطية enemyId في sArmy ٢٧/٤٤ | تقاطع sArmy.type مع npcDefArmy.enemyId · الـ١٧ الناقصين: 39,40,41,63–72,74,76,77,78 |
 | `engine_fire_rate_conversion` | إيقاع النار _frame % int(fireRate ÷ (7÷10)) == 0 · إعادة التلقيم int(reloadTime × 10÷7) | ?-2ID?/?_-6XM?.pcode:21487–21502 · :21358–21372 · :26099–26121 · evidence/dps-formula-card-vs-engine.txt |
 | `engine_periodic_check` | الفحص الدوري للمحرك ٤ هرتز (_frame % 10) | ?_-3Oi?:22870–22874 |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
+| `minedata_table` | ٦ مستويات · شروط ترقية + تكلفة صنع | data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv |
 | `mission_table_exists` | ١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة | RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml |
 | `mordor_reinforcement_system` | تعزيزات مودور: كارت من متجر الأوسمة · ١٠٠٠ معنوية و٦٠ دقيقة للكارت · سقف ٩٩٬٠٠٠ · أقصى ٩٩ كارت · معسكر مودور مينفعش يتحتل · الدعم مش باين غير لصاحبه | countryNPC_desc (٧ بنود) · countryNPC_* = ١٥ مفتاح · q2_hint بيشاور على قاعدة فيلق مودور |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
@@ -50,6 +53,7 @@
 | `region_city_data` | RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون) | data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢ |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `roster_unit_stats` | أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧ | مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula) |
+| `sarmy_table` | 127 صف · 127 نوع (0→145) · 15 عمود · canEnterBarracks ٩٩=١ و٢٨=٠ · أعمدة علاج بترول/معدن | data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv — عدّيت الصفوف والأنواع والعمود الرابع |
 | `second_to_frame_rule` | ثانية → فريم = int(v × 10÷7) — قاعدة عامة على المحرك كله | الثابت ٧: ?-3Oi?:1806 · :1859–1863 · الحقل :427 · نفس التحويل على _animSkip :9028–9038 · :9457–9467 |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
@@ -140,4 +144,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (95 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (99 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
