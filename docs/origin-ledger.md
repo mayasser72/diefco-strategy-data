@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 105 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 209 صف).
+**العدد: 106 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 210 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 209 صف = 216 اسم ميزة = 216 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 216 ميزة يبقى بيعدّ صح، وأي حد يقول «216 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 210 صف = 217 اسم ميزة = 217 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 217 ميزة يبقى بيعدّ صح، وأي حد يقول «217 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 19bf634` · `synced_at = 2026-12-17T17:23:34Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 14be64c` · `synced_at = 2026-12-17T17:27:54Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (105)
+## ✅ أصلي — من اللعبة (106)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -101,6 +101,7 @@
 | `sprite_entity_map` | خريطة سبرايت ← كيان في `data/sprite-entity-map.csv`: **٦٣ اسم سبرايت أساسي** من أطلس الموبايل. **٢٠ وحدات مؤكدة** (٦٠٩ فريم) بالمطابقة الحرفية بين اسم السبرايت واسم شيت `Mec.nomop`/`supinosav` بعد تجريد `units/sheets/` و`.png` و`.dead` — المفتاح هو **اسم الشيت نفسه** مش تخمين. **٢٦ مبنى مؤكد** (١٦٧ فريم) بالمطابقة الحرفية مع عمود `名字`/الاسم الإنجليزي في `buildingData` بعد تجريد لاحقة `-top`/`-donghua`. **١٧ غير مطابق** (٦٠ فريم): ١٥ عناصر واجهة (`selected` · `cancel` · `ok` · `orderCursor` · `mapTile` · `movingArrowGreen/Red` · `buildingFootprint160x160/190x160/220x220` · `icon_halt` · `icon_powerlow_small` · `full_icon` · `okBtn_disabled`) و**٢ أسماء مباني مش متأكد منها**: `Air_Mortar Tower` (٣٥ فريم) و`WeaponCenter-top` (٣ فريم). **⚠️ `War Room-top` مطابق لاسمين في buildingData (11 و42) بسبب تكرار الاسم الإنجليزي** — يتحل بعمود `注释` (11 = 间谍卫星 · 42 = 武器中心). | data/sprite-entity-map.csv · data/sprite-atlas-index.csv · data/unit-sprites.csv · RedWar_buildingData_zh_CN.tsv · RedWar_armyData_zh_CN.tsv |
 | `sprite_grid_chunking` | **تصحيح وتكملة لصف `sprite_grid_semantics`:** `loopLength` **قيمة مكتوبة صريحة في الداتا** (Mec.as لكل شيت) مش محسوبة، **وهي حجم التقطيع**: `Lozyp.vava` (Lozyp.as:497–507) بيلف على خلايا الشيت بالترتيب row-major، وكل ما الصف المؤقت يوصل طوله لـ`this.vihymyd` (= `loopLength`) بيقفله ويرصّه في المصفوفة: `if(_loc5_.length != this.vihymyd){...} param1.push(_loc5_);` **⇒ عدد صفوف الأنيميشن = (cols × rows) ÷ loopLength**، وكل صف فيه `loopLength` اتجاه. **التحقق: ٥١ من ٥٢ شيت** بيحققوا `cols×rows/loopLength = idlerows+moverows+firerows` بالظبط. **الاستثناء الوحيد `Drone.png`** (32×15=480، loopLength 32 ⇒ ١٥ صف، لكن i+m+f=1) — و`sets = 15` بتاعته، فهو ١٥ مجموعة كل واحدة صف واحد. **⇒ `cols` = عرض الشيت بالفريمات (تعبئة فيزيائية) مش عدد الاتجاهات؛ الاتجاهات = `loopLength`؛ ومفيش clamp ولا modulo في `Lozyp` لأن الفهرس بيقع جوّه صف طوله `loopLength`.** أمثلة: Rifleman 32×6/32 = ٦ صفوف (١+٤+١) · Raptor 8×4/32 = صف واحد (١+٠+٠) · Hercules 32×14/32 = ١٤ صف. | Lozyp.as:224 (loopLength) · Lozyp.as:483–507 (vava: التقطيع) · Lozyp.as:1560 (القراءة) · Mec.as (القيم الخام لكل شيت) · data/unit-sprites.csv |
 | `sprite_grid_semantics` | **`cols` = اتجاهات · `rows` = أنواع أنيميشن** (رأي الباني صح). الدليل: القص في `Lozyp.vava` (Lozyp.as:488–489) `copyPixels(param2, new Rectangle(frameWidth*col, frameHeight*row, frameWidth, frameHeight))` مع لوب `row &lt; rows` و`col &lt; cols`؛ والقراءة في `GetSprite` (Lozyp.as:1560) `return this.zazahujef[0][param2-1][_loc9_-1]` = `[set][row-1][col-1]`. `_loc9_` (عمود الاتجاه) بيتحسب من الزاوية: `_loc9_ = 1 + GLOBAL.harycu(زاوية−45) * loopLength / 360` (Lozyp.as:1457–1500) — **`loopLength` هو عدد الاتجاهات، بيتقرا من الوصف مش من `cols`**. `idlerows`/`moverows`/`firerows` **إزاحات صفوف** مش أعداد فريمات: `صف الضرب = idlerows + lyhiha + moverows + _trans1 + 1` (Midic.as:12725). المفاتيح العشرة اللي الكود بيقراها (Lozyp.as:213–254): `moverows · firerows · loopLength · frameWidth · frameHeight · idlerows · cols · rows · sets · animSkip`. **⚠️ `Hercules` عنده rows=14 — ١٤ نوع أنيميشن رقم كبير ومحتاج تحقق بصري.** | Lozyp.as:213–254,488–489,1457–1500,1560 · Midic.as:12725 |
+| `sprite_offset_source` | **إزاحات السبرايت مصدرها الوحيد هو `BuildingRes.dat`** — مفيش أي اشتقاق هندسي في الكلاينت. السلسلة: `ConfigDecoder.buildingRes` (ConfigDecoder.as:69,586,591) بيحمّل الملف ← `GLOBAL._buildingProps[type-1].imageData` ← `Pyn.as:1722 this._imageDataA = GLOBAL._buildingProps[this._type - 1].imageData;` ← `imageDataB` بيتختار بالحالة/المستوى: `_imageDataA[1]` (الحالة) · `["r1"]` · `["g1"]` · `["t1"]` · `[lv]` · `["pumpkin"]` (Pyn.as:2167–2465). **⇒ الإزاحات قيم مرسومة باليد لكل سبرايت في الأصل، مش محسوبة من قاعدة** — وده سبب إن مفيش قاعدة هندسية بتطلّعها. **⚠️ الحد الحقيقي:** أي مبنى مش في `BuildingRes.dat` (45 · 55 · 56 · 59 · 61 وأي مبنى بعد 40) **مالوش إزاحة سبرايت في الأصل خالص** — كلاساتهم فيها `_footprint` بس ومفيش فيها أي حقل إزاحة (اتفحصت `Building55/56/59/61.as`). فأي إزاحة ليهم **مقاسة أو مُختارة من عندنا، ولازم تتسجّل `OUR_CHOICE`. | Pyn.as:594,1722,2167–2465 · ConfigDecoder.as:69,586,591 · Building55/56/59/61.as (بلا حقل إزاحة) · source/config/BuildingRes.dat |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `storage_start_vs_original_base` | تصحيح/تكملة لصف `storage_start_12000`: الأصل **فيه** سقف أساسي مكتوب في الكود = **10000** (BASE.as:17219/17193). فالـ12000 بتاعتنا مش «مفيش مقابل» — هي **زيادة 2000 فوق سقف الأصل**. لو البناء عايز يطابق الأصل: `storageStart = 10000`، وسقف الرصيد = 10000 + مجموع `capacity` من مخازن الحديد/النفط. والـ500 بتاعة مركز القيادة **متشيلة من الحساب** لأنها تعداد. | BASE.as:17193,17219 · ومقابلها توثيق البناء src/data/economy.json (commit b1ac288) |
@@ -291,4 +292,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (209 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (210 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
