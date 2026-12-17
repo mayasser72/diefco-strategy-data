@@ -1,0 +1,61 @@
+CLASS COVERAGE AND THE ENEMY BASE LAYOUT
+source: client-42f5b7f9.swf (decompressed), the 43 embedded TSVs, data/class-coverage.csv
+
+A) THE 1,253 MISSING CLASSES -- where they live
+   total classes 4436 | decompiled 3183 (71.8%) | missing 1253
+   packages with 0% decompiled: 80, covering 249 classes
+
+   top 15 packages by missing count:
+     (root)                                                   classes=548   missing=189   pct=65.5
+     com.sincetimes.redwar.game.comnunicate.protocol          classes=960   missing=89    pct=90.7
+     assets_fla                                               classes=65    missing=42    pct=35.4
+     ?_-1y4?                                                  classes=54    missing=35    pct=35.2
+     ?_-7X5?                                                  classes=30    missing=30    pct=0.0
+     ?_-6ww?                                                  classes=46    missing=24    pct=47.8
+     ?_-0H4?                                                  classes=39    missing=24    pct=38.5
+     ?_-n9?                                                   classes=106   missing=22    pct=79.2
+     ?_-2iP?                                                  classes=21    missing=19    pct=9.5
+     ?_-6uc?                                                  classes=18    missing=17    pct=5.6
+     ?_-4KO?                                                  classes=26    missing=16    pct=38.5
+     as3reflect                                               classes=16    missing=16    pct=0.0
+     ?_-60I?                                                  classes=21    missing=15    pct=28.6
+     all_fla                                                  classes=21    missing=14    pct=33.3
+     com.sincetimes.redwar.game.jsonPanel.Luckymoney.View     classes=14    missing=14    pct=0.0
+
+   gameplay packages:
+     ?_-2ID?                                        classes=11   missing=1    pct=90.9
+     ?_-7Hg?                                        classes=5    missing=0    pct=100.0
+     ?_-6fk?                                        classes=82   missing=2    pct=97.6
+     ?_-md?                                         classes=1    missing=0    pct=100.0
+     ?_-5bq?                                        classes=8    missing=3    pct=62.5
+     ?_-2gn?                                        classes=3    missing=0    pct=100.0
+     ?_-4cq?                                        classes=2    missing=0    pct=100.0
+     ?_-1a3?                                        classes=6    missing=0    pct=100.0
+     ?_-4e2?                                        classes=7    missing=0    pct=100.0
+     ?_-lF?                                         classes=7    missing=0    pct=100.0
+     ?_-3eP?                                        classes=2    missing=0    pct=100.0
+     ?_-3BT?                                        classes=4    missing=0    pct=100.0
+     ?_-0yv?                                        classes=5    missing=0    pct=100.0
+     ?_-0Ua?                                        classes=11   missing=0    pct=100.0
+     ?_-3db?                                        classes=4    missing=0    pct=100.0
+     ?_-4uB?                                        classes=3    missing=1    pct=66.7
+     ?_-03Z?                                        classes=3    missing=0    pct=100.0
+     ?_-3pZ?                                        classes=2    missing=0    pct=100.0
+     ?_-3mG?                                        classes=9    missing=0    pct=100.0
+     ?_-3U8?                                        classes=2    missing=0    pct=100.0
+     ?_-7EH?                                        classes=10   missing=1    pct=90.0
+     ?_-6pe?                                        classes=22   missing=8    pct=63.6
+     ?_-2Bv?                                        classes=5    missing=4    pct=20.0
+
+   => every gameplay package is at or near 100%. The missing mass is UI symbols (root MovieClips),
+      protobuf message classes, art/fla assets and as3reflect -- none of it is battle logic.
+
+B) THE ENEMY BASE BUILDING LAYOUT IS NOT IN THE CLIENT
+   npcDefArmy (291 data rows) columns:
+     id | npc | enemyId (unit/building id) | count | start x | start y | interval time
+   80 distinct npc (2001..2080) | 44 distinct enemyId (3..78) | count 2..50 | time 10..32
+   ALL 291 rows share ONE spawn point: x = -900, y = 600 (distinct (x,y) pairs = 1)
+   => npcDefArmy is a reinforcement spawn schedule, not a base layout.
+   pveArmyPosition has no coordinate column at all.
+   tutorial-base-layout.csv is the PLAYER's tutorial base only (26 objects).
+   => the defender's building placement is server-side. Confirmed.

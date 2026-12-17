@@ -49,9 +49,14 @@ battle_duration,مدة المعركة ٣٠٠ ثانية (٥ دقايق),FROM_USE
 pvp_offline_rule,وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم,FROM_USER,محمد · رسالة صوتية 2026-12-17 13:35 · جروب `4294969794`
 base_repair_timer,الإصلاح بيبدأ أول ما أفتح اللعبة مش عند نهاية الهجوم · قاعدة سايبها ٣-٤ أيام مش بتتصين · الأثر: سقف الأفراد بيقل مش إنتاج متوقف,FROM_USER,محمد · صوتية 2026-12-17 13:35 · جروب 4294969794 · الأثر على السقف من deployCap (Command Center + Group camp)
 storage_cap_source,سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي,ORIGINAL,buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des
-mission_definitions,محتوى المهمات غير متاح عندنا — ١٣ جدول خارجي على CDN كلهم ٤٠٣ والـWayback صفر صفوف,ORIGINAL,config.xml · RedWar.pcode:5110–5114 · CDN 403
 enemy_army_composition,pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات,ORIGINAL,data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv
 enemy_stat_bonuses,١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition — صعوبة الموجات من هنا,ORIGINAL,نفس الملف — الأعمدة ٧–٢٤
 arena_army_table,pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز,ORIGINAL,data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv
 drone_building_assignment,الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز,ORIGINAL,?_-3Oi?:20587 · 20751–20945 · 22853–22863
 unit_targeting,FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن),ORIGINAL,?_-17q?:1521
+mission_table_exists,١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة,ORIGINAL,RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml
+mission_content,محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف,NOT_AVAILABLE,CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة»
+enemy_base_layout,"تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600)",NOT_AVAILABLE,pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة
+client_class_coverage,٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب,ORIGINAL,data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq?
+protection_circle,دائرة حماية القاعدة في العميل باسم ordercircle — الفحص والرفض في الكود، والقيمة من السيرفر,ORIGINAL,?_-3Oi?:499 · 501 · 527 · 7356–7362 · 25320–25347 — نداءات _-0fB بـ٣ أرچومنت = صفر
+tower_range_is_radius,مدى البرج نصف قطر من مركز المبنى مش من حرفه,ORIGINAL,?_-1il?:5154–5200 — width = range×2 · height = range÷0.707

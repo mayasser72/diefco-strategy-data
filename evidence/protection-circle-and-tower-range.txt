@@ -1,0 +1,142 @@
+BASE PROTECTION CIRCLE ("ordercircle") AND TOWER RANGE -- WHAT THE CODE SAYS
+source: client-42f5b7f9.swf (decompressed)
+pcode tree: /tmp/pcode/scripts/
+
+A) THE PROTECTION CIRCLE EXISTS IN THE CLIENT, UNDER THE NAME "ordercircle".
+   ?-3Oi? static fields:
+     :499  private static var _-1-y : Point    <- the circle CENTRE
+     :501  private static var _-7AL : Number   <- the circle DIAMETER
+     :527  public static const _-3U0 : String = "ordercircle"
+   Set through the generic setter _-0fB(param1:String, param2:*=null, param3:*=null)  (:7280),
+   branch at :7356-7362 stores param2 into _-1-y and param3 into _-7AL.
+
+   ENFORCEMENT ( ?-2ID?/?_-3Oi?.pcode:25320-25347 ):
+     dist = _-73m._6DJ(unit.x, unit.y, _-1-y.x, _-1-y.y)
+     if (dist <= _-7AL / 2)  ->  return false     // placement rejected
+   So the check uses the DIAMETER divided by 2 = RADIUS.
+
+   BUT: the value is NOT a constant anywhere in the client.
+   grep for 3-argument calls to _-0fB across all 3,122 pcode files:
+       "-0fB"), 2   -> 20 calls
+       "-0fB"), 0   ->  3 calls
+       "-0fB"), 3   ->  0 calls
+   The call that supplies the Point and the Number is not in the 3,183 decompiled classes.
+   => the radius number itself: NOT KNOWN from the available client code.
+
+B) TOWER RANGE IS A RADIUS FROM THE BUILDING CENTRE, NOT FROM ITS EDGE.
+   ?-6fk?/?_-1il?.pcode:5154-5183   rangeIndicator.width  = _range * 2
+   ?-6fk?/?_-1il?.pcode:5196-5200   rangeIndicator.height = _range / 0.707
+   The indicator is 2*range wide, i.e. +/- range around the building -> range is a radius
+   measured from the centre. (0.707 = cos 45, the isometric squash.)
+
+C) PER-LEVEL RANGES (from data/building-stats.csv, built from the client tables/code):
+   Gun Turret (id 21):  L1 300 -> L45 390   (L1..L10: 300,305,310,315,320,325,330,335,340,345)
+   Mortar Tower (id 20): L1 350 -> L45 523  (L1..L10: 350,364,379,394,410,426,443,461,479,498)
+   id 43 Mortar Tower L1 = 410 ; id 44 Gun Turret L1 = 320 ; id 54 Mortar Tower L1 = 350 -> L20 506
+
+
+==============================================================================
+1) the named constant and the two statics
+  ?-2ID?/?_-3Oi?.pcode:499 (Point), :501 (Number), :527 (const "ordercircle")
+------------------------------------------------------------------------------
+   499  private static var §_-1-y§:Point;
+   501  private static var §_-7AL§:Number;   527  public static const §_-3U0§:String = "ordercircle";
+
+==============================================================================
+2) the setter: _-0fB(param1:String, param2:*, param3:*) -- the ordercircle branch stores point+diameter
+  ?-2ID?/?_-3Oi?.pcode:7280 signature ; :7356-7362 the branch ; :7514 the key
+------------------------------------------------------------------------------
+  7280  public static function §_-0fB§(param1:String, param2:* = null, param3:* = null) : void
+  7281  {
+...
+  7356  label
+  7357  findproperty 30,"_-1-y")
+  7358  getlocal2
+  7359  setproperty 30,"_-1-y")
+  7360  findproperty 30,"_-7AL")
+  7361  getlocal3
+  7362  setproperty 30,"_-7AL")
+  7363  returnvoid
+...
+  7512  jump ofs01ba
+  7514  pushstring "ordercircle"
+  7516  getlocal 4
+
+==============================================================================
+3) the ENFORCEMENT: placement rejected when distance <= diameter/2
+  ?-2ID?/?_-3Oi?.pcode:25320-25347
+------------------------------------------------------------------------------
+ 25320  getlex _-73m
+ 25321  getlocal3
+ 25322  getproperty x
+ 25323  getlocal3
+ 25324  getproperty y
+ 25325  getlex 30,"_-1-y")
+ 25326  getproperty x
+ 25327  getlex 30,"_-1-y")
+ 25328  getproperty y
+ 25329  callproperty _-6DJ, 4
+ 25330  getlocal 9
+ 25331  dup
+ 25332  iftrue ofs00b9
+ 25333  pop
+ 25334  getlocal2
+ 25335  convert_b
+ 25337  iffalse ofs00e1
+ 25338  getlex 30,"_-7AL")
+ 25339  getlocal 10
+ 25340  iftrue ofs00ca
+ 25341  pushbyte 2
+ 25342  divide
+ 25344  ifngt ofs00d6
+ 25346  pushfalse
+ 25347  returnvalue
+ 25348  getlocal 10
+
+==============================================================================
+4) the constant is also used as a static flag key
+  ?-2ID?/?_-3Oi?.pcode:1754-1756
+------------------------------------------------------------------------------
+  1754  findproperty _-3U0
+  1755  pushstring "ordercircle"
+  1756  initproperty _-3U0
+
+==============================================================================
+5) TOWER RANGE IS A RADIUS FROM THE CENTRE -- the indicator is 2x range wide
+  ?-6fk?/?_-1il?.pcode:5154-5183 (width = _range * 2) and :5196-5200 (height = _range / 0.707)
+------------------------------------------------------------------------------
+  5154  getlex _range
+  5155  pushbyte 2
+  5156  multiply
+  5157  getlocal3
+  5158  dup
+  5159  iffalse ofs0059
+  5160  pop
+  5161  getlocal1
+  5162  convert_b
+  5164  iftrue ofs0093
+  5165  jump ofs006a
+  5166  getlocal2
+  5167  declocal 2
+  5168  nextvalue
+  5169  newactivation
+  5170  declocal_i 2
+  5171  declocal 2
+  5173  pushdouble 0.707
+  5174  divide
+  5175  getlocal3
+  5176  dup
+  5177  iffalse ofs0076
+  5178  pop
+  5179  getlocal1
+  5180  convert_b
+  5182  iftrue ofs0093
+  5183  setproperty width
+  5184  getlocal3
+...
+  5193  getlocal0
+  5194  getproperty 567,"_-1fU")
+  5196  getlex _range
+  5197  pushdouble 0.707
+  5198  divide
+  5200  setproperty height

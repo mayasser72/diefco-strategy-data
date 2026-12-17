@@ -1,0 +1,127 @@
+activityData._-6Ga AND _-11Z -- NAMED FROM THE PANEL THEY FEED
+source: client-42f5b7f9.swf (decompressed)
+pcode tree: /tmp/pcode/scripts/
+
+CALL ( ?-md?/?_-4xm?.pcode:629-652 ):
+  new NPCDefEndNoReward( rewards, npcData.index + 1,
+                         activityData._-6Ga + (activityData._-3eG > 0 ? 1 : 0),
+                         activityData._-11Z )
+
+PARAM -> FIELD -> LOCALE KEY -> TEXT FIELD
+  param1 -> _-0HZ:Array  (reward list)
+  param2 -> _-6k:int   -> "npcDefEndNoRewardCurrent"   -> current_tf
+  param3 -> _-5JY:int  -> "npcDefEndNoRewardBest"      -> best_tf
+  param4 -> _-73W:int  -> "npcDefEndNoRewardLeftCount" -> leftCount_tf
+
+SO:
+  _-6Ga:int = the player's BEST result for this mission (0-based; +1 applied when
+              _-3eG > 0, i.e. the mission has been attempted at least once).
+              -> best_tf / npcDefEndNoRewardBest
+  _-11Z:int = the REMAINING attempts (left count)
+              -> leftCount_tf / npcDefEndNoRewardLeftCount
+  _-3eG:int = attempts already used (known: count_tf = maxCount - _-3eG)
+
+Both come from the server: activityData is the protocol message ?_-0gI?.
+The locale strings live in the CDN lang file (403) -- not retrievable.
+
+
+==============================================================================
+1) the call site
+  ?_-md?/?_-4xm?.pcode:629-652
+------------------------------------------------------------------------------
+   629  getlocal2
+   630  getlocal1
+   631  getproperty index
+   632  pushbyte 1
+   633  add
+   634  getlex activityData
+   635  getproperty _-3eG
+   636  pushbyte 0
+   637  greaterthan
+   638  iffalse ofs00c7
+   639  getlex activityData
+   640  getproperty _-6Ga
+   641  pushbyte 1
+   642  add
+   643  convert_i
+   644  jump ofs00ce
+   646  getlex activityData
+   647  getproperty _-6Ga
+   648  convert_i
+   650  getlex activityData
+   651  getproperty _-11Z
+   652  constructprop NPCDefEndNoReward, 4
+   653  setproperty _-B-
+
+==============================================================================
+2) the panel stores the 4 args in 4 fields
+  ?_-3BT?/NPCDefEndNoReward.pcode:34-42
+------------------------------------------------------------------------------
+    34  private var §_-0HZ§:Array;
+    36  private var §_-6k§:int;
+    38  private var §_-5JY§:int;
+    40  private var §_-73W§:int;
+    42  public function NPCDefEndNoReward(param1:Array, param2:int, param3:int, param4:int)
+
+==============================================================================
+3) each field is printed with a named locale key
+  ?_-3BT?/NPCDefEndNoReward.pcode:211-270
+------------------------------------------------------------------------------
+   211  getlex _mc
+   212  getproperty current_tf
+   213  getlex Locales
+   214  pushstring "npcDefEndNoRewardCurrent"
+   215  pushstring "v1"
+   216  getlocal0
+   217  getproperty 2614,"_-6k")
+   218  newobject 1
+   219  callproperty Get, 2
+   220  setproperty htmlText
+   221  getlex _mc
+   222  getproperty best_tf
+   223  getlex Locales
+   224  pushstring "npcDefEndNoRewardBest"
+   225  pushstring "v1"
+   226  getlocal0
+   227  getproperty 2614,"_-5JY")
+   228  newobject 1
+   229  callproperty Get, 2
+   230  setproperty htmlText
+   231  getlocal3
+   232  iffalse ofs00d7
+   233  getlex _mc
+   234  getproperty tip1_tf
+   235  getlex Locales
+   236  pushstring "npcDefEndNoRewardTip1"
+   237  callproperty Get, 1
+   238  setproperty htmlText
+   239  getlocal2
+   240  dup
+   241  iffalse ofs0097
+   242  pop
+   243  getlocal0
+   244  convert_b
+   246  iftrue ofs0116
+   247  getlex _mc
+   248  getproperty tip2_tf
+   249  getlex Locales
+   250  pushstring "npcDefEndNoRewardTip2"
+   251  callproperty Get, 1
+   252  setproperty htmlText
+   253  getlocal2
+   254  dup
+   255  iffalse ofs00b7
+   256  pop
+   257  getlocal2
+   258  convert_b
+   260  iftrue ofs00eb
+   261  getlex _mc
+   262  getproperty leftCount_tf
+   263  getlex Locales
+   264  pushstring "npcDefEndNoRewardLeftCount"
+   265  pushstring "v1"
+   266  getlocal0
+   267  getproperty 2614,"_-73W")
+   268  newobject 1
+   269  callproperty Get, 2
+   270  setproperty htmlText

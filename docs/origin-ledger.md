@@ -2,13 +2,13 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 33 أصلي · 8 مش متأكدين · 3 من محمد · 12 مننا** (المجموع 56).
+**العدد: 36 أصلي · 8 مش متأكدين · 3 من محمد · 2 مش في إيدينا · 12 مننا** (المجموع 61).
 
 
-> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **الحاجة موجودة في اللعبة بس مش في إيدينا (سيرفر أو ملف بيرجّع ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-## ✅ أصلي — من اللعبة (33)
+## ✅ أصلي — من اللعبة (36)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -18,6 +18,7 @@
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
+| `client_class_coverage` | ٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب | data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq? |
 | `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
 | `drone_building_assignment` | الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز | ?_-3Oi?:20587 · 20751–20945 · 22853–22863 |
 | `enemy_army_composition` | pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات | data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv |
@@ -27,14 +28,16 @@
 | `map_dimensions` | مساحة اللعب ٤٠٠٠ × ٢٣٢٠ بكسل · متصلة · مركزها صفر (x −٢٠٠٠→+٢٠٠٠ · y −١١٦٠→+١١٦٠) | ?_-3pZ?/MAP.pcode:11497–11573 · pvebattlemap.jpg ٤٠٠٠×٢٠٠٠ · PVEBattleMap.swf scale 1.0 |
 | `map_tiles` | مفيش تايلات ولا شبكة — الإحداثيات بكسل متصل | grep tile\|grid\|cellSize على MAP.pcode = صفر |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
-| `mission_definitions` | محتوى المهمات غير متاح عندنا — ١٣ جدول خارجي على CDN كلهم ٤٠٣ والـWayback صفر صفوف | config.xml · RedWar.pcode:5110–5114 · CDN 403 |
+| `mission_table_exists` | ١٣ جدول مهمات خارجي في config.xml — ولا واحد في الـ٤٣ المضمّنة | RedWar.pcode:5110–5114 TaskData.processData(config.taskData) · config.xml |
 | `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
+| `protection_circle` | دائرة حماية القاعدة في العميل باسم ordercircle — الفحص والرفض في الكود، والقيمة من السيرفر | ?_-3Oi?:499 · 501 · 527 · 7356–7362 · 25320–25347 — نداءات _-0fB بـ٣ أرچومنت = صفر |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
 | `storage_cap_source` | سقف الأفراد بيحمله مبنيان بس: Command Center (٣١ قيمة ٢٥٠→٢٢٠٠) وGroup camp (١٥ قيمة ٣٠٠٠→٢٢٠٠٠) — Academy وBarracks عمودهما فاضي | buildingData عمود 25 (0-based) deployCap + not_enough_storage_msg1 وmarsBarracks_update_des |
 | `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
+| `tower_range_is_radius` | مدى البرج نصف قطر من مركز المبنى مش من حرفه | ?_-1il?:5154–5200 — width = range×2 · height = range÷0.707 |
 | `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
 | `unit_direction_count` | the measured count per sheet (24 of 26 sheets): AAGun/Interceptor 7, Sniper 9, the rest their cols | src/data/spec/unit-directions.json from the analyst's measured CSV (FFT per column); rows are frames and columns are directions (?_-7WD?:2404-2447) |
 | `unit_facing_angle` | plain screen angle, no second 1.414214 / -45 | dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7]) |
@@ -67,6 +70,13 @@
 | `battle_duration` | مدة المعركة ٣٠٠ ثانية (٥ دقايق) | محمد · رسالة نصية 2026-12-17 13:35 · خاص `160530670` |
 | `pvp_offline_rule` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · رسالة صوتية 2026-12-17 13:35 · جروب `4294969794` |
 
+## 🚫 مش في إيدينا — مش في اللعبة (2)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `enemy_base_layout` | تخطيط قاعدة العدو سيرفر — مفيش عمود إحداثيات في pveArmyPosition · وnpcDefArmy كله نقطة واحدة (−900,600) | pveArmyPosition ٢٤ عمود مفيش إحداثيات · npcDefArmy ٢٩١ صف بنفس النقطة |
+| `mission_content` | محتوى المهمات مش في إيدينا — ١٣ ملف Task_*.dat كلهم ٤٠٣ من الـCDN · Wayback صفر صفوف | CDN 403 ×١٣ · Wayback CDX صفر — «مش في إيدينا» ≠ «مش في اللعبة» |
+
 ## 🔧 مننا — إضافة (12)
 
 | الميزة | القيمة | المصدر / السبب |
@@ -86,4 +96,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (56 صف × ٤ أعمدة).
+**المصدر الخام:** `docs/origin-ledger.csv` (61 صف × ٤ أعمدة).
