@@ -1,59 +1,67 @@
-class,type,super,rect,source
-BuildingBuffData,,,NONE,none
-BuildingValueData,,,NONE,none
-BuildingsGoldenUpgradeCancelPanel,,§_-5m4§,NONE,none
-BuildingsGoldenUpgradePanel,,,NONE,none
-BuildingsPopup,,,NONE,none
-Building1,1,§_-5Xt§,0x0x100x100,own
-Building2,2,§_-5Xt§,0x0x100x100,own
-Building3,3,§_-7r§,0x0x90x90,own
-Building4,4,§_-7r§,0x0x100x100,own
-Building5,5,,0x0x130x130,own
-Building6,6,,0x0x130x130,own
-Building9,9,,0x0x160x160,own
-Building10,10,§_-3qS§,0x0x100x100,own
-Building11,11,,0x0x130x130,own
-Building13,13,§_-1IR§,NONE,none
-Building14,,,0x0x160x160,own
-Building17,17,§_-6FZ§,0x0x20x20,own
-Building18,18,§_-6FZ§,0x0x20x20,own
-Building19,19,,0x0x100x100,own
-Building20,20,,0x0x70x70,own
-Building21,21,,0x0x70x70,own
-Building22,22,,0x0x100x100,own
-Building23,23,,0x0x70x70,own
-Building24,,§_-4DA§,0x0x20x20,own
-Building25,25,,0x0x70x70,own
-Building26,26,§_-7-9§,NONE,none
-Building27,27,§_-7r§,0x0x130x130,own
-Building28,28,§_-3qS§,0x0x30x30,own
-Building29,29,§_-1IR§,NONE,none
-Building30,30,§_-1IR§,NONE,none
-Building31,31,§_-7-9§,NONE,none
-Building33,33,§_-3qS§,0x0x90x90,own
-Building40,40,§_-1Yr§,0x0x40x40,own
-Building41,41,,0x0x70x70,own
-Building42,42,§_-7-9§,NONE,none
-Building43,,§_-1il§,0x0x70x70,own
-Building44,44,,0x0x70x70,own
-Building45,45,,NONE,none
-Building46,46,,0x0x160x160,own
-Building47,47,§_-3qS§,0x0x130x130,own
-Building48,48,§_-3qS§,0x0x130x130,own
-Building49,49,§_-3qS§,0x0x130x130,own
-Building50,50,§_-3qS§,0x0x130x130,own
-Building51,51,§_-3qS§,0x0x130x130,own
-Building52,52,§_-3qS§,0x0x130x130,own
-Building53,53,,0x0x70x70,own
-Building54,54,,0x0x70x70,own
-Building55,,,0x0x70x70,own
-Building55Controller,,,NONE,none
-Building56,56,,0x0x130x130,own
-Building57,57,§_-3qS§,0x0x130x130,own
-Building58,58,§_-3qS§,0x0x130x130,own
-Building59,59,§_-3qS§,0x0x130x130,own
-Building60,60,,0x0x140x140,own
-Building61,61,,0x0x130x130,own
-Building64,64,§_-7-9§,NONE,none
-Building65,65,§_-7-9§,NONE,none
-Building66,66,§_-3qS§,0x0x130x130,own
+id,name,size,rect,source,notes
+1,Metal Factory,100,100x100,OWN,
+2,Oil Pump,100,100x100,OWN,
+3,Metal Storage,100,90x90,OWN,
+4,Oil Storage,100,100x100,OWN,
+5,Mine Factory,190,130x130,OWN,
+6,Power Plant,120,130x130,OWN,
+7,MINE,10,,NO-CLASS,"كلاس Building7 مش موجود في الـ3,122 المفكوكين"
+8,SPARE,120,,NO-CLASS,"كلاس Building8 مش موجود في الـ3,122 المفكوكين"
+9,Junkyard,120,160x160,OWN,
+10,Blueprints,120,100x100,OWN,
+11,War Room,120,130x130,OWN,
+12,SPARE,80,,NO-CLASS,"كلاس Building12 مش موجود في الـ3,122 المفكوكين"
+13,Airfield,120,280x160,INHERITED-AIR,_-4Xv=_-2X2 → group 3
+14,Command Center,190,160x160,OWN,
+15,SPARE,200,,NO-CLASS,"كلاس Building15 مش موجود في الـ3,122 المفكوكين"
+16,SPARE,80,,NO-CLASS,"كلاس Building16 مش موجود في الـ3,122 المفكوكين"
+17,Wall,50,20x20,OWN,
+18,SPARE,50,20x20,OWN,
+19,Go-Go Bar,120,100x100,OWN,
+20,Mortar Tower,64,70x70,OWN,
+21,Gun Turret,64,70x70,OWN,
+22,Bunker,120,100x100,OWN,
+23,Laser Cannon,,70x70,OWN,
+24,Light Mine,50,20x20,OWN,
+25,Tesla Coil,,70x70,OWN,
+26,Academy,,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+27,Outpost Command Center,190,130x130,OWN,
+28,Radio Tower,80,30x30,OWN,
+29,Barracks,120,160x160,INHERITED-BASE,_-4Xv=_-7I9 → group 1
+30,War Factory,120,160x160,INHERITED-BASE,_-4Xv=_-4qh → group 2
+31,Tech Center,,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+32,,,,NO-CLASS,"كلاس Building32 مش موجود في الـ3,122 المفكوكين"
+33,,,90x90,OWN,
+34,,,,NO-CLASS,"كلاس Building34 مش موجود في الـ3,122 المفكوكين"
+35,,,,NO-CLASS,"كلاس Building35 مش موجود في الـ3,122 المفكوكين"
+36,,,,NO-CLASS,"كلاس Building36 مش موجود في الـ3,122 المفكوكين"
+37,,,,NO-CLASS,"كلاس Building37 مش موجود في الـ3,122 المفكوكين"
+38,,,,NO-CLASS,"كلاس Building38 مش موجود في الـ3,122 المفكوكين"
+39,,,,NO-CLASS,"كلاس Building39 مش موجود في الـ3,122 المفكوكين"
+40,Scrap Metal,190,40x40,OWN,
+41,Yellow_Gnu,64,70x70,OWN,
+42,War Room,120,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+43,Mortar Tower,64,70x70,OWN,
+44,Gun Turret,64,70x70,OWN,
+45,SlaveRoom,120,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+46,Group camp,120,160x160,OWN,
+47,Tower of Pisa,,130x130,OWN,
+48,Eiffel,,130x130,OWN,
+49,BigBen,,130x130,OWN,
+50,Liberty,,130x130,OWN,
+51,RedSquare,,130x130,OWN,
+52,StateBuilding,,130x130,OWN,
+53,LaserTower,64,70x70,OWN,
+54,Mortar Tower,64,70x70,OWN,
+55,Trap,50,70x70,OWN,
+56,Heroes Center,120,130x130,OWN,
+57,RedSquare,,130x130,OWN,
+58,StateBuilding,,130x130,OWN,
+59,War College,120,130x130,OWN,
+60,French Cannon,120,140x140,OWN,
+61,Trap Factory,190,130x130,OWN,
+62,Standstill Trap,50,,NO-CLASS,"كلاس Building62 مش موجود في الـ3,122 المفكوكين"
+63,Blast Trap,50,,NO-CLASS,"كلاس Building63 مش موجود في الـ3,122 المفكوكين"
+64,Arms Center,,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+65,Guild,120,140x140,INHERITED-BASE,من ?_-7-9?:82-98
+66,The tree,100,130x130,OWN,
