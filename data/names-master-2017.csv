@@ -1,0 +1,186 @@
+key,zh,en,ar_official,line,status
+building1_name,金属冶炼厂,Metal Smelter,مصهر المعادن,675,official_ar
+building10_name,基座,Platform,قاعدة,677,official_ar
+building11_name,间谍卫星,Spy Satellite,قمر التجسس,679,official_ar
+building12_name,防御实验室,Defense Lab,مختبرالدفاع,681,official_ar
+building13_name,空指部,Airforce Center,مركز التحكم,683,official_ar
+building14_name,指挥中心,Command Center,مركز القيادة,685,official_ar
+building15_name,SPARE,SPARE,تجنيب,687,official_ar
+building151_name,联盟指挥中心,Alliance Command Center,مركز قيادة التحالف,689,official_ar
+building152_name,联盟无线电,Alliance Radio,اذاعة التحالف,691,official_ar
+building153_name,联盟间谍卫星,Alliance Spy Satellite,تجسس تحالف القمر الصناعي,693,official_ar
+building154_name,联盟仓库,Alliance Storage,مخزون التحالف,695,official_ar
+building155_name,联盟英雄祭坛,Alliance Hero's Altar,مذبح تحالف الابطال,697,official_ar
+building156_name,联盟作战实验室,Alliance Tech Center,مركز تحالف التكنولوجيا,699,official_ar
+building157_name,联盟训练营,Alliance Academy,اكاديمية التحالف,701,official_ar
+building158_name,联盟英雄基座,Alliance Hero Base,قاعدة تحالف البطل,703,official_ar
+building159_name,联盟防御实验室,Alliance Defense Lab,مختبر الدفاع,705,official_ar
+building16_name,SPARE,SPARE,تجنيب,707,official_ar
+building17_name,围墙,Wall,جدران,709,official_ar
+building18_name,空位,Space,وقت الفراغ,711,official_ar
+building19_name,作战演习室,Drill Room,غرفة المكافحة,713,official_ar
+building2_name,油井,Oil Pump,آبار النفط,715,official_ar
+building20_name,飞毛腿对地导弹,Scud Missile,صواريخ سكود,717,official_ar
+building21_name,机枪塔,Gun Turret,برج المدفع,719,official_ar
+building22_name,机枪碉堡,Bunker,مخبئ المدفع,721,official_ar
+building23_name,光棱塔,Prism Tower,برج البﻻزمة,723,official_ar
+building24_name,地雷,Mine,منجم,725,official_ar
+building25_name,,,,727,ar_missing
+building26_name,步兵训练营,Academy,معسكر تدريب المشاة,729,official_ar
+building27_name,,,,731,ar_missing
+building28_name,无线电接收器,Radio Receiver,جهاز إستقبال,733,official_ar
+building29_name,兵营,Barrack,ثكنة,735,official_ar
+building3_name,金属仓库,Metal Storage,مستودع المعادن,737,official_ar
+building30_name,战车工厂,War Factory,مصنع الحرب,739,official_ar
+building31_name,作战实验室,Battle Lab,مختبر المعركة,741,official_ar
+building32_name,,,,743,ar_missing
+building33_name,,,,745,ar_missing
+building34_name,,,,747,ar_missing
+building35_name,SPARE,SPARE,تجنيب,749,official_ar
+building36_name,SPARE,SPARE,تجنيب,751,official_ar
+building37_name,SPARE,SPARE,تجنيب,753,official_ar
+building38_name,SPARE,SPARE,تجنيب,755,official_ar
+building39_name,SPARE,SPARE,تجنيب,757,official_ar
+building4_name,石油仓库,Oil Storage,مستودع النفط,759,official_ar
+building40_name,报废金属,Scrap metal,الغاء المعدن,761,official_ar
+building41_name,,,,763,ar_missing
+building42_name,武器中心,Weapons Center,مركز الأسلحة,765,official_ar
+building43_name,英雄底座,Hero Base,منصة البطل,767,official_ar
+building44_name,英雄祭坛,Hero's Altar,مذبح البطل,770,official_ar
+building45_name,英雄竞技场,Hero Arena,ساحة البطل,772,official_ar
+building46_name,,,,774,ar_missing
+building47_name,,,,776,ar_missing
+building48_name,水晶矿,Credits Mine,عمﻻت المنجم,778,official_ar
+building49_name,直升机库,Helipad,مهبط الطائرات,780,official_ar
+building5_name,地雷工厂,Mine Factory,مصنع الألغام,782,official_ar
+building50_name,,,,784,ar_missing
+building51_name,,,,786,ar_missing
+building52_name,,,,788,ar_missing
+building53_name,,,,790,ar_missing
+building54_name,,,,792,ar_missing
+building55_name,,,,794,ar_missing
+building56_name,,,,796,ar_missing
+building57_name,,,,798,ar_missing
+building58_name,,,,800,ar_missing
+building59_name,,,,802,ar_missing
+building6_name,发电厂,Power Plant,محطة الكهرباء,804,official_ar
+building60_name,,,,807,ar_missing
+building61_name,,,,809,ar_missing
+building62_name,,,,811,ar_missing
+building63_name,,,,813,ar_missing
+building7_name,铀仓库,Uranium Storage,مستودعاليورانيوم,815,official_ar
+building8_name,SPARE,SPARE,تجنيب,817,official_ar
+building9_name,战车回收站,Recycling Center,عربة سلة المحذوفات,819,official_ar
+unit10_name,轻型履带车,Light Tracked Vehicle,مركبة مجنزرة خفيفة,3225,official_ar
+unit11_name,火箭越野车,Rocket Buggy,مركبة الصاروخ,3228,official_ar
+unit12_name,防空车,Flak Track,مركبة الدفاع الجوي,3231,official_ar
+unit13_name,V3火箭车,V3 Launcher,السيارة الصاروخية V3,3234,official_ar
+unit14_name,灰熊坦克,Grizzly Tank,دبابات الدب,3238,official_ar
+unit15_name,犀牛坦克,Rhino Tank,دبابة وحيد القرن,3242,official_ar
+unit16_name,坦克杀手,Tank Buster,قاتل الدبابة,3246,official_ar
+unit17_name,,,,3248,ar_missing
+unit18_name,,,,3250,ar_missing
+unit19_name,,,,3252,ar_missing
+unit2_name,步枪兵,Rifleman,حامل بندقية,3255,official_ar
+unit20_name,,,,3257,ar_missing
+unit21_name,天启坦克,Apocalypse Tank,دبابة نهاية العالم,3261,official_ar
+unit22_name,基诺夫飞艇,Kirov Airship,منطاد جونوفو,3264,official_ar
+unit23_name,武装直升机,Gunship,هليكوبتر حربية,3268,official_ar
+unit24_name,夜鹰直升机,Nighthawk Helicopter,هليكوبتر البومة,3272,official_ar
+unit25_name,,,,3274,ar_missing
+unit26_name,雷霆战机,Thunderbolt,مقاتلة الرعد,3277,official_ar
+unit27_name,黑鹰战机,Blackeagle,مقاتلة بلاك هوك,3280,official_ar
+unit28_name,恐怖机器人,Terror Drone,طائرات بدون طيار,3283,official_ar
+unit3_name,机枪兵,Marine,مشاة البحرية,3286,official_ar
+unit30_name,精英步枪兵,Elite Rifleman,Elite Rifleman,3289,ar_english_only
+unit31_name,精英机枪兵,Elite Marine,Elite Marine,3292,ar_english_only
+unit32_name,精英炮兵,Elite Artillery,Elite Artillery,3295,ar_english_only
+unit33_name,精英喷火兵,Elite Flame Thrower,Elite Flame Thrower,3298,ar_english_only
+unit34_name,精英狙击手,Elite Sniper,Elite Sniper,3301,ar_english_only
+unit35_name,精英恐怖分子,Elite Terrorist,Elite Terrorist,3304,ar_english_only
+unit38_name,精英恐怖机器人,Elite Terror Drone,Elite Terror Drone,3308,ar_english_only
+unit39_name,精英轻型履带车,Elite Light Tracked Vehicle,Elite Light Tracked Vehicle,3311,ar_english_only
+unit4_name,炮兵,Artillery,المدفعية,3314,official_ar
+unit40_name,精英火箭越野车,Elite Rocket Buggy,Elite Rocket Buggy,3317,ar_english_only
+unit41_name,精英防空车,Elite Flak Track,Elite Flak Track,3320,ar_english_only
+unit42_name,精英V3火箭车,Elite V3 Launcher,Elite V3 Launcher,3323,ar_english_only
+unit43_name,精英灰熊坦克,Elite Grizzly Tank,Elite Grizzly Tank,3326,ar_english_only
+unit44_name,精英犀牛坦克,Elite Rhino Tank,Elite Rhino Tank,3329,ar_english_only
+unit45_name,精英坦克杀手,Elite Tank Buster,Elite Tank Buster,3332,ar_english_only
+unit46_name,精英天启坦克,Elite Apocalypse Tank,Elite Apocalypse Tank,3335,ar_english_only
+unit47_name,精英基诺夫飞艇,Elite Kirov Airship,Elite Kirov Airship,3338,ar_english_only
+unit48_name,精英武装直升机,Elite Gunship,Elite Gunship,3341,ar_english_only
+unit49_name,精英夜鹰直升机,Elite Nighthawk Helicopter,Elite Nighthawk Helicopter,3344,ar_english_only
+unit5_name,喷火兵,Flame Thrower,قاذف اللهب,3348,official_ar
+unit50_name,机枪塔,Gun Turret,برج المدفع,3350,official_ar
+unit51_name,飞毛腿对地导弹,Scud Missile,صواريخ سكود إلى الأرض,3352,official_ar
+unit52_name,等离子炮,Plasma Cannon,مدافع أيون,3354,official_ar
+unit53_name,火箭炮,Rocket Fire,صاروخ,3356,official_ar
+unit6_name,狙击手,Sniper,قناص,3359,official_ar
+unit6000_name,盖尔,Gail,سجن,3362,official_ar
+unit6001_name,巨人,Giant,عملاق,3365,official_ar
+unit6002_name,石像鬼,Gargoyle,شخص بشع الوجه,3368,official_ar
+unit6003_name,暴风赤红,Crimson Typhoon,IronStorm,3371,ar_english_only
+unit6004_name,维京机甲,Viking,الاسكندنافي,3374,official_ar
+unit6005_name,海盗船,Corsair,قرصان,3377,official_ar
+unit6006_name,SCV,SCV,SCV,3380,ar_english_only
+unit6007_name,行星堡垒,Fortress,قلعة الكواكب,3383,official_ar
+unit6008_name,兰博,Rambom,عشوائي,3386,official_ar
+unit6009_name,狂热者,Zealot,المتعصبون,3389,official_ar
+unit6010_name,大脚,Bigfoot,قدم كبيرة,3392,official_ar
+unit6011_name,美国队长,,,3395,ar_missing
+unit6012_name,战隼,Falcon,Falcon,3398,ar_english_only
+unit6013_name,鬼王机甲,Mech G,Mech G,3401,ar_english_only
+unit6014_name,雷神之锤,Quake,Quake,3404,ar_english_only
+unit6015_name,收割者,Reaper,Reaper,3407,ar_english_only
+unit6016_name,蜘蛛侠,,,3410,ar_missing
+unit6017_name,憎恶,Abomination,Abomination,3413,ar_english_only
+unit6018_name,无畏者,Warrior,Warrior,3416,ar_english_only
+unit6019_name,幽灵射手,Ghost sniper,Ghost sniper,3419,ar_english_only
+unit6020_name,重装战士,Gun warrior,Gun warrior,3422,ar_english_only
+unit6021_name,光梭,Light shuttle,Light shuttle,3425,ar_english_only
+unit6022_name,利齿,Fangs,Fangs,3428,ar_english_only
+unit6023_name,瓦尔基里,Valkyrie,Valkyrie,3431,ar_english_only
+unit6024_name,狼人,Werewolf,Werewolf,3434,ar_english_only
+unit6025_name,异形,Alien,Alien,3437,ar_english_only
+unit6026_name,强袭,Catamount,Catamount,3440,ar_english_only
+unit6027_name,蓝翔,Stormrage,Stormrage,3443,ar_english_only
+unit6028_name,铁皮,Ironhide,Ironhide,3446,ar_english_only
+unit6029_name,黑寡妇,Widowmaker,Widowmaker,3449,ar_english_only
+unit6030_name,闪电侠,The Flash,The Flash,3452,ar_english_only
+unit6031_name,终结者,Terminator,Terminator,3455,ar_english_only
+unit6032_name,空中之主,Uranus,Uranus,3458,ar_english_only
+unit6901_name,充能器α,Plasma α,البلازما  α,3461,official_ar
+unit6902_name,充能器β,Plasma β,البلازما β,3464,official_ar
+unit6903_name,充能器γ,Plasma γ,البلازما  γ,3467,official_ar
+unit7_name,恐怖分子,Terrorist,إرهابي,3471,official_ar
+unit70_name,精英雷霆战机,Elite Thunderbolt,Elite Thunderbolt,3474,ar_english_only
+unit71_name,精英黑鹰战机,Elite Blackeagle,Elite Blackeagle,3477,ar_english_only
+unit72_name,受感染平民,Zombie,Zombie,3479,ar_english_only
+unit73_name,受感染士兵,Zombie,Zombie,3481,ar_english_only
+unit74_name,喷射僵尸,Zombie,Zombie,3483,ar_english_only
+unit75_name,自爆者,Zombie,Zombie,3485,ar_english_only
+unit76_name,自爆兵,Zombie,Zombie,3487,ar_english_only
+unit77_name,僵尸堡垒,Zombie,Zombie,3489,ar_english_only
+unit78_name,僵尸战车,Zombie,Zombie,3491,ar_english_only
+unit79_name,僵尸飞艇,Zombie,Zombie,3493,ar_english_only
+unit8_name,工程师,Engineer,مهندس,3496,official_ar
+unit80_name,僵尸飞机,Zombie,Zombie,3498,ar_english_only
+unit81_name,圣诞市民,Christmas,Christmas,3500,ar_english_only
+unit82_name,圣诞士兵,Christmas,Christmas,3502,ar_english_only
+unit83_name,圣诞喷火,Christmas,Christmas,3504,ar_english_only
+unit84_name,圣诞自爆,Christmas,Christmas,3506,ar_english_only
+unit85_name,圣诞自爆慢,Christmas,Christmas,3508,ar_english_only
+unit86_name,圣诞坦克,Christmas,Christmas,3510,ar_english_only
+unit87_name,圣诞坦克慢,Christmas,Christmas,3512,ar_english_only
+unit88_name,圣诞飞艇,Christmas,Christmas,3514,ar_english_only
+unit89_name,圣诞飞机,Christmas,Christmas,3516,ar_english_only
+unit9_name,医生,Medic,طبيب,3519,official_ar
+unit90_name,闪蝶,Morpho,Morpho,3522,ar_english_only
+unit91_name,眼镜蛇,Cobra,Cobra,3525,ar_english_only
+unit6033_name,齐天大圣,Monkey Lord,Monkey Lord,4238,ar_english_only
+unit101_name,导弹401,,,4472,ar_missing
+unit102_name,导弹402,,,4473,ar_missing
+unit103_name,导弹403,,,4474,ar_missing
+unit104_name,导弹404,,,4475,ar_missing
+building50_name,炮舰,,,4480,ar_missing

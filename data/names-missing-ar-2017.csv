@@ -1,0 +1,98 @@
+key,zh,en,ar_current,line,status
+building25_name,,,,727,ar_missing
+building27_name,,,,731,ar_missing
+building32_name,,,,743,ar_missing
+building33_name,,,,745,ar_missing
+building34_name,,,,747,ar_missing
+building41_name,,,,763,ar_missing
+building46_name,,,,774,ar_missing
+building47_name,,,,776,ar_missing
+building50_name,,,,784,ar_missing
+building51_name,,,,786,ar_missing
+building52_name,,,,788,ar_missing
+building53_name,,,,790,ar_missing
+building54_name,,,,792,ar_missing
+building55_name,,,,794,ar_missing
+building56_name,,,,796,ar_missing
+building57_name,,,,798,ar_missing
+building58_name,,,,800,ar_missing
+building59_name,,,,802,ar_missing
+building60_name,,,,807,ar_missing
+building61_name,,,,809,ar_missing
+building62_name,,,,811,ar_missing
+building63_name,,,,813,ar_missing
+unit17_name,,,,3248,ar_missing
+unit18_name,,,,3250,ar_missing
+unit19_name,,,,3252,ar_missing
+unit20_name,,,,3257,ar_missing
+unit25_name,,,,3274,ar_missing
+unit30_name,精英步枪兵,Elite Rifleman,Elite Rifleman,3289,ar_english_only
+unit31_name,精英机枪兵,Elite Marine,Elite Marine,3292,ar_english_only
+unit32_name,精英炮兵,Elite Artillery,Elite Artillery,3295,ar_english_only
+unit33_name,精英喷火兵,Elite Flame Thrower,Elite Flame Thrower,3298,ar_english_only
+unit34_name,精英狙击手,Elite Sniper,Elite Sniper,3301,ar_english_only
+unit35_name,精英恐怖分子,Elite Terrorist,Elite Terrorist,3304,ar_english_only
+unit38_name,精英恐怖机器人,Elite Terror Drone,Elite Terror Drone,3308,ar_english_only
+unit39_name,精英轻型履带车,Elite Light Tracked Vehicle,Elite Light Tracked Vehicle,3311,ar_english_only
+unit40_name,精英火箭越野车,Elite Rocket Buggy,Elite Rocket Buggy,3317,ar_english_only
+unit41_name,精英防空车,Elite Flak Track,Elite Flak Track,3320,ar_english_only
+unit42_name,精英V3火箭车,Elite V3 Launcher,Elite V3 Launcher,3323,ar_english_only
+unit43_name,精英灰熊坦克,Elite Grizzly Tank,Elite Grizzly Tank,3326,ar_english_only
+unit44_name,精英犀牛坦克,Elite Rhino Tank,Elite Rhino Tank,3329,ar_english_only
+unit45_name,精英坦克杀手,Elite Tank Buster,Elite Tank Buster,3332,ar_english_only
+unit46_name,精英天启坦克,Elite Apocalypse Tank,Elite Apocalypse Tank,3335,ar_english_only
+unit47_name,精英基诺夫飞艇,Elite Kirov Airship,Elite Kirov Airship,3338,ar_english_only
+unit48_name,精英武装直升机,Elite Gunship,Elite Gunship,3341,ar_english_only
+unit49_name,精英夜鹰直升机,Elite Nighthawk Helicopter,Elite Nighthawk Helicopter,3344,ar_english_only
+unit6003_name,暴风赤红,Crimson Typhoon,IronStorm,3371,ar_english_only
+unit6006_name,SCV,SCV,SCV,3380,ar_english_only
+unit6011_name,美国队长,,,3395,ar_missing
+unit6012_name,战隼,Falcon,Falcon,3398,ar_english_only
+unit6013_name,鬼王机甲,Mech G,Mech G,3401,ar_english_only
+unit6014_name,雷神之锤,Quake,Quake,3404,ar_english_only
+unit6015_name,收割者,Reaper,Reaper,3407,ar_english_only
+unit6016_name,蜘蛛侠,,,3410,ar_missing
+unit6017_name,憎恶,Abomination,Abomination,3413,ar_english_only
+unit6018_name,无畏者,Warrior,Warrior,3416,ar_english_only
+unit6019_name,幽灵射手,Ghost sniper,Ghost sniper,3419,ar_english_only
+unit6020_name,重装战士,Gun warrior,Gun warrior,3422,ar_english_only
+unit6021_name,光梭,Light shuttle,Light shuttle,3425,ar_english_only
+unit6022_name,利齿,Fangs,Fangs,3428,ar_english_only
+unit6023_name,瓦尔基里,Valkyrie,Valkyrie,3431,ar_english_only
+unit6024_name,狼人,Werewolf,Werewolf,3434,ar_english_only
+unit6025_name,异形,Alien,Alien,3437,ar_english_only
+unit6026_name,强袭,Catamount,Catamount,3440,ar_english_only
+unit6027_name,蓝翔,Stormrage,Stormrage,3443,ar_english_only
+unit6028_name,铁皮,Ironhide,Ironhide,3446,ar_english_only
+unit6029_name,黑寡妇,Widowmaker,Widowmaker,3449,ar_english_only
+unit6030_name,闪电侠,The Flash,The Flash,3452,ar_english_only
+unit6031_name,终结者,Terminator,Terminator,3455,ar_english_only
+unit6032_name,空中之主,Uranus,Uranus,3458,ar_english_only
+unit70_name,精英雷霆战机,Elite Thunderbolt,Elite Thunderbolt,3474,ar_english_only
+unit71_name,精英黑鹰战机,Elite Blackeagle,Elite Blackeagle,3477,ar_english_only
+unit72_name,受感染平民,Zombie,Zombie,3479,ar_english_only
+unit73_name,受感染士兵,Zombie,Zombie,3481,ar_english_only
+unit74_name,喷射僵尸,Zombie,Zombie,3483,ar_english_only
+unit75_name,自爆者,Zombie,Zombie,3485,ar_english_only
+unit76_name,自爆兵,Zombie,Zombie,3487,ar_english_only
+unit77_name,僵尸堡垒,Zombie,Zombie,3489,ar_english_only
+unit78_name,僵尸战车,Zombie,Zombie,3491,ar_english_only
+unit79_name,僵尸飞艇,Zombie,Zombie,3493,ar_english_only
+unit80_name,僵尸飞机,Zombie,Zombie,3498,ar_english_only
+unit81_name,圣诞市民,Christmas,Christmas,3500,ar_english_only
+unit82_name,圣诞士兵,Christmas,Christmas,3502,ar_english_only
+unit83_name,圣诞喷火,Christmas,Christmas,3504,ar_english_only
+unit84_name,圣诞自爆,Christmas,Christmas,3506,ar_english_only
+unit85_name,圣诞自爆慢,Christmas,Christmas,3508,ar_english_only
+unit86_name,圣诞坦克,Christmas,Christmas,3510,ar_english_only
+unit87_name,圣诞坦克慢,Christmas,Christmas,3512,ar_english_only
+unit88_name,圣诞飞艇,Christmas,Christmas,3514,ar_english_only
+unit89_name,圣诞飞机,Christmas,Christmas,3516,ar_english_only
+unit90_name,闪蝶,Morpho,Morpho,3522,ar_english_only
+unit91_name,眼镜蛇,Cobra,Cobra,3525,ar_english_only
+unit6033_name,齐天大圣,Monkey Lord,Monkey Lord,4238,ar_english_only
+unit101_name,导弹401,,,4472,ar_missing
+unit102_name,导弹402,,,4473,ar_missing
+unit103_name,导弹403,,,4474,ar_missing
+unit104_name,导弹404,,,4475,ar_missing
+building50_name,炮舰,,,4480,ar_missing
