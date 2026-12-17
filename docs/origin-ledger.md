@@ -2,13 +2,10 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 21 أصلي · 8 مش متأكدين · 10 مننا** (المجموع 39).
+**العدد: 21 أصلي · 8 مش متأكدين · 11 مننا** (المجموع 40).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
-
-
-> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** `defense_mode_rules` · `defense_mode_unit_movement` · `npc_defense_req_level` · **`roster_unit_stats`** — **الفرق مش في الأرقام: أرقام الروستر = `armyData` مستوى ٨ بالضبط (١٧/١٧)، والفرق في معادلة الـDPS.** التفاصيل: `docs/analysis/roster-vs-engine.md`.
 
 
 ## ✅ أصلي — من اللعبة (21)
@@ -50,7 +47,7 @@
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 
-## 🔧 مننا — إضافة (10)
+## 🔧 مننا — إضافة (11)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -62,9 +59,10 @@
 | `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
 | `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
 | `storage_start` | 12,000 | the server held it |
+| `unit_speed_interpretation` | maxSpeed بتتقري بكسل/ثانية — الكود بيضرب في ١ كل فريم على ٤٠ فريم فالرقم الخام (٤٠٠٠ بكسل/ث) بيعدّي الخريطة في ثانية | evidence/secnum-and-speed-factor.txt — مفيش معامل في الكود (SecNum تشويش · _-33h كود ميت · الخريطة scale 1.0) · البديل ×10 لو Move جوه _frame%4 |
 | `war_college_gate` | blocks unit level-up until built | the sourced role is a 6-strategy research tree, not a building |
 | `wave_gold` | 150 per cleared wave | no reward column read yet |
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (39 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (40 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.

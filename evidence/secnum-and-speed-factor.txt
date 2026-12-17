@@ -1,0 +1,520 @@
+SecNum 'm' AND THE MISSING SPEED FACTOR -- what the code actually does
+source: client-42f5b7f9.swf (decompressed) ; PVEBattleMap-df1ae3bb.swf
+pcode tree: /tmp/pcode/scripts/
+
+ANSWERS
+  1) SecNum._-7XD() : 'm' is NOT a game multiplier. It is an obfuscation divisor.
+     _-39d(v) stores round(v * 10^k) and keeps m = 10^k (XORed with the random key s).
+     _-7XD() divides by (m ^ s) -> gives v back. Round trip is lossless.
+     For maxSpeed (2-3 digits, String length <= 30) SecNum takes the plain {vl:v} path,
+     so _o has no 'm' key at all and _-7XD() returns Get() raw.
+     => SecNum contains no hidden scale factor. Confirmed by reading the whole class.
+
+  2) No fixed divisor is applied to maxSpeed anywhere in ?_-6XM? or ?_-3Oi?.
+     The only 'divide' inside Move() is 80/(1|2) feeding a sound call _-1ZC (12686-12722).
+     _-1J0 = GetProperty(unitData,"maxSpeed",0,attacker) -> raw table value (3507-3515).
+
+  3) _-33h is declared -1 (487) and only ever written -1 (953-954). Nothing in the 3,122
+     pcode files writes it. The override branch at 12410-12414 is dead code.
+
+  NEW: the battle engine keeps its own counter ?_-3Oi?._frame, incremented once per Tick
+       (22870-22874), and _frame % 10 == 0 calls _-4TP() -- a periodic update at 4 Hz.
+       The per-unit _frame is seeded int(Math.random()*40) at construction (689-697) and
+       _frame % 4 == 0 calls _-4V0() -- staggered 10 Hz per-unit update.
+
+  CONCLUSION: the coefficient that turns maxSpeed (80-240) into a sane speed is NOT in the
+  client. PVEBattleMap.swf has 9 tags total: one DefineBitsJPEG2 and one PlaceObject2 with
+  NO matrix, i.e. the 4000x2000 bitmap is placed at scale 1.0, and MAP copies that scale
+  straight to _GROUND. Nothing in the client divides by 40, 100 or 60.
+
+
+==============================================================================
+1) SecNum = value-hiding wrapper, NOT a unit multiplier -- class shape
+  ?-03Z?/SecNum.pcode:27-31, 132, 330, 442, 893, 1187
+------------------------------------------------------------------------------
+    27  internal var _o:Object;
+    29  private var §_-64U§:Boolean = false;
+    31  public function SecNum(param1:*)
+    32  {
+...
+   330  public function Add(param1:Number) : Number
+   331  {
+...
+   442  public function Get() : Number
+   443  {
+...
+   893  public function §_-39d§(param1:Number) : void
+   894  {
+...
+  1187  public function §_-7XD§() : Number
+  1188  {
+
+==============================================================================
+2) Set(n): short numbers are stored PLAIN as {vl:n} -- no 'm' key at all
+  ?-03Z?/SecNum.pcode:947-976  (String(n).length <= 30 -> _o = {vl:n})
+------------------------------------------------------------------------------
+   947  getlocal1
+   948  pushbyte 2
+   949  getlocal 9
+   950  dup
+   951  iffalse ofs004a
+   952  pop
+   953  getlocal2
+   954  convert_b
+   955  ofs004a:
+   956  iftrue ofs0181
+   957  callproperty toString, 1
+   958  getproperty length
+   959  pushbyte 30
+   960  ifngt ofs0081
+   961  getlocal 9
+   962  dup
+   963  iffalse ofs0064
+   964  pop
+   965  getlocal1
+   966  convert_b
+   967  ofs0064:
+   968  iftrue ofs01ea
+   969  getlocal0
+   970  pushtrue
+   971  initproperty 2523,"_-64U")
+   972  getlocal0
+   973  pushstring "vl"
+   974  getlocal1
+   975  newobject 1
+   976  setproperty _o
+   977  getlocal 10
+
+==============================================================================
+3) _-39d(n) (the other setter): builds _o = {s,n,x,m} where m = 10^k
+  ?-03Z?/SecNum.pcode:1040-1145 : local3=min(<digits>,6) ; local4=int(10^local3) ; local5=int(round(n*local4))
+------------------------------------------------------------------------------
+  1040  getlocal2
+  1041  ofs00ee:
+  1042  getproperty length
+  1043  pushbyte 2
+  1044  subtract
+  1045  convert_i
+  1046  getlocal 10
+  1047  iffalse ofs0179
+  1048  ofs00fa:
+  1049  convert_i
+  1050  getlocal 9
+  1051  dup
+  1052  iffalse ofs0105
+  1053  pop
+  1054  getlocal0
+  1055  convert_b
+  1056  ofs0105:
+  1057  iftrue ofs0174
+  1058  setlocal3
+  1059  getlex Math
+  1060  getlocal3
+  1061  pushbyte 6
+  1062  callproperty min, 2
+  1063  convert_i
+  1064  getlocal 9
+  1065  dup
+  1066  iffalse ofs011e
+  1067  pop
+  1068  getlocal2
+  1069  convert_b
+  1070  ofs011e:
+  1071  iftrue ofs0179
+  1072  setlocal3
+  1073  getlex Math
+  1074  pushbyte 10
+  1075  getlocal3
+  1076  callproperty pow, 2
+  1077  convert_i
+  1078  getlocal 10
+  1079  dup
+  1080  iftrue ofs0137
+  1081  pop
+  1082  getlocal2
+  1083  convert_b
+  1084  ofs0137:
+  1085  iffalse ofs0182
+  1086  setlocal 4
+  1087  ofs013d:
+  1088  getlex Math
+  1089  getlocal1
+  1090  getlocal 4
+  1091  multiply
+  1092  callproperty round, 1
+  1093  convert_i
+  1094  setlocal 5
+  1095  getlocal 10
+...
+  1095  getlocal 10
+  1096  iffalse ofs0177
+  1097  getlex Math
+  1098  callproperty random, 0
+  1099  pushint 99999
+  1100  multiply
+  1101  getlocal 9
+  1102  iftrue ofs017f
+  1103  convert_i
+  1104  getlocal 10
+  1105  iffalse ofs0174
+  1106  setlocal 6
+  1107  getlocal 5
+  1108  ofs016b:
+  1109  getlocal 6
+  1110  getlocal 9
+  1111  iftrue ofs017b
+  1112  bitxor
+  1113  ofs0174:
+  1114  convert_d
+  1115  setlocal 7
+  1116  ofs0177:
+  1117  getlocal 5
+  1118  ofs0179:
+  1119  getlocal 6
+  1120  ofs017b:
+  1121  pushbyte 2
+  1122  multiply
+  1123  add
+  1124  ofs017f:
+  1125  getlocal 6
+  1126  ofs0181:
+  1127  bitxor
+  1128  ofs0182:
+  1129  convert_d
+  1130  setlocal 8
+  1131  getlocal0
+  1132  getproperty _o
+  1133  pushnull
+  1134  ifne ofs01c0
+  1135  getlocal0
+  1136  pushstring "s"
+  1137  getlocal 6
+  1138  pushstring "n"
+  1139  getlocal 8
+  1140  pushstring "x"
+  1141  getlocal 7
+  1142  pushstring "m"
+  1143  getlocal 4
+  1144  getlocal 9
+  1145  iftrue ofs01b7
+
+==============================================================================
+4) _-39d stores m XORed with s
+  ?-03Z?/SecNum.pcode:1161-1179  (setproperty m = local4 ^ local6)
+------------------------------------------------------------------------------
+  1161  getlocal0
+  1162  getproperty _o
+  1163  getlocal 6
+  1164  setproperty s
+  1165  getlocal0
+  1166  getproperty _o
+  1167  getlocal 8
+  1168  setproperty n
+  1169  ofs01d3:
+  1170  getlocal0
+  1171  getproperty _o
+  1172  getlocal 7
+  1173  setproperty x
+  1174  getlocal0
+  1175  getproperty _o
+  1176  getlocal 4
+  1177  getlocal 6
+  1178  bitxor
+  1179  setproperty m
+  1180  ofs01ea:
+
+==============================================================================
+5) _-7XD() = Get() / (m ^ s)  -- and if no 'm', returns Get() RAW
+  ?-03Z?/SecNum.pcode:1216-1291 : local2 stays 0 when _o has no 'm' -> ifngt -> no divide -> return Get()
+------------------------------------------------------------------------------
+  1216  pushbyte 0
+  1217  setlocal2
+  1218  getlocal0
+  1219  callproperty Get, 0
+  1220  getlocal3
+  1221  dup
+  1222  iftrue ofs0024
+  1223  pop
+  1224  getlocal3
+  1225  convert_b
+  1226  ofs0024:
+  1227  iffalse ofs0029
+  1228  convert_d
+  1229  ofs0029:
+  1230  setlocal1
+...
+  1254  getlocal0
+  1255  getproperty _o
+  1256  getproperty m
+  1257  getlocal0
+  1258  getproperty _o
+  1259  getproperty s
+  1260  bitxor
+  1261  getlocal3
+  1262  dup
+  1263  iftrue ofs006f
+  1264  pop
+  1265  getlocal3
+  1266  convert_b
+  1267  ofs006f:
+  1268  iffalse ofs0085
+  1269  setlocal2
+  1270  getlocal 4
+...
+  1281  getlocal2
+  1282  ofs0085:
+  1283  pushbyte 0
+  1284  ifngt ofs00ae
+  1285  getlocal3
+  1286  iffalse ofs00ae
+  1287  getlocal1
+  1288  getlocal 4
+  1289  iftrue ofs00ad
+  1290  getlocal2
+  1291  divide
+  1292  getlocal 4
+  1293  iftrue ofs00af
+  1294  convert_d
+  1295  getlocal3
+  1296  dup
+  1297  iftrue ofs00a9
+  1298  pop
+  1299  getlocal0
+  1300  convert_b
+  1301  ofs00a9:
+  1302  iffalse ofs00af
+  1303  ofs00ad:
+  1304  setlocal1
+  1305  ofs00ae:
+  1306  getlocal1
+  1307  ofs00af:
+  1308  returnvalue
+
+==============================================================================
+6) so the round trip is lossless:  _-39d stores round(v*10^k) and _-7XD divides by 10^k -> v
+  conclusion from 3+4+5; maxSpeed (2-3 digits) never even takes this path (section 2)
+------------------------------------------------------------------------------
+(no code; arithmetic)
+
+==============================================================================
+7) maxSpeed reaches the unit RAW -- no division
+  ?-2ID?/?_-6XM?.pcode:3507-3515  GetProperty(unitData,"maxSpeed",0,attacker) -> setproperty _-1J0
+------------------------------------------------------------------------------
+  3507  getlocal0
+  3508  getlocal0
+  3509  getproperty _unitData
+  3510  pushstring "maxSpeed"
+  3511  pushbyte 0
+  3512  getlocal0
+  3513  getproperty _attacker
+  3514  callproperty GetProperty, 3
+  3515  setproperty _-1J0
+  3516  ofs007f:
+
+==============================================================================
+8) _-33h is ALWAYS -1 -> the speed-override branch is dead code
+  ?-2ID?/?_-6XM?.pcode:487 declaration, :953-954 the only write, :12410-12414 the dead branch
+------------------------------------------------------------------------------
+   485  private var §_-1PE§:Object;
+   487  private var §_-33h§:Number = -1;
+...
+   949  getlocal0
+   950  getlocal 9
+   951  initproperty _-1k7
+   952  getlocal0
+   953  pushbyte -1
+   954  initproperty 13,"_-33h")
+   955  ofs0384:
+...
+ 12409  iffalse ofs04b2
+ 12410  ifnge ofs012d
+ 12411  getlocal0
+ 12412  getlocal0
+ 12413  getproperty 13,"_-33h")
+ 12414  initproperty _speed
+ 12415  jump ofs0165
+ 12416  ofs012d:
+ 12417  getlocal0
+ 12418  getlocal0
+ 12419  getproperty _-1J0
+ 12420  getlocal 11
+ 12421  iftrue ofs013d
+ 12422  pushbyte 1
+ 12423  getlocal1
+ 12424  subtract
+ 12425  multiply
+ 12426  ofs013d:
+ 12427  initproperty _speed
+ 12428  getlocal0
+
+==============================================================================
+9) the ONLY divide inside Move() feeds a sound/pitch call, not _speed
+  ?-2ID?/?_-6XM?.pcode:12686-12726 : 80/(1 or 2) -> _-1ZC(...) ; then _speed = 0
+------------------------------------------------------------------------------
+ 12686  getlocal0
+ 12687  pushbyte 80
+ 12688  getlocal 10
+ 12689  dup
+ 12690  iftrue ofs0358
+ 12691  pop
+ 12692  getlocal3
+ 12693  convert_b
+ 12694  ofs0358:
+ 12695  iffalse ofs036f
+ 12696  getlex _-54b
+ 12697  getproperty _-7er
+ 12698  getlocal 11
+ 12699  iftrue ofs037f
+ 12700  pushbyte 1
+ 12701  greaterthan
+ 12702  iffalse ofs0384
+ 12703  ofs036f:
+ 12704  pushbyte 2
+ 12705  getlocal 11
+ 12706  dup
+ 12707  iffalse ofs037b
+ 12708  pop
+ 12709  getlocal1
+ 12710  convert_b
+ 12711  ofs037b:
+ 12712  iftrue ofs0386
+ 12713  ofs037f:
+ 12714  coerce_a
+ 12715  jump ofs0387
+ 12716  ofs0384:
+ 12717  pushbyte 1
+ 12718  ofs0386:
+ 12719  coerce_a
+ 12720  ofs0387:
+ 12721  divide
+ 12722  callpropvoid _-1ZC, 1
+ 12723  ofs038d:
+ 12724  getlocal0
+ 12725  pushbyte 0
+ 12726  initproperty _speed
+ 12727  getlocal 11
+
+==============================================================================
+10) NEW GATE FOUND: the battle engine has its own frame counter, % 10 -> _-4TP() every 10 ticks
+  ?-2ID?/?_-3Oi?.pcode:22848-22874  (_frame % 10 == 0 -> _-4TP() ; then _frame = _frame + 1)
+------------------------------------------------------------------------------
+ 22848  getlocal2
+ 22849  getlex _-7V7
+ 22850  getproperty length
+ 22851  iflt ofs094c
+ 22852  ofs09c3:
+ 22853  getlex _frame
+ 22854  pushbyte 10
+ 22855  getlocal 24
+ 22856  iftrue ofs0cd9
+ 22857  modulo
+ 22858  getlocal 25
+ 22859  iffalse ofs0cf8
+ 22860  pushbyte 0
+ 22861  ifne ofs09e4
+ 22862  findpropstrict _-4TP
+ 22863  callpropvoid _-4TP, 0
+ 22864  ofs09e4:
+ 22865  findproperty _selected
+ 22866  pushfalse
+ 22867  setproperty _selected
+ 22868  getlocal 24
+ 22869  iftrue ofs0a0c
+ 22870  findproperty _frame
+ 22871  getlex _frame
+ 22872  pushbyte 1
+ 22873  add
+ 22874  setproperty _frame
+ 22875  getlocal 25
+
+==============================================================================
+11) per-unit frame counter is seeded random 0..39, and % 4 gates _-4V0() (NOT Move())
+  ?-2ID?/?_-6XM?.pcode:689-697 seed ; :7428-7459 the % 4 gate
+------------------------------------------------------------------------------
+   689  getlocal0
+   690  getproperty 13,"_frame")
+   691  findpropstrict int
+   692  getlex Math
+   693  callproperty random, 0
+   694  pushbyte 40
+   695  multiply
+   696  callproperty int, 1
+   697  callpropvoid Set, 1
+   698  getlocal0
+...
+  7428  getlex _-3Oi
+  7429  getproperty _-5iU
+  7430  ifne ofs0730
+  7431  pushbyte 4
+  7432  setlocal2
+  7433  getlocal 12
+  7434  dup
+  7435  iffalse ofs072c
+  7436  pop
+  7437  getlocal1
+  7438  convert_b
+  7439  ofs072c:
+  7440  iftrue ofs0751
+  7441  ofs0730:
+  7442  getlocal0
+  7443  getproperty 13,"_frame")
+  7444  ofs0734:
+  7445  callproperty Get, 0
+  7446  ofs0737:
+  7447  getlocal2
+  7448  getlocal 13
+  7449  iffalse ofs0741
+  7450  ofs073e:
+  7451  modulo
+  7452  ofs073f:
+  7453  pushbyte 0
+  7454  ofs0741:
+  7455  ifne ofs0751
+  7456  ofs0745:
+  7457  getlocal0
+  7458  callpropvoid 13,"_-4V0"), 0
+  7459  getlocal 13
+
+==============================================================================
+12) no world->screen scale factor is hiding in the map asset: PVEBattleMap.swf places its bitmap at scale 1.0
+  ?-3pZ?/MAP.pcode:99 _-6J5:Sprite ; :3781-3816 copies scaleX/scaleY from it
+------------------------------------------------------------------------------
+    99  public static var §_-6J5§:Sprite;
+...
+  3781  getproperty scaleX
+  3782  getlex _-6J5
+  3783  getproperty scaleX
+  3784  jump ofs00fd
+  3785  strictequals
+  3786  instanceof
+  3787  urshift
+  3788  instanceof
+  3789  getlocal0
+  3790  not
+  3791  ofs00fd:
+  3792  ifeq ofs011a
+  3793  getlex _GROUND
+  3794  getlex _-6J5
+  3795  getproperty scaleX
+  3796  setproperty scaleX
+  3797  getlocal2
+  3798  dup
+  3799  iftrue ofs0116
+  3800  pop
+  3801  getlocal1
+  3802  convert_b
+  3803  ofs0116:
+  3804  iffalse ofs01d5
+  3805  ofs011a:
+  3806  getlex _GROUND
+  3807  getproperty scaleY
+  3808  getlex _-6J5
+  3809  getproperty scaleY
+  3810  ifeq ofs0140
+  3811  getlocal1
+  3812  iftrue ofs01a0
+  3813  getlex _GROUND
+  3814  getlex _-6J5
+  3815  getproperty scaleY
+  3816  setproperty scaleY
+  3817  getlocal2
