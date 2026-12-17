@@ -2,16 +2,16 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 20 أصلي · 8 مش متأكدين · 9 مننا** (المجموع 37).
+**العدد: 21 أصلي · 8 مش متأكدين · 9 مننا** (المجموع 38).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
-> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** صف **`defense_mode_rules`** من نص اللعبة نفسها — **الدفاع بلا تحريك وحدات ولا ترقية ولا إنتاج**. **وأي حركة وحدات في وضع الدفاع = `OUR_ADDITION` (صف `defense_mode_unit_movement`).**
+> 🆕 **إضافة 2026-12-17 (وكيل الداتا):** **`defense_mode_rules`** (الدفاع بلا تحريك وحدات ولا ترقية ولا إنتاج) · **`defense_mode_unit_movement`** (أي حركة = OUR_ADDITION) · **`npc_defense_req_level`** (مستوى ١٢ شرط البدء).
 
 
-## ✅ أصلي — من اللعبة (20)
+## ✅ أصلي — من اللعبة (21)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -22,6 +22,7 @@
 | `defense_mode_rules` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | data/lang/zh_CN_2026102901.txt → npcDefAdWindowDescContent (بند ٢) |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
+| `npc_defense_req_level` | مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء | data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥ |
 | `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
@@ -65,4 +66,4 @@
 
 ---
 
-**المصدر الخام:** `docs/origin-ledger.csv` (37 صف × ٤ أعمدة: `feature · value · status · source`) — نسخة الباني `162001a` + صفّين من وكيل الداتا.
+**المصدر الخام:** `docs/origin-ledger.csv` (38 صف × ٤ أعمدة) — نسخة الباني `162001a` + صفوف وكيل الداتا.
