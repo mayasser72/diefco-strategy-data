@@ -14,7 +14,7 @@
 > 📊 **الرقم الرسمي: 163 صف = 170 اسم ميزة = 170 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 170 ميزة يبقى بيعدّ صح، وأي حد يقول «170 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = b6a4e91` · `synced_at = 2026-12-17T13:44:17Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 78404d0` · `synced_at = 2026-12-17T13:49:06Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
 ## ✅ أصلي — من اللعبة (63)
@@ -35,6 +35,7 @@
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
 | `card_dps_formula` | dps = int((damage × clipSize × 40) ÷ (fireRate × clipSize + reloadTime)) — fireRate/reloadTime خام، صفر تحويل | ?-6uc?/?_-57K?.pcode:8341–8455 (clipSize :8352 · fireRate :8368 · reloadTime :8397 · المعادلة :8443–8455) · evidence/dps-formula-card-vs-engine.txt |
 | `client_class_coverage` | ٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب | data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq? |
+| `cost_ladder_ratio_1_2` | سلسلة تسعير بمعامل 1.2 على الموردين (حديد ونفط) عبر 3 مبانٍ متتالية: ثكنات 29 = 2100/840 → مصنع حرب 30 = 2520/1008 (×1.2) → مطار 13 = 3024/1210 (×1.2 تاني · 1008×1.2 = 1209.6 ≈ 1210) · المطار = الثكنات × 1.44 · والنسبة بتفضل شغالة على المستويات التانية كمان: L2 = 5800/2320 → 6960/2784 → 8352/3341 (2784×1.2 = 3340.8 ≈ 3341) · L3 = 16000/6400 → 19200/7680 → 23040/9216 (×1.2 بالظبط) · الوقت مش بيمشي على 1.2 | data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv · صفوف 29 و30 و13 · العمود 14 (1-based) = 升级相关:r1金属,r2石油,r3其他物品,time升级时间单位秒,re(costs) · **سلسلة على التلات مبانٍ دول بس، مش قانون عام**: Tech Center وArms Center الاتنين 20000/8000 بالظبط، وAcademy 12000/4800 — مفيش 1.2 بينهم |
 | `defense_mode_rules / defence_control_lock` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | نص اللعبة: «ممنوع تحرّك وحدات، أو تطوّر مباني، أو تنتج وحدات» أثناء الدفاع — npcDefAdWindowDescContent (بند ٢) · alias عند الباني: defence_control_lock |
 | `drone_building_assignment / drone_targeting` | الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز | ?_-3Oi?:20587 · 20751–20945 · 22853–22863 · alias: drone_targeting |
 | `dropzone_single_static_object` | الحد واحد والسعة مختلفة: DROPZONE كائن استاتيك واحد للنظام كله — الأرضي والجوي والضربة البعيدة على نفس الكائن · الجوي مش بيتخطى الحد، الفرق في العدّاد | §_-1mW§ في ?_-3mG?/?_-00T?.pcode:61 · إنشاء ?-00T?:1242 · setproperty :1244 · Update :1253 ⇒ protection.ts (١٫٦ × صندوق السور) مش محتاج تغيير |
@@ -80,7 +81,6 @@
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
 | `unit_targeting / unit_targeting_precision` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision |
 | `wall_segment_width` | سُمك البلوكة ١٨٪ من المبنى · والبلوكة بتاخد الـ٦٤ بكسل بتوع الخانة بالطول | مقاس من الفريم الأصلي _base2_half: الحيطة ~١٢ بكسل والمبنى اللي جنبها ~٦٧ بكسل (١٢÷٦٧ = ١٨٪) |
-| `warfactory_barracks_cost_ratio` | مصنع الحرب 30 = الثكنات 29 × 1.2 على الموردين في التلات مستويات: 2100/840→2520/1008 · 5800/2320→6960/2784 · 16000/6400→19200/7680 · الوقت مش ×1.2 (300→60 · 3600→3600 · 7200→7200) | data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv · صفوف 29 و30 · العمود 14 (costs) · علاقة بين المبنىين دول بس — مفيش مبنى تالت بيمشي على النسبة (Tech Center وArms Center الاتنين 20000/8000 بالظبط، Academy 12000/4800) |
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_defense_mode` | وضع الدفاع من الموجات مبني: state.wave + SPEC_WAVES 80 موجة + startBattle/endBattle + أبراج + عدّاد 0/80 — الناقص داتا مش بناء | الكود · الناقص: موجات 3 و4 و10 مفيش تكوين و5 و7 و8 أعدادهم مجهولة — docs/unknowns.md U-027 |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
