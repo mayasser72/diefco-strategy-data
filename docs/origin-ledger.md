@@ -12,9 +12,9 @@
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
-| `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/<Folder>/lv1/top.1.png alpha box |
+| `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
-| `building_description` | shown untranslated | data/lang-buildings.csv building<ID>_description (66 rows) |
+| `building_description` | shown untranslated | data/lang-buildings.csv building&lt;ID&gt;_description (66 rows) |
 | `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
 | `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
 | `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
