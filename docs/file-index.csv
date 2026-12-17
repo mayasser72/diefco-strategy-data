@@ -1445,6 +1445,10 @@ evidence/sprite-frame-index-from-names.txt,7328,دليل كود: رقم الفر
 evidence/sprite-sheets.md,4069,ملخّص بنية شيتات الوحدات — الصفوف مش اتجاهات,كود AS3 (pcode export),docs/README.md,دليل
 evidence/sprite-direction-and-flip.txt,8279,دليل كود: معادلة الاتجاه + loopLength←cols + scaleX,كود AS3 (pcode export),docs/analysis/numbers-ledger.md,دليل
 evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=اتجاهات (للنشر),art/units/manifest.json,docs/analysis/numbers-ledger.md,دليل
-docs/README.md,3716,ابدأ من هنا + قسم evidence/ (٦ ملفات),docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
-data/data-index.csv,85437,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/analysis/numbers-ledger.md,14846,سجل الأرقام + الاصطلاحات + اتجاهات الشيتات (متحقق + تصحيح اعتراض) + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
+docs/origin-ledger.csv,3676,الأصل مقابل اللي مننا — ٣٣ صف × ٤ أعمدة,الباني (fc5a294) / المحلل,docs/README.md,متحلل
+docs/origin-ledger.md,4530,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),الباني (fc5a294) / المحلل,docs/README.md,متحلل
+docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
+docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
+docs/README.md,4315,ابدأ من هنا + evidence/ + للعرض لمحمد,docs/analysis/md-audit.md,docs/DATA-INDEX.md,متحلل
+docs/analysis/numbers-ledger.md,15969,سجل الأرقام + الاتجاهات (نهائي) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
+data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل

@@ -229,10 +229,14 @@ docs/diff-vs-swf.md,MD,—,—,جدول الفروق: شغلنا الحالي م
 docs/file-index.csv,CSV,1429,6,path · bytes · what · raw_source · analyzed_in · status,,187498
 docs/nidaa-units-tree-v7.csv,CSV,605,8,﻿category · entity · field · value · dependency · source · status · note,,207331
 docs/nidaa-units-tree-v7.json,JSON,14,8,title · note · row_count · status_counts · videos · rows · version · corrections,,293149
+docs/origin-ledger.csv,CSV,33,4,الأصل مقابل اللي مننا — ٣٣ صف × ٤ أعمدة,,3676
+docs/origin-ledger.md,MD,—,—,الأصل مقابل اللي مننا — Markdown مرتب بالحالة (للعرض),,4530
 docs/origin-measurements.json,JSON,4,4,note · frames · measurements · gaps,,6371
 docs/origin-measurements.md,MD,—,—,قياسات الأصل — بالبكسل من الفريم,,4599
 docs/server-tables.md,MD,—,—,جداول/موديولات بيطلبها العميل من السيرفر (165 مدخل),,15851
 docs/spare-rows.md,MD,—,—,صفوف SPARE / الفاضية في RedWar_buildingData_zh_CN,,1904
+docs/unit-directions-report.md,MD,—,—,اتجاهات الشيتات — القياس والاستثناءات,,4093
+docs/unit-sheets-direction-count.csv,CSV,26,7,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,,1007
 docs/verification-log.md,MD,—,—,سجل التحقق — نداء الحرب (RedWar / Sincetimes),,15159
 dual-review-instinct-2026-12-16.md,MD,—,—,مراجعة مزدوجة لملفات Instinct من وجهة نظر Muse — 2026-12-16,,18346
 dual-review-repo-texts-2026-12-16.md,MD,—,—,مراجعة نصوص ملفات Instinct في الريبو المنزّل — 2026-12-16,,33989

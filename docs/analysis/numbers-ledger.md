@@ -185,3 +185,14 @@ cycle_frames = clipSize × interval_frames + reload_frames
 
 **وناقص:** الملخص ١٩ وحدة والمانيفست ٢٦ — الناقص: `Humvee · LaserTank1 · Medic.v2 · MegaTank · Paladin · Raptor · RocketBuggy`.
 
+## ن) اتجاهات الشيتات — النتيجة النهائية (٢٦ شيت)
+
+**`docs/unit-sheets-direction-count.csv` · ٢٦ شيت × ٧ أعمدة · القياس بطريقة FFT على مركز ثقل البكسل لكل عمود.**
+
+- **٢٠ من ٢٤: الأعمدة = الاتجاهات ✅**
+- **استثناءات مقيسة:** `AAGun` و`Interceptor` = ١٤ عمود = **٢×٧ اتجاهات** · `Sniper` ٣٦ = **٤×٩** · `Razorback` ٢٤ **مش نضيف** · `Tanya` ٥٢ **مش نضيف**.
+- **`loopLength` هو الرقم الحقيقي — والمفتاح نفسه مش عندنا.**
+
+**نتيجة سلبية مسجّلة (مهمة):** **أسماء الفريمات مش موجودة في أي حاجة عندنا** — الشيتات PNG خارجية (`?_-7WD?:1252–1298`) · **صفر metadata في الـ٢٦ شيت** · **صفر ذكر لـ`Hercules` في `-dumpSWF`**. **«مش معروف» نتيجة مش فشل.**
+
+**وبيانه للـledger:** `docs/origin-ledger.csv` = **٣٣ صف** · **١٨ `ORIGINAL` · ٦ `ORIGINAL-UNCONFIRMED` · ٩ `OUR_ADDITION`** (مش ١٥/٥/١٣).

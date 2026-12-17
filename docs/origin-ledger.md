@@ -1,0 +1,61 @@
+# الأصل مقابل اللي مننا — كل ميزة وكل رقم في اللعبة
+
+**«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
+
+**العدد: 18 أصلي · 6 مش متأكدين · 9 مننا** (المجموع 33).
+
+
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+
+
+## ✅ أصلي — من اللعبة (18)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/<Folder>/lv1/top.1.png alpha box |
+| `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
+| `building_description` | shown untranslated | data/lang-buildings.csv building<ID>_description (66 rows) |
+| `building_footprint` | round(rect px / 64) | data/building-footprint-code.csv rect (size is not authoritative) |
+| `horizontal_flip` | none | 110 scaleX writes in 3122 pcode files, none negative |
+| `metal_factory_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time (x60x60 proven in the client) |
+| `oil_pump_L1_rate` | from produce and cycle_time | data/building_data.json produce + cycle_time |
+| `production_by_level` | scales with the level row | data/derived/building_levels.csv |
+| `start_layout` | 26 objects: 6 buildings + 20 walls | TUTORIAL.pcode:665 (coordinates) |
+| `target_choice` | first match in list order inside range x 1.2 | FindUintTargets, client ?_-2ID?/?_-3Oi?; locked by tests/target-order.test.ts |
+| `unit_cost_time_hp_damage` | per level | data/derived/units_levels.csv (1484 rows) |
+| `unit_direction_count` | the sheet's own cols (8,14,15,32,33,36,52,64) | ?_-7WD?.pcode:2404-2447 and :384-385, ?_-4cq?:636-646 |
+| `unit_facing_angle` | plain screen angle, no second 1.414214 / -45 | dyw already carries the 0.5 iso factor; double correction collapsed two directions (measured [7,1,2,3,3,5,6,7]) |
+| `unit_facing_source` | the intended step, not a rendered delta | ?_-6XM?:5553-5582 (straight-line move toward the order) |
+| `unit_fire_rate` | 40 Hz frame counters with overshoot carried | the client's own fire cycle |
+| `unit_frame_index` | frame * cols + direction | ?_-7WD?.pcode:2404-2447 |
+| `unit_move` | straight line to the target | ?_-6XM?:5553-5582 |
+| `unit_range_speed` | per level | armyData columns 14 and 12 |
+
+## ⚠️ أصلي بس مش متأكد (6)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `barracks_rally` | [187,193] | TUTORIAL.pcode:665; read but not yet wired to spawn placement |
+| `building_stats_table` |  | data/building-stats.csv (181 rows) not yet compared against our figures |
+| `camera_edge_scroll` |  | no line in the client cited yet |
+| `npc_wave_data` |  | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
+| `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
+| `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
+
+## 🔧 مننا — إضافة (9)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `food_from_warehouse` | 36/min | no food production row exists in the data |
+| `hud_click_guard` | HUD clicks never reach the map | the bug was ours; the original has no HTML HUD |
+| `pathfinding` | A* on a 32x32 grid, only when the straight line is blocked | the original has no pathfinding; its collision behaviour is unreadable from the code |
+| `start_balance` | 10,000 iron / 10,000 oil | the server held the opening balance |
+| `start_layout_offset` | +13 cells on both axes | so every source coordinate lands positive on a 24x24 map |
+| `storage_start` | 12,000 | the server held it |
+| `war_college_gate` | blocks unit level-up until built | the sourced role is a 6-strategy research tree, not a building |
+| `wave_count` | 11 | maxWave = npcList.length from the server; 11 is our list |
+| `wave_gold` | 150 per cleared wave | no reward column read yet |
+
+---
+
+**المصدر الخام:** `docs/origin-ledger.csv` (٣٣ صف × ٤ أعمدة: `feature · value · status · source`).
