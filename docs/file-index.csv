@@ -1428,3 +1428,4 @@ data/data-index.csv,75719,الفهرس الآلي الكامل — كل ملف �
 docs/DATA-INDEX.md,20508,فهرس الداتا الواحد,data/data-index.csv,docs/analysis/DATA-MAP.md,متحلل
 docs/analysis/numbers-ledger.md,8168,سجل الأرقام — كل رقم اتقال ومعه الملف والعمود والأمر والتاريخ,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/verification-log.md,16793,سجل التحقق — ١٤ قسم · القسم ٠ قرار الأصول · ١٣ جدول الأسماء · ١٤ ملفات التدوين,وكيل الجروب (المستلم 2026-12-17 12:51),docs/analysis/numbers-ledger.md,متحلل
+docs/analysis/md-audit.md,7442,تدقيق ٣١٨ ملف MD — التوزيع · ٧ متجاوَز بالدليل · أزواج ui مكمّلة · سجل العملية · اقرأ من هنا,git ls-files *.md,docs/DATA-INDEX.md,متحلل
