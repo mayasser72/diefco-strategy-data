@@ -1,0 +1,203 @@
+key,zh_final_last_value,line,occurrences,first_value_if_dup,zh_in_csv,ar_in_csv_UNVERIFIED,status,ar_from_17lang
+building1_name,金属冶炼厂,675,1,,金属冶炼厂,مصهر المعادن,match,مصهر المعادن
+building2_name,油井,680,1,,油井,آبار النفط,match,آبار النفط
+building3_name,金属仓库,685,1,,金属仓库,مستودع المعادن,match,مستودع المعادن
+building4_name,石油仓库,693,1,,石油仓库,مستودع النفط,match,مستودع النفط
+building5_name,地雷工厂,700,1,,地雷工厂,مصنع الألغام,match,
+building6_name,发电厂,707,1,,发电厂,محطة الكهرباء,match,محطة الكهرباء
+building7_name,地雷,714,1,,铀仓库,مستودعاليورانيوم,diff,منجم
+building8_name,SPARE,722,1,,SPARE,تجنيب,match,
+building9_name,战车回收站,729,1,,战车回收站,عربة سلة المحذوفات,match,عربة سلة المحذوفات
+building10_name,Blueprints,739,1,,基座,قاعدة,diff,
+building11_name,间谍卫星,747,1,,间谍卫星,قمر التجسس,match,قمر التجسس
+building12_name,SPARE,755,1,,防御实验室,مختبرالدفاع,diff,
+building13_name,空指部,762,1,,空指部,مركز التحكم,match,مركز التحكم
+building14_name,指挥中心,772,1,,指挥中心,مركز القيادة,match,مركز القيادة
+building15_name,SPARE,777,1,,SPARE,تجنيب,match,
+building16_name,SPARE,780,1,,SPARE,تجنيب,match,
+building17_name,围墙,672,1,,围墙,جدران,match,جدران
+building18_name,空位,674,1,,空位,وقت الفراغ,match,وقت الفراغ
+building19_name,作战演习室,681,1,,作战演习室,غرفة المكافحة,match,غرفة المكافحة
+building20_name,爱国者对地导弹,692,1,,飞毛腿对地导弹,صواريخ سكود,diff,
+building21_name,机枪塔,702,1,,机枪塔,برج المدفع,match,
+building22_name,机枪碉堡,713,1,,机枪碉堡,مخبئ المدفع,match,مخبئ المدفع
+building23_name,Laser Cannon,724,1,,光棱塔,برج البﻻزمة,diff,
+building24_name,地雷,734,1,,地雷,منجم,match,منجم
+building25_name,Tesla Coil,742,1,,,,missing_in_csv,
+building26_name,步兵训练营,750,1,,步兵训练营,معسكر تدريب المشاة,match,
+building27_name,Outpost Command Center,758,1,,,,missing_in_csv,
+building28_name,无线电接收器,765,1,,无线电接收器,جهاز إستقبال,match,جهاز إستقبال
+building29_name,兵营,774,1,,兵营,ثكنة,match,ثكنة
+building30_name,战车工厂,779,1,,战车工厂,مصنع الحرب,match,مصنع الحرب
+building31_name,作战实验室,788,1,,作战实验室,مختبر المعركة,match,مختبر المعركة
+building32_name,SPARE,676,1,,,,missing_in_csv,
+building33_name,Long Range Strike,684,1,,,,missing_in_csv,
+building34_name,Repair Shop,695,1,,,,missing_in_csv,
+building35_name,SPARE,705,1,,SPARE,تجنيب,match,
+building36_name,SPARE,716,1,,SPARE,تجنيب,match,
+building37_name,SPARE,727,1,,SPARE,تجنيب,match,
+building38_name,SPARE,736,1,,SPARE,تجنيب,match,
+building39_name,SPARE,744,1,,SPARE,تجنيب,match,
+building40_name,报废汽车,752,1,,报废金属,الغاء المعدن,diff,
+building41_name,VIP机枪塔,768,1,,,,missing_in_csv,
+building42_name,配件中心,766,1,,武器中心,مركز الأسلحة,diff,
+building43_name,佯攻对地导弹,770,1,,英雄底座,منصة البطل,diff,
+building44_name,佯攻机枪塔,785,1,,英雄祭坛,مذبح البطل,diff,
+building45_name,战俘营,790,1,,英雄竞技场,ساحة البطل,diff,
+building46_name,集团军营,793,1,,,,missing_in_csv,
+building47_name,比萨斜塔,686,1,,,,missing_in_csv,
+building48_name,埃菲尔铁塔,697,1,,水晶矿,عمﻻت المنجم,diff,
+building49_name,大本钟,708,1,,直升机库,مهبط الطائرات,diff,
+building50_name,女神像,719,1,,炮舰,,diff,
+building51_name,红场,730,1,,,,missing_in_csv,
+building52_name,帝国大厦,737,1,,,,missing_in_csv,
+building53_name,光棱塔,799,2,#b_polishflag#,,,missing_in_csv,برج البﻻزمة
+building54_name,VIP导弹塔,795,2,#b_swedishflag#,,,missing_in_csv,
+building55_name,战车控制器,797,2,#b_turkishflag#,,,missing_in_csv,
+building56_name,英雄中心,668,1,,,,missing_in_csv,
+building57_name,万磁陀螺,670,1,,,,missing_in_csv,
+building58_name,英雄徽章雕塑,783,1,,,,missing_in_csv,
+building59_name,战争学院,781,1,,,,missing_in_csv,
+building60_name,法国巨炮,679,1,,,,missing_in_csv,
+building61_name,陷阱制造厂,801,2,#b_austrianflag#,,,missing_in_csv,
+building62_name,静止陷阱,803,2,#b_pirateflag#,,,missing_in_csv,
+building63_name,爆炸陷阱,805,2,#b_peaceflag#,,,missing_in_csv,
+building64_name,军备研究所,807,1,,,,missing_in_csv,
+building65_name,公会建筑,809,1,,,,missing_in_csv,
+building66_name,实景树,811,1,,,,missing_in_csv,
+unit2_name,步枪兵,815,1,,步枪兵,حامل بندقية,match,حامل بندقية
+unit3_name,机枪兵,817,1,,机枪兵,مشاة البحرية,match,مشاة البحرية
+unit4_name,炮兵,819,1,,炮兵,المدفعية,match,المدفعية
+unit5_name,喷火兵,821,1,,喷火兵,قاذف اللهب,match,قاذف اللهب
+unit6_name,狙击手,823,1,,狙击手,قناص,match,قناص
+unit7_name,爆破兵,825,1,,恐怖分子,إرهابي,diff,
+unit8_name,工程师,827,1,,工程师,مهندس,match,مهندس
+unit9_name,医生,829,1,,医生,طبيب,match,طبيب
+unit10_name,轻型履带车,831,1,,轻型履带车,مركبة مجنزرة خفيفة,match,مركبة مجنزرة خفيفة
+unit11_name,火箭越野车,833,1,,火箭越野车,مركبة الصاروخ,match,مركبة الصاروخ
+unit12_name,防空车,835,1,,防空车,مركبة الدفاع الجوي,match,مركبة الدفاع الجوي
+unit13_name,V3火箭车,837,1,,V3火箭车,السيارة الصاروخية V3,match,السيارة الصاروخية V3
+unit14_name,灰熊坦克,839,1,,灰熊坦克,دبابات الدب,match,دبابات الدب
+unit15_name,犀牛坦克,841,1,,犀牛坦克,دبابة وحيد القرن,match,دبابة وحيد القرن
+unit16_name,坦克杀手,843,1,,坦克杀手,قاتل الدبابة,match,قاتل الدبابة
+unit17_name,超级光棱坦克,845,1,,,,missing_in_csv,
+unit18_name,防空炮,847,1,,,,missing_in_csv,
+unit19_name,干扰发射机,849,1,,,,missing_in_csv,
+unit20_name,拦截机,851,1,,,,missing_in_csv,
+unit21_name,天启坦克,853,1,,天启坦克,دبابة نهاية العالم,match,
+unit22_name,入侵者战机,855,1,,基诺夫飞艇,منطاد جونوفو,diff,
+unit23_name,武装直升机,857,1,,武装直升机,هليكوبتر حربية,match,هليكوبتر حربية
+unit24_name,夜鹰直升机,859,1,,夜鹰直升机,هليكوبتر البومة,match,هليكوبتر البومة
+unit25_name,UH-60黑鹰直升机,861,1,,,,missing_in_csv,
+unit26_name,雷霆战机,863,1,,雷霆战机,مقاتلة الرعد,match,مقاتلة الرعد
+unit27_name,黑鹰战机,865,1,,黑鹰战机,مقاتلة بلاك هوك,match,مقاتلة بلاك هوك
+unit28_name,恐怖机器人,867,1,,恐怖机器人,طائرات بدون طيار,match,طائرات بدون طيار
+unit29_name,虎式攻击机,869,1,,,,missing_in_csv,
+unit30_name,基洛夫飞艇,871,1,,精英步枪兵,Elite Rifleman,diff,
+unit31_name,扫雷战车,873,1,,精英机枪兵,Elite Marine,diff,
+unit32_name,黄金天启坦克,875,1,,精英炮兵,Elite Artillery,diff,
+unit33_name,谭雅特种兵,877,1,,精英喷火兵,Elite Flame Thrower,diff,
+unit34_name,磁暴坦克,879,1,,精英狙击手,Elite Sniper,diff,
+unit35_name,黄金磁暴坦克,881,1,,精英恐怖分子,Elite Terrorist,diff,
+unit36_name,年兽,883,1,,,,missing_in_csv,
+unit37_name,年兽,885,1,,,,missing_in_csv,
+unit38_name,中国对空特种兵,887,1,,精英恐怖机器人,Elite Terror Drone,diff,
+unit42_name,末日天启坦克,889,1,,精英V3火箭车,Elite V3 Launcher,diff,
+unit43_name,雷神机甲,891,1,,精英灰熊坦克,Elite Grizzly Tank,diff,
+unit44_name,空中堡垒,893,1,,精英犀牛坦克,Elite Rhino Tank,diff,
+unit45_name,猛犸坦克,912,1,,精英坦克杀手,Elite Tank Buster,diff,
+unit46_name,黄金灰熊坦克,896,1,,精英天启坦克,Elite Apocalypse Tank,diff,
+unit47_name,黄金犀牛坦克,898,1,,精英基诺夫飞艇,Elite Kirov Airship,diff,
+unit48_name,黄金坦克杀手,900,1,,精英武装直升机,Elite Gunship,diff,
+unit49_name,黄金猛犸坦克,902,1,,精英夜鹰直升机,Elite Nighthawk Helicopter,diff,
+unit50_name,不死工程师,904,1,,机枪塔,برج المدفع,diff,
+unit51_name,圣诞猛犸坦克,906,1,,飞毛腿对地导弹,صواريخ سكود إلى الأرض,diff,
+unit52_name,冰霜坦克,908,1,,等离子炮,مدافع أيون,diff,
+unit53_name,冷冻军团兵,910,1,,火箭炮,صاروخ,diff,
+unit54_name,帝王坦克,916,1,,,,missing_in_csv,
+unit55_name,黄金帝王坦克,914,1,,,,missing_in_csv,
+unit56_name,末日帝王坦克,915,1,,,,missing_in_csv,
+unit79_name,T-90主战坦克,918,1,,僵尸飞艇,Zombie,diff,
+unit80_name,赤焰坦克,920,1,,僵尸飞机,Zombie,diff,
+unit90_name,T-99主战坦克,921,1,,闪蝶,Morpho,diff,
+unit91_name,黄金T99,923,1,,眼镜蛇,Cobra,diff,
+unit92_name,末日T99,925,1,,,,missing_in_csv,
+unit93_name,超级年兽,927,1,,,,missing_in_csv,
+unit94_name,圣诞T99,929,1,,,,missing_in_csv,
+unit95_name,牛年限定T99,931,1,,,,missing_in_csv,
+unit96_name,荣耀T99,933,1,,,,missing_in_csv,
+unit97_name,利维坦天启坦克,935,1,,,,missing_in_csv,
+unit98_name,黄金利维坦,937,1,,,,missing_in_csv,
+unit99_name,末日利维坦,939,1,,,,missing_in_csv,
+unit100_name,光荣利维坦,941,1,,,,missing_in_csv,
+unit101_name,圣诞利维坦,943,1,,导弹401,,diff,
+unit102_name,虎力全开利维坦,945,1,,导弹402,,diff,
+unit103_name,无畏利维坦,947,1,,导弹403,,diff,
+unit104_name,荣耀十年利维坦,949,1,,导弹404,,diff,
+unit105_name,黄金荣耀十年利维坦,951,1,,,,missing_in_csv,
+unit106_name,荣耀十年末日利维坦,953,1,,,,missing_in_csv,
+unit107_name,兔飞猛进利维坦,955,1,,,,missing_in_csv,
+unit108_name,十周年圣诞利维坦,957,1,,,,missing_in_csv,
+unit109_name,烈焰年兽,959,1,,,,missing_in_csv,
+unit110_name,荣耀达人天启坦克,961,1,,,,missing_in_csv,
+unit111_name,天启要塞坦克,963,1,,,,missing_in_csv,
+unit112_name,圣诞黄金天启要塞,966,1,,,,missing_in_csv,
+unit113_name,圣诞末日天启要塞,968,1,,,,missing_in_csv,
+unit114_name,黄金神龙天启要塞,970,1,,,,missing_in_csv,
+unit115_name,末日神龙天启要塞,972,1,,,,missing_in_csv,
+unit116_name,黄金天启要塞,974,1,,,,missing_in_csv,
+unit117_name,末日天启要塞,976,1,,,,missing_in_csv,
+unit118_name,2024圣诞黄金天启要塞,978,1,,,,missing_in_csv,
+unit119_name,2024圣诞末日天启要塞,980,1,,,,missing_in_csv,
+unit120_name,蛇年限定黄金坦克,982,1,,,,missing_in_csv,
+unit121_name,蛇年限定末日坦克,984,1,,,,missing_in_csv,
+unit138_name,2025圣诞黄金天启要塞,986,1,,,,missing_in_csv,
+unit139_name,2025圣诞末日天启要塞,988,1,,,,missing_in_csv,
+unit140_name,马年限定黄金要塞,990,1,,,,missing_in_csv,
+unit141_name,马年限定末日要塞,992,1,,,,missing_in_csv,
+unit142_name,荣耀达人天启坦克,994,1,,,,missing_in_csv,
+unit143_name,剑齿虎坦克,996,1,,,,missing_in_csv,
+unit144_name,黄金剑齿虎,998,1,,,,missing_in_csv,
+unit145_name,末日剑齿虎,1000,1,,,,missing_in_csv,
+unit1100_name,撒旦之子,1002,1,,,,missing_in_csv,
+unit1101_name,惊天破,1003,1,,,,missing_in_csv,
+unit1102_name,尤里X,1004,1,,,,missing_in_csv,
+unit1103_name,黑玫瑰,1005,1,,,,missing_in_csv,
+unit1104_name,大地守护者,1006,1,,,,missing_in_csv,
+unit1105_name,赤色梦魇,1007,1,,,,missing_in_csv,
+unit1106_name,雷霆之子,1008,1,,,,missing_in_csv,
+unit1107_name,风暴女神,1009,1,,,,missing_in_csv,
+unit1108_name,毁灭之星,1010,1,,,,missing_in_csv,
+unit1109_name,金飞虫,1011,1,,,,missing_in_csv,
+unit1110_name,撒旦之子,1012,1,,,,missing_in_csv,
+unit1111_name,惊天破,1013,1,,,,missing_in_csv,
+unit1112_name,尤里X,1014,1,,,,missing_in_csv,
+unit1113_name,黑玫瑰,1015,1,,,,missing_in_csv,
+unit1114_name,大地守护者,1016,1,,,,missing_in_csv,
+unit1115_name,赤色梦魇,1017,1,,,,missing_in_csv,
+unit1116_name,雷霆之子,1018,1,,,,missing_in_csv,
+unit1117_name,风暴女神,1019,1,,,,missing_in_csv,
+unit1118_name,毁灭之星,1020,1,,,,missing_in_csv,
+unit1119_name,金飞虫,1021,1,,,,missing_in_csv,
+unit1120_name,撒旦之子,1022,1,,,,missing_in_csv,
+unit1121_name,惊天破,1023,1,,,,missing_in_csv,
+unit1122_name,尤里X,1024,1,,,,missing_in_csv,
+unit1123_name,黑玫瑰,1025,1,,,,missing_in_csv,
+unit1124_name,大地守护者,1026,1,,,,missing_in_csv,
+unit1125_name,赤色梦魇,1027,1,,,,missing_in_csv,
+unit1126_name,雷霆之子,1028,1,,,,missing_in_csv,
+unit1127_name,风暴女神,1029,1,,,,missing_in_csv,
+unit1128_name,毁灭之星,1030,1,,,,missing_in_csv,
+unit1129_name,金飞虫,1031,1,,,,missing_in_csv,
+unit1130_name,伽马巨人,1032,1,,,,missing_in_csv,
+unit1131_name,伽马巨人,1033,1,,,,missing_in_csv,
+unit1132_name,伽马巨人,1034,1,,,,missing_in_csv,
+unit1133_name,怪侠托尼,1035,1,,,,missing_in_csv,
+unit1134_name,怪侠托尼,1036,1,,,,missing_in_csv,
+unit1135_name,怪侠托尼,1037,1,,,,missing_in_csv,
+unit1136_name,惊天柱,1038,1,,,,missing_in_csv,
+unit1137_name,惊天柱,1039,1,,,,missing_in_csv,
+unit1138_name,惊天柱,1040,1,,,,missing_in_csv,
+unit1139_name,艾森哈特,1041,1,,,,missing_in_csv,
+unit1140_name,艾森哈特,1042,1,,,,missing_in_csv,
+unit1141_name,艾森哈特,1043,1,,,,missing_in_csv,
