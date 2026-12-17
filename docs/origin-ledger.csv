@@ -31,9 +31,9 @@ storage_start,"12,000",OUR_ADDITION,the server held it
 food_from_warehouse,36/min,OUR_ADDITION,no food production row exists in the data
 war_college_gate,blocks unit level-up until built,OUR_ADDITION,"the sourced role is a 6-strategy research tree, not a building"
 hud_click_guard,HUD clicks never reach the map,OUR_ADDITION,the bug was ours; the original has no HTML HUD
-camera_edge_scroll,,ORIGINAL-UNCONFIRMED,no line in the client cited yet
-building_stats_table,,ORIGINAL-UNCONFIRMED,data/building-stats.csv (181 rows) not yet compared against our figures
-npc_wave_data,,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV"
+camera_edge_scroll,غير موثّق,ORIGINAL-UNCONFIRMED,no line in the client cited yet
+building_stats_table,غير موثّق,ORIGINAL-UNCONFIRMED,data/building-stats.csv (181 rows) not yet compared against our figures
+npc_wave_data,غير موثّق,ORIGINAL-UNCONFIRMED,"npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV"
 defense_mode_rules / defence_control_lock,لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر,ORIGINAL,نص اللعبة: «ممنوع تحرّك وحدات، أو تطوّر مباني، أو تنتج وحدات» أثناء الدفاع — npcDefAdWindowDescContent (بند ٢) · alias عند الباني: defence_control_lock
 defense_mode_unit_movement,أي حركة وحدات داخل وضع الدفاع = OUR_ADDITION — اللعبة بتمنع الحركة أصلًا,OUR_ADDITION,نفس المفتاح — نص اللعبة: ممنوع تحريك الوحدات أثناء الدفاع
 npc_defense_req_level,مستوى ١٢ مطلوب لفتح أي قاعدة دفاع — شرط البدء,ORIGINAL,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv → عمود 最低等级(reqLevel) — ١٢ في ٨٣٥/٨٣٥

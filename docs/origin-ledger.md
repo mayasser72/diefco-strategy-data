@@ -61,9 +61,9 @@
 |---|---|---|
 | `attack_mode_control` | الأوامر والبناء والتدريب مسموحين بره المعركة | وضع الهجوم حقيقي بس قواعده لسه متقرأتش |
 | `barracks_rally` | [187,193] | TUTORIAL.pcode:665; read but not yet wired to spawn placement |
-| `building_stats_table` |  | data/building-stats.csv (181 rows) not yet compared against our figures |
-| `camera_edge_scroll` |  | no line in the client cited yet |
-| `npc_wave_data` |  | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
+| `building_stats_table` | غير موثّق | data/building-stats.csv (181 rows) not yet compared against our figures |
+| `camera_edge_scroll` | غير موثّق | no line in the client cited yet |
+| `npc_wave_data` | غير موثّق | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
 | `unit_direction_count_unconfirmed` | Razorback 24, Tanya 52 | the measured signal is not clean for these two; cols used and marked unconfirmed |
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
