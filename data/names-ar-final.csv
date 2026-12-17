@@ -3,7 +3,7 @@ building1_name,金属冶炼厂,675,مصهر المعادن,official_2017
 building2_name,油井,680,آبار النفط,official_2017
 unit2_name,步枪兵,815,حامل بندقية,official_2017
 building3_name,金属仓库,685,مستودع المعادن,official_2017
-unit3_name,机枪兵,817,مشاة البحرية,official_2017
+unit3_name,机枪兵,817,جندي رشاش,official_2017_corrected
 building4_name,石油仓库,693,مستودع النفط,official_2017
 unit4_name,炮兵,819,المدفعية,official_2017
 building5_name,地雷工厂,700,مصنع الألغام,official_2017
@@ -34,18 +34,18 @@ building17_name,围墙,672,جدران,official_2017
 unit17_name,超级光棱坦克,845,دبابة الليزر الخارقة,internal
 building18_name,空位,674,وقت الفراغ,official_2017
 unit18_name,防空炮,847,مدفع دفاع جوي,internal
-building19_name,作战演习室,681,غرفة المكافحة,official_2017
+building19_name,作战演习室,681,غرفة التدريب القتالي,official_2017_corrected
 unit19_name,干扰发射机,849,جهاز تشويش,internal
 building20_name,爱国者对地导弹,692,صواريخ أرض-أرض,internal
 unit20_name,拦截机,851,طائرة اعتراضية,internal
 building21_name,机枪塔,702,برج المدفع,official_2017
 unit21_name,天启坦克,853,دبابة نهاية العالم,official_2017
-building22_name,机枪碉堡,713,مخبئ المدفع,official_2017
+building22_name,机枪碉堡,713,دشمة رشاش,official_2017_corrected
 unit22_name,入侵者战机,855,مقاتلة اقتحام,internal
 building23_name,Laser Cannon,724,مدفع ليزر,internal
 unit23_name,武装直升机,857,هليكوبتر حربية,official_2017
 building24_name,地雷,734,منجم,official_2017
-unit24_name,夜鹰直升机,859,هليكوبتر البومة,official_2017
+unit24_name,夜鹰直升机,859,هليوكوبتر صقر الليل,official_2017_corrected
 building25_name,Tesla Coil,742,ملف تسلا,internal
 unit25_name,UH-60黑鹰直升机,861,هليكوبتر UH-60 بلاك هوك,internal
 building26_name,步兵训练营,750,معسكر تدريب المشاة,official_2017
@@ -53,7 +53,7 @@ unit26_name,雷霆战机,863,مقاتلة الرعد,official_2017
 building27_name,Outpost Command Center,758,مركز قيادة موقع متقدم,internal
 unit27_name,黑鹰战机,865,مقاتلة بلاك هوك,official_2017
 building28_name,无线电接收器,765,جهاز استقبال لاسلكي,official_2017_corrected
-unit28_name,恐怖机器人,867,طائرات بدون طيار,official_2017
+unit28_name,恐怖机器人,867,روبوت مرعب,official_2017_corrected
 building29_name,兵营,774,ثكنة,official_2017
 unit29_name,虎式攻击机,869,طائرة هجومية نمر,internal
 building30_name,战车工厂,779,مصنع الحرب,official_2017

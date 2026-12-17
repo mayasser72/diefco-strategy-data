@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 118 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 222 صف).
+**العدد: 120 أصلي · 13 مش متأكدين · 17 من محمد · 10 مش في إيدينا · 36 مننا** (المجموع 224 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`MOBILE-SOURCED`** = **مصدره نسخة موبايل، خارج نطاق الأصل بقرار محمد — بيفضل في الجدول لحد ما يتحقق من الأصل، وممنوع يستخدم في البناء** · **`LOCKED`** = **معرّف في داتانا ومقفول (locked) — مش مبني** · **`OPEN`** = **بند مفتوح محتاج شغل — مش مجهول ومش مقفول** · **`OUR_ASSUMPTION`** = **رقم شغّال من عندنا (تقريب/قياس) — مش قيمة أصلية** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 222 صف = 229 اسم ميزة = 229 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 229 ميزة يبقى بيعدّ صح، وأي حد يقول «229 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 224 صف = 231 اسم ميزة = 231 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 231 ميزة يبقى بيعدّ صح، وأي حد يقول «231 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = e637fbc` · `synced_at = 2026-12-17T18:08:48Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 605fba4` · `synced_at = 2026-12-17T18:11:18Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (118)
+## ✅ أصلي — من اللعبة (120)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -29,6 +29,7 @@
 | `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
 | `armor_multiplier_qoq` | مضاعف الضرر حسب أرمر الهدف — دالة qoq(armorType) في Midic.as:17074: armor 1 → ×1 · armor 2 → ×2.5 · armor 3 → ×2.5 · أي نوع تاني (4 وأعلى، ومنها 5) → ×0.1 · بتتطبق كـ finalDamage * qoq(target.armorType) في ٧ مواضع · **الأنواع الموجودة فعلاً في armyData**: 1 (١٣ وحدة) · 2 (٢١) · 3 (١١٢) · 5 (٤٢) — النوع 4 مش مستخدم · **gotywa: مقفولة رسميًا كـ«موجودة ومش مقروءة»** — qoq هي المعتمدة، ومفيش أرقام مسجّلة من gotywa | client.swf · jadyzem/Midic.as:17074 (qoq) و١٣١٤٠/١٣١٥٤/١٣٢٠٨/١٣٥٨٣/١٣٥٩٤/١٣٧١٣ مواضع الاستخدام · توزيع الأنواع من data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv عمود 45 装甲类型(armorType) · **ناقص**: دالة gotywa(param1,param2) في Midic.as:17145 — جدول تاني بفئات 1/2/4 × نوع الأرمر، مش مقروء من الـdecompiler لسه (nested switch متلخبط) — ومش مسجّل هنا لحد ما يتقرأ |
 | `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
+| `atlas_only_7_units_status` | **الـ٧ اللي في الأطلس ومش في الـ٢٢: كلهم موجودين في `armyData` — بس ٤ منهم مقفولين و٣ شغالين.** **`useable=0` + `注释=无效`: AA Gun(18) · Jammer(19) · Interceptor(20) · UH-60 Chopper(25) ⇒ **ده سبب استبعادهم، مش نقص في الأطلس.** **⚠️ `useable=1` وشغالين: Laser Tank(17 · الصيني 超级光棱坦克) · Tanya(33 · 谭雅特种兵) · Magnet(34 · 磁暴坦克) ⇒ **دول وحدات حقيقية ناقصة من قايمة الـ٢٢.** وعربيهم `internal` بس. | data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv (useable · 注释) |
 | `attack_deploy_cap` | سقف التنزيل الأرضي: 250 · 320 · 640 · 820 · 1300 · 1650 — 250 عند مستوى 1 | data/swf-tables/RedWar_buildingData_zh_CN.tsv (gb18030) · الصف 14 (0-based) / 15 (1-based) = 指挥中心 · **العمود 25 (0-based) / 26 (1-based) = 地面可部署兵力(deployCap)** · الحجة النص الخام مش رقم العمود · building_data.json مشتق منه (INDEX.md:93) |
 | `battle_duration_source` | مدة الهجوم: **مفيش أي رقم ثابت في الكلاينت** (لا 180 ولا غيره). اللي موجود: عدّاد `Mabineqa.vokyjovek` (int) بيتنقص **١ كل ثانية** (Mabineqa.as:261–269)، و`Mabineqa.wurewy` = قيمة البداية اللي منها بيتحسب المنقضي (Hyzup.as:1285 · Pyn.as:15727)، والـHUD بيعرضه بـ`GLOBAL.ToTime(...)` (UI_TOP_subLogicAttack.as:1758/1772). **قيمة البداية مش موجودة في أي كلاس مقروء** — كل اللي اتلقى تنقيص، و١٩٥ كلاس من ٤٤٣٦ مش متصدّرين (`/tmp/missing2.txt`). وفي تقرير المعركة وقت جاي من السيرفر: `param1.time` بالثواني عبر مفتاح `battleTime` (Segaki.as:3114 · language `"battleTime":"#v1#秒"`). ⇒ **١٨٠ ثانية مش من الأصل**؛ مصدرها محمد (رسالة 160775959). لازم تتكتب بمصدرها أو «غير موثّقة». | Mabineqa.as:261–269 · Hyzup.as:1285 · Pyn.as:15727 · UI_TOP_subLogicAttack.as:1750–1776 · Segaki.as:3114 · source/lang/zh_CN_2026102901.txt سطر 4170 ("battleTime") |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
@@ -134,6 +135,7 @@
 | `unit_nomop_table` | جدول ربط الوحدة ← الشيت في الكلاينت: **`Mec.nomop`** (٥٢ تعيين) + **`Mec.supinosav`** (٣٧ تعيين للأشكال الميتة `*.dead.png`) = **٨٩ صف** في `data/unit-sprites.csv`. كل صف: `table · unit_type · const_name · sheet_path · frameWidth · frameHeight · cols · rows · sets · centerX · centerY · loopLength · idlerows · moverows · firerows · animSkip`. المفتاح `unit_type` = **نفس id الوحدة** (الثوابت في Mec.as: `public static const &lt;name&gt;:int = &lt;N&gt;`)، والدليل: ١٢ Humvee = 防空车 · ١٧ LaserTank1 = 光棱坦克 · ٢١ MegaTank = 天启坦克 · ٢٤ Cobra · ٢٦ Thunderbolt · ٢٧ Raptor · ٢٨ Hercules · ٣٣ Tanya · ٣٤ Magnet — كلها متطابقة. **⚠️ استثناء واحد: كتلة الدبابات ١٤/١٥/١٦** — الشيتات اسمها `Rhino.png`(14) · `Paladin.png`(15) · `Challenger.png`(16)، بينما أسماء الأصل الرسمية ١٤=灰熊坦克 Grizzly · ١٥=犀牛坦克 Rhino · ١٦=坦克杀手 Tank Buster. يعني **اسم الملف متأخر خطوة عن الاسم الرسمي**: الصورة المركّبة على ١٤ اسمها Rhino وهي وحدة Grizzly. **٢ شيت مش في الجدول** لأنهما ظلال مش وحدات: `airshadow1.png` و`airshadow2.png`. **إجمالي الشيتات ٩٠ = ٥٢ حي + ٣٧ ميت + ٢ ظل (+١ صف واحد لم يُحلّ بالـregex).** | Mec.as:445 (تعريف nomop) · 526+ (ثوابت الأنواع) · 8676+ (تعبئة nomop) · 9597+ (تعبئة supinosav) · data/unit-sprites.csv · data/client-sprite-paths.csv |
 | `unit_range_speed` | per level | armyData columns 14 and 12 |
 | `unit_targeting / unit_targeting_precision` | FindUintTargets مبتعملش ترتيب — أول تطابق بيفوز (توجيه خشن) | ?_-17q?:1521 · وطبقنا نفس التقسيم في sim/units.ts firstEnemyInRange · alias: unit_targeting_precision |
+| `units_22_core_ar` | **الـ٢٢ وحدة المستخدمة: `data/units-22-core-ar.csv` — أعمدة `class · id · zh · ar · ar_source · domain · note`.** **الربط بـ`armyData` من `名字(name)` + `注释`، مش بالترتيب. كل الـ٢٢ `useable=1`.** **ids: 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,21,28 (أرضي) · 22,23,24,26,27 (جوي).** **التغطية: ١٧ `official_2017` · ٣ `official_2017_corrected` · ٢ `internal` (`terrorist` id 7 · `intruder` id 22).** **التصحيحات: `unit3_name` «مشاة البحرية» ← **«جندي رشاش»** (الصيني 机枪兵 = رشاش، مش مارينز) · `unit28_name` «طائرات بدون طيار» ← **«روبوت مرعب»** (الصيني 恐怖机器人 = روبوت) · `unit24_name` «هليوكوبتر البومة» ← **«هليوكوبتر صقر الليل»** (夜鹰 = صقر الليل مش بومة).** **⚠️ اسم الوحدة في `armyData` بيتأخر عن الصيني زي المبانٍ: 14=Rhino لكن 灰熊坦克 (غريزلي) · 15=Paladin لكن 犀牛坦克 (وحيد القرن) · 24=Cobra لكن 夜莺直升机 · 27=Raptor لكن 黑鹰战机.** | data/units-22-core-ar.csv · data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv · data/names-ar-final.csv |
 | `wall_segment_width` | سُمك البلوكة ١٨٪ من المبنى · والبلوكة بتاخد الـ٦٤ بكسل بتوع الخانة بالطول | مقاس من الفريم الأصلي _base2_half: الحيطة ~١٢ بكسل والمبنى اللي جنبها ~٦٧ بكسل (١٢÷٦٧ = ١٨٪) |
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_defense_mode` | وضع الدفاع من الموجات مبني: state.wave + SPEC_WAVES 80 موجة + startBattle/endBattle + أبراج + عدّاد 0/80 — الناقص داتا مش بناء | الكود · الناقص: موجات 3 و4 و10 مفيش تكوين و5 و7 و8 أعدادهم مجهولة — docs/unknowns.md U-027 |
@@ -304,4 +306,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (222 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (224 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).

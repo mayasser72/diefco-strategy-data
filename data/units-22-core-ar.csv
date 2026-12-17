@@ -1,0 +1,23 @@
+class,id,zh,ar,ar_source,domain,note
+rifleman,2,步枪兵,حامل بندقية,official_2017,ground,Rifleman · 步枪兵
+mg,3,机枪兵,جندي رشاش,official_2017_corrected,ground,Heavy Gunner · 机枪兵
+artillery,4,炮兵,المدفعية,official_2017,ground,Rocket Launcher · 炮兵
+flamer,5,喷火兵,قاذف اللهب,official_2017,ground,Flamethrower · 喷火兵
+sniper,6,狙击手,قناص,official_2017,ground,Sniper · 狙击手
+terrorist,7,爆破兵,مفرقع,internal,ground,Suicide Bomber · 爆破兵
+engineer,8,工程师,مهندس,official_2017,ground,Tech · 工程师
+medic,9,医生,طبيب,official_2017,ground,Medic · 医生
+lighttrack,10,轻型履带车,مركبة مجنزرة خفيفة,official_2017,ground,Jackrabbit · 轻型履带车
+rocketjeep,11,火箭越野车,مركبة الصاروخ,official_2017,ground,Rocket Buggy · 火箭越野车
+antiair,12,防空车,مركبة الدفاع الجوي,official_2017,ground,Humvee · 防空车
+v3,13,V3火箭车,السيارة الصاروخية V3,official_2017,ground,Razorback · V3火箭车
+grizzly,14,灰熊坦克,دبابات الدب,official_2017,ground,Rhino · 灰熊坦克
+rhino,15,犀牛坦克,دبابة وحيد القرن,official_2017,ground,Paladin · 犀牛坦克
+killer,16,坦克杀手,قاتل الدبابة,official_2017,ground,Challenger · 坦克杀手
+tianqi,21,天启坦克,دبابة نهاية العالم,official_2017,ground,Mega Tank · 天启坦克
+robot,28,恐怖机器人,روبوت مرعب,official_2017_corrected,ground,Hercules · 恐怖机器人
+intruder,22,入侵者战机,مقاتلة اقتحام,internal,ground,Wing Drones · 入侵者飞机
+wzhi,23,武装直升机,هليكوبتر حربية,official_2017,ground,Copter Drones · 武装直升机
+nighthawk,24,夜鹰直升机,هليوكوبتر صقر الليل,official_2017_corrected,ground,Cobra · 夜莺直升机
+thunder,26,雷霆战机,مقاتلة الرعد,official_2017,ground,Thunderbolt · 雷霆战机
+blackhawk,27,黑鹰战机,مقاتلة بلاك هوك,official_2017,ground,Raptor · 黑鹰战机
