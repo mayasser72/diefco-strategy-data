@@ -164,6 +164,7 @@ data/ui-panels.csv,CSV,385,14,panel_id · name · width · height · close · fr
 data/unit-dps-by-level.csv,CSV,1422,12,type · name · group · level · damage · clipSize · fireRate · reloadTime · interval_frames · reload_frames,,72672
 data/unit-names.csv,CSV,136,3,id · name_zh · translation_ar_ours,,6722
 data/unit-sounds.csv,CSV,26,4,type_id · unit_name · sound_files · count,,3892
+data/unit-type-ids-named.csv,CSV,60,3,type_id · const_name · pcode_line,,1488
 data/unit-type-ids.csv,CSV,188,16,type_id · name · nickname · group · training_building · pop · cost_metal_L1 · cost_oil_L1 · production_time · requires_type,,24849
 data/units-full.csv,CSV,188,32,type_id · name · group · useable · storage · requires · maxSpeed · productionCostR1 · productionCostR2 · productionTime,,101779
 defense-identity-scan-2026-12-16.md,MD,—,—,مسح هوية ثلاثة عناصر محجوبة بالقياس (2026-12-16),,9451
@@ -190,7 +191,7 @@ deploy-linking-2026-12-16.md,MD,—,—,ربط الوحدات من لحظات ا
 design/,مجلد أصول,1,—,"1 ملف غير نصي · 114,292 بايت",,114292
 docs/,مجلد أصول,13,—,"13 ملف غير نصي · 5,079,408 بايت",,5079408
 docs/DATA-INDEX.md,MD,—,—,DATA-INDEX — فهرس الداتا الواحد,,24122
-docs/DATA-MAP.md,MD,—,—,DATA-MAP — خريطة الداتا الكاملة,,18882
+docs/DATA-MAP.md,MD,—,—,خريطة الداتا — §1–§8.6,,21597
 docs/README.md,MD,—,—,docs — التوثيق والمراجع,,1850
 docs/analysis/DATA-MAP.md,MD,—,—,DATA-MAP — انتقل,,277
 docs/analysis/README.md,MD,—,—,تحليل كود اللعبة — الفهرس,,4785

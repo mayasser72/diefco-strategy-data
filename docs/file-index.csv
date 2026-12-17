@@ -1426,11 +1426,12 @@ docs/verification-log.md,21101,سجل التحقق (أحدث نسخة · يجي 
 docs/analysis/md-audit.md,7442,تدقيق ٣١٨ ملف MD — التوزيع · ٧ متجاوَز بالدليل · أزواج ui مكمّلة · سجل العملية · اقرأ من هنا,git ls-files *.md,docs/DATA-INDEX.md,متحلل
 docs/DATA-INDEX.md,20801,فهرس الداتا الواحد + قرار نسخ TSV,data/data-index.csv,docs/README.md,متحلل
 ui/_index.md,18859,فهرس شاشات الواجهة الكامل (180 سطر) — كان مخفي ورا ملف 498 بايت,ui/,docs/README.md,متحلل
-docs/DATA-MAP.md,18882,خريطة الداتا الكاملة — §1–§6 + §7 + §8.1–§8.4 (بلوكات ٦ و٧ و٨) + تحذير أعمدة armyData + قرار نسخ TSV,data/swf-tables-utf8/,docs/README.md,متحلل
 docs/analysis/DATA-MAP.md,277,إشارة انتقال إلى docs/DATA-MAP.md,—,docs/DATA-MAP.md,إشارة
 docs/analysis/game-states.md,3832,حالات اللعبة والعدّادات (GLOBAL._mode ٩ قيم),كود AS3 (pcode),docs/verification-log.md,متحلل
 docs/analysis/ai-and-waves.md,13042,الذكاء الاصطناعي والموجات + §2.5 الحركة والمسار (خط مستقيم · صفر A*),كود AS3 + npcDefArmy,docs/verification-log.md,متحلل
 data/class-coverage.csv,12891,تغطية الكلاسات لكل باقة (583 صف × 5 أعمدة: package · classes · decompiled · missing · pct),فك AS3 (ffdec),docs/verification-log.md,متحلل
 data/building-costs.csv,31610,تكاليف وترقيات المباني — 569 صف × 8 أعمدة · 51 مبنى · مستويات 1..45 · من عمود costs (عمود 14),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/DATA-INDEX.md,متحلل
 data/building-production.csv,944,إنتاج المباني — 24 صف × 7 أعمدة · مبنيين بس (Metal Factory · Oil Pump) · produce ÷ cycle × 3600,data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/DATA-INDEX.md,متحلل
-data/data-index.csv,83511,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
+data/unit-type-ids-named.csv,1488,٦٠ ثابت نوع وحدة مسمّى من الكود — 60/60 موجودين في units-full,كود AS3 (pcode),data/units-full.csv,متحلل
+docs/DATA-MAP.md,21597,خريطة الداتا — §1–§8.6 + تحذير أعمدة armyData + قرار نسخ TSV,data/swf-tables-utf8/,docs/README.md,متحلل
+data/data-index.csv,83580,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
