@@ -17,7 +17,7 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **745** | **67,337** | `a8e286b71cd0e4b353caa5154cc77761a84c93581e27c71c747b557cc735c7ae` | أقسام ٢٤–٤١ · مالك الملف وكيل الداتا · معيار الحالة §٤٠ |
+| `docs/verification-log.md` | **745** | **67,218** | `7e43816187db0fa7fe2253dfaac736ad5b5640ffb13d4a320d15ae5529e99696` | أقسام ٢٤–٤١ · مالك الملف وكيل الداتا · معيار الحالة §٤٠ · [4] مقفولة |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
