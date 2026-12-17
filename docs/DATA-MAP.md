@@ -24,7 +24,9 @@
 | نفس الجداول بترميز UTF-8 للقراءة | `data/swf-tables-utf8/RedWar_<name>_zh_CN.tsv` | 43 ملف | **مستخرج** |
 | نسخة أقدم بنفس المحتوى بأسماء بدون بادئة | `data/<name>_zh_CN.tsv` | 43 ملف (شغل سابق) | **مستخرج · تكرار** |
 
-> ✅ **قرار (2026-12-17 · عبر Main): التلات نسخ بتفضل، وكل واحدة ليها دور مكتوب.**
+> **تكرار لازم يتقرر:** عندنا نفس الـ43 جدول في مكانين (`data/swf-tables/` و`data/`). التوصية: `data/swf-tables/` هو المرجع (بايتات أصلية)، و`data/*.tsv` تتحول لنسخة مشتقة أو تتشال. **محتاج قرار من محمد.**
+
+> ✅ **قرار (2026-12-17 · عبر Main) — بيقفل السؤال اللي فوق: التلات نسخ بتفضل، وكل واحدة ليها دور مكتوب.**
 >
 > | النسخة | الدور |
 > |---|---|
@@ -77,7 +79,7 @@
 | 3 | **منطق التوتوريال/تسلسل البناء البرمجي** | — | التسلسل الحالي مستنتج من الجداول (`re`, `tutstage`) مش من الكود | نفس المرجع |
 | 4 | **385 لوحة UI** | 385 panel | شجرة الشاشات الحقيقية + شروط ظهورها | `source/dll.xml` |
 | 5 | **أرشفة الأربع CSVs** | 4 ملفات | قاعدة «كل رقم له مصدر» بتتكسر لو مش مؤرشفة | ترفع في `data/` أو `buildings/`/`units/`/`defenses/` |
-| 6 | **فروق صيغة في شغلنا** | 8 أعمدة | الفواصل اتحولت لـ`|` في `units.csv` و`defenses.csv` — بتكسر أي قراءة آلية | `docs/diff-vs-swf.md` §2 |
+| 6 | **فروق صيغة في شغلنا** | 8 أعمدة | الفواصل اتحولت لـ`\|` في `units.csv` و`defenses.csv` — بتكسر أي قراءة آلية | `docs/diff-vs-swf.md` §2 |
 | 7 | **محتويات `source/config/`** | مجلد | مش متوثقة | فتحه وتوثيقه |
 | 8 | **جداول الفخاخ الثلاثة كنصوص** | 3 جداول × 6 ليفلات | أسماء/وصف/تكاليف ترقية وتصنيع الفخاخ — مش في `defenses.csv` | `docs/defenses-sources.md` |
 
@@ -188,3 +190,82 @@
 | فئات الوحدات (٥) | `?_-3Oi?.pcode:391–399` | `_-7I9`=**1** · `_-4qh`=**2** · `_-2X2`=**3** · `_-1JX`=**4** · `_-2jm`=**5** — تطابق عمود `group` في `armyData` (1 مشاة · 2 مدرعات · 3 جو · 4 بطل أرضي · 5 بطل جوي) | **CODE** |
 | نوع الحركة (٣) | `?_-3Oi?.pcode:401–405` | `_-4w9`=0 · `_-4FW`=1 · `_-72-`=2 — تطابق عمود `air` (0 أرضي · 1 جوي متحرك · 2 جوي غير متحرك) | **CODE** |
 | ثوابت 61–64 | `?_-3Oi?.pcode:407–413` | `_-2fj`=61 · `_-4ZX`=**62** · `_-35l`=**63** · `_-2nA`=64 — أرقام تطابق معرّفات مبانى؛ **الاستخدام مش مقروء** (مش مثبت إنها الفخاخ) | **مفتوح** |
+
+### 8.7) المبانى اللي بتضرب (بلوك ٨)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| المبانى اللي بتضرب | `data/building-fire-buildings.csv` (**11** صف) | `id · name · L1_damage/rate/range/splash/speed · levels · class_file · fire_line` — 20 Mortar · 21 Gun Turret · 22 Bunker (بلا ضرر) · 23 Laser · 25 Tesla · 41 Yellow_Gnu · 43 Mortar · 44 Gun Turret · 53 LaserTower · 54 Mortar · 60 French Cannon | **مربوط** |
+| `Fire` الأساسية | `?_-6fk?/?_-1il?.pcode:5071` | **فاضية** — `returnvoid` بس (سطور 5087–5089). **مفيش هجوم مبنى عام**: كل مبنى بيعمل override لوحده | **CODE** |
+| مثال override | `?_-6fk?/Building25.pcode:602` | `callsupervoid Fire` (652) → `setproperty _target = param1` (665) → `if(_-7J2==0){ _-7J2=1; SOUNDS.Play("lightningstart") }` (675–689) | **CODE** |
+| وراثة المبانى | `?_-6fk?/Building23.pcode:14` | `public class Building23 extends _-1il` — يعني `_-1il` هو **كلاس قاعدة المبنى** (فيه كل التلميحات والترقية)، مش كلاس واجهة | **مصحَّح** |
+| مؤشر المدى | `?_-1il?.pcode:5154–5200` | `width = _range × 2` · `height = _range ÷ 0.707` — **بيضاوي أيزومتريك** (0.707 = cos 45°) | **CODE** |
+
+### 8.8) تسلسل طلق المبانى (بلوك ٨)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| قتال المبانى | `docs/analysis/building-combat.md` | `Fire` الأب فاضية (`?_-1il?:5071` · 5087–5089) · كل مبنى override لوحده · تسلسل `Building21.fire2` (`:394`): موضع الهدف `_y − _height` (443–455) · **فوهة +35,+35** (456–473) · `atan2` زاوية (474–487) · `setlocal6 = 32` | **CODE** |
+| تحويل الإحداثيات | `?_-3pZ?/?_-5fI?:1859` → `?_-51Z?/?_-73m?:3293` | `_-3i7(x,y):Point` = `_-73m._-00r(x,y)` — بيبدأ بـ **× 0.5** (إسقاط أيزومتريك) · **المصفوفة الكاملة مفتوحة** | **جزئى** |
+| مؤشر المدى | `?_-1il?:5154–5200` | `width = range × 2` · `height = range ÷ 0.707` — **بيضاوي أيزومتريك** | **CODE** |
+| Tesla Coil | `Building25.pcode:675–689` | `SOUNDS.Play("lightningstart")` + `_target = param1` | **CODE** |
+
+### 8.9) القاعدة الابتدائية والتعليم (بلوك ٩)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| مخطط القاعدة الابتدائية | `data/tutorial-base-layout.csv` (**26** صف) + `docs/analysis/tutorial-and-starting-base.md` | من نص JSON في `TUTORIAL.pcode:665` (١٬٣٥٣ حرف): **20** جدار (`t=17`) · Command Center (`t=14`) · Metal Factory (`t=1`) · Oil Pump (`t=2`) · Power Plant (`t=6`) · Barracks (`t=29`, `rally=[187,193]`) · War Room (`t=11`) — بإحداثيات `X/Y` | **CODE** |
+| تسلسل التعليم | `TUTORIAL.pcode:249–258` | `_-0V2` = `["Q1".."Q8","Q12"]` — **٩** خطوات (مفيش Q9/Q10/Q11) | **CODE** |
+| أعلام التعليم في القتال | `?_-2ID?/?_-3Oi?.pcode:1723,1743,7441,7476` + `TUTORIAL:3252,3441` | `blockattackingbuildings` · `nurfenemy` · `blockselect` · `blockorders` · `readyToBuildJiQiangTa` · `hintClickJiQiangTa` | **CODE** |
+| سقف الموجات | `?_-md?/?_-4xm?.pcode:404` | `_-1rw(int = -1) : int` بيرجّع **60** (498) أو **70** (510) أو **80** (515) — و`maxWave = Math.min(ده, maxWave السيرفر)` | **CODE** |
+
+### 8.10) واجهة محرك المعركة (بلوك ٩)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| واجهة المحرك | `data/battle-engine-api.csv` (**60** دالة) | من `?_-2ID?/?_-3Oi?.pcode` (33,326 سطر): `Setup()` **8125** · `Tick(Event)` **21552** · `_-3mR(x,y,type,team,…)` **16492** (توليد وحدة) · `_-GV(...) : _-4Th` **17176** · `FindTargets(int,Bool,Bool,int,int,int,Bool,int=0,unit=null)` **18288** · `Order(building,unit,Point,Function) : Boolean` **25209** · `Select` **24011** / `Deselect` **25057** · `Export(Bool,Bool) : Array` **27070** · `GetProperty(id,name,level,…)` **2367** · `Clear` **29209** / `Check() : String` **29446** | **CODE** |
+| السجل المركزي | `?_-3Oi?.pcode:455` | `public static var _units:Vector.<§_-6XM§>` — كل وحدات المعركة، الطرفين؛ عليها بيلف `FindUintTargets` | **CODE** |
+| صورة المحرك | — | `Setup → _-3mR (توليد) → Tick (كل فريم) → FindUintTargets/FindTargets (هدف) → Order (أمر) → Fire (مقذوف) → max(1,ceil(dmg×armorN))` | **مقفول** |
+
+### 8.11) الليستة اللي بيختار منها الهدف + شيتات الوحدات (بلوك ٩)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| ليستة الهدف | `?_-3Oi?.pcode:455` | `public static var _units:Vector.<§_-6XM§>` — اللف عليها مباشرة في `?_-17q?:1650–1660` · **مفيش sort** · مفيش نسخة | **CODE** |
+| مين بيملاها | `?_-3Oi?.pcode:16645–16647` | `_units.push(unit)` جوه `_-3mR(x,y,type,team,…)` (تعريفها `:16492`). وفيها ٣ مصفوفات: `_-5Pc` (16627) · `_-7V7` (16633) · `_units` (16645) | **CODE** |
+| مين بيشيل | `?_-3Oi?.pcode:22015–22018` | `_units.splice(index, 1)` عند الموت | **CODE** |
+| فهرس إطار الشيت | `docs/analysis/sprite-sheets.md` | **من اسم الإطار** مش من الصف: `?_-7WD?:1426–1433` → `int(name.split(".")[0])` · `:1447–1450` → `_-1oU[الفهرس]` · `:2488–2502` → `_-4tM[anim][dir−1][frame−1]` · `rows` (`_-6da`) مستخدم في **مكان واحد** `:974` كحدّ حلقة | **CODE** |
+| مانيفست ناقص | `art/units/manifest.json` | الكود بيقرأ **10** مفاتيح والمانيفست فيه **6**: الناقص `sets · firerows · centerX · centerY · trans · trans1 · fireAnimSkip` (`?_-7WD?:365–461`) | **ثغرة** |
+| أدلة للرفع | `evidence/` | `target-selection-FindUintTargets.txt` · `units-list-fill-and-remove.txt` · `sprite-frame-index-from-names.txt` | **جاهزة** |
+
+### 8.12) تصحيح جذري: `cols` = اتجاهات · `rows` = فريمات · **مفيش قلب** (بلوك ٩)
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| معادلة الاتجاه | `?_-7WD?.pcode:2404–2447` | `direction = int( _-05h(angle − 45) × loopLength ÷ 360 )` — `pushbyte 45` في **2414** · `pushshort 360` في **2440** | **CODE** |
+| عدد الاتجاهات | `?_-7WD?:322–325` + `?_-4cq?/?_-00C?:636–646` | `loopLength = manifest.loopLength`، **ولو صفر → `cols`** (`_-1EN`) | **CODE** |
+| البحث | `?_-7WD?:2488–2496` | `_-4tM[0][animation−1][direction−1]` | **CODE** |
+| **مفيش قلب أفقي** | — | **110** موضع كتابة `scaleX` في 3,122 ملف · **صفر بقيمة سالبة** · في `?_-6XM?`: **2296**=0.92 · **2315**=0.75 · 36453=0.8 — كلها مساوية لـ`scaleY` (تكبير متساوي) | **CODE** |
+| مفيش تايم‑لاين | `?_-2ID?` | **صفر** `gotoAndStop` — الشيت `BitmapData` بمستطيلات | **CODE** |
+| Hercules | `sheet_Hercules.png` 2624×910 | `cols=32` اتجاه × `rows=14` فريم = 448 · **14 صف = 14 فريم مش 14 حالة** | **CODE** |
+| دليل | `evidence/sprite-direction-and-flip.txt` | سطور 2400–2450 · 2486–2500 · 315–335 · 636–646 · 2285–2320 خام | **جاهز** |
+
+### 8.13) 🔴 تصحيح النموذج: «اهجم على قاعدة» مش «دافع عن موجات» (بلوك ٩)
+
+**المصدر:** كلام محمد + الكود. الكود بيدعم النموذج الجديد.
+
+| القطعة | المسار | المحتوى | الحالة |
+|---|---|---|---|
+| حالة المعركة | `?_-0Ua?/FightingData.pcode:18–58` | **`_teamSelf` (30) ضد `_teamEnemy` (28)** · `_admiralSelf/_admiralEmeny` (32/34) · `_countryBuffSelf/_countryBuffEnemy` (36/38) · `_resBuffSelf/_resBuffEnemy` (40/42) · `_skillSelf/_skillEnenmy` (44/46) · `_selfArtillery/_enemyArtillery` (56/58) · `FightRecFrom:int` (18) · `FightEnd:*` (22) | **CODE** |
+| نوع المعركة | `FightingData:24,26` | **`PROVINGGROUND = 13`** · **`MATERIALPLUNDERING = 16`** — قيمتان مسّميتان بس | **CODE** |
+| بيانات الفريق | `?_-0Ua?/TeamFightData.pcode` | `uid · uIndex · name · lv · headUrl` · **`isNPC:Boolean`** · `hp · initHPPercent · generalsHp` · `leftMorale · costMorale` · `num · capacity` — **نسخة، مش القاعدة** | **CODE** |
+| **وضع التدريب** | `?_-4uB?/?_-41g?.pcode` | كلاس ساحة الإثبات: `_teamEmeny` (232) · `_teamSelf` (247) · `_teamEnemy=_teamEmeny` (355–356) · `_teamSelf=_teamSelf` (359–360) · **`FightRecFrom = PROVINGGROUND` (371–372)** · `endFight()` (384) = بوب-أب بس (`WCPGTip_44/45`) | **CODE** |
+| **مفيش snapshot/restore** | — | بحث `snapshot\|restore\|revert\|backup\|rollback\|recover` في 3,122 ملف → مفيش غير `bWCRecover` (متغيّر، مش له علاقة). **السبب: مفيش حاجة بتتغيّر — المحرك بيشتغل على `TeamFightData` (نسخة)** | **CODE** |
+| توزيع نهاية المعركة | `?_-3db?/?_-54b?.pcode:1004–1055` | `FightRecFrom == 11` → `_-5X7.endFight()` · `== 13` → `_-41g.endFight()` · `== 14` → `_-6tB._-5o8()` · `== 16` → `?_-35d?/?_-4LS?:375` | **CODE** |
+| `_-1rw()` = سقف عدد مش مدة | `?_-3BT?/NPCDefActivePanel:1449–1489` | حقلان منفصلان: `leftTime_tf` ← الوقت · `count_tf` ← العدد. و`min(_-1rw(), maxWave)` في فرع **العدد** (1482–1489). و`?_-4xm?:1356–1397` كلّمب على عدّاد. **٣ مواضع استخدام بس في اللعبة كلها — ولا واحد كمؤقّت** | **CODE** |
+| مخطط قاعدة العدو | — | **مش في العميل.** 43 جدول، مفيش `buildingId` + `x/y` لقاعدة NPC. `npcGroupCustom` (32 صف) فيه `customOrder (关卡顺序)` = ترتيب المراحل بس | **ثغرة** |
+| تنزيل الجنود | `?_-3Oi?:25831` · `BASE.pcode:32250` · `Building46:4108` | `deployCap` (عمود 26 في `buildingData`) مفروض في المحرك · واجهة `mc_selectReinforce` (37 مرجع) · `tipDeployed/tDeployed/tAirDeployed` · `reinforcements` (`UI.pcode:7936`) | **CODE** |
+| مدة المعركة | `?_-n9?/?_-0av?:155,862,934` | مفتاح `timeLimit` في بانل JSON — **السطر اللي بيحدد المدة مش مقروء** | **مفتوح** |
+
+> **تصحيح على §8.3:** `maxWave = npcList.length` لسه صح ككود، بس **`npcList` = مجموعات تعزيزات المدافع**، مش موجات هجوم عليك.
+> **تصحيح على §8.9:** `_-1rw()` مش سقف موجات ولا مدة — ده **سقف عدد (محاولات/جولات)**، والوقت حقل `leftTime` منفصل.
