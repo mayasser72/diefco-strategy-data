@@ -17,8 +17,9 @@
 
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
-| `docs/verification-log.md` | **614** | **55,207** | `b1beacb6b48b293db1c3e668a255614e328c138ad9052c8f7271040755adcd2e` | نسخة الجروب ١٣:٢٢ + §35 مراجعة وكيل الداتا + §18-ب المستعادة + §36 قاعدة الثوابت |
+| `docs/verification-log.md` | **646** | **58,247** | `5c69ec9dd8c66edf6d4d528365b59bbf1f88187288b72a4d74fa22e040ef65a1` | نسخة الجروب ١٣:٢٢ + §35 + §18-ب + §36 قاعدة الثوابت + §37 [4] |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
+| `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 
 | # | الملف | ليه |
 |---|---|---|

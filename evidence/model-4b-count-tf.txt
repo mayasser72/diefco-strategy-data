@@ -1,0 +1,105 @@
+==================================================================
+MODEL EVIDENCE [4b] — ?_-3BT?/NPCDefActivePanel.pcode  lines 1440-1530
+source: client-42f5b7f9.swf -> FFDec pcode export
+NOTE: there is NO 'setproperty count_tf' in this code.
+      count_tf is READ (getproperty count_tf) and then its .htmlText
+      is WRITTEN with setproperty htmlText. Same for leftTime_tf.
+==================================================================
+
+  1440  pushbyte 0
+  1441  setlocal 6
+  1442  getlex _mc
+  1443  pushnull
+  1444  ifne ofs0028
+  1445  getlocal 8
+  1446  iftrue ofs0040
+  1447  returnvoid
+  1448  ofs0028:
+  1449  getlex _mc
+  1450  getproperty leftTime_tf
+        ; ^ leftTime_tf  <- Locales 'npcDefActiveLeftTime'  (TIME field)
+  1451  getlex Locales
+  1452  pushstring "npcDefActiveLeftTime"
+  1453  pushstring "v1"
+  1454  getlocal1
+  1455  newobject 1
+  1456  callproperty Get, 2
+  1457  setproperty htmlText
+  1458  ofs0040:
+  1459  getlex _mc
+  1460  getproperty count_tf
+        ; ^ count_tf     <- Locales 'npcDefActiveLeftCount' (COUNT field)
+  1461  getlex Locales
+  1462  pushstring "npcDefActiveLeftCount"
+  1463  pushstring "v1"
+  1464  getlocal2
+  1465  newobject 1
+  1466  callproperty Get, 2
+  1467  setproperty htmlText
+        ; ^ setproperty htmlText  -> local2 goes into count_tf
+  1468  getlocal 8
+  1469  dup
+  1470  iffalse ofs0062
+  1471  pop
+  1472  getlocal1
+  1473  convert_b
+  1474  ofs0062:
+  1475  iftrue ofs0118
+  1476  getlex _-4xm
+  1477  getproperty _-6-o
+  1478  pushnull
+  1479  ifeq ofs00d7
+  1480  getlocal 8
+  1481  iftrue ofs014d
+  1482  getlex Math
+  1483  getlex _-4xm
+  1484  callproperty _-1rw, 0
+        ; ^ _-1rw()  = one of 60 / 70 / 80  (see ?_-md?/?_-4xm?:404,498/510/515)
+  1485  getlex _-4xm
+  1486  getproperty _-6-o
+  1487  getproperty maxWave
+        ; ^ maxWave  = npcList.length  (see ?_-0yv?/NPCDefBaseData.pcode:410-414)
+  1488  callproperty min, 2
+        ; ^ Math.min( _-1rw() , maxWave )  -> COUNT branch, not TIME branch
+  1489  convert_i
+  1490  getlocal 7
+  1491  iffalse ofs0108
+  1492  setlocal 6
+  1493  getlocal 8
+  1494  iftrue ofs00b4
+  1495  getlocal 4
+  1496  getlocal 6
+  1497  getlocal 7
+  1498  dup
+  1499  iftrue ofs00ac
+  1500  pop
+  1501  getlocal0
+  1502  convert_b
+  1503  ofs00ac:
+  1504  iffalse ofs00ee
+  1505  ifngt ofs00d3
+  1506  ofs00b4:
+  1507  getlocal 6
+  1508  getlocal 7
+  1509  jump ofs00c6
+  1510  declocal_i 4
+  1511  inclocal 4
+  1512  instanceof
+  1513  declocal 3
+  1514  declocal_i 6
+  1515  instanceof
+  1516  ofs00c6:
+  1517  iffalse ofs0107
+  1518  convert_i
+  1519  setlocal 4
+  1520  getlocal 7
+  1521  iffalse ofs0118
+  1522  ofs00d3:
+  1523  jump ofs0118
+  1524  ofs00d7:
+  1525  getlocal 4
+  1526  getlocal 8
+  1527  dup
+  1528  iffalse ofs00e3
+  1529  pop
+  1530  getlocal3
