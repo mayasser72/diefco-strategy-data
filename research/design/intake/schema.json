@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "file": "اسم الملف الواصل",
+    "agent": "مين جمعه",
+    "date": "YYYY-MM-DD",
+    "covers": "إيه اللي بيغطيه بالظبط"
+  },
+  "items": [
+    {
+      "id": "معرّف ثابت (rifleman / wave-8 / mg-tower)",
+      "field": "اسم الحقل (hp / rng / atk / build_cost / count)",
+      "value": "الرقم أو النص — من غير وحدات مخترعة",
+      "unit": "الوحدة لو ليها معنى (ثانية / نقطة / ذهب)",
+      "version": "2012 | 2013 | 2015 | لاحق | تصميم | غير موثّق",
+      "source_url": "https://...",
+      "source_date": "YYYY-MM-DD",
+      "source_id": "juxia 57276 / manmankan 72 / 5068 22618 / BEfAW5FUmoY 110s",
+      "confidence": "مؤكد | مرجّح | محجوب | غير موثّق",
+      "image": "media/frames/xxx.png أو فاضي",
+      "note": "أي تحفظ على الرقم"
+    }
+  ],
+  "conflicts_with_existing": [
+    {
+      "item": "المعرّف",
+      "field": "الحقل",
+      "existing_value": "الرقم الموجود عندنا",
+      "existing_source": "مصدره",
+      "new_value": "الرقم الجديد",
+      "new_source": "مصدره",
+      "note": "مش بنحل هنا — بنسجّل"
+    }
+  ]
+}
