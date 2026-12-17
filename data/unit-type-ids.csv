@@ -3,7 +3,7 @@ type_id,name,nickname,group,training_building,pop,cost_metal_L1,cost_oil_L1,prod
 1,Worker,,-1,?,0,0,0,0,,,1,no,0,units/sheets/Worker.png,
 2,Rifleman,Grunt,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,10,100,200,10,0,Drone,10,yes,9,units/sheets/Rifleman.png,units/portrait/Rifleman_90.jpg
 3,Heavy Gunner,Ripper,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,20,350,600,60,2,Rifleman,10,yes,6,,units/portrait/3_90.jpg
-4,Rocket Launcher,Blaster,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,25,450,800,",150,300,300,300,300,300,300,300,300,300",3,Heavy Gunner,10,yes,11,,units/portrait/4_90.jpg
+4,Rocket Launcher,Blaster,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,25,450,800,"150,300,300,300,300,300,300,300,300,300",3,Heavy Gunner,10,yes,11,,units/portrait/4_90.jpg
 5,Flamethrower,Torch,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,30,650,2000,360,4,Rocket Launcher,10,yes,7,units/sheets/Flamethrower.png,units/portrait/Flamethrower_90.jpg
 6,Sniper,Ghost,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,80,800,2000,1800,8,Tech,10,yes,12,units/sheets/Sniper.png,units/portrait/Sniper_90.jpg
 7,Suicide Bomber,Boomer,1,Barracks(29)/War Factory(30) [production-land] - التفريق مش واضح,20,5000,8000,1200,5,Flamethrower,10,yes,6,,units/portrait/7_90.jpg
