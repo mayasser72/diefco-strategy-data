@@ -2,22 +2,22 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 52 أصلي · 11 مش متأكدين · 14 من محمد · 5 مش في إيدينا · 22 مننا** (المجموع 104 صف).
+**العدد: 53 أصلي · 12 مش متأكدين · 14 من محمد · 7 مش في إيدينا · 22 مننا** (المجموع 119 صف).
 
 
-> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
+> **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
 
 
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 104 صف = 111 اسم ميزة = 111 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 111 ميزة يبقى بيعدّ صح، وأي حد يقول «111 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 119 صف = 126 اسم ميزة = 126 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 126 ميزة يبقى بيعدّ صح، وأي حد يقول «126 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = ad7e463` · `synced_at = 2026-12-17T12:07:02Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = f57eae0` · `synced_at = 2026-12-17T12:27:41Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (52)
+## ✅ أصلي — من اللعبة (53)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -33,6 +33,7 @@
 | `client_class_coverage` | ٤٤٣٦ كلاس · ٣١٨٣ مفكوك (٧١٫٨٪) · ١٢٥٣ ناقص — مفيش فيه منطق لعب | data/class-coverage.csv — باكدجات اللعب ١٠٠٪ ما عدا ?-6fk? و?-2ID? و?-5bq? |
 | `defense_mode_rules / defence_control_lock` | لا تحريك وحدات · لا ترقية مبانى · لا إنتاج وحدات أثناء الدفاع · المعركة تخلص لو مركز القيادة اتدمّر | نص اللعبة: «ممنوع تحرّك وحدات، أو تطوّر مباني، أو تنتج وحدات» أثناء الدفاع — npcDefAdWindowDescContent (بند ٢) · alias عند الباني: defence_control_lock |
 | `drone_building_assignment / drone_targeting` | الطائرات بتختار أقرب مبنى: sortOn(dist) → [0] · ٤ هرتز | ?_-3Oi?:20587 · 20751–20945 · 22853–22863 · alias: drone_targeting |
+| `dropzone_single_static_object` | الحد واحد والسعة مختلفة: DROPZONE كائن استاتيك واحد للنظام كله — الأرضي والجوي والضربة البعيدة على نفس الكائن · الجوي مش بيتخطى الحد، الفرق في العدّاد | §_-1mW§ في ?_-3mG?/?_-00T?.pcode:61 · إنشاء ?-00T?:1242 · setproperty :1244 · Update :1253 ⇒ protection.ts (١٫٦ × صندوق السور) مش محتاج تغيير |
 | `enemy_army_composition` | pveArmyPosition = تشكيلة جيش العدو (٢٣٥٨ صف · ١٠٨١ id · ٧٢ نوع · level ١–١٠) — مفيش عمود إحداثيات | data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv |
 | `enemy_stat_bonuses / wave_difficulty_columns` | ١٨ عمود تعزيز (pecatk … pecdmgdel) في pveArmyPosition وpvpNpcArenaArmy — صعوبة الموجات من هنا · ومولّد الموجات لسه مش بيقراها | الأعمدة ٧–٢٤ · alias: wave_difficulty_columns |
 | `enemy_units_source` | وحدات العدو بتتبني من armyData (188 صف · 59 عمود) مش من sArmy — تغطية enemyId في sArmy ٢٧/٤٤ | تقاطع sArmy.type مع npcDefArmy.enemyId · الـ١٧ الناقصين: 39,40,41,63–72,74,76,77,78 |
@@ -74,7 +75,7 @@
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
-## ⚠️ أصلي بس محتاج تأكيد (11)
+## ⚠️ أصلي بس محتاج تأكيد (12)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -82,6 +83,7 @@
 | `barracks_rally` | [187,193] | TUTORIAL.pcode:665; read but not yet wired to spawn placement |
 | `building_stats_table` | غير موثّق | data/building-stats.csv (181 rows) not yet compared against our figures |
 | `camera_edge_scroll` | غير موثّق | no line in the client cited yet |
+| `dropzone_shape_conflict` | الكود: مستطيلات (_size×1.5 بنسب 0.25/0.125/0.5 و0.15/0.15/0.3 · hit-test على Point) مقابل إهليلج واضح في ٥ فيديوهات | ?-3xl?:~640 · **مفتوح** — النموذج المستخدم هو الإهليلج |
 | `npc_wave_data` | غير موثّق | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
 | `protection_circle_scaling` | هل الدايرة ثابتة أم تكبر مع مستوى القاعدة | مفتوح — محمد يجيب |
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
@@ -109,7 +111,7 @@
 | `primary_mode_attack` | الوضع الأساسي هجوم على قاعدة عدو (MATERIALPLUNDERING=16) مش دفاع من موجات | محمد · رسالة 2026-12-17 13:58 · تليجرام 160775959 (٨ خطوات للهجوم + «مش فاكر إن كان في موجات خالص») |
 | `pvp_offline_rule / attack_while_offline` | وأنا فاتح اللعبة مفيش حد يقدر يهجم عليّ · لما أقفل ممكن حد يهجم | محمد · صوتية 13:35 · جروب 4294969794 · alias: attack_while_offline |
 
-## 🚫 مش في إيدينا — مش في اللعبة (5)
+## 🚫 مش في إيدينا — مش في اللعبة (7)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -118,6 +120,29 @@
 | `npc_faction_army_mapping` | مفيش ربط عددي بين الفصائل والجيوش | npcDefArmy ٧ أعمدة (id · npc · enemyId · count · x · y · time) مفيش نوع/فصيل · npc ids متواصلة ٢٠٠١→٢٠٨٠ (٨٠ قيمة) |
 | `protection_circle_absolute_units` | مفيش تحويل لوحدات مطلقة — النسبة هي اللي بتنتقل | جدول المقاسات متناقض (size ضد rect لنفس المبنى) ⇒ التحويل يدخّل خطأ غير مقيس · مطابقة دايرة كاملة فشلت بانحراف ٨٣ بكسل على نصف قطر ٢٨٨ (فرق طريقة) |
 | `protection_circle_value` | قيمة نصف قطر دائرة الحماية — مفحوصة على مستوى بايت الـABC مش تخمين | string _-0fB فهرسه ٤١٤٩ · ١٤ multiname · callprop* ب٣ باراميتر = صفر نتيجة · مصدرها السيرفر |
+| `uncovered_classes_1253` | ١٢٥٣ كلاس غير مفكوك من ٣١٢٢ ملف pcode — الجزء غير المتاح من client_class_coverage | data/class-coverage.csv (4436 كلاس · 3183 مفكوك) |
+| `wall_level4_sprite` | السور: ٤ مستويات في الداتا و٣ سبرايتات عندنا — lv4 مش عندنا | data/derived/building_levels.csv مقابل assets |
+
+## ❓ مش معروف — مش هنخمّن (4)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `air_units_in_video` | الوحدات الجوية في الفيديو مش واضحة | ملخص الإقفال |
+| `attack_start_moment` | لحظة «ابدأ الهجوم» — مالتقطتش في FYxAQQljiu8 | FYxAQQljiu8 |
+| `hud_1300_1000_meaning` | معنى «1,300 / 1,000» في الهود | ملخص الإقفال |
+| `param1_param2_unknown` | param1/param2 (٣٢ و١) في _-3xl — مش هنخمّن | ?-3xl? · ملخص الإقفال |
+
+## 🔁 تصحيح — رقم اتفحص واتغير (7)
+
+| الميزة | القيمة | المصدر / السبب |
+|---|---|---|
+| `correction_067_conversion` | معامل ٠٫٦٧ للتحويل ملغي — كان مبني على إن البرج = ١٠٠ والحقيقة ٦٤ | ملخص إقفال المحلل 2026-12-17 |
+| `correction_4hg_145_mouse` | 4HgNPxPprqU عند ١٤٥٫٨١ ث — نتفي مش خطأ، بس توقيت الموس مش معروف | ملخص إقفال المحلل 2026-12-17 |
+| `correction_green_frame_marker` | «الإطار الأخضر المخطط = تحديد وحدة» — غلط، علامة إنزال | ملخص إقفال المحلل 2026-12-17 |
+| `correction_guff_frames_seek` | فريمات guFFwZYZ-Wc عند ١٠٠/١٤٠/١٨٠/٢٢٠ — خطأ قفز، الفيديو ٦٩٫٥٦١ ث بس | ملخص إقفال المحلل 2026-12-17 |
+| `correction_white_grid_112x52` | «الشبكة البيضا = عرض الخانة ١١٢×٥٢» — الرقم صح ومعناه غلط: مش شبكة بناء | ملخص إقفال المحلل 2026-12-17 |
+| `correction_za_video_overlay` | zA_cGaxirAU عند ١٠٤ و١٢٠ ث «دايرة مدى» — غلط، ده overlay إنزال/بناء | ملخص إقفال المحلل 2026-12-17 |
+| `correction_zw9_cheat_engine` | zw9vrULTQNI «كارت مدى» — غلط، ده فيديو Cheat Engine 6.2 | ملخص إقفال المحلل 2026-12-17 |
 
 ## 🔧 مننا — إضافة (22)
 
@@ -149,4 +174,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (104 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (119 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).

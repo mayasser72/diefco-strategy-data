@@ -82,6 +82,6 @@
 
 | الملف | إيه اللي فيه |
 |---|---|
-| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **١٠٤ صف = ١١١ اسم ميزة**: ٥٢ أصلي · ١١ مش متأكدين · ١٤ من محمد · ٥ مش في إيدينا · ٢٢ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
+| `docs/origin-ledger.md` | **الأصل مقابل اللي مننا** — **١١٩ صف = ١٢٦ اسم ميزة**: ٥٣ أصلي · ١٢ مش متأكدين · ١٤ من محمد · ٧ مش في إيدينا · ٤ مش معروف · ٧ تصحيح · ٢٢ مننا · كل واحد بمصدره أو سببه · **مختوم `synced_at`/`synced_commit` بـ`scripts/stamp-ledger.py`** |
 | `docs/unit-directions-report.md` | اتجاهات الشيتات — طريقة القياس (FFT على مركز ثقل البكسل) + الاستثناءات |
 | `docs/unit-sheets-direction-count.csv` | ٢٦ شيت × ٧ أعمدة: `cols · rows · frames · frame px · دورات · اتجاهات · حكم` |
