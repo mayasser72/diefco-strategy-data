@@ -1371,3 +1371,9 @@ source/air/rus/main.swf,29341966,SWF اللعبة من البناء الروسي
 source/air/rus/application.xml,16978,application.xml من META-INF/AIR,مستخرج من APK,docs/analysis/README.md,خام · sha256=c5fe390b20940e6e9570d8663da2cb4bcab8e05bf38b63504cea8f65ca48c083
 data/air-hosts.csv,1807,الهوستات الـ٢٤ اللي في البناء الروسي,source/air/rus/main.swf,docs/analysis/README.md,خام · sha256=12d25240d3252fdccee0c3a6a6285bc267e84389d390542458c8be02f80382e1
 data/air-manifest.csv,17181,مانيفست الـ٢٥٩ مدخل في APK الروسي,source/air/rus/redwar_rus_1.0.1.apk,docs/analysis/README.md,خام · sha256=7571e7c679934dd85e17d2905d52749068e1e1e276eaac6ba7a5196d396c6d81
+docs/analysis/table-consumers.md,2772,من بيقرأ كل جدول (محلل الشجرة),شغل المشروع (محلل الشجرة),docs/analysis/table-consumers.md,متحلل · sha256=609db49105c122a211d32e598b5c677dfd8a53bdfaf55b5408ab842fd884d753
+data/table-classes.csv,5134,فئات الجداول,شغل المشروع (محلل الشجرة),docs/analysis/table-consumers.md,متحلل · sha256=b502835db941e97d9a064ab156a713953dca67da82a5d2027e425604937799af
+docs/analysis/foreign-keys.md,5226,المفاتيح الأجنبية بين الجداول,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=02b87bc9bba3e875387016b9e8a59cf8e10bbda61efd18a27aa64dac08814126
+data/foreign-keys.csv,1581,جدول المفاتيح الأجنبية,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=19ec84819bd60c5f510177a2f03208af20d0b044f029550737c1a0a99fda63a9
+docs/analysis/heroes.md,4470,الأبطال/الجنرالات,شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=fae18ed6d0a47d155cd0c58287f28b29ebc2c71de49ac47823bcb2356715ada8
+docs/analysis/pve-structure.md,6867,بنية PvE (نسخة محدّثة ٦٬٨٦٧ — تحل محل السابقة),شغل المشروع (محلل الشجرة),docs/analysis/README.md,متحلل · sha256=b893f47a6923d566c332769b0c7313601aa1443bcbfecf72e2a4a40c070db727

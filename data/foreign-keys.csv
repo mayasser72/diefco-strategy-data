@@ -1,0 +1,23 @@
+from_table,from_column,to_table,to_column,distinct_values,match_pct,note
+buildingData,costs[].re[0],buildingData,id,548,100,548 حافة تبعية على 569 ليفل · 13 نوع هدف
+armyData,requires,armyData,type,30,100,سلسلة تطور الوحدات
+heroData,id,armyData,type,42,100,الأبطال وحدات في armyData
+sArmy,type,armyData,type,127,100,الجيش الاستراتيجي
+armyGrade,type,armyData,type,3,100,النجوم لأنواع 1 · 2 · 3
+npcDefArmy,enemyId,armyData,type,44,100,وحدات قواعد PvE
+pveArmyPosition,type,armyData,type,72,100,تعديلات PvE
+pvpNpcArenaArmy,type,armyData,type,45,100,وحدات ساحة PvP
+equipmentData,type,armyData,type,6,100,فئة العدة
+equipmentData,toArmy,armyData,type,4,100,مضاد مشاة
+equipmentData,toTank,armyData,type,4,100,مضاد مدرعات
+equipmentData,toPlane,armyData,type,4,100,مضاد طيران
+equipmentData,toBuilding,buildingData,id,4,100,مضاد مباني
+npcDefArmy,npc,npcDefBase,npc (80 عمود) ,80,100,قواعد PvE
+heroSkillInfo,id,skillInfo,id,56,100,مهارات الأبطال = مهارات
+HeroBeyong,id,heroData,id,14,100,تجاوز الأبطال
+admiralBuffData,id,admiralData,id,20,100,بفات القادة
+WeaponJammerData,id,equipmentData,id,105,100,عدة التشويش
+buildingEnhance,id,buildingData,id,9,100,تعزيز المباني
+armyGrade,itemid,equipmentData,id,3,100,أدوات الترقية
+bookData,id,equipmentData,id,35,100,الكتب = عدة
+guildTech,id,techData,id,9,90,9 من 10 (واحد بـ0)
