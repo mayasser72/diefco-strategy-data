@@ -1,0 +1,1397 @@
+path,bytes,what,raw_source,analyzed_in,status
+ANALYSIS-BATCH-2026-12-16.md,106109,ملف في الريبو,شغل المشروع,—,متحلل
+ANALYSIS-BATCH-2026-12-17.md,7480,ملف في الريبو,شغل المشروع,—,متحلل
+ANALYSIS-TEMPLATE.md,7184,ملف في الريبو,شغل المشروع,—,متحلل
+INDEX.md,11847,ملف في الريبو,شغل المشروع,—,متحلل
+README.md,5538,ملف في الريبو,شغل المشروع,—,متحلل
+_index.md,3419,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/01-top-bar-ui.md,3413,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/02-buildings.md,2880,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/03-defenses-towers.md,3024,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/04-unit-cards-linking.md,2866,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/05-air-cards.md,1527,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/06-economy-resources.md,2413,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/07-map-footprints.md,1047,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/08-combat-mechanics.md,3052,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/09-movement-animation.md,1739,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/10-conflicts-evidence.md,3689,ملف في الريبو,شغل المشروع,—,متحلل
+agents-batch2-2026-12-17/README.md,2527,ملف في الريبو,شغل المشروع,—,متحلل
+animation-analysis-2026-12-16.md,16043,ملف في الريبو,شغل المشروع,—,متحلل
+art/buildings/Academy/lv1/donghua.1.png,1965,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/top.1.damaged.png,12715,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/top.1.destroyed.png,11379,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/top.1.png,13370,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/yinying.1.damaged.jpg,2817,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/yinying.1.destroyed.jpg,3487,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Academy/lv1/yinying.1.jpg,2907,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/top.1.damaged.png,26971,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/top.1.destroyed.png,23698,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/top.1.png,29514,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/yinying.1.damaged.jpg,6240,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/yinying.1.destroyed.jpg,8233,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Airfield/lv1/yinying.1.jpg,6416,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/top.1.damaged.png,11395,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/top.1.destroyed.png,11024,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/top.1.png,11492,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/yinying.1.damaged.jpg,3394,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/yinying.1.destroyed.jpg,3648,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Barracks/lv1/yinying.1.jpg,3394,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Bunker/lv1/donghua.png,12149,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Bunker/lv1/top.1.damaged.png,5982,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Bunker/lv1/top.1.destroyed.png,5638,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Bunker/lv1/top.1.png,5713,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Bunker/lv1/yinying.1.jpg,1580,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/top.1.png,17198,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/top.damaged.png,15548,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/top.destroyed.png,14147,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/yinying.1.jpg,2761,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/yinying.damaged.jpg,4570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv1/yinying.destroyed.jpg,3910,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/top.2.png,18208,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/top.damaged.png,15548,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/top.destroyed.png,14147,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/yinying.2.jpg,2761,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/yinying.damaged.jpg,4570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv2/yinying.destroyed.jpg,3910,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/top.3.png,19181,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/top.damaged.png,15548,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/top.destroyed.png,14147,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/yinying.3.jpg,3203,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/yinying.damaged.jpg,4570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv3/yinying.destroyed.jpg,3910,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/top.4.png,21899,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/top.damaged.png,15548,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/top.destroyed.png,14147,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/yinying.4.jpg,2962,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/yinying.damaged.jpg,4570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv4/yinying.destroyed.jpg,3910,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/top.5.png,21350,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/top.damaged.png,15548,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/top.destroyed.png,14147,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/yinying.5.jpg,3599,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/yinying.damaged.jpg,4570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/CommandCenter/lv5/yinying.destroyed.jpg,3910,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/donghua.1.png,996,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/top.1.damaged.png,8971,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/top.1.destroyed.png,6885,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/top.1.png,9471,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/yinying.1.damaged.jpg,2480,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/yinying.1.destroyed.jpg,2454,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GoGoBar/lv1/yinying.1.jpg,2833,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GunTurret/lv1/donghua.1.png,17933,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GunTurret/lv1/top.1.destroyed.png,1549,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GunTurret/lv1/top.1.png,1166,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/GunTurret/lv1/yinying.1.jpg,883,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/donghua.1.png,15195,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/top.1.damaged.png,15664,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/top.1.destroyed.png,11874,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/top.1.png,18302,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/yinying.1.damaged.jpg,3946,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/yinying.1.destroyed.jpg,3791,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Junkyard/lv1/yinying.1.jpg,4358,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv1/flag.png,1607,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv1/top.1.png,895,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv1/top.destroyed.png,960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv2/flag.png,1607,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv2/top.2.png,967,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv2/top.destroyed.png,960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv3/flag.png,1607,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv3/top.3.png,999,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv3/top.destroyed.png,960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv4/flag.png,1607,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv4/top.4.png,958,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv4/top.destroyed.png,960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv5/flag.png,1607,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv5/top.5.png,954,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/LightMine/lv5/top.destroyed.png,960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/donghua.1.png,29994,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/top.1.damaged.png,4709,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/top.1.destroyed.png,3872,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/top.1.png,5449,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/yinying.1.damaged.jpg,1718,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/yinying.1.destroyed.jpg,1658,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalFactory/lv1/yinying.1.jpg,1476,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/donghua.1.png,28354,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/top.1.damaged.png,5415,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/top.1.destroyed.png,5264,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/yinying.1.damaged.jpg,1977,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/yinying.1.destroyed.jpg,1986,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MetalStorage/lv1/yinying.1.jpg,1812,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/top.damaged.png,8068,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/top.destroyed.png,6821,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/top.png,8905,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/yinying.damaged.jpg,2649,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/yinying.destroyed.jpg,2454,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MineFactory/lv1/yinying.jpg,2492,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/donghua.1.png,16586,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/top.1.damaged.png,1810,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/top.1.destroyed.png,1367,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/top.1.png,1193,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/yinying.1.damaged.jpg,4458,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/yinying.1.destroyed.jpg,4216,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/MortarTower/lv1/yinying.1.jpg,816,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/donghua.1.png,40029,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/top.1.damaged.png,4936,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/top.1.destroyed.png,3932,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/yinying.1.damaged.jpg,1561,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/yinying.1.destroyed.jpg,1553,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilPump/lv1/yinying.1.jpg,1552,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/donghua.1.png,30639,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/top.1.damaged.png,7143,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/top.1.destroyed.png,7276,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/top.1.png,3561,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/yinying.1.damaged.jpg,2214,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/OilStorage/lv1/yinying.1.destroyed.jpg,2011,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/donghua.1.png,12123,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/top.1.damaged.png,10302,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/top.1.destroyed.png,8304,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/top.1.png,11779,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/yinying.1.damaged.jpg,2725,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/yinying.1.destroyed.jpg,2826,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/PowerPlant/lv1/yinying.1.jpg,2701,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/top.1.damaged.png,2105,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/top.1.destroyed.png,1587,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/top.1.png,2257,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/yinying.1.damaged.jpg,926,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/yinying.1.destroyed.jpg,789,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/RadioTower/lv1/yinying.1.jpg,986,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/donghua.1.png,32570,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/top.1.damaged.png,7592,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/top.1.destroyed.png,7193,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/top.1.png,11630,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/yinying.1.damaged.jpg,2295,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/yinying.1.destroyed.jpg,2701,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/TechCenter/lv1/yinying.1.jpg,2155,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/top.1.damaged.png,1906,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/top.1.destroyed.png,1782,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/top.1.png,2102,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/yinying.1.damaged.jpg,732,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/yinying.1.destroyed.jpg,765,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv1/yinying.1.jpg,753,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/top.2.damaged.png,1783,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/top.2.destroyed.png,1960,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/top.2.png,1876,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/yinying.2.damaged.jpg,732,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/yinying.2.destroyed.jpg,750,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv2/yinying.2.jpg,753,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/top.3.damaged.png,1857,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/top.3.destroyed.png,1844,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/top.3.png,2061,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/yinying.3.damaged.jpg,793,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/yinying.3.destroyed.jpg,753,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/Wall/lv3/yinying.3.jpg,769,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/donghua.1.png,103082,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/top.1.damaged.png,14479,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/top.1.destroyed.png,12255,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/top.1.png,8530,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/yinying.1.damaged.jpg,3850,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/yinying.1.destroyed.jpg,3347,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarFactory/lv1/yinying.1.jpg,3669,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/top.1.damaged.png,12851,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/top.1.destroyed.png,9043,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/top.1.png,11814,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/yinying.1.damaged.jpg,2764,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/yinying.1.destroyed.jpg,3136,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/WarRoom/lv1/yinying.1.jpg,2158,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/doo/lv1/cars.png,7763,سبرايت مبنى أصلي,CDN res/20120522/buildings/,INDEX.md,خام
+art/buildings/towers/tower_base_aa.png,386629,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/buildings/towers/tower_base_ground.png,392533,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/buildings/towers/tower_base_ground_concrete.png,303909,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/buildings/towers/tower_base_ground_render.png,61276,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/buildings/towers/tower_head_aa.png,423677,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/buildings/towers/tower_head_ground.png,406362,فن برج مركّب (قاعدة/رأس),بيلد المشروع — المصدر الأصلي مش مثبت,INDEX.md (أبراج الدفاع),خام
+art/ui/card.png,5540,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/card_frame_2012.png,89432,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/gold.png,1770,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/gold_plate_2012.png,6500,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/honor.png,1607,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/metal.png,2062,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/oil.png,1952,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/petroleum.png,4230,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r1-bolt.png,1793,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r1-envelope.png,1914,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r1-trophy.png,1852,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r2-plane.png,1904,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r2-star.png,1919,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/res-r2-tank.png,1833,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/star_dark_2012.png,1263,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/star_lit_2012.png,1244,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/ui/steel_plate_2012.png,6928,أيقونة/عنصر واجهة,CDN icon/ + بيلد المشروع,docs/origin-measurements.md,متحلل
+art/units/manifest.json,4262,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/sheets/sheet_AAGun.png,60545,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Challenger.png,87226,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Cobra.png,144155,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Flamethrower.png,64763,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_HeavyGunner.png,64185,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Hercules.png,443336,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Humvee.png,59231,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Interceptor.png,52271,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Jammer.png,41239,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_LaserTank1.png,124644,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Magnet.png,106152,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Medic.v2.png,58457,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_MegaTank.png,106574,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Paladin.png,84119,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Raptor.png,62622,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Razorback.png,97881,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Rhino.png,76339,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Rifleman.png,75981,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_RocketBuggy.png,83352,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_RocketLauncher.png,80870,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Sniper.png,311700,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_SuicideBomber.png,62126,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Tanya.png,86856,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Tech.v2.png,67021,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_Thunderbolt.png,52587,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/sheets/sheet_UH60Chopper.png,94355,شيت وحدة (sprite sheet),أصول اللعبة,art/units/manifest.json,متحلل
+art/units/unit_infantry.png,64739,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_infantry_b.png,112810,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_infantry_c.png,58569,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_infantry_d.png,61006,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_infantry_e.png,102709,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_infantry_f.png,61432,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_tank.png,327695,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_tank_2.png,319139,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+art/units/unit_tank_hero.png,1325019,فن وحدة من بيلد المشروع,بيلد المشروع,INDEX.md,خام
+audio/bgm_Map.mp3,1456716,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
+audio/bgm_PVE.mp3,397608,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
+audio/bgm_PVP.mp3,591123,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
+audio/build_loop.wav,88244,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
+audio/build_ready.wav,44144,موسيقى/تراك خام,CDN + بيلد المشروع,INDEX.md,خام
+audio/sfx/attack_bullet_single.mp3,1664,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_bullet_spray.mp3,1976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_flame.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_flameend.mp3,3744,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit1.mp3,2912,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit10.mp3,2184,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit11.mp3,1976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit12.mp3,2080,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit2.mp3,2600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit3.mp3,2184,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit7.mp3,2808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit8.mp3,3016,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_hit9.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_laser_charge.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_laser_fire.mp3,4264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missile.mp3,3224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_1.mp3,6344,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_2.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_3.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_4.mp3,5096,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_5.mp3,4576,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_missilehit_6.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_mortar.mp3,1456,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle.mp3,2808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle2.mp3,2600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_rifle3.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_1.mp3,1352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_2.mp3,936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_3.mp3,1352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_4.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_shell_5.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_sniper.mp3,3328,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_sniper2.mp3,2912,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/attack_tankshell1.mp3,2704,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunker_enter.mp3,1768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunker_exit.mp3,1768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunkerdoor_close.mp3,3536,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/bunkerdoor_open.mp3,3952,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_GOGO.mp3,30290,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_1.mp3,444851,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_2.mp3,189150,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_3.mp3,629029,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/music_base_4.mp3,211770,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/scrap_unit.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/scrap_unit_short.mp3,8840,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_beep.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc1.mp3,8008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc2.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc3.mp3,3120,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc4.mp3,3536,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc5.mp3,3224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc6.mp3,3432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_cc7.mp3,14248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/tut_text.mp3,728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_click.mp3,936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_close.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone_2.mp3,2288,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_drone_move.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_error.mp3,1664,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_open.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_over.mp3,1248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_promotion_drumroll.mp3,4160,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersapproaching.mp3,31008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersapproaching.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersspotted.mp3,26829,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_attackersspotted.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_constructioncomplete.mp3,32680,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_constructioncomplete.wav.mp3,14560,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_credits.mp3,29337,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_credits.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_diamonds.mp3,40204,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_diamonds.wav.mp3,21008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_iloveyou.mp3,21813,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_iloveyou.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_missedyou1.mp3,29337,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_missedyou1.wav.mp3,12272,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughmetal.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughoil.mp3,26829,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughoil.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughroom.mp3,23067,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_notenoughroom.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdrivedisabled.mp3,31844,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdrivedisabled.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdriveenabled.mp3,32680,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_overdriveenabled.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powercritical.mp3,30173,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powercritical.wav.mp3,13520,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powerlow.mp3,25575,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_powerlow.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise1.mp3,33934,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise1.wav.mp3,17264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise2.mp3,25157,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise2.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise3.mp3,25575,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_praise3.wav.mp3,15392,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_underattack.mp3,23903,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_underattack.wav.mp3,11024,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_upgradecomplete.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_welcomeback.mp3,23903,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_voice_welcomeback.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning1.mp3,2496,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning2.mp3,4472,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_warning3.mp3,624,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker1.mp3,31271,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker2.mp3,23338,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker3.mp3,37959,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/ui_worker4.mp3,26672,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_1.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_10.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_11.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_12.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_13.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_2.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_3.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_4.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_5.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_6.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_7.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_8.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_11_9.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_1.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_10.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_2.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_3.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_4.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_5.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_6.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_7.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_8.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_12_9.wav.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_10.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_11.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_2.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_3.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_4.wav.mp3,11856,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_5.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_6.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_13_9.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_1.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_2.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_3.wav.mp3,4784,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_4.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_5.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_6.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_7.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_14_8.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_2.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_3.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_4.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_5.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_6.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_7.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_8.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_15_9.wav.mp3,5824,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_1.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_10.wav.mp3,5616,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_11.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_2.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_3.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_4.wav.mp3,12896,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_5.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_6.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_7.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_8.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_16_9.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_1.wav.mp3,19552,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_10.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_11.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_2.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_3.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_4.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_5.wav.mp3,13312,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_6.wav.mp3,14976,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_7.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_8.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_17_9.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_1.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_2.wav.mp3,14768,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_3.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_4.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_5.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_6.wav.mp3,5824,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_7.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_18_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_2.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_3.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_4.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_5.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_6.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_7.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_8.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_19_9.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_2.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_3.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_4.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_5.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_6.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_7.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_20_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_1.wav.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_10.wav.mp3,9984,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_2.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_3.wav.mp3,17472,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_4.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_5.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_6.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_8.wav.mp3,6448,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_21_9.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_1.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_2.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_3.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_4.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_5.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_6.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_7.wav.mp3,7488,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_8.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_24_9.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_1.wav.mp3,15600,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_2.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_3.wav.mp3,16224,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_4.wav.mp3,12064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_5.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_6.wav.mp3,9568,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_7.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_8.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_25_9.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_1.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_10.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_11.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_2.wav.mp3,12272,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_3.wav.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_4.wav.mp3,11648,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_5.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_6.wav.mp3,15808,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_7.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_8.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_26_9.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_1.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_10.wav.mp3,6240,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_11.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_2.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_3.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_4.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_5.wav.mp3,6656,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_6.wav.mp3,8736,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_7.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_8.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_27_9.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_1.wav.mp3,27248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_2.wav.mp3,20176,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_3.wav.mp3,21632,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_4.wav.mp3,15392,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_28_5.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_1.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_10.wav.mp3,8112,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_2.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_3.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_4.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_5.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_6.wav.mp3,10192,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_7.wav.mp3,9152,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_8.wav.mp3,6864,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_2_9.wav.mp3,8944,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_1.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_2.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_3.wav.mp3,23088,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_4.wav.mp3,14708,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_5.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_3_6.wav.mp3,13312,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_1.wav.mp3,12896,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_10.wav.mp3,8320,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_11.wav.mp3,8528,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_2.wav.mp3,12688,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_3.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_4.wav.mp3,13104,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_5.wav.mp3,7280,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_6.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_7.wav.mp3,7904,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_8.wav.mp3,9776,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_4_9.wav.mp3,4992,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_1.wav.mp3,29952,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_2.wav.mp3,19344,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_3.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_4.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_5.wav.mp3,16432,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_6.wav.mp3,24752,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_5_7.wav.mp3,16848,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_1.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_10.wav.mp3,10400,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_11.wav.mp3,10816,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_12.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_2.wav.mp3,13936,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_3.wav.mp3,14352,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_4.wav.mp3,22048,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_5.wav.mp3,14144,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_6.wav.mp3,7696,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_7.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_8.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_6_9.wav.mp3,11232,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_2.wav.mp3,23088,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_3.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_4.wav.mp3,19968,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_5.wav.mp3,11024,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_7_6.wav.mp3,17056,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_1.wav.mp3,16640,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_2.wav.mp3,17264,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_3.wav.mp3,19136,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_4.wav.mp3,21008,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_5.wav.mp3,16848,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_8_6.wav.mp3,11440,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_1.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_10.wav.mp3,4368,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_11.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_2.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_3.wav.mp3,10608,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_4.wav.mp3,9360,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_5.wav.mp3,13728,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_6.wav.mp3,7072,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_7.wav.mp3,5200,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_8.wav.mp3,6032,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_9_9.wav.mp3,5408,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_buggy.mp3,24128,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_chopper1.mp3,38064,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_chopper2.mp3,24752,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_humvee.mp3,27248,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_jet.mp3,25584,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank1.mp3,18720,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank2.mp3,25584,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+audio/sfx/units_move_tank3.mp3,24336,صوت لعبة (mp3),CDN res/20120522/sounds/*.v13.swf,INDEX.md (الصوت),خام
+blocked-screens-2026-12-16.md,17472,ملف في الريبو,شغل المشروع,—,متحلل
+blocked-web-search-2026-12-16.md,6885,ملف في الريبو,شغل المشروع,—,متحلل
+blocked20-web-2026-12-16.md,7829,ملف في الريبو,شغل المشروع,—,متحلل
+blocked28-2026-12-16.md,16379,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/_index.md,6210,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/airfield.md,5287,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/camp.md,3602,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/command-center.md,5421,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/development-center.md,4715,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/iron-production.md,5601,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/iron-works.md,1194,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/oil-production.md,5265,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/oil-refinery.md,1562,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/power-building.md,1260,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/power-plant.md,5060,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/storage-spheres.md,6012,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/storage.md,948,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/training-academy.md,3171,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/unconfirmed.md,1968,ملف في الريبو,شغل المشروع,—,متحلل
+buildings/war-factory.md,3203,ملف في الريبو,شغل المشروع,—,متحلل
+card-field-linking-2026-12-16.md,30592,ملف في الريبو,شغل المشروع,—,متحلل
+conflicts-addendum-new-videos-2026-12-16.md,4928,ملف في الريبو,شغل المشروع,—,متحلل
+conflicts-resolution-2026-12-16.md,68146,ملف في الريبو,شغل المشروع,—,متحلل
+conflicts.md,8960,ملف في الريبو,شغل المشروع,—,متحلل
+data/ConstTrapData_zh_CN.tsv,1098,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/ExplodeTrapData_zh_CN.tsv,1191,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/GveBuffData_zh_CN.tsv,237,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/HeroBeyong_zh_CN.tsv,15225,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/HeroFusion_zh_CN.tsv,8796,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/MilitarySoulBaseData_zh_CN.tsv,1159,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/MilitarySoulLevelInfoData_zh_CN.tsv,5590,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/MilitarySoulSkillData_zh_CN.tsv,27721,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/MilitarySoulSkillLevleData_zh_CN.tsv,655,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/RegionCityData_zh_CN.tsv,1304,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/WCSkillData_zh_CN.tsv,4005,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/WCStrategyData_zh_CN.tsv,10084,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/WeaponJammerData_zh_CN.tsv,19054,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/admiralBuffData_zh_CN.tsv,6761,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/admiralData_zh_CN.tsv,23163,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/admiralTrainUpgrade_zh_CN.tsv,2186,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/armyData_zh_CN.tsv,127390,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/armyGrade_zh_CN.tsv,1051,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/bookData_zh_CN.tsv,6770,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/buffData_zh_CN.tsv,807,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/buildingData_zh_CN.tsv,75051,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/buildingEnhance_zh_CN.tsv,591,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/buildingRemould_zh_CN.tsv,1042,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/building_data.json,122544,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
+data/building_levels.csv,39445,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
+data/emblemData_zh_CN.tsv,19116,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/equipmentData_zh_CN.tsv,29492,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/equipmentStrength_zh_CN.tsv,236,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/fightPoint_zh_CN.tsv,707,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/guildTech_zh_CN.tsv,10970,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/heroData_zh_CN.tsv,10327,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/heroSkillInfo_zh_CN.tsv,13651,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/mineData_zh_CN.tsv,1074,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/npcDefArmy_zh_CN.tsv,8439,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/npcDefBase_zh_CN.tsv,369653,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/npcGroupCustom_zh_CN.tsv,2890,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/officerRight_zh_CN.tsv,2342,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/propertyUpgrade_zh_CN.tsv,27311,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/pveArmyPosition_zh_CN.tsv,147925,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/pvpNpcArenaArmy_zh_CN.tsv,58453,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/sArmy_zh_CN.tsv,13690,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/skillInfo_zh_CN.tsv,29392,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv,1094,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv,1187,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv,233,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv,15221,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv,8792,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv,1155,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5586,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv,27717,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,651,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv,1300,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv,4001,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv,10080,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv,19050,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv,6757,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv,23159,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv,2182,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,127386,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv,1047,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv,6766,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv,803,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,75047,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv,587,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv,1038,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv,19112,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv,29488,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv,232,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv,703,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv,10966,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv,10323,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv,13647,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv,1070,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv,8435,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,369649,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv,2886,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv,2338,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv,27307,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,147921,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58449,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv,13686,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv,29388,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_techData_zh_CN.tsv,134069,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv,20892,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv,3523,نفس الجدول محوّل UTF-8,مفكوك من client.swf,docs/analysis/tables-schema.md,متحلل
+data/swf-tables/RedWar_ConstTrapData_zh_CN.tsv,921,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_ExplodeTrapData_zh_CN.tsv,984,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_GveBuffData_zh_CN.tsv,200,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_HeroBeyong_zh_CN.tsv,15101,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_HeroFusion_zh_CN.tsv,8104,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_MilitarySoulBaseData_zh_CN.tsv,1018,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5523,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_MilitarySoulSkillData_zh_CN.tsv,23852,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,647,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_RegionCityData_zh_CN.tsv,1153,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_WCSkillData_zh_CN.tsv,3878,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_WCStrategyData_zh_CN.tsv,9936,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_WeaponJammerData_zh_CN.tsv,17165,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_admiralBuffData_zh_CN.tsv,5355,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_admiralData_zh_CN.tsv,19384,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_admiralTrainUpgrade_zh_CN.tsv,2149,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_armyData_zh_CN.tsv,126006,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_armyGrade_zh_CN.tsv,974,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_bookData_zh_CN.tsv,5929,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_buffData_zh_CN.tsv,698,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_buildingData_zh_CN.tsv,74531,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_buildingEnhance_zh_CN.tsv,556,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_buildingRemould_zh_CN.tsv,911,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_emblemData_zh_CN.tsv,17002,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_equipmentData_zh_CN.tsv,28350,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_equipmentStrength_zh_CN.tsv,208,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_fightPoint_zh_CN.tsv,566,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_guildTech_zh_CN.tsv,10900,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_heroData_zh_CN.tsv,9937,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_heroSkillInfo_zh_CN.tsv,12055,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_mineData_zh_CN.tsv,898,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_npcDefArmy_zh_CN.tsv,8419,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_npcDefBase_zh_CN.tsv,369463,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_npcGroupCustom_zh_CN.tsv,2699,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_officerRight_zh_CN.tsv,1793,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_propertyUpgrade_zh_CN.tsv,26800,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_pveArmyPosition_zh_CN.tsv,147791,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58319,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_sArmy_zh_CN.tsv,12944,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_skillInfo_zh_CN.tsv,25502,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_techData_zh_CN.tsv,116148,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_weaponComponentData_zh_CN.tsv,19620,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/swf-tables/RedWar_weaponComponentGroup_zh_CN.tsv,3007,جدول مفكوك من الـSWF (ترميز أصلي),DefineBinaryData ids 5168–5212 داخل client.swf,docs/analysis/tables-schema.md · docs/diff-vs-swf.md,متفكك
+data/techData_zh_CN.tsv,134073,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/units.csv,91655,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
+data/units_levels.csv,105525,جدول مشتق (csv/json),مستخرج من جداول الأصل,docs/column-mapping.md · docs/diff-vs-swf.md,مربوط
+data/weaponComponentData_zh_CN.tsv,20896,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+data/weaponComponentGroup_zh_CN.tsv,3527,جدول لعبة خام (GBK · tabs),CDN res/20120522 · استخراج الـSWF,docs/analysis/tables-schema.md,متحلل
+defense-identity-scan-2026-12-16.md,9451,ملف في الريبو,شغل المشروع,—,متحلل
+defenses-dual-review-2026-12-17.md,6246,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/_index.md,7694,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/cn-defense-buildings.md,3134,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/concrete-beams-barriers.md,6153,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/cube-walls.md,6671,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/garrison.md,5918,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/glowing-platform.md,6363,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/mg-bunker.md,3496,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/mine-factory-card.md,4656,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/mine-factory.md,4821,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/patriot-missile.md,4057,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/radar-tower.md,6572,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/rajamat-tower.md,7763,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/rocket-launcher-platform.md,5485,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/round-tower.md,4648,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/shelter-card.md,5241,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/twin-cannon-tower.md,7210,ملف في الريبو,شغل المشروع,—,متحلل
+defenses/wall-sandbags.md,3320,ملف في الريبو,شغل المشروع,—,متحلل
+deploy-linking-2-2026-12-16.md,19392,ملف في الريبو,شغل المشروع,—,متحلل
+deploy-linking-2026-12-16.md,12331,ملف في الريبو,شغل المشروع,—,متحلل
+design/diefco-plan.pdf,1677237,ملف في الريبو,شغل المشروع,—,متحلل
+design/plan-source.html,114292,ملف في الريبو,شغل المشروع,—,متحلل
+docs/README.md,1850,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/analysis/README.md,3598,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/building-deps.txt,5344,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/classes-tree.txt,119887,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/game-tree.md,22978,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/resource-list.txt,6956,تحليل كود اللعبة,client.swf,—,متحلل
+docs/analysis/tables-schema.md,16070,تحليل كود اللعبة,client.swf,—,متحلل
+docs/building-deps.txt,5344,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/classes-tree.txt,119887,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/column-mapping.md,3841,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/defenses-sources.md,2105,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/diff-vs-swf.md,7824,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/frames/fb2012_air_units_QMEvVDQvKE8_136s.png,455243,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb2012_ground_units_QMEvVDQvKE8_132s.png,584034,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_academy_card_y2ffMGLzff4_44s_4x.png,670399,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_academy_y2ffMGLzff4_15s.png,1021464,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_building_panel_BEfAW5FUmoY_110s.png,469504,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_defense_cards_KUdxNTXJ34w_290s_2x.png,165171,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_factory_card_2ipgS69ms18_85s.png,263035,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_hud_top_pO1WKBHbIBk_22s_2x.png,278449,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/frames/fb_mega_card_2ipgS69ms18_2x.png,682838,فريم مرجعي من فيديو,فيديوهات اللعبة الأصلية,docs/origin-measurements.md,متحلل
+docs/origin-measurements.json,6371,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/origin-measurements.md,4599,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/server-resource-list.txt,3231,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/server-tables.md,15283,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/spare-rows.md,1358,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/swf-report.md,23107,توثيق/تحليل,شغل المشروع,—,متحلل
+docs/tables-schema.md,16070,توثيق/تحليل,شغل المشروع,—,متحلل
+dual-review-instinct-2026-12-16.md,18346,ملف في الريبو,شغل المشروع,—,متحلل
+dual-review-repo-texts-2026-12-16.md,33989,ملف في الريبو,شغل المشروع,—,متحلل
+economy/_index.md,4824,ملف في الريبو,شغل المشروع,—,متحلل
+economy/capacities.md,5695,ملف في الريبو,شغل المشروع,—,متحلل
+economy/costs-and-times.md,7067,ملف في الريبو,شغل المشروع,—,متحلل
+economy/energy.md,3664,ملف في الريبو,شغل المشروع,—,متحلل
+economy/gold-dirhams-shop.md,6893,ملف في الريبو,شغل المشروع,—,متحلل
+economy/iron.md,7187,ملف في الريبو,شغل المشروع,—,متحلل
+economy/loot.md,4001,ملف في الريبو,شغل المشروع,—,متحلل
+economy/oil.md,5621,ملف في الريبو,شغل المشروع,—,متحلل
+economy/protection.md,4980,ملف في الريبو,شغل المشروع,—,متحلل
+economy/resources.md,2044,ملف في الريبو,شغل المشروع,—,متحلل
+economy/speedup.md,3681,ملف في الريبو,شغل المشروع,—,متحلل
+ground-names-2026-12-17.md,6250,ملف في الريبو,شغل المشروع,—,متحلل
+icon-measurements-2026-12-16.md,27239,ملف في الريبو,شغل المشروع,—,متحلل
+implementation-readiness-2026-12-16.md,34552,ملف في الريبو,شغل المشروع,—,متحلل
+map/_index.md,3563,ملف في الريبو,شغل المشروع,—,متحلل
+map/base-boundary-expansion.md,3687,ملف في الريبو,شغل المشروع,—,متحلل
+map/building-footprints.md,3537,ملف في الريبو,شغل المشروع,—,متحلل
+map/camera-map.md,2820,ملف في الريبو,شغل المشروع,—,متحلل
+map/decorations-trees.md,2559,ملف في الريبو,شغل المشروع,—,متحلل
+map/iso-grid-tiles.md,4088,ملف في الريبو,شغل المشروع,—,متحلل
+map/roads-paths.md,2353,ملف في الريبو,شغل المشروع,—,متحلل
+map/terrain-ground.md,5026,ملف في الريبو,شغل المشروع,—,متحلل
+map/terrain.md,1014,ملف في الريبو,شغل المشروع,—,متحلل
+map/water.md,1897,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/_index-2026-12-16.md,7565,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/_index.md,874,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/anti-cheat-server-authority.md,5482,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/attack-analysis.md,28514,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/client-and-hosting.md,4239,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/collection.md,1105,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/control-groups.md,4974,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/damage-health-bars.md,4275,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/defense-garrison.md,5466,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/dependency-tree.md,19435,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/deployment-orange-boundary.md,8743,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/energy-constraint.md,4435,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/energy.md,1011,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/exploits-to-avoid.md,10584,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/loot-rules.md,3512,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/movement-fire-rates.md,5001,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/placement.md,1270,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/protection-rules.md,5363,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/range-rules.md,4252,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/range.md,1156,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/retreat.md,1223,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/spy-satellite.md,5980,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/spy.md,1221,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/targeting-rules.md,4075,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/targeting.md,1006,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/unit-classes.md,1759,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/upgrade-development.md,8367,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/upgrade.md,1180,ملف في الريبو,شغل المشروع,—,متحلل
+mechanics/victory-defeat.md,5671,ملف في الريبو,شغل المشروع,—,متحلل
+media/diagrams/upgrade-tree.dot,4176,ملف في الريبو,شغل المشروع,—,متحلل
+media/diagrams/upgrade-tree.png,460266,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/FRAMES-INDEX.md,1272833,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/academy-2012-names_QMEvVDQvKE8_107s_zoom.png,343058,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/academy-2012-panel_QMEvVDQvKE8_107s_zoom.png,1223746,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/academy-2012_QMEvVDQvKE8_107s.jpg,102247,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/base-full.png,525665,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/base-snowy_J6zHRw5y1lM_110s.jpg,63932,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/base-view_2ipgS69ms18_020s.jpg,291354,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/battle-field.png,279328,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp-name_15s_zoom.png,580274,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp-name_18s_zoom.png,653294,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp-name_21s_zoom.png,570368,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp-panel-name_lawaa-alnar_zoom.png,109439,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp-panel_S1H_wRb2pZU_016s.png,639198,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/camp.png,277995,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/card-mega-tank_2ipgS69ms18_130s_zoom.png,1107993,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/2ipgS69ms18-factory-110s-native.png,885095,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/2ipgS69ms18-mega-card-single-2x.png,682838,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/2ipgS69ms18-mega-card-stacked30-2x.png,734722,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/QMEvVDQvKE8-air-133s-native.png,300764,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/QMEvVDQvKE8-units-115s-native.png,336442,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/S1H_wRb2pZU-panel-20s-native.png,277829,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/T2LDFcnZ5-Y-factory-573s-native.png,344085,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/cards/report.md,4544,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/command-center.png,934346,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/dev-center-panel_2ipgS69ms18_130s.jpg,255071,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/development-center-2012-names_zoom.png,237588,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/development-center-2012-panel_zoom.png,1060927,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/development-center-2012_QMEvVDQvKE8_110s.jpg,107353,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/factory-panel-2_2ipgS69ms18_095s.jpg,257598,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_air_bomber_MlUP_143s.jpg,312382,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_air_bomber_zoom5_MlUP_143s.jpg,158671,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_air_bomber_zoom_MlUP_143s.jpg,111315,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_air_hover_6Noa_176s.jpg,242337,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_air_hover_zoom_6Noa_176s.jpg,76757,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_attack-base2_guFFwZYZ-Wc_049s.jpg,195635,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_attack-base_guFFwZYZ-Wc_024s.jpg,194038,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_base-view2_MlUPZrKSN9E_170s.jpg,235003,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_base-view3_MlUPZrKSN9E_205s.jpg,219801,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_base-view_MlUPZrKSN9E_060s.jpg,197737,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_def_card_brj-alrashashat_zw9vrULTQNI_117s.jpg,246495,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_def_card_stars7x_zw9vrULTQNI_117s.png,32543,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_def_card_title10x_zw9vrULTQNI_117s.png,21927,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_def_card_zoom_zw9vrULTQNI_117s.jpg,94644,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_grid_4HgNPxPprqU_182-206s.jpg,357795,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_grid_zoom_4HgNPxPprqU_182-206s.jpg,317398,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_measure_guFFwZYZ-Wc_021s_grid.png,1186775,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_names_2ipg_warfactory_110s.png,1517592,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_names_yq_card_672s.png,123740,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_names_yq_labels_672s.png,354986,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_unit_mega_2ipg_110s_stars8.png,25186,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/gp_unit_mega_2ipg_110s_stats.png,146693,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/index.md,8387,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/iron-works.png,804756,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/oil-refinery.png,785540,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/panel-3_2ipgS69ms18_150s.jpg,256256,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/power-plant.png,881940,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/resource-card/INDEX.md,4751,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/unit-cards-closeup.png,639198,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/unit-cards-row1.png,217633,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/unit-cards-row2.png,187114,ملف في الريبو,شغل المشروع,—,متحلل
+media/frames/unit-cards-row3.png,119440,ملف في الريبو,شغل المشروع,—,متحلل
+media/screenshots/base-and-tutorial_076023ed.jpg,41899,ملف في الريبو,شغل المشروع,—,متحلل
+media/screenshots/battle-field_88a19961.jpg,35555,ملف في الريبو,شغل المشروع,—,متحلل
+media/screenshots/cn-redalertwar-vehicle-cards_6647734.jpg,36522,ملف في الريبو,شغل المشروع,—,متحلل
+media/screenshots/index.md,1636,ملف في الريبو,شغل المشروع,—,متحلل
+media/screenshots/resources-guide_nidaharb7.jpg,53760,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/INDEX.md,5971,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/academy-2012-arabic-names-with-portraits.png,1223746,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/academy-2012-row3-locked.png,249018,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/card-icons-14-strips.png,1940152,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/cmp_zahafat_vs_mg.png,849630,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/infantry-portraits-9.png,2880511,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_antiair_07073_2012.jpg,12245,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_antiair_juxia_20120629.jpg,12245,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_antiair_manmankan_20130307.jpg,23890,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_blackhawk_manmankan_20130307.jpg,23240,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_grizzly_juxia_20120629.jpg,12477,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_grizzly_manmankan_20130307.jpg,25269,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_artillery_juxia_20120629.jpg,11927,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_engineer_juxia_20120629.jpg,11922,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_flamer_juxia_20120629.jpg,12239,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_flamer_zoom6x.png,34964,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_medic_juxia_20120629.jpg,10193,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_mg_juxia_20120629.jpg,11862,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_rifleman_07073_20120927.jpg,11492,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_rifleman_juxia_20120629.jpg,11492,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_rifleman_manmankan_20130307.jpg,23339,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_terrorist_juxia_20120629.jpg,12019,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_inf_terrorist_zoom6x.png,32796,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_intruder_manmankan_20130307.jpg,24446,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_killer_manmankan_20130307.jpg,25058,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_lighttrack_juxia_20120629.jpg,12459,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_lighttrack_manmankan_20130307.jpg,24938,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_nighthawk_07073_20120928.jpg,11934,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_nighthawk_manmankan_20130307.jpg,19528,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_rhino_juxia_20120629.jpg,11439,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_rhino_manmankan_20130307.jpg,25203,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_robot_juxia_20120629.jpg,11542,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_rocketjeep_juxia_20120629.jpg,11621,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_sniper_3x.png,558414,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_sniper_juxia_20120705.jpg,16548,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_tianqi_4x.png,934988,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_tianqi_manmankan_20130307.jpg,25644,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_tiger_07073_20121128.jpg,21778,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_tiger_manmankan_20130307.jpg,18600,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_v3_juxia_20120629.jpg,12242,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_v3_manmankan_20130307.jpg,25107,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_8star_wzhi_manmankan_20130307.jpg,27230,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_9star_table_07073_20131022.jpg,241782,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_cards_air_and_killer_4x.png,3562828,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_cards_antiair_intruder_4x.png,1586999,ملف في الريبو,شغل المشروع,—,متحلل
+media/sources/src_cards_tiger_nighthawk_07073.jpg,2329155,ملف في الريبو,شغل المشروع,—,متحلل
+media/video-links.md,6401,ملف في الريبو,شغل المشروع,—,متحلل
+new-videos-analysis-2026-12-16.md,7857,ملف في الريبو,شغل المشروع,—,متحلل
+procedures/youtube-panel-extraction.md,4397,ملف في الريبو,شغل المشروع,—,متحلل
+readiness-recount-2026-12-16.md,28393,ملف في الريبو,شغل المشروع,—,متحلل
+readiness-recount2-2026-12-16.md,10140,ملف في الريبو,شغل المشروع,—,متحلل
+research/Defense-AR.md,3061,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/Evidence-AR.md,4465,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/Infantry-AR.md,2745,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/Open-source.md,3494,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/README.md,1553,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/Research-Index-AR.md,9393,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/Study-AR.md,25648,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/chinese-original/README.md,12518,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/chinese-original/units-roster-and-stats.md,5595,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/defence/README.md,726,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/defence/defence-source.json,28325,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/defence/defence-towers-ar.md,6657,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/buildings-design.json,9904,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/buildings-design.md,10049,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/economy.md,7999,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/README.md,2506,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/defenses.md,798,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/economy.md,638,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/merge-checklist.md,1080,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/names-ar.md,724,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/schema.json,1280,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/units-ground.md,616,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/version-decisions.md,2243,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/intake/waves.md,651,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/waves-design.json,2576,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/design/waves-design.md,3256,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/document/README.md,1074,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/document/diefco-plan-v5.pdf,2507921,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/document/diefco-plan-v7.pdf,2566834,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/economy/README.md,790,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/economy/economy-source.json,52542,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/economy/economy-table-ar.md,19825,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/INDEX.md,16592,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/README.md,11395,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/air-defense-buildings.md,4905,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/air-shadow.md,7798,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/air-units.md,11929,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/aircraft.md,3002,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/attack-2012-video.md,5362,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/audio-catalog.md,2067,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/buildings.md,4833,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/card-icons.md,9838,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/cards.md,2111,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/combat-economy.md,6044,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/conflicts.md,13500,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/coverage.md,14222,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/damage-multipliers.md,4678,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/defenses-towers.md,10773,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/defenses.json,2053,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/destruction.md,1816,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/enemies-and-waves.md,9662,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/infantry-table-2012.md,3039,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/map.md,7367,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/muse-claims-check.md,5035,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/names-ar.md,10746,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/names-glossary.md,18886,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/playstyles.md,3270,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/ranges-observed.md,5912,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/spec-intake-systems.json,19190,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/spec-intake.json,13126,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/systems-graph.json,17102,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/systems-graph.md,21625,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/terrain-and-walls.md,3171,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/ui-and-menus.md,11705,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/ui-check-muse.md,5187,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/units-8star.json,14761,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/units-star-curves.md,28172,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/units-stats-cn.md,4555,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/unknowns.md,8066,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/upgrade-tree.json,14928,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/upgrade-tree.md,12191,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/video-model-guFFwZYZ-Wc.md,5177,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/waves-behavior.md,4996,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/waves.json,6093,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/gameplay/worklist.md,3926,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/multilingual-search.md,9017,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/names/README.md,573,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/names/names-glossary.json,25703,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/names/names-glossary.md,8373,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/README.md,9420,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/donghua.1.png,1965,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/top.1.damaged.png,12715,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/top.1.destroyed.png,11379,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/top.1.png,13370,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/yinying.1.damaged.jpg,2817,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/yinying.1.destroyed.jpg,3487,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Academy/lv1/yinying.1.jpg,2907,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/top.1.damaged.png,26971,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/top.1.destroyed.png,23698,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/top.1.png,29514,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/yinying.1.damaged.jpg,6240,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/yinying.1.destroyed.jpg,8233,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Airfield/lv1/yinying.1.jpg,6416,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/top.1.damaged.png,11395,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/top.1.destroyed.png,11024,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/top.1.png,11492,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/yinying.1.damaged.jpg,3394,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/yinying.1.destroyed.jpg,3648,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Barracks/lv1/yinying.1.jpg,3394,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Bunker/lv1/donghua.png,12149,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Bunker/lv1/top.1.damaged.png,5982,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Bunker/lv1/top.1.destroyed.png,5638,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Bunker/lv1/top.1.png,5713,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Bunker/lv1/yinying.1.jpg,1580,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/top.1.png,17198,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/top.damaged.png,15548,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/top.destroyed.png,14147,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/yinying.1.jpg,2761,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/yinying.damaged.jpg,4570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv1/yinying.destroyed.jpg,3910,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/top.2.png,18208,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/top.damaged.png,15548,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/top.destroyed.png,14147,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/yinying.2.jpg,2761,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/yinying.damaged.jpg,4570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv2/yinying.destroyed.jpg,3910,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/top.3.png,19181,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/top.damaged.png,15548,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/top.destroyed.png,14147,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/yinying.3.jpg,3203,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/yinying.damaged.jpg,4570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv3/yinying.destroyed.jpg,3910,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/top.4.png,21899,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/top.damaged.png,15548,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/top.destroyed.png,14147,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/yinying.4.jpg,2962,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/yinying.damaged.jpg,4570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv4/yinying.destroyed.jpg,3910,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/top.5.png,21350,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/top.damaged.png,15548,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/top.destroyed.png,14147,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/yinying.5.jpg,3599,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/yinying.damaged.jpg,4570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/CommandCenter/lv5/yinying.destroyed.jpg,3910,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/donghua.1.png,996,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/top.1.damaged.png,8971,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/top.1.destroyed.png,6885,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/top.1.png,9471,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/yinying.1.damaged.jpg,2480,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/yinying.1.destroyed.jpg,2454,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GoGoBar/lv1/yinying.1.jpg,2833,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GunTurret/lv1/donghua.1.png,17933,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GunTurret/lv1/top.1.destroyed.png,1549,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GunTurret/lv1/top.1.png,1166,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/GunTurret/lv1/yinying.1.jpg,883,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/donghua.1.png,15195,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/top.1.damaged.png,15664,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/top.1.destroyed.png,11874,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/top.1.png,18302,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/yinying.1.damaged.jpg,3946,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/yinying.1.destroyed.jpg,3791,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Junkyard/lv1/yinying.1.jpg,4358,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv1/flag.png,1607,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv1/top.1.png,895,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv1/top.destroyed.png,960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv2/flag.png,1607,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv2/top.2.png,967,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv2/top.destroyed.png,960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv3/flag.png,1607,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv3/top.3.png,999,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv3/top.destroyed.png,960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv4/flag.png,1607,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv4/top.4.png,958,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv4/top.destroyed.png,960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv5/flag.png,1607,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv5/top.5.png,954,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/LightMine/lv5/top.destroyed.png,960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/donghua.1.png,29994,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/top.1.damaged.png,4709,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/top.1.destroyed.png,3872,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/top.1.png,5449,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/yinying.1.damaged.jpg,1718,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/yinying.1.destroyed.jpg,1658,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalFactory/lv1/yinying.1.jpg,1476,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/donghua.1.png,28354,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/top.1.damaged.png,5415,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/top.1.destroyed.png,5264,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/yinying.1.damaged.jpg,1977,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/yinying.1.destroyed.jpg,1986,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MetalStorage/lv1/yinying.1.jpg,1812,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/top.damaged.png,8068,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/top.destroyed.png,6821,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/top.png,8905,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/yinying.damaged.jpg,2649,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/yinying.destroyed.jpg,2454,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MineFactory/lv1/yinying.jpg,2492,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/donghua.1.png,16586,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/top.1.damaged.png,1810,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/top.1.destroyed.png,1367,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/top.1.png,1193,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/yinying.1.damaged.jpg,4458,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/yinying.1.destroyed.jpg,4216,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/MortarTower/lv1/yinying.1.jpg,816,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/donghua.1.png,40029,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/top.1.damaged.png,4936,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/top.1.destroyed.png,3932,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/yinying.1.damaged.jpg,1561,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/yinying.1.destroyed.jpg,1553,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilPump/lv1/yinying.1.jpg,1552,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/donghua.1.png,30639,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/top.1.damaged.png,7143,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/top.1.destroyed.png,7276,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/top.1.png,3561,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/yinying.1.damaged.jpg,2214,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/OilStorage/lv1/yinying.1.destroyed.jpg,2011,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/donghua.1.png,12123,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/top.1.damaged.png,10302,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/top.1.destroyed.png,8304,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/top.1.png,11779,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/yinying.1.damaged.jpg,2725,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/yinying.1.destroyed.jpg,2826,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/PowerPlant/lv1/yinying.1.jpg,2701,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/top.1.damaged.png,2105,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/top.1.destroyed.png,1587,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/top.1.png,2257,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/yinying.1.damaged.jpg,926,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/yinying.1.destroyed.jpg,789,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/RadioTower/lv1/yinying.1.jpg,986,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/donghua.1.png,32570,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/top.1.damaged.png,7592,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/top.1.destroyed.png,7193,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/top.1.png,11630,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/yinying.1.damaged.jpg,2295,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/yinying.1.destroyed.jpg,2701,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/TechCenter/lv1/yinying.1.jpg,2155,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/top.1.damaged.png,1906,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/top.1.destroyed.png,1782,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/top.1.png,2102,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/yinying.1.damaged.jpg,732,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/yinying.1.destroyed.jpg,765,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv1/yinying.1.jpg,753,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/top.2.damaged.png,1783,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/top.2.destroyed.png,1960,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/top.2.png,1876,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/yinying.2.damaged.jpg,732,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/yinying.2.destroyed.jpg,750,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv2/yinying.2.jpg,753,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/top.3.damaged.png,1857,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/top.3.destroyed.png,1844,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/top.3.png,2061,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/yinying.3.damaged.jpg,793,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/yinying.3.destroyed.jpg,753,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/Wall/lv3/yinying.3.jpg,769,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/donghua.1.png,103082,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/top.1.damaged.png,14479,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/top.1.destroyed.png,12255,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/top.1.png,8530,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/yinying.1.damaged.jpg,3850,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/yinying.1.destroyed.jpg,3347,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarFactory/lv1/yinying.1.jpg,3669,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/top.1.damaged.png,12851,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/top.1.destroyed.png,9043,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/top.1.png,11814,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/yinying.1.damaged.jpg,2764,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/yinying.1.destroyed.jpg,3136,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/WarRoom/lv1/yinying.1.jpg,2158,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/buildings/doo/lv1/cars.png,7763,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/ConstTrapData_zh_CN.tsv,1098,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/ExplodeTrapData_zh_CN.tsv,1191,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/GveBuffData_zh_CN.tsv,237,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/HeroBeyong_zh_CN.tsv,15225,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/HeroFusion_zh_CN.tsv,8796,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/MilitarySoulBaseData_zh_CN.tsv,1159,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/MilitarySoulLevelInfoData_zh_CN.tsv,5590,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/MilitarySoulSkillData_zh_CN.tsv,27721,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/MilitarySoulSkillLevleData_zh_CN.tsv,655,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/RegionCityData_zh_CN.tsv,1304,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/WCSkillData_zh_CN.tsv,4005,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/WCStrategyData_zh_CN.tsv,10084,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/WeaponJammerData_zh_CN.tsv,19054,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/admiralBuffData_zh_CN.tsv,6761,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/admiralData_zh_CN.tsv,23163,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/admiralTrainUpgrade_zh_CN.tsv,2186,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/armyData_zh_CN.tsv,127390,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/armyGrade_zh_CN.tsv,1051,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/bookData_zh_CN.tsv,6770,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/buffData_zh_CN.tsv,807,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/buildingData_zh_CN.tsv,75051,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/buildingEnhance_zh_CN.tsv,591,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/buildingRemould_zh_CN.tsv,1042,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/building_data.json,122544,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/building_levels.csv,39445,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/emblemData_zh_CN.tsv,19116,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/equipmentData_zh_CN.tsv,29492,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/equipmentStrength_zh_CN.tsv,236,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/fightPoint_zh_CN.tsv,707,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/guildTech_zh_CN.tsv,10970,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/heroData_zh_CN.tsv,10327,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/heroSkillInfo_zh_CN.tsv,13651,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/mineData_zh_CN.tsv,1074,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/npcDefArmy_zh_CN.tsv,8439,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/npcDefBase_zh_CN.tsv,369653,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/npcGroupCustom_zh_CN.tsv,2890,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/officerRight_zh_CN.tsv,2342,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/propertyUpgrade_zh_CN.tsv,27311,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/pveArmyPosition_zh_CN.tsv,147925,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/pvpNpcArenaArmy_zh_CN.tsv,58453,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/sArmy_zh_CN.tsv,13690,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/skillInfo_zh_CN.tsv,29392,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/techData_zh_CN.tsv,134073,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/units.csv,91655,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/units_levels.csv,105525,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/weaponComponentData_zh_CN.tsv,20896,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/data/weaponComponentGroup_zh_CN.tsv,3527,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb2012_air_units_QMEvVDQvKE8_136s.png,455243,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb2012_ground_units_QMEvVDQvKE8_132s.png,584034,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_academy_card_y2ffMGLzff4_44s_4x.png,670399,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_academy_y2ffMGLzff4_15s.png,1021464,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_building_panel_BEfAW5FUmoY_110s.png,469504,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_defense_cards_KUdxNTXJ34w_290s_2x.png,165171,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_factory_card_2ipgS69ms18_85s.png,263035,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_hud_top_pO1WKBHbIBk_22s_2x.png,278449,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/frames/fb_mega_card_2ipgS69ms18_2x.png,682838,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/origin-measurements.json,6371,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/origin/origin-measurements.md,4599,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/original-files-search.md,7130,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/progression/README.md,735,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/progression/star-curve-2013.json,1438,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/references.json,13111,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/server-files/server-files-analysis-2026-12-17.md,3102,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/server-files/server-inventory-2026-12-17.md,5150,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/server-files/similar-servers-2026-12-17.md,7169,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/units/README.md,667,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/units/air-units.json,34208,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/units/ground-units.json,28999,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/waves/README.md,661,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+research/waves/waves-source.json,48671,بحث/تحليل,شغل المشروع + مصادر خارجية,—,متحلل
+resource-card-analysis-2026-12-16.md,10082,ملف في الريبو,شغل المشروع,—,متحلل
+review-instinct-json-2026-12-16.md,9201,ملف في الريبو,شغل المشروع,—,متحلل
+source/client.swf,12120873,ملف اللعبة الرئيسي (CWS/zlib · SWF v11),CDN res/20120522,docs/swf-report.md · docs/analysis/game-tree.md,متحلل
+source/config.xml,38938,إعدادات التطبيق (Thor 2.1.8) + ٣٨٣ موديول أصول,CDN res/20120522/config,docs/analysis/resource-list.txt,متحلل
+source/config/BuildingRes.dat,27888,خريطة فن كل مبنى (baseurl + إزاحات top/yinying/donghua لكل مستوى),CDN res/20120522/config/BuildingRes.dat,INDEX.md,متحلل
+source/dll.xml,398598,تعريف ٣٨٥ بانل واجهة,CDN res/20120522/config,docs/analysis/game-tree.md,متحلل
+sources-index-2026-12-16.md,49033,ملف في الريبو,شغل المشروع,—,متحلل
+sources.md,21653,ملف في الريبو,شغل المشروع,—,متحلل
+spy-shop-scan-2026-12-16.md,13748,ملف في الريبو,شغل المشروع,—,متحلل
+ui-reconciliation-2026-12-16.md,34850,ملف في الريبو,شغل المشروع,—,متحلل
+ui/_index-2026-12-16.md,18859,ملف في الريبو,شغل المشروع,—,متحلل
+ui/_index.md,498,ملف في الريبو,شغل المشروع,—,متحلل
+ui/advisor-dialogs.md,9201,ملف في الريبو,شغل المشروع,—,متحلل
+ui/advisor-missions-windows.md,7647,ملف في الريبو,شغل المشروع,—,متحلل
+ui/airfield-production-panel.md,11926,ملف في الريبو,شغل المشروع,—,متحلل
+ui/attack-deploy-screen.md,13302,ملف في الريبو,شغل المشروع,—,متحلل
+ui/base-hud-screen.md,8105,ملف في الريبو,شغل المشروع,—,متحلل
+ui/base-hud.md,17172,ملف في الريبو,شغل المشروع,—,متحلل
+ui/base-view.md,1638,ملف في الريبو,شغل المشروع,—,متحلل
+ui/battle-hud-screen.md,8511,ملف في الريبو,شغل المشروع,—,متحلل
+ui/battle-report.md,1009,ملف في الريبو,شغل المشروع,—,متحلل
+ui/battle-result-window.md,9701,ملف في الريبو,شغل المشروع,—,متحلل
+ui/battle-result-windows.md,6160,ملف في الريبو,شغل المشروع,—,متحلل
+ui/build-panel-screen.md,9546,ملف في الريبو,شغل المشروع,—,متحلل
+ui/build-panel.md,12469,ملف في الريبو,شغل المشروع,—,متحلل
+ui/building-column-mission-cards.md,12225,ملف في الريبو,شغل المشروع,—,متحلل
+ui/building-interactions.md,9110,ملف في الريبو,شغل المشروع,—,متحلل
+ui/buildings-column-screen.md,5152,ملف في الريبو,شغل المشروع,—,متحلل
+ui/camp-panel.md,3823,ملف في الريبو,شغل المشروع,—,متحلل
+ui/camp-production-panel.md,8451,ملف في الريبو,شغل المشروع,—,متحلل
+ui/confirmed-names.md,9966,ملف في الريبو,شغل المشروع,—,متحلل
+ui/development-academy-panels.md,18861,ملف في الريبو,شغل المشروع,—,متحلل
+ui/development-center-screen.md,7825,ملف في الريبو,شغل المشروع,—,متحلل
+ui/development-center.md,1193,ملف في الريبو,شغل المشروع,—,متحلل
+ui/factory-production-panel.md,8531,ملف في الريبو,شغل المشروع,—,متحلل
+ui/friends-ranking-bar.md,5563,ملف في الريبو,شغل المشروع,—,متحلل
+ui/hud.md,2554,ملف في الريبو,شغل المشروع,—,متحلل
+ui/loading-screens-2012.md,9033,ملف في الريبو,شغل المشروع,—,متحلل
+ui/loading-screens.md,6339,ملف في الريبو,شغل المشروع,—,متحلل
+ui/main-buttons-friends-bar.md,17501,ملف في الريبو,شغل المشروع,—,متحلل
+ui/panel-template.md,12565,ملف في الريبو,شغل المشروع,—,متحلل
+ui/player-card-screen.md,5721,ملف في الريبو,شغل المشروع,—,متحلل
+ui/production-panels.md,21331,ملف في الريبو,شغل المشروع,—,متحلل
+ui/resource-bar-player-card.md,16545,ملف في الريبو,شغل المشروع,—,متحلل
+ui/resource-bar-screen.md,6130,ملف في الريبو,شغل المشروع,—,متحلل
+ui/shop-panel.md,11769,ملف في الريبو,شغل المشروع,—,متحلل
+ui/shop-screen.md,7790,ملف في الريبو,شغل المشروع,—,متحلل
+ui/spy-satellite-panel.md,11323,ملف في الريبو,شغل المشروع,—,متحلل
+ui/spy-satellite-screen.md,7233,ملف في الريبو,شغل المشروع,—,متحلل
+ui/teal-2012-screen.md,14332,ملف في الريبو,شغل المشروع,—,متحلل
+ui/training-academy-screen.md,5891,ملف في الريبو,شغل المشروع,—,متحلل
+ui/training-academy.md,2338,ملف في الريبو,شغل المشروع,—,متحلل
+ui/ui-spec.md,40646,ملف في الريبو,شغل المشروع,—,متحلل
+ui/unit-card.md,4266,ملف في الريبو,شغل المشروع,—,متحلل
+units/README.md,1532,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/.gitkeep,21,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/_index.md,9223,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/crawler-brigade.md,4843,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/engineer.md,5250,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/female-officer-card.md,4571,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/fire-brigade.md,4339,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/lion.md,4692,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/machine-gun-boy.md,4398,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/rifle-infantry.md,7001,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/robotic.md,5290,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/rocket-brigade.md,7817,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/shadow.md,4900,ملف في الريبو,شغل المشروع,—,متحلل
+units/individuals/sniper.md,3542,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/.gitkeep,21,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/_index.md,10088,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/apc-card.md,5184,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/armored-truck-card.md,4841,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/attack-helicopter-card.md,4573,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/challenger-card.md,3519,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/fast-jet-squadron.md,3727,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/helicopter.md,3906,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/hover-plane.md,3316,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/light-armored-car.md,4226,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/main-battle-tank.md,5933,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/mech-twin-cannon.md,3806,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/mega-tank.md,4149,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/paladin-card.md,3546,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/rhino-tank.md,4074,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/rocket-vehicle-card.md,5020,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/small-walker-defender.md,4178,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/tracked-cannon-vehicle-card.md,4825,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/twin-rotor-helicopter-card.md,4670,ملف في الريبو,شغل المشروع,—,متحلل
+units/vehicles/wheeled-cannon-vehicle-card.md,4788,ملف في الريبو,شغل المشروع,—,متحلل
+unlock-conditions-2026-12-16.md,29411,ملف في الريبو,شغل المشروع,—,متحلل
+web-videos-deep-2026-12-16.md,11181,ملف في الريبو,شغل المشروع,—,متحلل
+web-videos-search-2026-12-16.md,6901,ملف في الريبو,شغل المشروع,—,متحلل
