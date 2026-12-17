@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 54 أصلي · 12 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 31 مننا** (المجموع 132 صف).
+**العدد: 53 أصلي · 14 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 31 مننا** (المجموع 133 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -11,13 +11,13 @@
 > 🔒 **المرجع الوحيد للـledger: الملف ده.** الباني بيبعت صفوفه وأنا بضيفها. `origin-ledger.build.csv` نسخة داخلية عنده للـsync، مش مرجع. **الصفوف اللي فيها اسمين (`أ / ب`) = ميزة واحدة اتسمّت باسمين عندنا وعنده.**
 
 
-> 📊 **الرقم الرسمي: 132 صف = 139 اسم ميزة = 139 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 139 ميزة يبقى بيعدّ صح، وأي حد يقول «139 صف» يبقى غلط.
+> 📊 **الرقم الرسمي: 133 صف = 140 اسم ميزة = 140 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 140 ميزة يبقى بيعدّ صح، وأي حد يقول «140 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = b2f7d16` · `synced_at = 2026-12-17T12:44:35Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = bc119d0` · `synced_at = 2026-12-17T12:45:02Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (54)
+## ✅ أصلي — من اللعبة (53)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -53,7 +53,6 @@
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `protection_circle` | ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist &lt;= القطر÷٢ | ?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347 |
 | `protection_circle_diameter` | القطر = ١٫٦٠ × عرض مساحة اللعب — نسبة مش قيمة مطلقة | مقاس: ٤ نقاط على القوس البرتقالي MlUPZrKSN9E @100s · حل ٣ معادلات لـ٣ مجاهيل لكل k · k=0.55 (باقي +0.009) · المركز cx=195 cy=408 على فريم 885×502 |
-| `protection_circle_radius_computed` | نصف القطر = 1.6 × عرض صندوق السور ÷ 2 (مش رقم ثابت) · ٤٦٠٫٨ عند سور ٥٧٦ | النسبة ١٫٦ مقاسة (protection_circle_diameter) وبتتطبق على هندستنا · رسالة المنسّق 2026-12-17 14:44 (ملخص البناء: وضع الهجوم — مرحلة أولى) |
 | `region_city_data` | RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون) | data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢ |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `roster_unit_stats` | أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧ | مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula) |
@@ -76,7 +75,7 @@
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
-## ⚠️ أصلي بس محتاج تأكيد (12)
+## ⚠️ أصلي بس محتاج تأكيد (14)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -86,10 +85,12 @@
 | `camera_edge_scroll` | غير موثّق | no line in the client cited yet |
 | `dropzone_shape_conflict` | الكود: مستطيلات (_size×1.5 بنسب 0.25/0.125/0.5 و0.15/0.15/0.3 · hit-test على Point) مقابل إهليلج واضح في ٥ فيديوهات | ?-3xl?:~640 · **مفتوح** — النموذج المستخدم هو الإهليلج |
 | `npc_wave_data` | غير موثّق | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
+| `protection_circle_radius_computed` | نصف القطر = 1.6 × عرض صندوق السور ÷ 2 · ٤٦٠٫٨ عند سور ٥٧٦ — **الرقم مفتوح** | النسبة ١٫٦ مقاسة (protection_circle_diameter) وبتتطبق على هندستنا · رسالة المنسّق 2026-12-17 14:44 (ملخص البناء: وضع الهجوم — مرحلة أولى) · **مفتوح: ٥٧٦ (٩ خلايا) مش متسق مع ٣٦ خلية حافة — لو الصندوق 8×8 يبقى 409.6** · مستني رد البناء بالسطور |
 | `protection_circle_scaling` | هل الدايرة ثابتة أم تكبر مع مستوى القاعدة | مفتوح — محمد يجيب |
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
 | `unit_direction_count_unconfirmed` | Razorback 24, Tanya 52 | the measured signal is not clean for these two; cols used and marked unconfirmed |
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
+| `wall_bbox_width_conflict` | عرض صندوق السور ٥٧٦ (٩ خلايا) مش متسق مع ٣٦ خلية حافة · لو الصندوق 8×8 يبقى نصف القطر 409.6 مش 460.8 | تعارض مفتوح — مستني رد البناء بالسطور · بيأثر على صف protection_circle_radius_computed وcorrection_protection_radius_1400 |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 | `wave_unit_mapping` | enemyId → صف armyData · الأسماء من ملف اللغة | ١١ من ١٧ اسم إنجليزي في armyData مش مطابق لملف اللغة |
 
@@ -192,4 +193,4 @@
 ---
 
 
-**المصدر الخام:** `docs/origin-ledger.csv` (132 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
+**المصدر الخام:** `docs/origin-ledger.csv` (133 صف × ٦ أعمدة — آخرهم `synced_at` و`synced_commit`).
