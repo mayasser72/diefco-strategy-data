@@ -1,0 +1,4697 @@
+{
+ "title": "حصر وحدات نداء الحرب — نسخة 3",
+ "note": "«غير موثّق» = المصادر المتاحة ما بتغطيهاش، مش دليل على عدم وجودها. الأولوية لكلام محمد (لاعب) عند التعارض. الأعمدة المنفصلة: مساحة | مدى الهجوم | مدى الرؤية.",
+ "row_count": 173,
+ "status_counts": {
+  "موثّق — كود": 242,
+  "مصدر عام": 145,
+  "غير موثّق": 73,
+  "موثّق — داتا": 5
+ },
+ "videos": [
+  {
+   "id": "S1H_wRb2pZU",
+   "note": "0:35 معمل الجنود · 2:35 لوحة الجيش (هجوم 480/دفاع 110/تحمل 733/مدى 30/سرعة 1.5)",
+   "verified": "فريم كل 3 ثواني من 0:26 لـ 2:38"
+  },
+  {
+   "id": "0dqoeEMJF0M",
+   "note": "3:20 لوحة حاملة الغضب (HP 9600، نطاق الهجوم 7، دفاع 334/234/136)",
+   "verified": "نعم"
+  }
+ ],
+ "rows": [
+  {
+   "category": "رأس الجدول",
+   "entity": "قاعدة الجدول",
+   "field": "أساس كل الأرقام الإحصائية",
+   "value": "كل قيمة إحصائية (HP · ضرر · مدى · سرعة · تكلفة · زمن) **عند أقصى نجوم ٨★** مش المستوى الأول، إلا لو مكتوب غير كده في الصف",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json (meta.data_basis)",
+   "status": "موثّق — كود",
+   "note": "ترتيب المصادر: الكود > الداتا > المصادر العامة. «مصدر عام» = تأكيد مش مرجع."
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مصنع الدبابات",
+   "field": "مركز القيادة",
+   "value": "1",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مصنع المدمرات (مضادات الدبابات)",
+   "field": "مركز القيادة",
+   "value": "1",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مصنع المدفعية المتحركة",
+   "field": "مركز القيادة",
+   "value": "3",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مصنع الآليات الخاصة",
+   "field": "مركز القيادة",
+   "value": "5",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
+   "status": "مصدر عام",
+   "note": "نوعان: آليات تنقيب + قاذفة صواريخ [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "المطار الحربي",
+   "field": "مركز القيادة",
+   "value": "6",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
+   "status": "مصدر عام",
+   "note": "من نص قسم المباني [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مبنى سبايدر",
+   "field": "مركز القيادة",
+   "value": "10",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "تعديل الدبابات/الطائرات (مركز الخدمات اللوجستية)",
+   "field": "مركز القيادة",
+   "value": "24",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مصنع الطائرات",
+   "field": "مركز القيادة",
+   "value": "30",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
+   "status": "مصدر عام",
+   "note": "الرقم مذكور صريحًا في نص المساعدة [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "الطائرة المسيّرة",
+   "field": "مستوى المطار الحربي",
+   "value": "35",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "خانة المعادن النادرة في الواجهة",
+   "field": "مستوى اللاعب",
+   "value": "35",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/365-what-are-rare-earth-how-do-i-get-them/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "أقصى مستوى لمصفاة النفط",
+   "field": "سقف المبنى",
+   "value": "40",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1325-fuel-refinery/",
+   "status": "مصدر عام",
+   "note": "لا يتجاوز 40 حتى لو زاد مركز القيادة [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "أقصى مستوى لأوسمة الجنرالات",
+   "field": "سقف",
+   "value": "16",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "تطوير المهارات الفعّالة للجنرال",
+   "field": "مستوى الجنرال",
+   "value": "60 ثم 70",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
+   "status": "مصدر عام",
+   "note": "مستوى واحد عند 60، ومستوى إضافي عند 70 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "إنشاء تحالف",
+   "field": "مركز القيادة + ذهب",
+   "value": "2 + 200 ذهب",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/33-alliances/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "بوابة فتح",
+   "entity": "مناجم التحالف",
+   "field": "قلعة تحالف",
+   "value": "قلعة واحدة على الأقل + حد أقصى منجمين",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/33-alliances/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "المبنى/البوابة",
+   "value": "步兵营 (معسكر/ثكنة المشاة) — branch في داتا الوحدات",
+   "dependency": "—",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "٩ وحدات مشاة كلها branch = 步兵营."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "نقاط الحياة (HP)",
+   "value": "جندي البندقية (rifleman) = 518 · جندي الرشاش (machine_gunner) = 634 · المدفعي (artillery) = 432 · الجندي اللاهب (flamethrower) = 691 · المفجّر الانتحاري (terrorist) = 1152 · الطبيب (medic) = 622 · المهندس (engineer) = 691 · القناص (sniper) = 518 · الروبوت المرعب (terror_robot) = 2880",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "الضرر",
+   "value": "جندي البندقية (rifleman) = 78 · جندي الرشاش (machine_gunner) = 194 · المدفعي (artillery) = 171 · الجندي اللاهب (flamethrower) = 1266 · المفجّر الانتحاري (terrorist) = 10000 · القناص (sniper) = 214 · الروبوت المرعب (terror_robot) = 440",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "مدى الهجوم",
+   "value": "جندي البندقية (rifleman) = 288 · جندي الرشاش (machine_gunner) = 238 · المدفعي (artillery) = 265 · الجندي اللاهب (flamethrower) = 140 · المفجّر الانتحاري (terrorist) = 40 · الطبيب (medic) = 50 · المهندس (engineer) = 50 · القناص (sniper) = 400 · الروبوت المرعب (terror_robot) = 315",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "سرعة الحركة",
+   "value": "جندي البندقية (rifleman) = 1.0 · جندي الرشاش (machine_gunner) = 0.9 · المدفعي (artillery) = 0.8 · الجندي اللاهب (flamethrower) = 1.5 · المفجّر الانتحاري (terrorist) = 1.7 · الطبيب (medic) = 1.2 · المهندس (engineer) = 1.2 · القناص (sniper) = 0.6 · الروبوت المرعب (terror_robot) = 1.0",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "التكلفة",
+   "value": "جندي البندقية (rifleman) = 358 معدن + 717 نفط · جندي الرشاش (machine_gunner) = 2196 معدن + 3765 نفط · المدفعي (artillery) = 1612 معدن + 2867 نفط · الجندي اللاهب (flamethrower) = 2350 معدن + 7166 نفط · المفجّر الانتحاري (terrorist) = 17916 معدن + 28665 نفط · الطبيب (medic) = 17916 معدن + 28665 نفط · المهندس (engineer) = 17916 معدن + 28665 نفط · القناص (sniper) = 5020 معدن + 7166 نفط · الروبوت المرعب (terror_robot) = 28700 معدن + 62900 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مشاة / وحدات برية أساسية",
+   "field": "زمن التدريب",
+   "value": "جندي البندقية (rifleman) = ٠٦ ثانية · جندي الرشاش (machine_gunner) = ٥٧ ثانية · المدفعي (artillery) = ٠٤ دقائق · الجندي اللاهب (flamethrower) = ٠٤ دقائق ٤٨ ثانية · المفجّر الانتحاري (terrorist) = ١٦ دقيقة · الطبيب (medic) = ٢٠ دقيقة · المهندس (engineer) = ٠١ ساعة ٣٦ دقيقة · الروبوت المرعب (terror_robot) = ٠١ ساعة ١٢ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 1",
+   "dependency": "مصنع الدبابات",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "الدور القتالي",
+   "value": "الخط الثاني في التشكيلة، الدرع يمتص الضربات عن المؤخرة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "نقاط الحياة (HP)",
+   "value": "دبابة غريزلي (grizzly_tank) = 2736 · دبابة وحيد القرن (rhino_tank) = 3906 · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 17188 · دبابة الماموث (mammoth_tank) = 14800",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "الضرر",
+   "value": "دبابة غريزلي (grizzly_tank) = 501 · دبابة وحيد القرن (rhino_tank) = 1194 · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 4185 · دبابة الماموث (mammoth_tank) = 3782",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "مدى الهجوم",
+   "value": "دبابة غريزلي (grizzly_tank) = 339 · دبابة وحيد القرن (rhino_tank) = 351 · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 375 · دبابة الماموث (mammoth_tank) = 330",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "سرعة الحركة",
+   "value": "دبابة غريزلي (grizzly_tank) = 1.0 · دبابة وحيد القرن (rhino_tank) = 0.9 · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 0.8 · دبابة الماموث (mammoth_tank) = 0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "التكلفة",
+   "value": "دبابة غريزلي (grizzly_tank) = 12550 معدن + 20430 نفط · دبابة وحيد القرن (rhino_tank) = 25099 معدن + 40861 نفط · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 470700 معدن + 627500 نفط · دبابة الماموث (mammoth_tank) = 150000 معدن + 200000 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "دبابات القتال الرئيسية (MBT)",
+   "field": "زمن التدريب",
+   "value": "دبابة غريزلي (grizzly_tank) = ٢٢ دقيقة ٣٠ ثانية · دبابة وحيد القرن (rhino_tank) = ٤٢ دقيقة · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = ٠٢ ساعة ٤٨ دقيقة · دبابة الماموث (mammoth_tank) = ٠٥ ساعات ٠٦ دقائق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 1",
+   "dependency": "مصنع المدمرات",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "الدور القتالي",
+   "value": "الغطاء الناري وأول من يتقدم، ضرر مرتفع",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "نقاط الحياة (HP)",
+   "value": "قاتلة الدبابات (tank_killer) = 5469",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "الضرر",
+   "value": "قاتلة الدبابات (tank_killer) = 2038",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "مدى الهجوم",
+   "value": "قاتلة الدبابات (tank_killer) = 363",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "سرعة الحركة",
+   "value": "قاتلة الدبابات (tank_killer) = 0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فجوة في اللعبة نفسها — مسجّلة كـgap G1 في داتا الكود (مش نقص عندنا)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدمرات / صائدات دبابات",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فجوة في اللعبة نفسها — مسجّلة كـgap G1 في داتا الكود (مش نقص عندنا)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 3",
+   "dependency": "مصنع المدفعية",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "الدور القتالي",
+   "value": "وحدات مساندة بعيدة المدى",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "نقاط الحياة (HP)",
+   "value": "منصة صواريخ V3 (v3_launcher) = 1368 · سيارة صاروخية صحراوية (rocket_buggy) = 576",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "الضرر",
+   "value": "منصة صواريخ V3 (v3_launcher) = 342 · سيارة صاروخية صحراوية (rocket_buggy) = 259",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "مدى الهجوم",
+   "value": "منصة صواريخ V3 (v3_launcher) = 399 · سيارة صاروخية صحراوية (rocket_buggy) = 327",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "سرعة الحركة",
+   "value": "منصة صواريخ V3 (v3_launcher) = 0.85 · سيارة صاروخية صحراوية (rocket_buggy) = 1.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "التكلفة",
+   "value": "منصة صواريخ V3 (v3_launcher) = 5375 معدن + 16344 نفط · سيارة صاروخية صحراوية (rocket_buggy) = 1612 معدن + 6538 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مدفعية متحركة",
+   "field": "زمن التدريب",
+   "value": "منصة صواريخ V3 (v3_launcher) = ٢١ دقيقة · سيارة صاروخية صحراوية (rocket_buggy) = ٠٥ دقائق ٣٦ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 5",
+   "dependency": "مصنع الآليات الخاصة",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
+   "status": "مصدر عام",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "الدور القتالي",
+   "value": "سعة تحميل كبيرة للجمع وتتحمل الضرر",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
+   "status": "مصدر عام",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "نقاط الحياة (HP)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "الضرر",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "مدى الهجوم",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "سرعة الحركة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "آليات التنقيب",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 5",
+   "dependency": "مصنع الآليات الخاصة",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "الدور القتالي",
+   "value": "تأثير مضاعف على أهداف المدن",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "نقاط الحياة (HP)",
+   "value": "منصة صواريخ V3 (v3_launcher) = 1368",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "الضرر",
+   "value": "منصة صواريخ V3 (v3_launcher) = 342",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "مدى الهجوم",
+   "value": "منصة صواريخ V3 (v3_launcher) = 399",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "سرعة الحركة",
+   "value": "منصة صواريخ V3 (v3_launcher) = 0.85",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "التكلفة",
+   "value": "منصة صواريخ V3 (v3_launcher) = 5375 معدن + 16344 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "قاذفة الصواريخ",
+   "field": "زمن التدريب",
+   "value": "منصة صواريخ V3 (v3_launcher) = ٢١ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "المبنى/البوابة",
+   "value": "مركز قيادة 30",
+   "dependency": "مصنع الطائرات",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
+   "status": "مصدر عام",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "الدور القتالي",
+   "value": "أنواع متعددة لكل منها خصائص",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
+   "status": "مصدر عام",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "نقاط الحياة (HP)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "الضرر",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "مدى الهجوم",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "سرعة الحركة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرات",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "المبنى/البوابة",
+   "value": "مطار 35",
+   "dependency": "المطار الحربي",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
+   "status": "مصدر عام",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "الدور القتالي",
+   "value": "ترافق الجيوش في المهام",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
+   "status": "مصدر عام",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "نقاط الحياة (HP)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "الضرر",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "مدى الهجوم",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "سرعة الحركة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "طائرة مسيّرة",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "المبنى/البوابة",
+   "value": "غير موثّق",
+   "dependency": "مصنع الطائرات/الخاص",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1688-do-normal-attributes-affect-fury-carriers-attributes/",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "الدور القتالي",
+   "value": "ترث خصائص الوحدات العادية (مثال: نقاط حياة المدمرات تنعكس على حاملة المدمرات)",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1688-do-normal-attributes-affect-fury-carriers-attributes/",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "نقاط الحياة (HP)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "الضرر",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "مدى الهجوم",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "سرعة الحركة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "حاملة الغضب / وحدات الغضب",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. وحدة نسخة ٣ (NH3) — مش موجودة في داتا كود ٢٠١٢ (١٨ وحدة أرضية + ٥ جوية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "المبنى/البوابة",
+   "value": "غير موثّق",
+   "dependency": "مركز الدفاع + الجدار",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
+   "status": "مصدر عام",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "الدور القتالي",
+   "value": "سعة الأسلحة الدفاعية تزيد بتطوير الجدار",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
+   "status": "مصدر عام",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "نقاط الحياة (HP)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "الضرر",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "مدى الهجوم",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "سرعة الحركة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "التكلفة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "أسلحة دفاعية",
+   "field": "زمن التدريب",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "",
+   "status": "غير موثّق",
+   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 6",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "1500 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 7",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "3000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 8",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "4000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 9",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "5000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 10",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "10000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 11",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "10000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "دبابة مستوى 12",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "15000 وحدة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "طائرة مستوى 9",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "5000 طائرة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "طائرة مستوى 10",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "10000 طائرة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "طائرة مستوى 11",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "10000 طائرة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "سلم مستويات",
+   "entity": "طائرة مستوى 12",
+   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
+   "value": "15000 طائرة",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
+   "status": "مصدر عام",
+   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "نقاط الحياة (HP)",
+   "field": "كيف تتغير",
+   "value": "تزيد بـ: مهارات جنرالات (صانعة الأرامل، شانيو)، تعديل الدبابات، مستوى VIP، بحوث الجامعة، دعائم المعدات",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1451-increasing-units-hp/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "الهجوم",
+   "field": "كيف تتغير",
+   "value": "يتأثر بـ: المعدات ودعائمها، بحوث الجامعة، مهارات الجنرالات، مستوى الفخر",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "الدفاع",
+   "field": "كيف تتغير",
+   "value": "يتأثر بنفس المصادر أعلاه",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "ضربة البراعة/الحرجة",
+   "field": "كيف تتغير",
+   "value": "أقصى ضرر يمكن للوحدة إحداثه في الهجوم",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "خصائص العدو (تقليلها)",
+   "field": "كيف تتغير",
+   "value": "طائرة الطيف AC-130 (معدات + طاقم + بحوث) ودعائم تقلل HP/هجوم/دفاع العدو + مستوى الفخر",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "سرعة الزحف العسكري",
+   "field": "كيف تتغير",
+   "value": "مهارات جنرالات مثل الكابتن ألدو",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "خانات الزحف (عدد الفيالق)",
+   "field": "كيف تتغير",
+   "value": "بحوث مثل «الحشد الشعبي»، VIP 8، طقم العاصفة 6 كامل",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1368-troops-deployment-and-how-to-increase-capacity-and-slots/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "سعة الزحف (حجم الفيلق)",
+   "field": "كيف تتغير",
+   "value": "مركز الخدمات اللوجستية، VIP، الفخر، بحوث، أصناف زيادة حجم الجيش، حرس الحماية",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1368-troops-deployment-and-how-to-increase-capacity-and-slots/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "سعة إنتاج الدبابات",
+   "field": "كيف تتغير",
+   "value": "مصانع التجميع (تطوير + بناء أكثر)، مهارات الكوماندو، «سعة التدريب I/II»، الفخر، جنرال الإسناد مونكا",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/355-how-do-i-increase-tank-production-manufacturing-capacity/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الخصائص",
+   "entity": "سعة الجرحى (ورشة الصيانة)",
+   "field": "كيف تتغير",
+   "value": "تطوير الورشة + بحوث الجامعة؛ الزيادة عن السعة = فقدان الوحدات",
+   "dependency": "",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1272-service-center/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "ترقية نوع الوحدة (مشغل تحديث الآليات)",
+   "field": "الآلية",
+   "value": "بالذهب فقط، وتستبدل الوحدات القديمة بالجديدة",
+   "dependency": "مركز قيادة 24",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "تطوير طراز الدبابات",
+   "field": "الآلية",
+   "value": "مصنع التجميع: يزيد سرعة التطوير وعدد الدبابات المطوّرة يوميًا وعدد المصنّع دفعة واحدة",
+   "dependency": "غير موثّق",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1284-assembly-plant/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "بحوث التكنولوجيا",
+   "field": "الآلية",
+   "value": "الجامعة العسكرية: موارد، تطوير، دفاع القاعدة، جيش النخبة، AC-130؛ لكل بحث شروط خاصة",
+   "dependency": "غير موثّق",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1261-research-institute/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "مستويات قلب الفولاذ",
+   "field": "الآلية",
+   "value": "رفع مصنع دبابات لمستوى قلب الفولاذ يزيد خصائص ذلك النوع",
+   "dependency": "غير موثّق",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "مصنع المعدات",
+   "field": "الآلية",
+   "value": "٦ مستويات جودة، تعزيز المعدات وخصائص الارتقاء ومعلم التحسين",
+   "dependency": "غير موثّق",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1451-increasing-units-hp/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "نظام الترقيات",
+   "entity": "وقت أم موارد؟",
+   "field": "الآلية",
+   "value": "الترقيات تستهلك موارد + وقت، والترقية النوعية (تحديث الآليات) تستهلك ذهبًا — التفصيل الرقمي غير منشور",
+   "dependency": "—",
+   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "حدود البحث",
+   "entity": "أرقام الصحة/الضرر/المدى/التكلفة/زمن التدريب",
+   "field": "النتيجة",
+   "value": "مغطّاة بالكامل للوحدات الأرضية (١٨ وحدة) — القيم في صفوف كل وحدة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الفجوات المعلنة في الملف: tank_killer (تكلفة وزمن) · sniper (زمن) · medic/engineer (ضرر) — مسجّلة null مش صفر."
+  },
+  {
+   "category": "فيديو مرجعي",
+   "entity": "Strike of Nations: Empire of Steel | World War MMO - Android GamePlay 1080p - Walkthrough",
+   "field": "الرابط والقناة والمدة",
+   "value": "youtube.com/watch?v=ei-aOX2JQO8 | Central Gamer | 12:17",
+   "dependency": "عند 2:00 واجهة القاعدة كاملة (موارد أعلى، أزرار مهمة/دردشة/بريد/تحالف أسفل). عند 4:00 نافذة ترقية مبنى دفاعي: التكلفة 2,822 والوقت 06:13:10 — أي أن التكاليف والأزمنة موجودة داخل اللعبة وليست منشورة خارجها.",
+   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
+   "status": "موثّق — داتا",
+   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
+  },
+  {
+   "category": "فيديو مرجعي",
+   "entity": "Nida Harb 3: Alliance War Gameplay Android",
+   "field": "الرابط والقناة والمدة",
+   "value": "youtube.com/watch?v=2HghaHBHYW0 | — | —",
+   "dependency": "لم تتم مراجعته إطارًا بإطار",
+   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
+   "status": "موثّق — داتا",
+   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
+  },
+  {
+   "category": "فيديو مرجعي",
+   "entity": "STRIKE OF NATIONS EMPIRE OF STEEL (PART 1) CHAPTER 1",
+   "field": "الرابط والقناة والمدة",
+   "value": "youtube.com/watch?v=n5H4blGNbh0 | — | —",
+   "dependency": "لم تتم مراجعته إطارًا بإطار",
+   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
+   "status": "موثّق — داتا",
+   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
+  },
+  {
+   "category": "فيديو مرجعي",
+   "entity": "How Babil Scaled Nida Harb 3 to the Top Slots of the Grossing Charts in MENA",
+   "field": "الرابط والقناة والمدة",
+   "value": "youtube.com/watch?v=LLX1I-PVMiM | — | —",
+   "dependency": "محاضرة عن نمو اللعبة (سياق سوق، لا أرقام وحدات)",
+   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
+   "status": "موثّق — داتا",
+   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
+  },
+  {
+   "category": "حدود البحث",
+   "entity": "التكاليف والأزمنة الحقيقية",
+   "field": "النتيجة",
+   "value": "التكاليف (معدن + نفط) وأزمنة البناء لكل وحدة أرضية موجودة في داتا الكود",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الوحدة النقدية: معدن ونفط بس (زي اللعبة الأصلية)."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مركبات خفيفة / استطلاع (طبقة قبل الدبابات)",
+   "field": "المبنى/البوابة",
+   "value": "مصنع المركبات (步兵营 / 战车工厂 في داتا الكود)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "٩ مركبات كلها branch = مصنع المركبات."
+  },
+  {
+   "category": "عائلة وحدة",
+   "entity": "مركبات خفيفة / استطلاع",
+   "field": "الدور القتالي",
+   "value": "مركبة مجنزرة خفيفة: HP 648 · ضرر 229 · مدى 230 · سرعة 1.1 — أضعف مركبة، دورها استطلاع/مساندة أولى",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "الاسم في اللعبة",
+   "value": "يبدأ بـ«لواء الـ…» (الجزء الأخير غير مقروء)",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "المستوى في اللقطة",
+   "value": "1 (نجمة واحدة من 5)",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "السرعة",
+   "value": "1.5",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "الهجوم",
+   "value": "480",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "الدفاع",
+   "value": "110",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "التحمّل (نقاط الحياة)",
+   "value": "733",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "مساحة",
+   "value": "30",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "تصحيح قراءة: الشريط الخامس مكتوب عليه «مساحة» مش «مدى». محمد (لاعب) أكد المدى موجود، لكنه مش في هذه اللوحة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "التكلفة",
+   "value": "650 (عملة) + 2,000 (صناديق)",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "زمن التدريب",
+   "value": "05د:42ث",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "المبنى",
+   "value": "معمل الجنود",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "سعة القوات البرية",
+   "value": "385 / 640",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "المستوى في اللقطة",
+   "value": "1",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "نقاط الحياة",
+   "value": "9600",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "القوة",
+   "value": "45.00",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "السرعة",
+   "value": "25",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "الدفاع",
+   "value": "334 / 234 / 136 (ثلاث قيم)",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "مدى الهجوم",
+   "value": "7",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — **نداء الحرب ٣ (نسخة الموبايل)**، مش نسخة ٢٠١٢. مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "قدرة التحميل",
+   "value": "650",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "سعة التحصيل",
+   "value": "3",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "تكلفة الإنتاج",
+   "value": "1,002,004",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "المبنى",
+   "value": "مصنع الطائرات / المطار الحربي",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "لقطة شاشة من فيديو «ارتقاء الوحدات لفل 13» عند 3:20 — حساب لاعب، مستوى الوحدة 1. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "حاملة الغضب (طيران)",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مقاتلة الطير الجارح F-22",
+   "field": "الاسم والشكل",
+   "value": "مقاتلة شبحية بمحركين، ذيل مزدوج، تمويه رمادي داكن",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مقاتلة النور F/A-18",
+   "field": "الاسم والشكل",
+   "value": "مقاتلة بمحركين، أجنحة منكسرة، تمويه رمادي/أبيض",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مقاتلة الصاعقة A-10",
+   "field": "الاسم والشكل",
+   "value": "طائرة دعم أرضي، محركان على البدن، مقدمة سميكة",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مدفعية الجلعود",
+   "field": "الاسم والشكل",
+   "value": "هاوتزر مجنزر ببرج مرتفع ومدفع طويل مع كابح فوهة",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مدفعية الشيح",
+   "field": "الاسم والشكل",
+   "value": "هاوتزر مجنزر بمدفع أقصر وبرج منخفض",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "مدفعية العاصفة",
+   "field": "الاسم والشكل",
+   "value": "مدفع مجنزر بمدفع طويل ودرع أمامي",
+   "dependency": "",
+   "source": "https://play.google.com/store/apps/details?id=com.babil.androidpanzer (لقطات المتجر الرسمية)",
+   "status": "مصدر عام",
+   "note": "الاسم مقروء من كارت الوحدة في لقطة المتجر، ومستوى الكارت XI. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "دبابة الفاتح",
+   "field": "شرط الفتح",
+   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "المدفعية الملكية",
+   "field": "شرط الفتح",
+   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "السلحفاء",
+   "field": "شرط الفتح",
+   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "مبنى",
+   "entity": "معمل الجنود",
+   "field": "الوظيفة",
+   "value": "إنتاج وحدات المشاة + تطوير",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لوحة المبنى عند 0:35: 10 مستويات، أزرار إنتاج/تسريع/تطوير/هدم. يرد على سؤال «الثكنة»: المبنى موجود باسم معمل الجنود. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "مبنى",
+   "entity": "معمل الجنود",
+   "field": "مستوى اللقطة",
+   "value": "7 من 10",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "7 نجوم مضيئة من 10. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "مدى الهجوم",
+   "value": "288 (جندي البندقية rifleman)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "لوحة الجيش في نسخة ٢٠١٢ مش بتعرض المدى، لكن داتا الكود فيها المدى لكل وحدة. جندي البندقية = 288، والقناص = 400 (أطول مدى مشاة)."
+  },
+  {
+   "category": "وحدة موثّقة",
+   "entity": "وحدة مشاة (نسخة فيسبوك 2012)",
+   "field": "مدى الرؤية",
+   "value": "مفيش عمود رؤية في الداتا — مدى واحد بس (range)",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
+  },
+  {
+   "category": "حدود البحث",
+   "entity": "المدى في نسخة ٢٠١٢",
+   "field": "النتيجة",
+   "value": "مش ظاهر في لوحة الجيش. مؤكد في نسخة ٣ على لوحة الوحدة (نطاق الهجوم).",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=0dqoeEMJF0M",
+   "status": "مصدر عام",
+   "note": "الفرق بين النسختين مهم: ما ينفعش ناخد رقم من نسخة ونحطه على التانية. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "مبنى/شجرة",
+   "entity": "شجرة أبحاث المطار (نداء الحرب ٣)",
+   "field": "محتوى الشجرة",
+   "value": "عقد أبحاث بعنوان «العتاد» و«النظام»: طائرة الطيف AC130 في القمة، وتحتها عقد دفاع جوي ومدافع ونظام تحديد الأهداف، وكل عقدة ليها زمن إنجاز وتكلفة.",
+   "dependency": "مستوى مبنى المطار",
+   "source": "https://www.youtube.com/watch?v=7Rj51YMw_QI",
+   "status": "مصدر عام",
+   "note": "لقطة عند 3:39 (الفيديو 4:32، قناة كاسر). الأرقام الصغيرة مش مقروءة في الدقة دي، فمسجلتهاش. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "آلية موثّقة",
+   "entity": "المدى (كل الوحدات)",
+   "field": "كيفية تنفيذ المدى",
+   "value": "دايرة نطاق حوالين الوحدة على الخريطة: الوحدة بتشوف العدو من مدى الرؤية، وتهاجم أي حاجة جوه مدى الهجوم، وما بتهاجمش حاجة بره النطاق.",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "الآلية موثّقة بكلام اللاعب نفسه. الأرقام (كام خانة/بلاطة) لسه غير منشورة — محتاجة فيديو معركة أو شاشة استهداف فيها الدايرة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "البنية",
+   "value": "قاعدة ثابتة ورأس بيلف ٣٦٠ درجة على حسب مكان العدو",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "محمد وصفها بنفسه. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "سلوك الهجوم",
+   "value": "أي وحدة معادية تدخل نطاق البرج بتتهاجم على طول (تلقائي، بدون أمر)",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "الأنيميشن",
+   "value": "ضرب ورصاص متواصل",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "مهم لتحريك البرج في اللعبة الجديدة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "التخصص",
+   "value": "فيه دفاعات بتضرب أرضي فقط، وفيه بتضرب أرضي وجوي",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "لازم عمود منفصل لكل وحدة دفاعية. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "الطيران والبصمة الأرضية",
+   "value": "الطيران ليه ظل/بصمة على الأرض أثناء الطيران؛ لو دخل نطاق المضادات الجوية بينضرب",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "يعني المضاد الجوي بيستهدف الظل/الإسقاط الأرضي. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "الترقية",
+   "value": "الوحدات الدفاعية قابلة للترقية",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "شروط الترقية نفسها غير منشورة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "الخصائص",
+   "value": "قوة · قوة تدميرية · قوة تحمّل · مدة (cooldown) · مدى",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "الآلية مؤكدة، الأرقام لأي برج لسه غير منشورة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "زاوية محدودة",
+   "value": "غير موثّق",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "غير موثّق",
+   "note": "محمد قال ٣٦٠ درجة؛ ما فيش مصدر بيقول إن فيه برج بزاوية محدودة ولا لأ."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "الشكل",
+   "value": "برج بعناصر دوّارة: مدفع تسلا (ضرر مباشر) + مسرع دوراني (احتمال ضربة بلاعة/كريتيكال) + محوّل تسلا (يخفض دفاع العدو) + مولدات كهربائية (كفاءة الوقود)",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "الاسم في اللعبة",
+   "value": "برج تسلا",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "قوة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "قوة تدميرية",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "قوة تحمّل",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "مدة (cooldown)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "المدى",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "مستويات الترقية وشرطها",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "يضرب أرضي/جوي",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "برج تسلا",
+   "field": "ملاحظات تشغيلية",
+   "value": "بيستهلك وقود؛ ينفع توقفه/تفعّله؛ ميزتان بالذهب (خانة بحوث دائمة + خانة بناء إضافية)؛ **ما بيشاركش** في الدفاع ضد وحدات الكمبيوتر (حصار جيش الثوار، جحافل الزومبي)",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "جدار القاعدة",
+   "field": "الشكل",
+   "value": "سور بيحيط بمركز القيادة",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "جدار القاعدة",
+   "field": "الوظيفة",
+   "value": "خط الدفاع الأول: بيحمي مركز القيادة",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "جدار القاعدة",
+   "field": "الترقية",
+   "value": "بمستويات أعلى + بحوث عسكرية عن دفاع القاعدة (بتزيد سعة الأسلحة الدفاعية وقدرة تحمّل الجدار/نقاط الدفاع)",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "أقرب حاجة موثّقة لنظام ترقية الدفاعات. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "جدار القاعدة",
+   "field": "عاقبة الانهيار",
+   "value": "لو نقاط دفاع الجدار وصلت صفر، القاعدة بتتنقل عشوائي على خريطة العالم",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "ميكانيكية مهمة للتصميم. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "الاسم في اللعبة",
+   "value": "مركز الدفاع",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "قوة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "قوة تدميرية",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "قوة تحمّل",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "مدة (cooldown)",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "المدى",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "يضرب أرضي/جوي",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "مركز الدفاع",
+   "field": "مستويات الترقية وشرطها",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "غير موثّق",
+   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "أسلحة دفاعية (عام)",
+   "field": "وجودها",
+   "value": "مركز المساعدة الرسمي بيقول: «قم ببناء أسلحة دفاعية لحماية قاعدتك»",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "تأكيد رسمي إن الدفاعات مبنية ومطوّرة، بدون أرقام. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "دفاعات المطار (نداء الحرب ٣)",
+   "field": "عقد الأبحاث",
+   "value": "شجرة أبحاث المطار فيها عقد دفاع جوي ومدافع ونظام تحديد الأهداف (فيديو 7Rj51YMw_QI عند 3:39)",
+   "dependency": "",
+   "source": "https://nidaaharb3.fandom.com/ar",
+   "status": "مصدر عام",
+   "note": "العقد موجودة؛ الأسماء والأرقام مش مقروءة في الدقة دي فمسجلتهاش. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "توزيع الأبراج",
+   "value": "كل برج له مدى دفاعي، واللاعب بيحرّك الأبراج ويوزّعها على جوانب القاعدة",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "يعني الدفاع مش ثابت في مكانه — تصميم اللعبة الجديدة لازم يسمح بتحريك البرج. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "أثر الترقية",
+   "value": "كل ترقية بتزوّد المدى + الصحة + قوة التدمير",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "الترقية مؤثرة على ٣ خصائص مع بعض. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "آلية الدفاعات (عام)",
+   "field": "عرض المدى",
+   "value": "بالضغط على البرج بتظهر دايرة على الخريطة مقدارها = مداه بالظبط",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "دي أسهل طريقة لتوثيق أرقام المدى: لقطة شاشة والدايرة ظاهرة مع شبكة الخريطة. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "القاعدة",
+   "field": "الشبكة",
+   "value": "القاعدة ليها أبعاد محسوبة، وكل مبنى له مساحة بيشغلها (footprint بالبلاطات)",
+   "dependency": "",
+   "source": "وصف محمد (لاعب) في المحادثة",
+   "status": "مصدر عام",
+   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "القاعدة",
+   "field": "footprint كل مبنى بالبلاطات",
+   "value": "جدول كامل لكل الـ٦٦ مبنى في data/building-footprint-code.csv — الأعمدة: id · name · size · rect · source",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv + docs/analysis/building-footprint.md",
+   "status": "موثّق — كود",
+   "note": "المقاس من الكود: _footprint كليب Rectangle في كونستركتور كل كلاس، ودالة _-6Bp() (سطر 25665) بتختار الماركر المرئي من عرض الكليب — **مش مصدر المقاس**؛ المصدر هو `Rectangle` في كونستركتور كل كلاس (20→20×20 · 70→70×70 · 100→100×100 · 130→130×130 · 140→140×140 · 160→160×160 · 190→190×160 · 280→220×220 · أي عرض تاني = مفيش بصمة). الربط مش بعمود size."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "أبراج نسخة ٢٠١٢",
+   "field": "الشكل",
+   "value": "منصات دائرية بأبراج مدفع دوّارة جوّه القاعدة",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "مصدر عام",
+   "note": "لقطة عند 0:45: ٣–٤ منصات دائرية بمدافع، متوزعة على جنوب وغرب القاعدة. الشكل مطابق لوصف محمد (قاعدة ثابتة + رأس بيلف). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "أبراج نسخة ٢٠١٢",
+   "field": "المدى",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "غير موثّق",
+   "note": "لوحة الجيش ما بتعرضهاش، وما ظهرتش دايرة نطاق في الفيديو."
+  },
+  {
+   "category": "الدفاعات",
+   "entity": "أبراج نسخة ٢٠١٢",
+   "field": "قوة / قوة تدميرية / قوة تحمّل / المدة",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=S1H_wRb2pZU",
+   "status": "غير موثّق",
+   "note": "مفيش مصدر في داتا الكود ولا في المصادر العامة — السبب مش مسجّل بعد."
+  },
+  {
+   "category": "لوحة الوحدات (نسخة ٢٠١٢)",
+   "entity": "التبويبات",
+   "field": "«الأفراد» و«المركبات» — شبكة ٣×٣ لكل تبويب، ٧ خانات مفتوحة وخانتين مقفولة، وكل كارت عليه ٥ نجوم مستوى",
+   "value": "—",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+   "status": "مصدر عام",
+   "note": "لقطة عند 1:48 (الأفراد) و1:53 (المركبات). أسماء بعض الكروت مقروءة: القناص · رانجر · النمر · روبرت · آدم — القراءة أولية ومحتاجة تأكيد من لقطة أوضح. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "لوحة الوحدات (نسخة ٢٠١٢)",
+   "entity": "شكل الكروت",
+   "field": "بورتريه نص-جسم للوحدة + شريط ٥ نجوم تحته",
+   "value": "—",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+   "status": "مصدر عام",
+   "note": "مفيد لتصميم البورتريهات: خلفية رمادية، إطار معدني، نجمة لكل مستوى. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
+  },
+  {
+   "category": "الخريطة (نسخة ٢٠١٢)",
+   "entity": "حدود الخريطة/دايرة النطاق",
+   "field": "في لقطة 1:30 فيه **قوس برتقالي** على الأرض بيمر جانب الوحدات، وجواه دواير خضراء صغيرة على الوحدات",
+   "value": "غير منشور",
+   "dependency": "",
+   "source": "https://www.youtube.com/watch?v=QMEvVDQvKE8",
+   "status": "غير موثّق",
+   "note": "مش مؤكد إذا كان القوس البرتقالي ده حد الخريطة ولا دايرة نطاق لوحدة مختارة — محتاج لقطة أوضح أو تفسير من محمد قبل ما نسجّله كمدى."
+  },
+  {
+   "category": "الخريطة (نسخة ٢٠١٢)",
+   "entity": "شبكة البلاطات",
+   "field": "مش ظاهرة في عرض الخريطة ولا في عرض القاعدة (أرضية متكستشر بدون خطوط)",
+   "value": "الشبكة بتظهر في وضع نقل/وضع مبنى (معيّنات بيضاء الحدود تحت كل مبنى)، ومخفية في الوضع العادي على العشب",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: map/iso-grid-tiles.md",
+   "status": "موثّق — داتا",
+   "note": "نسبة المعيّن ≈2:1 عرض:ارتفاع (قياس فريم zA_cGaxirAU عند 67ث). حجم البلاطة المنطقية بالبكسل لسه غير موثّق."
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "نقاط الحياة (HP)",
+   "value": "518",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "الضرر",
+   "value": "78",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 78 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "المدى",
+   "value": "288",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "السرعة",
+   "value": "1.0",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "التكلفة",
+   "value": "358 معدن + 717 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "زمن البناء",
+   "value": "٠٦ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "السكان (pop)",
+   "value": "10",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي البندقية (rifleman)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "نقاط الحياة (HP)",
+   "value": "634",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "الضرر",
+   "value": "194",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 194 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "المدى",
+   "value": "238",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "السرعة",
+   "value": "0.9",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "التكلفة",
+   "value": "2196 معدن + 3765 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "زمن البناء",
+   "value": "٥٧ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "السكان (pop)",
+   "value": "20",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "جندي الرشاش (machine_gunner)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "نقاط الحياة (HP)",
+   "value": "432",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "الضرر",
+   "value": "171",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 171 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "المدى",
+   "value": "265",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "السرعة",
+   "value": "0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "التكلفة",
+   "value": "1612 معدن + 2867 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "زمن البناء",
+   "value": "٠٤ دقائق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "السكان (pop)",
+   "value": "25",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المدفعي (artillery)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "نقاط الحياة (HP)",
+   "value": "691",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "الضرر",
+   "value": "1266",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 1266 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "المدى",
+   "value": "140",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "السرعة",
+   "value": "1.5",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "التكلفة",
+   "value": "2350 معدن + 7166 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "زمن البناء",
+   "value": "٠٤ دقائق ٤٨ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "السكان (pop)",
+   "value": "30",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الجندي اللاهب (flamethrower)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "نقاط الحياة (HP)",
+   "value": "1152",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "الضرر",
+   "value": "10000",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 10000 (بدون ختم 每秒伤害) · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "المدى",
+   "value": "40",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "السرعة",
+   "value": "1.7",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "التكلفة",
+   "value": "17916 معدن + 28665 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "زمن البناء",
+   "value": "١٦ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "السكان (pop)",
+   "value": "20",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المفجّر الانتحاري (terrorist)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "نقاط الحياة (HP)",
+   "value": "622",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "الضرر",
+   "value": "—",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "المدى",
+   "value": "50",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "السرعة",
+   "value": "1.2",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "التكلفة",
+   "value": "17916 معدن + 28665 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "زمن البناء",
+   "value": "٢٠ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "السكان (pop)",
+   "value": "120",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الطبيب (medic)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "نقاط الحياة (HP)",
+   "value": "691",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "الضرر",
+   "value": "—",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "المدى",
+   "value": "50",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "السرعة",
+   "value": "1.2",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "التكلفة",
+   "value": "17916 معدن + 28665 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "زمن البناء",
+   "value": "٠١ ساعة ٣٦ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "السكان (pop)",
+   "value": "120",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "المهندس (engineer)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "نقاط الحياة (HP)",
+   "value": "518",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "الضرر",
+   "value": "214",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 214 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "المدى",
+   "value": "400",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "السرعة",
+   "value": "0.6",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "التكلفة",
+   "value": "5020 معدن + 7166 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "زمن البناء",
+   "value": "غير موثّق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "غير موثّق",
+   "note": "مفيش مصدر في داتا الكود ولا في المصادر العامة — السبب مش مسجّل بعد. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "السكان (pop)",
+   "value": "80",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "القناص (sniper)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "نقاط الحياة (HP)",
+   "value": "2880",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "الضرر",
+   "value": "440",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 440 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "المدى",
+   "value": "315",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "السرعة",
+   "value": "1.0",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "التكلفة",
+   "value": "28700 معدن + 62900 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "زمن البناء",
+   "value": "٠١ ساعة ١٢ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "السكان (pop)",
+   "value": "80",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "الروبوت المرعب (terror_robot)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "نقاط الحياة (HP)",
+   "value": "648",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "الضرر",
+   "value": "229",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 229 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "المدى",
+   "value": "230",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "السرعة",
+   "value": "1.1",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "التكلفة",
+   "value": "4392 معدن + 7530 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "زمن البناء",
+   "value": "٠٧ دقائق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "السكان (pop)",
+   "value": "30",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مجنزرة خفيفة (light_tracked_vehicle)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "نقاط الحياة (HP)",
+   "value": "576",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "الضرر",
+   "value": "259",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 259 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "المدى",
+   "value": "327",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "السرعة",
+   "value": "1.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "التكلفة",
+   "value": "1612 معدن + 6538 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "زمن البناء",
+   "value": "٠٥ دقائق ٣٦ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "السكان (pop)",
+   "value": "40",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "سيارة صاروخية صحراوية (rocket_buggy)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "نقاط الحياة (HP)",
+   "value": "1440",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "الضرر",
+   "value": "226",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 226 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "المدى",
+   "value": "310",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "السرعة",
+   "value": "1.2",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "التكلفة",
+   "value": "5020 معدن + 13075 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "زمن البناء",
+   "value": "١٤ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "السكان (pop)",
+   "value": "60",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "مركبة مضادة للطيران (aa_vehicle)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "نقاط الحياة (HP)",
+   "value": "2736",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "الضرر",
+   "value": "501",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 501 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "المدى",
+   "value": "339",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "السرعة",
+   "value": "1.0",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "التكلفة",
+   "value": "12550 معدن + 20430 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "زمن البناء",
+   "value": "٢٢ دقيقة ٣٠ ثانية",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "السكان (pop)",
+   "value": "80",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة غريزلي (grizzly_tank)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "نقاط الحياة (HP)",
+   "value": "1368",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "الضرر",
+   "value": "342",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 342 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "المدى",
+   "value": "399",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "السرعة",
+   "value": "0.85",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "التكلفة",
+   "value": "5375 معدن + 16344 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "زمن البناء",
+   "value": "٢١ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "السكان (pop)",
+   "value": "65",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "منصة صواريخ V3 (v3_launcher)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "نقاط الحياة (HP)",
+   "value": "3906",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "الضرر",
+   "value": "1194",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 1194 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "المدى",
+   "value": "351",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "السرعة",
+   "value": "0.9",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "التكلفة",
+   "value": "25099 معدن + 40861 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "زمن البناء",
+   "value": "٤٢ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "السكان (pop)",
+   "value": "100",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة وحيد القرن (rhino_tank)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "نقاط الحياة (HP)",
+   "value": "5469",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "الضرر",
+   "value": "2038",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 2038 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "المدى",
+   "value": "363",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "السرعة",
+   "value": "0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "التكلفة",
+   "value": "غير موثّق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "غير موثّق",
+   "note": "مفيش مصدر في داتا الكود ولا في المصادر العامة — السبب مش مسجّل بعد. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "زمن البناء",
+   "value": "غير موثّق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "غير موثّق",
+   "note": "مفيش مصدر في داتا الكود ولا في المصادر العامة — السبب مش مسجّل بعد. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "السكان (pop)",
+   "value": "120",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "قاتلة الدبابات (tank_killer)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "نقاط الحياة (HP)",
+   "value": "17188",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "الضرر",
+   "value": "4185",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 4185 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "المدى",
+   "value": "375",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "السرعة",
+   "value": "0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "التكلفة",
+   "value": "470700 معدن + 627500 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "زمن البناء",
+   "value": "٠٢ ساعة ٤٨ دقيقة",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "السكان (pop)",
+   "value": "250",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة القيامة (أبوكاليبس) (apocalypse_tank)",
+   "field": "أقصى نجوم",
+   "value": "8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "نقاط الحياة (HP)",
+   "value": "14800",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "الضرر",
+   "value": "3782",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "攻击力 3782 [每秒伤害] · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "المدى",
+   "value": "330",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "نفس وحدة القياس المستخدمة في الكود لكل الوحدات. · الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "السرعة",
+   "value": "0.8",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "التكلفة",
+   "value": "150000 معدن + 200000 نفط",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "زمن البناء",
+   "value": "٠٥ ساعات ٠٦ دقائق",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "السكان (pop)",
+   "value": "250",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — أرضية",
+   "entity": "دبابة الماموث (mammoth_tank)",
+   "field": "أقصى نجوم",
+   "value": "10",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "intruder",
+   "field": "الحالة",
+   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
+   "status": "غير موثّق",
+   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "wzhi",
+   "field": "الحالة",
+   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
+   "status": "غير موثّق",
+   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "nighthawk",
+   "field": "الحالة",
+   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
+   "status": "غير موثّق",
+   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "thunder",
+   "field": "الحالة",
+   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
+   "status": "غير موثّق",
+   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
+  },
+  {
+   "category": "وحدات الكود — جوية",
+   "entity": "blackhawk",
+   "field": "الحالة",
+   "value": "مصمّمة (DESIGNED) — كل الأرقام null في الداتا",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/units/air-units.json",
+   "status": "غير موثّق",
+   "note": "الطيران مفعّل بقرار محمد (١٧ ديسمبر)، لكن مفيش أرقام أصلية موثّقة."
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج الرشاش (machine_gun_tower)",
+   "field": "المدى",
+   "value": "300 + 5 × (المستوى − 1) — anchors: L1=300, L4=315, L9=340, L10=345",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "نقاط مدى داخلية (ليست بكسل) · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج الرشاش (machine_gun_tower)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: True · جوي: True",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "من أول مستوى، لا يوجد شرط مستوى لضرب الجو · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج الرشاش (machine_gun_tower)",
+   "field": "الضرر/ثانية",
+   "value": "L9=2460 · L10=2820 — الدليل يذكر الضرر صراحة بلفظ «في الثانية»، لا لكل ضربة. لا توجد مصادر لمستويات 1 إلى 8.",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "في الثانية · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج الرشاش (machine_gun_tower)",
+   "field": "ملاحظة المصدر",
+   "value": "—",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الباتريوت (صاروخ أرضي) (patriot_missile)",
+   "field": "المدى",
+   "value": " — anchors: L10=498, L10=495, L6-7=399, L4=399",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الباتريوت (صاروخ أرضي) (patriot_missile)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: True · جوي: None",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الباتريوت (صاروخ أرضي) (patriot_missile)",
+   "field": "الضرر/ثانية",
+   "value": "L10=765 · L5=900 إلى 1350 لكل رشقة · L6=1200 إلى 1800 لكل رشقة · L10=2250",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "في الثانية (أرضي) · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الباتريوت (صاروخ أرضي) (patriot_missile)",
+   "field": "ملاحظة المصدر",
+   "value": "—",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الدشمة (برج الرشاش المحصّن) (machine_gun_bunker)",
+   "field": "المدى",
+   "value": " — anchors: ",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الدشمة (برج الرشاش المحصّن) (machine_gun_bunker)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: True · جوي: حسب الوحدات بداخلها",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الدشمة (برج الرشاش المحصّن) (machine_gun_bunker)",
+   "field": "الضرر/ثانية",
+   "value": "None — من الوحدات بداخلها",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "الدشمة (برج الرشاش المحصّن) (machine_gun_bunker)",
+   "field": "ملاحظة المصدر",
+   "value": "low",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "مصنع الألغام (ألغام القمر الصناعي) (mine_factory)",
+   "field": "المدى",
+   "value": " — anchors: ",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "مصنع الألغام (ألغام القمر الصناعي) (mine_factory)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: True · جوي: False",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "مصنع الألغام (ألغام القمر الصناعي) (mine_factory)",
+   "field": "الضرر/ثانية",
+   "value": "None — أقوى لغم 彻甲榴弹: لغمين أو أكثر لقتل تيبيست، ولغمين لما دونه. لا أرقام ضرر",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "مصنع الألغام (ألغام القمر الصناعي) (mine_factory)",
+   "field": "ملاحظة المصدر",
+   "value": "low",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "السور وأكياس الرمل (wall_sandbag)",
+   "field": "المدى",
+   "value": " — anchors: ",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "السور وأكياس الرمل (wall_sandbag)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: False · جوي: False",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "السور وأكياس الرمل (wall_sandbag)",
+   "field": "الضرر/ثانية",
+   "value": "None — لا يضرب. وظيفته منع هبوط القوات بجوار المباني وتوجيه مسار الهجوم",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "السور وأكياس الرمل (wall_sandbag)",
+   "field": "ملاحظة المصدر",
+   "value": "medium",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج بريزم (prism_tower)",
+   "field": "المدى",
+   "value": " — anchors: ",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج بريزم (prism_tower)",
+   "field": "يضرب أرضي/جوي",
+   "value": "أرضي: True · جوي: متعارض بين مصدرين",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج بريزم (prism_tower)",
+   "field": "الضرر/ثانية",
+   "value": "None — أبراج متجاورة تعطي زيادة ضرر (ترابط). المستويات العالية تقتل الهدف من ضربة واحدة حسب مصدر مجتمعي",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "برج بريزم (prism_tower)",
+   "field": "ملاحظة المصدر",
+   "value": "low",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "أبراج نسخة ٢٠١٢",
+   "field": "footprint المقاسات الموجودة في الـSWF",
+   "value": "١٢ مقاس: 20×20 · 30×30 · 40×40 · 70×70 · 80×80 · 90×90 · 100×100 · 130×130 · 140×140 · 160×160 · 190×160 · 220×220",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: docs/analysis/asset-map.md",
+   "status": "مصدر عام",
+   "note": "ربط كل مبنى بمقاسه مش في الداتا — محتاج جدول _footprint من الكود. · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "دفاعات الكود",
+   "entity": "أبراج نسخة ٢٠١٢",
+   "field": "مسافة القاعدة (座距) المستخدمة في حساب المدى الفعلي",
+   "value": "السور 22.258 · الرشاش/الباتريوت 77.9 · المخزن 100.16 · مباني الموارد 111.29 · الكهرباء/الألغام 144.677 · مركز الأسلحة 155.8 · مصنع المركبات/القيادة 178.06 · المطار 311",
+   "dependency": "",
+   "source": "mayasser72/diefco-strategy-data: research/defence/defence-source.json",
+   "status": "مصدر عام",
+   "note": "المدى الفعلي = مدى السلاح − مسافة القاعدة (مثال المصدر: 498 − 78 = 420). · مصدر عام (داتا الريبو مجمّعة من مقالات صينية) — محتاجة مقارنة بالكود"
+  },
+  {
+   "category": "حدود البحث",
+   "entity": "خبر Adweek ٢ نوفمبر ٢٠١٢ عن Babil Games",
+   "field": "النتيجة",
+   "value": "غير مؤكد — مصدران فشلا",
+   "dependency": "",
+   "source": "بحث مباشر في adweek.com + استعلام CDX على archive.org",
+   "status": "غير موثّق",
+   "note": "محاولتين: الأولى ١٦ ديسمبر ٥:٥٥م، والتانية ٨:٥٨م. بحث نطاق adweek.com عن Babil/Nida رجع صفر، واستعلامات الأرشيف المفلترة رجعت 504/«Temporarily Offline». مش هنضيّع وقت أكتر — لو ظهر مصدر بعدين يتحدّث الصف."
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Metal Factory (id 1)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 100",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Oil Pump (id 2)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 100",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Metal Storage (id 3)",
+   "field": "البصمة (footprint)",
+   "value": "90x90",
+   "dependency": "size = 100",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Oil Storage (id 4)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 100",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Mine Factory (id 5)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 190",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Power Plant (id 6)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "MINE (id 7)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 10",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building7 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SPARE (id 8)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building8 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Junkyard (id 9)",
+   "field": "البصمة (footprint)",
+   "value": "160x160",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Blueprints (id 10)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "War Room (id 11)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SPARE (id 12)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 80",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building12 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Airfield (id 13)",
+   "field": "البصمة (footprint)",
+   "value": "280x160",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-AIR · _-4Xv=_-2X2 → group 3"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Command Center (id 14)",
+   "field": "البصمة (footprint)",
+   "value": "160x160",
+   "dependency": "size = 190",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SPARE (id 15)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 200",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building15 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SPARE (id 16)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 80",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building16 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Wall (id 17)",
+   "field": "البصمة (footprint)",
+   "value": "20x20",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SPARE (id 18)",
+   "field": "البصمة (footprint)",
+   "value": "20x20",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Go-Go Bar (id 19)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Mortar Tower (id 20)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Gun Turret (id 21)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Bunker (id 22)",
+   "field": "البصمة (footprint)",
+   "value": "100x100",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Laser Cannon (id 23)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Light Mine (id 24)",
+   "field": "البصمة (footprint)",
+   "value": "20x20",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Tesla Coil (id 25)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Academy (id 26)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Outpost Command Center (id 27)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 190",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Radio Tower (id 28)",
+   "field": "البصمة (footprint)",
+   "value": "30x30",
+   "dependency": "size = 80",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Barracks (id 29)",
+   "field": "البصمة (footprint)",
+   "value": "160x160",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · _-4Xv=_-7I9 → group 1"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "War Factory (id 30)",
+   "field": "البصمة (footprint)",
+   "value": "160x160",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · _-4Xv=_-4qh → group 2"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Tech Center (id 31)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 32)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building32 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 33)",
+   "field": "البصمة (footprint)",
+   "value": "90x90",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 34)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building34 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 35)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building35 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 36)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building36 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 37)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building37 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 38)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building38 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": " (id 39)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building39 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Scrap Metal (id 40)",
+   "field": "البصمة (footprint)",
+   "value": "40x40",
+   "dependency": "size = 190",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Yellow_Gnu (id 41)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "War Room (id 42)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Mortar Tower (id 43)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Gun Turret (id 44)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "SlaveRoom (id 45)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Group camp (id 46)",
+   "field": "البصمة (footprint)",
+   "value": "160x160",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Tower of Pisa (id 47)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Eiffel (id 48)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "BigBen (id 49)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Liberty (id 50)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "RedSquare (id 51)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "StateBuilding (id 52)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "LaserTower (id 53)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Mortar Tower (id 54)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 64",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Trap (id 55)",
+   "field": "البصمة (footprint)",
+   "value": "70x70",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Heroes Center (id 56)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "RedSquare (id 57)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "StateBuilding (id 58)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "War College (id 59)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "French Cannon (id 60)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Trap Factory (id 61)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 190",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Standstill Trap (id 62)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building62 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Blast Trap (id 63)",
+   "field": "البصمة (footprint)",
+   "value": "مفيش بصمة (NO-CLASS)",
+   "dependency": "size = 50",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "غير موثّق",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: NO-CLASS · كلاس Building63 مش موجود في الـ3,122 المفكوكين"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Arms Center (id 64)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = ",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "Guild (id 65)",
+   "field": "البصمة (footprint)",
+   "value": "140x140",
+   "dependency": "size = 120",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: INHERITED-BASE · من ?_-7-9?:82-98"
+  },
+  {
+   "category": "footprint — من الكود",
+   "entity": "The tree (id 66)",
+   "field": "البصمة (footprint)",
+   "value": "130x130",
+   "dependency": "size = 100",
+   "source": "mayasser72/diefco-strategy-data: data/building-footprint-code.csv",
+   "status": "موثّق — كود",
+   "note": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول · المصدر داخل الكود: OWN"
+  }
+ ],
+ "version": "v6",
+ "corrections": [
+  "2012 infantry unit: fifth bar is «مساحة» = 30, NOT attack range. Corrected on the parent's instruction after he read the frame himself.",
+  "Attack range and sight range are now separate fields; both are «غير منشور» for the 2012 infantry unit.",
+  "«نطاق الهجوم 7» on حاملة الغضب belongs to Nidaa Harb 3 (mobile), not the 2012 Facebook version."
+ ],
+ "range_mechanism": "دايرة نطاق حوالين الوحدة (مدى رؤية + مدى هجوم) — موثّقة بكلام محمد اللاعب. الأرقام غير منشورة.",
+ "defense_mechanism": "قاعدة ثابتة + رأس ٣٦٠°، هجوم تلقائي على أي وحدة تدخل النطاق، بعضها أرضي فقط وبعضها أرضي+جوي، الطيران له بصمة أرضية فبيتضرب من المضاد الجوي — موثّقة بكلام محمد اللاعب. الأرقام غير منشورة. كل برج له مدى دفاعي وقابل للتحريك بين جوانب القاعدة، والترقية بتزوّد المدى والصحة وقوة التدمير، والضغط على البرج بيعرض دايرة نطاقه. القاعدة شبكة بلاطات ولكل مبنى footprint — الأرقام غير منشورة.",
+ "legend": {
+  "موثّق — كود": "من الكود/جداول الداتا",
+  "موثّق — داتا": "مستندات الريبو المبنية على قياس فريمات",
+  "مصدر عام": "مصدر عام (تأكيد مش مرجع) — محتاج مقارنة بالكود",
+  "غير موثّق": "لسه مفيش مصدر — السبب مكتوب في note"
+ },
+ "reconciled": {
+  "undocumented_in_v4": 102,
+  "still_undocumented": 73,
+  "public_source": 145,
+  "code": 242,
+  "data": 5
+ },
+ "basis": "الأساس: قيم عند أقصى نجوم (٨★) مش المستوى الأول"
+}
