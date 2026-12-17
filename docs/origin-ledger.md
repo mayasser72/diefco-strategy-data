@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 55 أصلي · 12 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 33 مننا** (المجموع 137 صف).
+**العدد: 53 أصلي · 14 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 33 مننا** (المجموع 137 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`WITHDRAWN`** = **كان مسجّل واتلغى — بيفضل في الجدول عشان يبان إنه اتشال مش إنه اتنسى** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -14,17 +14,16 @@
 > 📊 **الرقم الرسمي: 137 صف = 144 اسم ميزة = 144 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 144 ميزة يبقى بيعدّ صح، وأي حد يقول «144 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = e72a5c8` · `synced_at = 2026-12-17T12:46:04Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 48a49e0` · `synced_at = 2026-12-17T12:46:25Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
-## ✅ أصلي — من اللعبة (55)
+## ✅ أصلي — من اللعبة (53)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
 | `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
 | `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
-| `attack_deploy_cap` | العداد بيقرا used / cap · cap = deploy_cap لمستوى مركز القيادة الحالي (٢٥٠ عند مستوى ١) · فوق السقف التنزيل بيترفض | الحالة زي ما الملف كاتبها (data/spec/deploy-cap.json) — ولو الرقم ده سيرفر في الأصل يبقى الحالة الصح NOT_AVAILABLE · docs/data-map-pending.md (مرفق 2026-12-17) |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_cost_and_time_all_24` | كل الـ٢٤ مبنى عندهم صفوف مستويات | data/building-costs.csv |
@@ -54,7 +53,6 @@
 | `production_by_level` | scales with the level row | data/derived/building_levels.csv |
 | `protection_circle` | ordercircle: مركز (Point) + قطر (DIAMETER) · بيرفض الوحدة لو dist &lt;= القطر÷٢ | ?-3Oi?:499 · :501 · :527 · :7280 setter · :7356–7362 · :25320–25347 |
 | `protection_circle_diameter` | القطر = ١٫٦٠ × عرض مساحة اللعب — نسبة مش قيمة مطلقة | مقاس: ٤ نقاط على القوس البرتقالي MlUPZrKSN9E @100s · حل ٣ معادلات لـ٣ مجاهيل لكل k · k=0.55 (باقي +0.009) · المركز cx=195 cy=408 على فريم 885×502 |
-| `protection_circle_radius_computed` | نصف القطر ٤٦٠٫٨ world px = 1.6 × 576 ÷ 2 · و576 = (rangeX+rangeY) × TILE_W/2 = (9+9) × 32 | protection.ts:14,18 · src/sim/attack.ts:30–32 و:51–57 · النسبة ١٫٦ مقاسة (protection_circle_diameter) · محسوم بالسطور · محتاج تأكيد بعد ما الحلقة بقت ٣٨ حيطة — لو صندوق المباني اتغير يبقى 576 و460.8 بيتغيروا |
 | `region_city_data` | RegionCityData: ١٦ مدينة · ١١ عمود · ٣ دول (٧ سوفيت · ٧ حلفاء · ٢ حصون) | data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv — عدّيت countryId: 1→٧ · 2→٧ · 3→٢ |
 | `retreat_button` | زر انسحاب لكل نوع وحدة أثناء المعركة · يبعت رسالة سيرفر type=4 | ?_-5bB?.pcode:439 · 2864–2881 · ?-6XM?:35386 |
 | `roster_unit_stats` | أرقام مستوى ٨ مطابقة لـarmyData — ١٧ من ١٧ | مقارنة أرشيفية — الفرق الوحيد حساب الـDPS (صف card_dps_formula) |
@@ -77,16 +75,18 @@
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
-## ⚠️ أصلي بس محتاج تأكيد (12)
+## ⚠️ أصلي بس محتاج تأكيد (14)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
+| `attack_deploy_cap` | العداد بيقرا used / cap · cap = deploy_cap لمستوى مركز القيادة الحالي (٢٥٠ عند مستوى ١) · فوق السقف التنزيل بيترفض | متتبّع لـbuilding_data.json عمود deploy_cap (250 · 320 · 640 للمستويات 1 و2 و3) — معلّق على: building_data.json أصلي ولا ملف بتاعنا؟ أصلي ⇒ ORIGINAL · إحنا ⇒ NOT_AVAILABLE |
 | `attack_mode_control` | الأوامر والبناء والتدريب مسموحين بره المعركة | وضع الهجوم حقيقي بس قواعده لسه متقرأتش |
 | `barracks_rally` | [187,193] | TUTORIAL.pcode:665; read but not yet wired to spawn placement |
 | `building_stats_table` | غير موثّق | data/building-stats.csv (181 rows) not yet compared against our figures |
 | `camera_edge_scroll` | غير موثّق | no line in the client cited yet |
 | `dropzone_shape_conflict` | الكود: مستطيلات (_size×1.5 بنسب 0.25/0.125/0.5 و0.15/0.15/0.3 · hit-test على Point) مقابل إهليلج واضح في ٥ فيديوهات | ?-3xl?:~640 · **مفتوح** — النموذج المستخدم هو الإهليلج |
 | `npc_wave_data` | غير موثّق | npcDefArmy (291 rows, 80 NPCs) not yet used; armyType column missing from our TSV |
+| `protection_circle_radius_computed` | نصف القطر المتوقع 486.4 = 1.6 × 608 ÷ 2 · عرض الصندوق المتوقع 608 = (9+10) × 32 — مستني تأكيد من الكود · الرقم القديم 460.8 على 576 بقى قديم | صندوق الحافة المتوقع 9..18 × 7..17 · المحيط 2×10 + 2×11 − 4 = 38 ✓ · protection.ts:14,18 · attack.ts:30–32 و:51–57 · مش نهائي لحد ما البناء يبعته من الكود |
 | `protection_circle_scaling` | هل الدايرة ثابتة أم تكبر مع مستوى القاعدة | مفتوح — محمد يجيب |
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
 | `unit_direction_count_unconfirmed` | Razorback 24, Tanya 52 | the measured signal is not clean for these two; cols used and marked unconfirmed |
