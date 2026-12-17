@@ -2,7 +2,7 @@
 
 **«كل ميزة وكل رقم في اللعبة لازم يكون له مصدر. اللي مالهوش مصدر باج مش ميزة.»**
 
-**العدد: 53 أصلي · 14 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 31 مننا** (المجموع 133 صف).
+**العدد: 53 أصلي · 13 مش متأكدين · 15 من محمد · 7 مش في إيدينا · 31 مننا** (المجموع 133 صف).
 
 
 > **`ORIGINAL`** = مقروء من ملف/كود اللعبة بسطر محدد · **`ORIGINAL-UNCONFIRMED`** = أصلي بس محتاج تأكيد · **`FROM_USER`** = من صاحب اللعبة نفسه بمصدره · **`NOT_AVAILABLE`** = **موجودة في اللعبة بس مش في إيدينا (سيرفر أو ٤٠٣) — مش «مش موجودة»** · **`UNKNOWN`** = **سؤال مفتوح مالوش إجابة في أي مصدر — مش هنخمّن** · **`CORRECTION`** = **رقم اتقال غلط واتفحص واتغيّر — بيفضل في الجدول كسجل، مش بيتشال** · **`NOT_IN_SOURCE`** = **الحاجة مش موجودة في اللعبة الأصلية من أساسها** · **`OUR_ADDITION`** = إحنا ضفناه والسبب مكتوب.
@@ -14,7 +14,7 @@
 > 📊 **الرقم الرسمي: 133 صف = 140 اسم ميزة = 140 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 140 ميزة يبقى بيعدّ صح، وأي حد يقول «140 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = bc119d0` · `synced_at = 2026-12-17T12:45:02Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 5b35dde` · `synced_at = 2026-12-17T12:45:09Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
 ## ✅ أصلي — من اللعبة (53)
@@ -75,7 +75,7 @@
 | `wave_count` | 80 | npcDefArmy_zh_CN.tsv: 291 rows, 80 distinct NPCs; maxWave = npcList.length in the client. Data in src/data/spec/npc-waves.json |
 | `wave_schedule` | each NPC's groups appear at its own time column (10/15/20/24/28/30/32 s) | npcDefArmy_zh_CN.tsv time column |
 
-## ⚠️ أصلي بس محتاج تأكيد (14)
+## ⚠️ أصلي بس محتاج تأكيد (13)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -90,7 +90,6 @@
 | `target_filters` | alive, not self, opposing side | canTargetAir/canTargetLand columns are missing from our data |
 | `unit_direction_count_unconfirmed` | Razorback 24, Tanya 52 | the measured signal is not clean for these two; cols used and marked unconfirmed |
 | `unit_frame_index` | frame * cols + direction | ?_-7WD?:2404-2447 gives the formula, but frame names carry no order in the shipped PNGs (?_-7WD?:1252-1298), so the spatial index is the best available mapping |
-| `wall_bbox_width_conflict` | عرض صندوق السور ٥٧٦ (٩ خلايا) مش متسق مع ٣٦ خلية حافة · لو الصندوق 8×8 يبقى نصف القطر 409.6 مش 460.8 | تعارض مفتوح — مستني رد البناء بالسطور · بيأثر على صف protection_circle_radius_computed وcorrection_protection_radius_1400 |
 | `wall_spacing` | 6 west / 4 corner / 7 south / 3 east | TUTORIAL.pcode:665 gives the line and the count, not each wall's position; spacing along each line is invented |
 | `wave_unit_mapping` | enemyId → صف armyData · الأسماء من ملف اللغة | ١١ من ١٧ اسم إنجليزي في armyData مش مطابق لملف اللغة |
 
@@ -126,7 +125,7 @@
 | `uncovered_classes_1253` | ١٢٥٣ كلاس غير مفكوك من ٣١٢٢ ملف pcode — الجزء غير المتاح من client_class_coverage | data/class-coverage.csv (4436 كلاس · 3183 مفكوك) |
 | `wall_level4_sprite` | السور: ٤ مستويات في الداتا و٣ سبرايتات عندنا — lv4 مش عندنا | data/derived/building_levels.csv مقابل assets |
 
-## ❓ مش معروف — مش هنخمّن (4)
+## ❓ مش معروف — مش هنخمّن (5)
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
@@ -134,6 +133,7 @@
 | `attack_start_moment` | لحظة «ابدأ الهجوم» — مالتقطتش في FYxAQQljiu8 | FYxAQQljiu8 |
 | `hud_1300_1000_meaning` | معنى «1,300 / 1,000» في الهود | ملخص الإقفال |
 | `param1_param2_unknown` | param1/param2 (٣٢ و١) في _-3xl — مش هنخمّن | ?-3xl? · ملخص الإقفال |
+| `wall_bbox_width_conflict` | سؤال مفتوح: عرض صندوق السور بالخلايا؟ ٥٧٦ (٩ خلايا) مش متسق مع ٣٦ خلية حافة — و٣٦ متسقة مع 8×8 وهامش 2 أو مع 6×6 وهامش 2 | **الفيصل كود البناء** — محتاج: عرض صندوق السور بالخلايا · قيمة الهامش · إزاي الحافة بتتحسب · الـ8×8 نفسه جاي من رقم حافة قديم (٢٨ خلية) قبل ما BASE_RING_MARGIN_CELLS يتغير لـ2 |
 
 ## 🔁 تصحيح — رقم اتفحص واتغير (8)
 
