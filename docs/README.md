@@ -20,7 +20,7 @@
 | الملف | السطور | البايت | sha256 | ملاحظة |
 |---|---|---|---|---|
 | `docs/verification-log.md` | **311** | **27,475** | `8295cad78fe6d5007718d8ab17eef5fa01ff07c09c0de270014dd3bf4659eee2` | **الجزء ١ — الأقسام ١→٢٠:** الأساسيات والقواعد |
-| `docs/verification-log-npcdef.md` | **732** | **74,785** | `ab6591a451b037d734a105cabe76d774880efc8ae492873dca59fa09bd39ef0b` | **الجزء ٢ — الأقسام ٢١→٤٩** |
+| `docs/verification-log-npcdef.md` | **738** | **75,668** | `1e92b5c3b3eec1829d080f088365e3207d6ed955df766411401459d8c7cf4c95` | **الجزء ٢ — الأقسام ٢١→٤٩** |
 | `evidence/model-evidence.txt` | **305** | **22,199** | `2ba2abd9a9305cf8b3be099fde9861e0f77597cfff55d53ddbf6f2db510b3c5e` | ٥ مقاطع pcode خام — اتفحصوا واحد واحد في `verification-log.md` §٣٥ |
 | `evidence/model-4b-count-tf.txt` | **105** | **2,797** | `38f1bdd33f235b2c90c81b9174762e0c00886d5c77f8c5ae016b483bbed58bc5` | سطور ١٤٤٠–١٥٣٠ كاملة — `count_tf`/`leftTime_tf` بـ`htmlText` + الـ`min` في `setlocal 6` |
 | `evidence/model-constants.txt` | **154** | **9,090** | `784d04cbc6102b3239c13730a8e5228772e5de7686af82b7ab1988be95721efb` | ٨ أقسام ثوابت مسماة + سطر تعريف كل واحد — ٦٠/٦٠ ثابت وحدة متطابق مع `data/unit-type-ids-named.csv` |
