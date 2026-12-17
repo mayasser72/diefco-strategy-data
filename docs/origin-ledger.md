@@ -14,7 +14,7 @@
 > 📊 **الرقم الرسمي: 141 صف = 148 اسم ميزة = 148 ميزة.** الصفوف اللي فيها اسمين هي **ميزة واحدة اتسمّت مرتين، مش ميزتين** — فأي حد يعدّ 148 ميزة يبقى بيعدّ صح، وأي حد يقول «148 صف» يبقى غلط.
 
 
-> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = fa76041` · `synced_at = 2026-12-17T12:48:32Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
+> 🔄 **المزامنة: كل الصفوف مختومة `synced_commit = 077acd5` · `synced_at = 2026-12-17T12:48:42Z`.** الكوميت ده هو **الأب** — يعني «الملف متزامن مع الكوميت اللي قبله». **الختم بيتولّد بالسكربت `scripts/stamp-ledger.py` قبل الكوميت، مش بيتكتب بالإيد** · `synced_at` دائمًا **UTC** بصيغة `Z`.
 
 
 ## ✅ أصلي — من اللعبة (56)
@@ -22,10 +22,10 @@
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
 | `ai_retarget_rate` | باحثة الهدف بتشتغل ١٠ هرتز لكل وحدة (_frame % 4) — وبدايتها عشوائية ٠→٣٩ | ?_-6XM?:7451 · 689–697 |
-| `air_unit_cap` | حد الوحدات الجوية: 250 · 320 · 510 · 820 · 1300 · 1650 (يختلف عند مستوى 3: 510 بدل 640) — مش مستخدم في وضع الهجوم | RedWar_buildingData_zh_CN.tsv صف 14 · العمود 26 · العنوان الخام: 空中单位上限(storageAir) = الحد الأقصى للوحدات الجوية — حد عدد وحدات مش عدّاد إنزال |
+| `air_unit_cap` | حد الوحدات الجوية: 250 · 320 · 510 · 820 · 1300 · 1650 (يختلف عند مستوى 3: 510 بدل 640) — مش مستخدم في وضع الهجوم | data/swf-tables/RedWar_buildingData_zh_CN.tsv · الصف 14 (0-based) / 15 (1-based) · **العمود 26 (0-based) / 27 (1-based) = 空中单位上限(storageAir)** = الحد الأقصى للوحدات الجوية — حد عدد وحدات مش عدّاد إنزال · مش مستخدم في وضع الهجوم |
 | `arena_army_table` | pvpNpcArenaArmy: ١٢٣٥ صف · ٥٥٥ id · نفس الـ١٨ عمود تعزيز | data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv |
 | `armygrade_table` | 15 صف · ٣ أنواع (1/2/3) · ٥ درجات (1→5) · كارت + كمية + تكلفة نقل آمن + نسبة نجاح | data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv |
-| `attack_deploy_cap` | سقف التنزيل الأرضي: 250 · 320 · 640 · 820 · 1300 · 1650 — 250 عند مستوى 1 | data/swf-tables/RedWar_buildingData_zh_CN.tsv (gb18030) صف 14 = 指挥中心 · العمود 25 · العنوان الخام: 地面可部署兵力(deployCap) |
+| `attack_deploy_cap` | سقف التنزيل الأرضي: 250 · 320 · 640 · 820 · 1300 · 1650 — 250 عند مستوى 1 | data/swf-tables/RedWar_buildingData_zh_CN.tsv (gb18030) · الصف 14 (0-based) / 15 (1-based) = 指挥中心 · **العمود 25 (0-based) / 26 (1-based) = 地面可部署兵力(deployCap)** · الحجة النص الخام مش رقم العمود · building_data.json مشتق منه (INDEX.md:93) |
 | `building_art_scale` | renderScale = tiles x 64 / alpha width | art/buildings/&lt;Folder&gt;/lv1/top.1.png alpha box |
 | `building_cost_and_time` | level 1 row per building | data/derived/building_levels.csv; full table in data/building-costs.csv (569 rows, 51 buildings, to level 27) |
 | `building_cost_and_time_all_24` | كل الـ٢٤ مبنى عندهم صفوف مستويات | data/building-costs.csv |
@@ -131,7 +131,7 @@
 
 | الميزة | القيمة | المصدر / السبب |
 |---|---|---|
-| `air_deploy_cap` | سقف إنزال جوي — مش مؤكد إنه موجود · احتمال إن storage_air بيحد عدّاد الوحدات الجوية | مؤكد: 25 = deployCap أرضي (ORIGINAL) · 26 = storageAir حد وحدات جوية مش قابل للنشر · 24 = storage سكان الأرض (pop) · مفيش عمود 空中可部署兵力 · الاحتمال اللي بيتجرّب: عدّادين في الكود GLOBAL._-4rG للجوي وGLOBAL._-4KF للأرضي — لو فيه عدّادين ممكن storage_air يبقى حد العدّاد الجوي · مش ORIGINAL ولا NOT_AVAILABLE لحد النتيجة |
+| `air_deploy_cap` | سقف إنزال جوي — مش مؤكد إنه موجود · احتمال إن storage_air بيحد عدّاد الوحدات الجوية | مؤكد: 25 (0-based)/26 (1-based) = deployCap أرضي (ORIGINAL) · 26/27 = storageAir حد وحدات جوية مش قابل للنشر · 24/25 = storage سكان الأرض (pop) · مفيش عمود 空中可部署兵力 · الاحتمال: عدّادين GLOBAL._-4rG جوي وGLOBAL._-4KF أرضي — لو فيه عدّادين ممكن storage_air يبقى حد العدّاد الجوي · مش ORIGINAL ولا NOT_AVAILABLE |
 | `air_units_in_video` | الوحدات الجوية في الفيديو مش واضحة | ملخص الإقفال |
 | `attack_start_moment` | لحظة «ابدأ الهجوم» — مالتقطتش في FYxAQQljiu8 | FYxAQQljiu8 |
 | `hud_1300_1000_meaning` | معنى «1,300 / 1,000» في الهود | ملخص الإقفال |
@@ -149,7 +149,7 @@
 | `correction_white_grid_112x52` | «الشبكة البيضا = عرض الخانة ١١٢×٥٢» — الرقم صح ومعناه غلط: مش شبكة بناء | ملخص إقفال المحلل 2026-12-17 |
 | `correction_za_video_overlay` | zA_cGaxirAU عند ١٠٤ و١٢٠ ث «دايرة مدى» — غلط، ده overlay إنزال/بناء | ملخص إقفال المحلل 2026-12-17 |
 | `correction_zw9_cheat_engine` | zw9vrULTQNI «كارت مدى» — غلط، ده فيديو Cheat Engine 6.2 | ملخص إقفال المحلل 2026-12-17 |
-| `deploy_cap_two_columns` | اتقفل: العمودان معناهم مختلف ومسجلين — 25 = deployCap (سقف تنزيل أرضي) · 26 = storageAir (حد وحدات جوية) · 24 = storage (سكان الأرض بنستخدمه pop) | صف العناوين في RedWar_buildingData_zh_CN.tsv · storage = 500,640,1025,... · 27 = noworker غير معروف · مفيش عمود اسمه 空中可部署兵力 في الجدول |
+| `deploy_cap_two_columns` | اتقفل: 25 (0-based)/26 (1-based) = deployCap سقف تنزيل أرضي · 26 (0-based)/27 (1-based) = storageAir حد وحدات جوية · 24 (0-based)/25 (1-based) = storage سكان الأرض (pop) | صف العناوين في RedWar_buildingData_zh_CN.tsv — **الصف 1 (0-based) = 2 (1-based) هو صف العناوين، والصف 0 فيه أنواع الأعمدة مش الأسماء** · الحجة النص الخام · مفيش عمود اسمه 空中可部署兵力 |
 | `footprint_rounding` | محاولة انحراف اتشالت ورجعنا لقاعدة الأصل: Math.round عادي · الثكنات هي المبنى الوحيد اللي عنده footprintPx (١٦٠×١٦٠) ⇒ 160÷64 = 2٫5 → 3×3 · صفر انحراف | المصفاة كانت 3×3 رقم مكتوب بالإيد في economy.json مش من قاعدة التقريب؛ التصادم مع المصنع الحديدي نتيجة الرقم الغلط واتصلح بـ2×2 من الـart ١٠٠×١٢٨ · الست مبانى على مواضعها من TUTORIAL.pcode:665 · الحلقة بقت ٣٨ حيطة لأنها مشتقة · قرار المنسّق 2026-12-17 |
 | `wall_bbox_width_conflict` | الاستنتاج القديم 8×8 خلية → نصف قطر 409.6 غلط · الصح: صندوق الحافة 10×10 خلية وعرض الصندوق 576 = 18 × 32 | src/data/baseRing.ts:54–57 · :61–62 · src/sim/attack.ts:30–32 · الـ٩ هي maxX−minX مش عدد خلايا — عدد الخلايا 10 |
 
