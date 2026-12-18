@@ -3,11 +3,11 @@ AAGun,1200x248,64,14x4,16x4,75.0,62.0,64,396,NO,2 candidate grids,HIGH (eye-veri
 Challenger,2080x336,64,16x4,16x4,130.0,84.0,64,323,YES,4 candidate grids,HIGH (manifest confirmed + components match)
 Cobra,3616x276,128,32x3,32x4,113.0,69.0,128,48,NO,,HIGH (eye-verified first cell = one complete unit)
 Flamethrower,1984x240,160,32x5,32x5,62.0,48.0,160,0,YES,2 candidate grids,HIGH (manifest confirmed + components match)
-HeavyGunner,1984x260,161,32x5,NO GRID FITS,,,161,,,component count has no matching grid,UNRESOLVED (component count has no integer grid)
+HeavyGunner,1984x260,161,32x5,32x5,62,52,160,,,component count has no matching grid,HIGH (projection: 32 col pitch 62 x 5 row pitch 52 = manifest)
 Hercules,2624x910,448,32x14,32x14,82.0,65.0,448,342,YES,2 candidate grids,HIGH (manifest confirmed + components match)
 Humvee,1120x268,64,16x4,16x4,70.0,67.0,64,0,YES,2 candidate grids,HIGH (manifest confirmed + components match)
-Interceptor,992x192,62,14x2,31x2,32.0,96.0,62,20913,NO,,"MEDIUM (components match, not eye-checked)"
-Jammer,896x184,59,8x1,NO GRID FITS,,,59,,,component count has no matching grid,UNRESOLVED (component count has no integer grid)
+Interceptor,992x192,62,14x2,16x4,62,48,64,20913,NO,,MEDIUM (projection; not eye-checked)
+Jammer,896x184,59,8x1,16x4,56,46,64,,,component count has no matching grid,"HIGH (eye: 56x92 cell holds 2 units, so 56x46; 184/46=4 rows)"
 LaserTank1,1760x320,64,16x4,16x4,110.0,80.0,64,0,YES,4 candidate grids,HIGH (manifest confirmed + components match)
 Magnet,1120x280,64,1x1,16x4,70.0,70.0,64,1673,NO,3 candidate grids,HIGH (eye-verified first cell = one complete unit)
 Medic.v2,1344x205,160,32x4,32x5,42.0,41.0,160,610,NO,,HIGH (eye-verified first cell = one complete unit)
@@ -16,7 +16,7 @@ Paladin,1440x248,64,15x4,16x4,90.0,62.0,64,204,NO,3 candidate grids,HIGH (eye-ve
 Raptor,1224x392,32,8x4,8x4,153.0,98.0,32,0,YES,2 candidate grids,HIGH (manifest confirmed + components match)
 Razorback,1360x292,64,24x3,16x4,85.0,73.0,64,5,NO,,HIGH (eye-verified first cell = one complete unit)
 Rhino,7680x67,64,64x1,64x1,120.0,67.0,64,39,YES,,HIGH (manifest confirmed + components match)
-Rifleman,2560x330,194,32x6,NO GRID FITS,,,194,,,component count has no matching grid,UNRESOLVED (component count has no integer grid)
+Rifleman,2560x330,194,32x6,32x6,80,55,192,,,component count has no matching grid,HIGH (projection: 32 col pitch 80 x 6 row pitch 55 = manifest)
 RocketBuggy,1184x244,64,15x4,16x4,74.0,61.0,64,263,NO,2 candidate grids,HIGH (eye-verified first cell = one complete unit)
 RocketLauncher,2144x378,192,32x6,32x6,67.0,63.0,192,0,YES,,HIGH (manifest confirmed + components match)
 Sniper,2144x392,256,36x7,32x8,67.0,49.0,256,97,NO,,HIGH (eye-verified first cell = one complete unit)
