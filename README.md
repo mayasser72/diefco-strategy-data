@@ -96,6 +96,7 @@ docs/                      التدوينات والتحليل
 | الملف | إيه ده |
 |---|---|
 | [`docs/DATA-NOTES.md`](docs/DATA-NOTES.md) | **التدوينات الكاملة** |
+| [`docs/comparisons/client-vs-server-2026-12-18.md`](docs/comparisons/client-vs-server-2026-12-18.md) | **مقارنة العميل ↔ السيرفر** — دفعة أولى: `armyData` ↔ `ArmyRes` · `buildingData` ↔ `BuildingRes` · كلية الحرب · ترقية القائد |
 | [`docs/origin-ledger.csv`](docs/origin-ledger.csv) | سجل كل رقم: `feature · value · status · source · synced_at · synced_commit` |
 | [`docs/DATA-MAP.md`](docs/DATA-MAP.md) | خريطة الداتا |
 | [`data/data-index.csv`](data/data-index.csv) | فهرس ملفات الداتا |
