@@ -8,13 +8,13 @@ MilitarySoulBaseData,2,15,مالوش نظير ظاهر,صفر ملف بنفس ا
 MilitarySoulLevelInfoData,160,11,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 MilitarySoulSkillData,240,16,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 MilitarySoulSkillLevleData,40,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-RegionCityData,16,11,مرشح — محتاج فحص,مرشح: CityData
+RegionCityData,16,11,محسوم,محسوم — نظير CityData (سيرفر ٩٥ صف مقابل ١٦ عندنا، وفيه عمودين زيادة ownMorale/enemyMorale)
 WCSkillData,18,8,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 WCStrategyData,24,10,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 WeaponJammerData,105,17,محسوم,محسوم — مطابق WeaponJammerCraft
 admiralBuffData,20,7,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 admiralData,133,29,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-admiralTrainUpgrade,51,6,مرشح — محتاج فحص,مرشح: AdmiralUpgrade
+admiralTrainUpgrade,51,6,مالوش نظير ظاهر,"مرفوض — AdmiralUpgrade مخططه عمودين (level,totalExp) مقابل ٦ عندنا؛ تشابه اسم مش جدول"
 armyData,188,59,محسوم,محسوم — ArmyRes (هوية واحدة، غرض مختلف)
 armyGrade,15,13,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 bookData,35,16,محسوم,محسوم
@@ -33,7 +33,7 @@ mineData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو
 npcDefArmy,291,7,محسوم,محسوم — مطابق NPCDefGift
 npcDefBase,835,88,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 npcGroupCustom,30,20,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-officerRight,17,12,مرشح — محتاج فحص,مرشح: Officer
+officerRight,17,12,مالوش نظير ظاهر,مرفوض — Officer المقصود هو GuildBtlReward4Officer (٥ صفوف، rank/officer)؛ مالوش علاقة
 propertyUpgrade,20,15,محسوم,محسوم
 pveArmyPosition,2358,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 pvpNpcArenaArmy,1235,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
