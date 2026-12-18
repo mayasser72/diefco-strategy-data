@@ -1,0 +1,20 @@
+item,value,unit,source,method,status
+map_grid_cell_size,غير موجود,px,—,بحث في ٣٧٢ ملف سيرفر + GameConstantSet (١٩٦ صف) + كلاسات SWF,NOT_AVAILABLE
+map_width_cells,غير موجود,خانة,—,مفيش جدول خريطة في الـCDN,NOT_AVAILABLE
+map_height_cells,غير موجود,خانة,—,نفس السبب,NOT_AVAILABLE
+building_footprint_set,20·30·40·70·80·90·100·130·140·160·190×160·220·280×160,px,docs/analysis/building-footprint.md · ?_-6fk?/?_-3qS?.pcode سطر 25710-25938,قراءة سلسلة شروط _-6Bp() الـ١٢ فرع,مؤكد
+footprint_is_uniform_tile,لا,—,نفس المصدر,GCD لكل الأبعاد = ٢ — مفيش وحدة خانة موحدة,مؤكد
+footprint_driver,عرض كليب _footprint بالبكسل,px,نفس المصدر,الربط بعرض الكليب مش بعمود size,مؤكد
+ground_sprite_name,غير موجود كأصل مفرد,—,"source/maps/PVEBattleMap.swf (64,019 B) · GuildBattleMap.swf (531,914 B)",الأرضية جوّه الـSWF، مش أصل PNG مستقل في الـCDN,NOT_AVAILABLE
+ground_green_dominant,#4E522C · #50532F · #5D6131,RGB hex,media/screenshots/base-and-tutorial_076023ed.jpg,Pillow: quantize ٦ ألوان + متوسط النصف الأعلى,مقيس من لقطة ٢٠١٢
+ground_green_mean,#50532F,RGB hex,نفس اللقطة,متوسط بكسلات منطقة الأرض,مقيس
+ground_green_mean_battlefield,#424720,RGB hex,media/screenshots/battle-field_88a19961.jpg,نفس الطريقة,مقيس
+terrain_height_per_cell,موجود — عتبات 90·100·105·120·175,px,m_03/scripts/hame/MapRoomCell.as أسطر 226·540·569·629·676,_height لكل خانة + طبقة mcWater,مؤكد
+camera_zoom_default,غير موجود,—,GameConstantSet + ٣٧٢ ملف,صفر صف مطابق,NOT_AVAILABLE
+camera_bounds,غير موجود,—,نفس المصدر,صفر صف مطابق,NOT_AVAILABLE
+build_area_size,غير موجود,px,نفس المصدر,مفيش جدول,NOT_AVAILABLE
+GameConstantSet_map_rows,١ صف بس — ومش عن الخريطة,—,source/cdn-decrypted/GameConstantSet_2026103001.dat (١٩٦ صف),بحث بكلمات map/camera/zoom/tile/ground/格子/地图/摄像机,مؤكد
+map_config_table,مفيش,—,٣٧٢ ملف CDN,أقرب اسم WeaponSearchSceneData = ميزة بحث سلاح · WarGameSiteData = احتلال وإنتاج,NOT_AVAILABLE
+map_geometry_location,source/maps/*.swf,—,source/maps/,الهندسة جوّه SWF الخريطة، مش في جدول,مؤكد
+building_anim_frame_size,frameWidth×frameHeight لكل مبنى,px,source/cdn-decrypted/BuildingRes_2026102601.dat,imageData.anim,مؤكد
+unit_frame_size,frameWidth×frameHeight لكل وحدة,px,data/units-anim-frames.csv (١٨٨ صف),ArmyRes JSON,مؤكد
