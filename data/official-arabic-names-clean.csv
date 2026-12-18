@@ -1,0 +1,33 @@
+key,kind,id,zh,ar_official_clean
+building1_name,building,1,金属冶炼厂,مصهر المعادن
+building2_name,building,2,油井,آبار النفط
+unit2_name,unit,2,步枪兵,حامل بندقية
+building3_name,building,3,金属仓库,مستودع المعادن
+building4_name,building,4,石油仓库,مستودع النفط
+unit4_name,unit,4,炮兵,المدفعية
+building5_name,building,5,地雷工厂,مصنع الألغام
+unit5_name,unit,5,喷火兵,قاذف اللهب
+building6_name,building,6,发电厂,محطة الكهرباء
+unit6_name,unit,6,狙击手,قناص
+unit8_name,unit,8,工程师,مهندس
+unit9_name,unit,9,医生,طبيب
+unit10_name,unit,10,轻型履带车,مركبة مجنزرة خفيفة
+building11_name,building,11,间谍卫星,قمر التجسس
+unit11_name,unit,11,火箭越野车,مركبة الصاروخ
+unit12_name,unit,12,防空车,مركبة الدفاع الجوي
+building13_name,building,13,空指部,مركز التحكم
+unit13_name,unit,13,V3火箭车,السيارة الصاروخية V3
+building14_name,building,14,指挥中心,مركز القيادة
+unit15_name,unit,15,犀牛坦克,دبابة وحيد القرن
+building17_name,building,17,围墙,جدران
+building21_name,building,21,机枪塔,برج المدفع
+unit21_name,unit,21,天启坦克,دبابة نهاية العالم
+unit23_name,unit,23,武装直升机,هليكوبتر حربية
+building24_name,building,24,地雷,منجم
+building26_name,building,26,步兵训练营,معسكر تدريب المشاة
+unit26_name,unit,26,雷霆战机,مقاتلة الرعد
+unit27_name,unit,27,黑鹰战机,مقاتلة بلاك هوك
+building29_name,building,29,兵营,ثكنة
+building30_name,building,30,战车工厂,مصنع الحرب
+building31_name,building,31,作战实验室,مختبر المعركة
+building42_name,building,42,配件中心,مركز الأسلحة
