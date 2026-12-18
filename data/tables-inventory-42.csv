@@ -1,0 +1,43 @@
+table,rows,columns,first_columns,counterpart,source_file
+ConstTrapData,6,5,等级Level · 名称 · 说明 · 升级所需条件,غير محسوم,data/tables/RedWar_ConstTrapData_zh_CN.tsv
+ExplodeTrapData,6,5,等级Level · 名称 · 说明 · 升级所需条件,غير محسوم,data/tables/RedWar_ExplodeTrapData_zh_CN.tsv
+GveBuffData,2,6,ID · 类型 1:会长使用 2:排行第一使用 · 持续时间 单位秒 · 增加攻击力 百分比,غير محسوم,data/tables/RedWar_GveBuffData_zh_CN.tsv
+HeroBeyong,14,12,ID · 英雄名称 · 信物id · 超越最大等级,غير محسوم,data/tables/RedWar_HeroBeyong_zh_CN.tsv
+HeroFusion,33,17,ID · 技能名称 · 描述 · 最大等级,غير محسوم,data/tables/RedWar_HeroFusion_zh_CN.tsv
+MilitarySoulBaseData,2,15,ID · 军魂名称 · 军魂描述 · 军魂最高等级,غير محسوم,data/tables/RedWar_MilitarySoulBaseData_zh_CN.tsv
+MilitarySoulLevelInfoData,160,11,ID · 对应军魂ID · 军魂等级 · 升级消耗的军魂点,غير محسوم,data/tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv
+MilitarySoulSkillData,240,16,id · 技能名称 · 技能描述 · 品质,غير محسوم,data/tables/RedWar_MilitarySoulSkillData_zh_CN.tsv
+MilitarySoulSkillLevleData,40,5,id · 品质1 · 品质2 · 品质3,غير محسوم,data/tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv
+RegionCityData,16,11,城市ID · 城市名称 · 所属国家ID · 级别[0:都城1:大城2:小城],CityData_2019091902 — نظير موسّع,data/tables/RedWar_RegionCityData_zh_CN.tsv
+WCSkillData,18,8,ID · 类型 · 等级 · 加成千分比,غير محسوم,data/tables/RedWar_WCSkillData_zh_CN.tsv
+WCStrategyData,24,10,ID · 类型 · 加成千分比 · 等级一级指挥官等级影响的所有战略等级为一个数组,غير محسوم,data/tables/RedWar_WCStrategyData_zh_CN.tsv
+WeaponJammerData,105,17,ID · 配件名称 · 描述 · 图片,WeaponJammerCraft_2025092801 — group 1–20,data/tables/RedWar_WeaponJammerData_zh_CN.tsv
+admiralBuffData,20,7,将领ID · 名称 · 描述 · 名将buff类型[1：攻击，2：护盾],غير محسوم,data/tables/RedWar_admiralBuffData_zh_CN.tsv
+admiralData,133,29,将领ID · 名称 · 国家 · 军衔,غير محسوم,data/tables/RedWar_admiralData_zh_CN.tsv
+admiralTrainUpgrade,51,6,等级 · 下一培养等级需要将魂数 · 每级增加属性 · 每阶段增加属性,غير محسوم,data/tables/RedWar_admiralTrainUpgrade_zh_CN.tsv
+armyData,188,59,单位类型 · 是否有效 · 组类型 · 名字,ArmyRes_2026101501 — 188/188 مفتاح,data/tables/RedWar_armyData_zh_CN.tsv
+armyGrade,15,13,流水ID · 突破兵种 · 突破等阶 · 需要道具ID,غير محسوم,data/tables/RedWar_armyGrade_zh_CN.tsv
+bookData,35,16,ID · 书籍名称 · 描述 · 图片,غير محسوم,data/tables/RedWar_bookData_zh_CN.tsv
+buffData,8,7,编号 · 建筑类型 · 建筑名称 · 建筑效果,غير محسوم,data/tables/RedWar_buffData_zh_CN.tsv
+buildingData,66,46,编号 ·  · 不明 · 注释,BuildingRes_2026102601 — 66/66 مفتاح,data/tables/RedWar_buildingData_zh_CN.tsv
+buildingEnhance,9,10,"ID · 类型 · 强化类型[1 初级,2中级,3高级] · 勋章消耗",غير محسوم,data/tables/RedWar_buildingEnhance_zh_CN.tsv
+buildingRemould,10,15,ID[建筑ID*100+改造等级] · 建筑ID · 改造等级 · 建筑需要达到星级,BuildingRemould_2014032501 — مطابق تمامًا,data/tables/RedWar_buildingRemould_zh_CN.tsv
+emblemData,135,29,ID · 徽记名称 · 描述 · 图片,غير محسوم,data/tables/RedWar_emblemData_zh_CN.tsv
+equipmentData,144,29,id · 装备名称 · 图片 · 品质,غير محسوم,data/tables/RedWar_equipmentData_zh_CN.tsv
+equipmentStrength,3,6,流水ID · 强化等级 · 增加属性 · 增加相性,غير محسوم,data/tables/RedWar_equipmentStrength_zh_CN.tsv
+fightPoint,22,3,ID · 说明 · 属性价值,غير محسوم,data/tables/RedWar_fightPoint_zh_CN.tsv
+guildTech,10,9,科技ID · 科技名称 · 科技图标 · 说明,غير محسوم,data/tables/RedWar_guildTech_zh_CN.tsv
+heroData,42,42,英雄ID · 名称 · 描述 · 头像,غير محسوم,data/tables/RedWar_heroData_zh_CN.tsv
+heroSkillInfo,56,25,技能ID · 技能名称 · 技能类型 · 合作技能需要的协作英雄,Adviserskilldata_2023090701 — نفس رأس الأعمدة,data/tables/RedWar_heroSkillInfo_zh_CN.tsv
+mineData,6,5,等级Level · 名称 · 说明 · 升级所需条件,غير محسوم,data/tables/RedWar_mineData_zh_CN.tsv
+npcDefArmy,291,7,ID · 所属NPC · 兵种/建筑ID · 数量,NPCDefGift_2020052501 — 80/80,data/tables/RedWar_npcDefArmy_zh_CN.tsv
+npcDefBase,835,88,活动ID · 名字 · 每天最大次数 · 最低等级,غير محسوم,data/tables/RedWar_npcDefBase_zh_CN.tsv
+npcGroupCustom,30,20,流水ID · 军团ID · NPCID · 描述,غير محسوم,data/tables/RedWar_npcGroupCustom_zh_CN.tsv
+officerRight,17,12,权限ID · 获取方式 · 描述 · 权限类型[0被动1主动],Officer_2018122001 — صلة مرجعية,data/tables/RedWar_officerRight_zh_CN.tsv
+propertyUpgrade,20,15,id · 改造名称 · 改造描述 · 作用对象,غير محسوم,data/tables/RedWar_propertyUpgrade_zh_CN.tsv
+pveArmyPosition,2358,24,ID · ID · 兵种ID · 兵种数量,غير محسوم,data/tables/RedWar_pveArmyPosition_zh_CN.tsv
+pvpNpcArenaArmy,1235,24,ID · ID · 兵种ID · 兵种数量,ArenaNpcSet_2014102701 — 390/404,data/tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv
+sArmy,127,15,ID · 兵种ID · 注释 · 是否能放入战略兵营,غير محسوم,data/tables/RedWar_sArmy_zh_CN.tsv
+skillInfo,217,21,ID · 技能名称 · 组别 · 技能品质,Adviserskilldata_2023090701 — نفس رأس الأعمدة,data/tables/RedWar_skillInfo_zh_CN.tsv
+techData,940,18,idx · 科技ID · 科技等级 · 荣誉值,ScienceLimit_2015072102 — 940/940,data/tables/RedWar_techData_zh_CN.tsv
+weaponComponentData,88,36,ID · 配件名称 · 描述 · 图片,غير محسوم,data/tables/RedWar_weaponComponentData_zh_CN.tsv
