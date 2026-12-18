@@ -1,0 +1,12 @@
+type,count,percent
+special,37,56.1
+tower,12,18.2
+trap,4,6.1
+storage,3,4.5
+resource,2,3.0
+wall,2,3.0
+production-land,2,3.0
+(empty),2,3.0
+production-air,1,1.5
+loot,1,1.5
+TOTAL,66,100.0
