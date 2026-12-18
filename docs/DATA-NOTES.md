@@ -415,3 +415,10 @@ docs/              التدوينات والتحليل
 **⇒ مفيش أي جدول سيرفر فيه بيانات فريمات للمباني.**
 **ومفاتيح `imageData` في `BuildingRes` = `height · left · width · x · y` **بس** — مفيش `centerX`/`centerY`/`loopLength`.**
 **⇒ عدد فريمات المبنى يتطلع من عرض الـPNG ÷ عرض الفريم، مش من جدول. (`54` = ٢٤٠٠÷٧٥ = ٣٢.)**
+
+## `ArtilleryUnitResData_2025092801` — أصل مستقل (اتسجل ١٨ ديسمبر)
+**١١٦ مدفعية × ٤ سكينات لكل واحدة** = **٤٦٤ أصل**.
+الأعمدة: `编号(id)` · `映射ID(res_id)` · `名称(name)` · `左路资源路径(url_left)` · `左路资源描述(res_data_left)` · `右路资源路径(url_right)` · `右路资源描述(res_data_right)` + نفس الأربعة لكل سكين (`_1`).
+**`res_data` فيه JSON فريمات كامل: `frameWidth · frameHeight · rows · cols · loopLength · sets · centerX · centerY · idlerows · firerows · animSkip · filter · shootX`**
+**مثال: `94式山地火炮` = `artillery/sheets/left/huopao01.png` · 181×165 · rows 21 · cols 1 · sets 15.**
+**⇒ جدول سيرفر، مش من الـ٤٣ (اللي هي جداول عميل). مسجّل هنا كأصل فن مستقل.**
