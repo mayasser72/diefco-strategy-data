@@ -1,9 +1,9 @@
 item,value,unit,source,method,status
 terrain_tile_size,150 × 100,px,source/client.swf (main.swf) — character ids 107·155·159·161·163·165·167·169·171·173·175,ffdec export image + Pillow: ١١ صورة بمقاس ١٥٠×١٠٠ بالظبط,مؤكد
-terrain_tile_count,11,tile,نفس المصدر,٦ عشب + ٢ ماء + ٣ رمل,مؤكد
-terrain_tile_grass_ids,107·167·169·171·173·175,character id,نفس المصدر,متوسط اللون أخضر (G>R و G>B),مؤكد
-terrain_tile_water_ids,155·159·161,character id,نفس المصدر,متوسط أزرق (#37636C · #406D7B · #497A8A),مؤكد
-terrain_tile_sand_ids,163·165,character id,نفس المصدر,متوسط رملي (#978557 · #957751),مؤكد
+terrain_tile_count,11,tile,نفس المصدر,٦ عشب + ٣ ماء + ٢ رمل (معاينة بصرية للـ١١),مؤكد
+terrain_tile_grass_ids,107 · 167 · 169 · 171 · 173 · 175,character id,نفس المصدر,متوسط اللون أخضر (G>R و G>B),مؤكد
+terrain_tile_water_ids,155 · 159 · 161,character id,نفس المصدر,متوسط أزرق (#37636C · #406D7B · #497A8A),مؤكد
+terrain_tile_sand_ids,163 · 165,character id,نفس المصدر,متوسط رملي (#978557 · #957751) — معاينة بصرية,مؤكد
 terrain_tile_geometry,عشب ٠→٧٥ · تراب ٧٦→٩٩,px,نفس المصدر,تحليل الصفوف: أعلى ٧٦ صف أخضر، آخر ٢٤ صف جرف ترابي,مؤكد
 terrain_tile_widest_row,y=21 · عرض ١٥٠ كامل,px,نفس المصدر,أوسع صف في المعيّن,مؤكد
 terrain_tile_shape,معيّن أيزومتريك (diamond) + جرف جانبي,—,نفس المصدر,معاينة بصرية للـ١١ صورة,مؤكد
@@ -21,3 +21,4 @@ map_width_height_cells,غير موجود,خانة,كل المصادر,مفيش �
 camera_zoom_default,غير موجود,—,كل المصادر,مفيش ثابت,NOT_AVAILABLE
 camera_bounds,غير موجود,—,كل المصادر,مفيش ثابت,NOT_AVAILABLE
 base_build_area_size,غير موجود,px,كل المصادر,مفيش جدول,NOT_AVAILABLE
+terrain_tiles_in_repo,source/sprites/terrain/,—,11 PNG + terrain-index.csv + terrain-sheet.png,المقاس 150×100 مؤكد لكل ملف بـassert,مؤكد
