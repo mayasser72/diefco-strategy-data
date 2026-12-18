@@ -175,7 +175,13 @@ docs/              التدوينات والتحليل
 
 **⚠️ `Units.png` اسمه في الـSWF `myAssets`** — `Units.png` هو الاسم اللي جوه الـXML (`imagePath`). نفس الملف.
 
-**`source/sprites/cuts/`:** ٨٣٦ فريم مقطوع من `Units.png` (zip) + عيّنة.
+**`source/sprites/cuts/`:** ٨٣٦ فريم مقطوع من `Units.png` (zip) + عيّنة + **٣ شيتات مقصوصة من الباني**:
+`sheet_WingDrones_2053.png` (١٠٩٦×٧٣) · `sheet_CopterDrones_2053.png` (٢٨٤٨×٥٦) · `sheet_Jackrabbit_2056.png` (١٤٤٠×٦٢).
+
+**`docs/analysis/renders/`** — **مش أصول**: `sheet_defense_grid.png` (٧٦٠×٧٦٠، بشبكة قياس) و`sheet_defense_overview.png` (٧٠٠×٧٠٠، بدون شبكة). دول مخرجات تحليل الباني لشبكة الدفاع، مش من ملفات اللعبة.
+
+### صلاحيات
+**الباني مالوش صلاحية رفع على الريبو** (`Please make sure you have the correct access rights`). أي ملف منه يعدي على وكيل الداتا الأول.
 
 **توزيع فريمات الطيارات في `planes.png`:** Cobra ٣٢ · Copter Drones ٣٢ · Raptor ١٦ · Thunderbolt ٨ · Wing Drones ٨.
 

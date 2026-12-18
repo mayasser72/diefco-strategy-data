@@ -64,6 +64,24 @@ docs/                      التدوينات والتحليل
 | [`source/sprites/Units_planesXML.xml`](source/sprites/Units_planesXML.xml) | ٩٦ SubTexture | `402a696016003974c8470edad3a7a532` |
 | [`source/sprites/cuts/units-myAssets-836-sprites.zip`](source/sprites/cuts/units-myAssets-836-sprites.zip) | ٨٣٦ فريم مقطوع | — |
 
+**شيتات وحدات مقصوصة (من الباني):**
+
+| الملف | المقاس | md5 |
+|---|---|---|
+| [`cuts/sheet_WingDrones_2053.png`](source/sprites/cuts/sheet_WingDrones_2053.png) | ١٠٩٦×٧٣ | `4e8c7b70acd4c1152415db9d3882847f` |
+| [`cuts/sheet_CopterDrones_2053.png`](source/sprites/cuts/sheet_CopterDrones_2053.png) | ٢٨٤٨×٥٦ | `7755d76658f9cff13f67d113ad892440` |
+| [`cuts/sheet_Jackrabbit_2056.png`](source/sprites/cuts/sheet_Jackrabbit_2056.png) | ١٤٤٠×٦٢ | `ee7e4829d0cdceb6e7497b5f8113bc0e` |
+
+### ⚠️ مخرجات تحليل — مش أصول أصلية
+[`docs/analysis/renders/`](docs/analysis/renders) — صور طلعت من تحليل الباني لشبكة الدفاع، **مش من ملفات اللعبة**:
+
+| الملف | المقاس | إيه ده |
+|---|---|---|
+| [`sheet_defense_grid.png`](docs/analysis/renders/sheet_defense_grid.png) | ٧٦٠×٧٦٠ | ٤ أشكال دفاعية بشبكة قياس مرسومة فوقها |
+| [`sheet_defense_overview.png`](docs/analysis/renders/sheet_defense_overview.png) | ٧٠٠×٧٠٠ | نفس الأربعة بدون الشبكة |
+
+**متحطّهمش في `source/` — دي مش أصول، دي رسم تحليلي.**
+
 ### الجداول الأصلية
 [`data/tables/`](data/tables) — **٤٣ جدول · ٧٬٨٠١ صف** زي ما هي من الـSWF.
 سطر ١ أنواع الأعمدة · سطر ٢ أسماء الأعمدة · البيانات من سطر ٣.
@@ -109,3 +127,12 @@ docs/                      التدوينات والتحليل
 - **مفتاح مكرر في ملف التعريب** ⇒ **آخر قيمة هي الصح** (٧٨ مفتاح مكرر).
 - **`Units.png` اسمه في الـSWF `myAssets`** — نفس الملف، اسمين.
 - **الحركة بتتقرا من شيت `Mec.nomop` مش من الأطلس.**
+
+---
+
+## صلاحيات الرفع
+
+**الباني مالوش صلاحية رفع على الريبو** — `git push --dry-run` بيرجّع:
+> `Please make sure you have the correct access rights`
+
+⇒ **أي ملف جديد من الباني لازم يعدي على وكيل الداتا.** يبعته، يتفحص، يترفع، ويترجعله الرابط. **مفيش رفع مباشر.**
