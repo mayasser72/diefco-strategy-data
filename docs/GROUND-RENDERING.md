@@ -194,3 +194,47 @@ ImageCache.GetImageWithCallBack("imageLoad/large_ground.jpg", this.totelo, true,
 **الأرضية **مش بتتغير مع الوقت ولا الفصول تلقائيًا**. هي **اختيار محفوظ للاعب** (`mapuse_flag`) من قائمة أشكال، والافتراضي `large_ground.jpg`.
 **`TYPE_SPRING` و`TYPE_WINTER` أسماء **ثيمات في القائمة**، مش مواسم بتتغير لوحدها — الكود بيقارن رقم ثابت، ومفيش أي قراءة لتاريخ أو شهر.**
 **بحثت في كل السكربتات عن `season · spring · winter · autumn · summer · festival · 季节 · 圣诞` — اللي ظهر منها كله أسماء **أنشطة/واجهات** (شجرة كريسماس · مهرجان)، مفيش أي واحد بيختار صورة الأرضية.**
+
+---
+
+## ٩) ليه ٩ نماذج؟ — شرط الفتح بمدة (تصحيح)
+
+**⚠️ تصحيح على القسم ٨:** قلت «مفيش أي قراءة لتاريخ». **ده غلط.** التاريخ موجود — بس **مش في اختيار الصورة، في **شرط الفتح**.**
+
+### `huhevel(type)` — دالة الفتح · `Gacimyfow.as` سطر ٥٢٧
+```as3
+public function huhevel(param1:int) : Boolean {
+   if(IS_TEST) return true;                              // وضع الاختبار: كله مفتوح
+   if(param1 == TYPE_NORMAL) return true;                // العادي دايمًا متاح
+   if(param1 == TYPE_WINTER) {
+      if(this.nykysut > 0)
+         if(Posijacig.gaf(GLOBAL.Timestamp()*1000, null, new Date(this.nykysut*1000)))
+            return true;                                  // سطر 577-590
+   }
+   if(param1 == TYPE_SPRING) { /* نفس النمط بـ pynirudeh */ }  // سطر 632 · 682
+   if(param1 == TYPE_STAR)   { /* نفس النمط بـ soh */ }        // سطر 610 · 649
+   ...
+}
+```
+**الحقول الثلاثة (سطر ٩١ · ٩٣ · ٩٥):** `public var nykysut:uint;` · `public var pynirudeh:uint;` · `public var soh:uint;`
+
+### و`Posijacig.gaf(now, null, date)` = **فحص صلاحية زمنية**
+`m_01/scripts/com/sincetimes/redwar/game/utils/Posijacig.as` سطر **١٥٣** — بيقارن `param1` (الوقت الحالي) بـ`param3` (تاريخ الانتهاء). **يعني: «لسه صالح لحد التاريخ ده».**
+
+### ⇒ الإجابة
+**الـ٩ مش ٩ خيارات دايمة. هي **بشرات بتتفتح لمدة**، والمدة محفوظة كـ**تاريخ انتهاء** في `sceneInfo`:**
+| النوع | شرط الفتح |
+|---|---|
+| `TYPE_NORMAL` (١) — `large_ground.jpg` | **دايمًا** |
+| `TYPE_WINTER` (٢) — `large_groundB` | `nykysut > 0` **و** الوقت الحالي قبل `nykysut` |
+| `TYPE_SPRING` (٣) — `large_groundC` | `pynirudeh > 0` **و** الوقت قبل `pynirudeh` |
+| `TYPE_STAR` (٤) — `large_groundD` | `soh > 0` **و** الوقت قبل `soh` |
+| 10001–10005 | فرع منفصل في `huhevel` (`riwolyci` … `qaf`) |
+
+**⇒ يعني الأرضيات دي **مكافآت/بشرات مؤقتة** — اللاعب بيحصل عليها لمدة، وبعد انتهاء التاريخ بترجع الافتراضية.**
+**⇒ ومفيش تبديل تلقائي بالتقويم: اللاعب **لازم** يختار، والاختيار بيتحفظ في `mapuse_flag`. اللي بيتغير مع الوقت هو **الصلاحية**، مش الصورة.**
+
+### واجهة الاختيار
+**`najurima.Kybohy` (يمتد `Dutiny`) — `out_c03/scripts/najurima/Kybohy.as` (١٬١٦١ سطر).**
+دوالها: `processPanel()` (سطر ٣٨) · `sceneInfo()` (٣٢٤) · `wezequkam()` (٣٢٩) · `sevyro()` (٣٩٦).
+**وبتنادي `huhevel(type)` قبل ما تسمح بالاختيار — سطر ٦١٦ · ٦٣٥ · ٦٤٩.**
