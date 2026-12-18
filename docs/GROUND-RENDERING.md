@@ -141,3 +141,56 @@ qibawuhu.y = -qibawuhu.height * 0.5;
 **مكانهم في الريبو:** `source/maps/base-ground/` + `base-ground-index.csv`.
 
 **⇒ **الشجر والحجر والطرق مرسومين جوّه الصور دي**، مش سبرايتات منفصلة. وده اللي بيأكد إن مفيش زخارف منفصلة في الداتا.
+
+---
+
+## ٨) الأرضية بتتغير إزاي؟ — من الكود، بدليل
+
+**الدالة المسؤولة:** `tajuv.Gacimyfow.volaro()` — `m_01/scripts/tajuv/Gacimyfow.as` سطر **٨٩٧**.
+**بترجّع مسار الصورة بناءً على `this.use_type`:**
+
+```as3
+public static const TYPE_UNKNOWN:int = 0;   // سطر 25
+public static const TYPE_NORMAL:int  = 1;   // سطر 27
+public static const TYPE_WINTER:int  = 2;   // سطر 29
+public static const TYPE_SPRING:int  = 3;   // سطر 31
+public static const TYPE_STAR:int    = 4;   // سطر 33
+public static const riwolyci:int = 10001;   // سطر 35
+public static const byhaki:int   = 10002;   // سطر 37
+public static const zajez:int    = 10003;   // سطر 39
+public static const mikeparu:int = 10004;   // سطر 41
+public static const qaf:int      = 10005;   // سطر 87
+```
+
+| `use_type` | الصورة | السطر |
+|---|---|---|
+| `TYPE_STAR` = 4 | `large_groundD.jpg` (خرسانة/مدينة) | ٩٢٢ |
+| `TYPE_SPRING` = 3 | `large_groundC.jpg` (تلج + صنوبر) | ٩٣٩ |
+| `TYPE_WINTER` = 2 | `large_groundB.jpg` (تلج) | ٩٧١ |
+| `riwolyci` = 10001 | `large_groundE.jpg` (شاطئ) | ٩٦٠ |
+| `byhaki` = 10002 | `large_groundG.png` (جليد) | ١٠٠٩ |
+| `zajez` = 10003 | `large_groundF.jpg` (خريف) | ٩٧٩ |
+| `mikeparu` = 10004 | `large_groundH.png` (حديقة) | ١٠٢٨ |
+| `qaf` = 10005 | `large_groundI.png` (بحيرة) | ١٠٤٨ |
+| **أي حاجة تانية (٠ · ١)** | **`large_ground.jpg` (العشب الافتراضي)** | **١٠٤٥** |
+
+### مين بيحدد `use_type`؟ — **اللاعب، ومحفوظ**
+```as3
+GLOBAL.syjavok("mapuse_flag", selectedType);   // Kybohy.as سطر 821
+this.sceneInfo.use_type = selectedType;        // Kybohy.as سطر 826
+```
+```as3
+GLOBAL.syjavok("mapuse_flag", Gacimyfow.TYPE_STAR);   // Lydagozy.as سطر 363
+BASE.ownSceneInfo.use_type = Gacimyfow.TYPE_STAR;     // Lydagozy.as سطر 366
+```
+**`syjavok` = دالة حفظ إعدادات، والمفتاح اسمه `mapuse_flag`.** يعني **اختيار اللاعب بيتخزن ويرجع.**
+
+### و`large_ground.jpg` هي الافتراضي في `MAP.as`
+```as3
+ImageCache.GetImageWithCallBack("imageLoad/large_ground.jpg", this.totelo, true, 1, "", [g]);  // MAP.as سطر 2413
+```
+
+### الإجابة النهائية
+**الأرضية **مش بتتغير مع الوقت ولا الفصول تلقائيًا**. هي **اختيار محفوظ للاعب** (`mapuse_flag`) من قائمة أشكال، والافتراضي `large_ground.jpg`.
+**`TYPE_SPRING` و`TYPE_WINTER` أسماء **ثيمات في القائمة**، مش مواسم بتتغير لوحدها — الكود بيقارن رقم ثابت، ومفيش أي قراءة لتاريخ أو شهر.**
+**بحثت في كل السكربتات عن `season · spring · winter · autumn · summer · festival · 季节 · 圣诞` — اللي ظهر منها كله أسماء **أنشطة/واجهات** (شجرة كريسماس · مهرجان)، مفيش أي واحد بيختار صورة الأرضية.**
