@@ -1,0 +1,167 @@
+unit_id,defId,unit_name_ar,name_en,group,projectile_id,projectile2_id,weapon_class,splash_radius,tracking,proj_maxSpeed,armyData_row
+2,Rifleman,حامل بندقية,Rifleman,1,0,,direct,0,,50,5
+3,Heavy Gunner,مشاة البحرية,Heavy Gunner,1,1,,direct,0,,20,6
+4,Rocket Launcher,المدفعية,Rocket Launcher,1,3,,explosive (splash=30),30,,7,7
+5,Flamethrower,قاذف اللهب,Flamethrower,1,4,,explosive (splash=50),50,,5,8
+6,Sniper,قناص,Sniper,1,7,,,,,,9
+7,Suicide Bomber,الجندي المتفجر,Suicide Bomber,1,0,,direct,0,,50,10
+8,Tech,مهندس,Tech,1,0,,direct,0,,50,11
+9,Medic,طبيب,Medic,1,0,,direct,0,,50,12
+10,Jackrabbit,مركبة مجنزرة خفيفة,Jackrabbit,2,2,,direct,0,,20,13
+11,Rocket Buggy,مركبة الصاروخ,Rocket Buggy,2,3,,explosive (splash=30),30,,7,14
+12,Humvee,مركبة الدفاع الجوي,Humvee,2,1,,direct,0,,20,15
+13,Razorback,السيارة الصاروخية V3,Razorback,2,3,,explosive (splash=30),30,,7,16
+14,Rhino,دبابات الدب,Rhino,2,5,,explosive (splash=40),40,,20,17
+15,Paladin,دبابة وحيد القرن,Paladin,2,5,,explosive (splash=40),40,,20,18
+16,Challenger,قاتل الدبابة,Challenger,2,5,,explosive (splash=40),40,,20,19
+17,Laser Tank,دبابة المنشور الضوئي,Laser Tank,2,0,,direct,0,,50,20
+21,Mega Tank,دبابة نهاية العالم,Mega Tank,2,5,,explosive (splash=40),40,,20,24
+22,Wing Drones,طائرة المعتدي,Wing Drones,3,3,,explosive (splash=30),30,,7,25
+23,Copter Drones,هليكوبتر حربية,Copter Drones,3,1,,direct,0,,20,26
+24,Cobra,هليكوبتر العندليب,Cobra,3,2,,direct,0,,20,27
+26,Thunderbolt,مقاتلة الرعد,Thunderbolt,3,1,,direct,0,,20,29
+27,Raptor,مقاتلة بلاك هوك,Raptor,3,6,,explosive (splash=80),80,,15,30
+28,Hercules,طائرات بدون طيار,Hercules,1,2,,direct,0,,20,31
+29,Comanche,طائرة هجومية نمور,Comanche,3,2,,direct,0,,20,32
+30,Kirov Airship,منطاد كيروف,Kirov Airship,3,3,,explosive (splash=30),30,,7,33
+31,MineKiller,مركبة إبطال ألغام,MineKiller,2,0,,direct,0,,50,34
+32,GoldMegaTank,دبابة نهاية العالم الذهبية,GoldMegaTank,2,5,,explosive (splash=40),40,,20,35
+33,Tanya,تانيا القوات الخاصة,Tanya,1,21,,direct,0,,20,36
+34,Magnet,دبابة العاصفة المغناطيسية,Magnet,2,,,,0,true,20,37
+35,GoldMagnet,دبابة العاصفة المغناطيسية الذهبية,GoldMagnet,2,,,,0,true,20,38
+36,RedXi,وحش العام,RedXi,2,22,,explosive (splash=50),50,,5,39
+37,PurpleXi,وحش العام,PurpleXi,2,22,,explosive (splash=50),50,,5,40
+38,Airdefence,قوات خاصة صينية مضادة للطيران,Airdefence,1,23,,direct,0,,20,41
+39,MagnetS,دبابة العاصفة المغناطيسية النخبوية,MagnetS,2,,,,0,true,20,42
+40,GoldMegaTankS,دبابة نهاية العالم الذهبية النخبوية,GoldMegaTankS,2,5,,explosive (splash=40),40,,20,43
+41,Laser TankS,دبابة المنشور الضوئي النخبوية,Laser TankS,2,0,,direct,0,,50,44
+42,SuperEndMegaTank,دبابة نهاية العالم,SuperEndMegaTank,2,5,,explosive (splash=40),40,,20,45
+43,ThorMecha,روبوت الرعد,ThorMecha,1,24,,direct,0,,20,46
+44,B25Fly,حصن جوي,B25Fly,3,25,,explosive (splash=40),40,,5,47
+45,Mammoth,دبابة الماموث,Mammoth,2,5,23,explosive (splash=40),40,,20,48
+46,GoldenGrizzly,دبابة الدب الذهبية,GoldenGrizzly,2,5,,explosive (splash=40),40,,20,49
+47,GoldenRhinoceros,دبابة وحيد القرن الذهبية,GoldenRhinoceros,2,5,,explosive (splash=40),40,,20,50
+48,GoldenKiller,قاتل الدبابات الذهبي,GoldenKiller,2,5,,explosive (splash=40),40,,20,51
+49,GoldenMammoth,دبابة الماموث الذهبية,GoldenMammoth,2,5,23,explosive (splash=40),40,,20,52
+50,ForeverEngineer,المهندس الخالد,ForeverEngineer,1,0,,direct,0,,50,53
+51,ChristmasMammoth,دبابة الماموث لعيد الميلاد,ChristmasMammoth,2,5,23,explosive (splash=40),40,,20,54
+52,Frost Tank,دبابة الصقيع,Frost Tank,2,32,,explosive (splash=40),40,,20,55
+53,Iceman,جندي التجميد,Iceman,1,34,,explosive (splash=50),50,,5,56
+54,Monarch,دبابة الإمبراطور,Monarch,2,5,,explosive (splash=40),40,,20,57
+55,GoldenMonarch,دبابة الإمبراطور الذهبية,GoldenMonarch,2,5,,explosive (splash=40),40,,20,58
+56,SuperEndMonarch,دبابة الإمبراطور الأخيرة,SuperEndMonarch,2,5,,explosive (splash=40),40,,20,59
+57,Frost Tank Boss,زعيم الصقيع,Frost Tank Boss,2,32,,explosive (splash=40),40,,20,60
+58,Laser Tank,دبابة المنشور الضوئي,Laser Tank,2,0,,direct,0,,50,61
+59,GoldMegaTank,زعيم نهاية العالم الذهبي,GoldMegaTank,2,5,,explosive (splash=40),40,,20,62
+60,ThorMecha,زعيم روبوت الرعد,ThorMecha,1,24,,direct,0,,20,63
+61,Mammoth,زعيم الماموث,Mammoth,2,5,23,explosive (splash=40),40,,20,64
+62,PurpleXi,زعيم وحش العام,PurpleXi,2,22,,explosive (splash=50),50,,5,65
+79,T90Tank,دبابة T-90 القتالية,T90Tank,2,5,,explosive (splash=40),40,,20,82
+80,RedFlameTank,دبابة اللهب الأحمر,RedFlameTank,2,37,,explosive (splash=50),50,,10,83
+81,Frost Tank Boss,زعيم الصقيع (التحالف),Frost Tank Boss,2,32,,explosive (splash=40),40,,20,84
+82,Laser Tank,دبابة المنشور الضوئي,Laser Tank,2,0,,direct,0,,50,85
+83,GoldMegaTank,زعيم نهاية العالم الذهبي (التحالف),GoldMegaTank,2,5,,explosive (splash=40),40,,20,86
+84,ThorMecha,زعيم روبوت الرعد (التحالف),ThorMecha,1,24,,direct,0,,20,87
+85,Mammoth,زعيم الماموث (التحالف),Mammoth,2,5,23,explosive (splash=40),40,,20,88
+86,PurpleXi,زعيم وحش العام (التحالف),PurpleXi,2,22,,explosive (splash=50),50,,5,89
+87,Hercules,زعيم الروبوت المرعب (التحالف),Hercules,1,2,,direct,0,,20,90
+88,Paladin,زعيم دبابة وحيد القرن (التحالف),Paladin,2,5,,explosive (splash=40),40,,20,91
+89,Challenger,زعيم قاتل الدبابات (التحالف),Challenger,2,5,,explosive (splash=40),40,,20,92
+90,T99,دبابة T99 القتالية,T99,2,5,23,explosive (splash=40),40,,20,93
+91,GoldenT99,T99 الذهبية,GoldenT99,2,5,23,explosive (splash=40),40,,20,94
+92,SuperEndT99,T99 الأخيرة,SuperEndT99,2,5,23,explosive (splash=40),40,,20,95
+93,MechanicalGog,وحش العام الخارق,MechanicalGog,2,37,,explosive (splash=50),50,,10,96
+94,ChristT99,T99 عيد الميلاد,ChristT99,2,5,23,explosive (splash=40),40,,20,97
+95,NewyearT99,T99 سنة الثور,NewyearT99,2,5,23,explosive (splash=40),40,,20,98
+96,SpringFestivalT99,T99 المجد,SpringFestivalT99,2,5,23,explosive (splash=40),40,,20,99
+97,Leviathan,دبابة ليفياثان نهاية العالم,Leviathan,2,5,,explosive (splash=40),40,,20,100
+98,GoldenLeviathan,ليفياثان الذهبية,GoldenLeviathan,2,5,,explosive (splash=40),40,,20,101
+99,SuperEndLeviathan,ليفياثان الأخيرة,SuperEndLeviathan,2,5,,explosive (splash=40),40,,20,102
+100,GloriousLeviathan,ليفياثان المجيدة,GloriousLeviathan,2,5,,explosive (splash=40),40,,20,103
+101,LeviathanChristmas,ليفياثان عيد الميلاد,LeviathanChristmas,2,5,,explosive (splash=40),40,,20,104
+102,LeviathanSpringFestival,ليفياثان قوة النمر,LeviathanSpringFestival,2,5,,explosive (splash=40),40,,20,105
+103,FearlessLeviathan,ليفياثان بلا خوف,FearlessLeviathan,2,5,,explosive (splash=40),40,,20,106
+104,Glory10YearLeviathan,ليفياثان عشر سنوات المجيد,Glory10YearLeviathan,2,5,23,explosive (splash=40),40,,20,107
+105,Golden10Year,ليفياثان عشر سنوات الذهبي,Golden10Year,2,5,23,explosive (splash=40),40,,20,108
+106,Glory10SuperEndLeviathan,ليفياثان عشر سنوات الأخير,Glory10SuperEndLeviathan,2,5,,explosive (splash=40),40,,20,109
+107,TuFenMengJin,ليفياثان قفزة الأرنب,TuFenMengJin,2,5,,explosive (splash=40),40,,20,110
+108,Leviathan10Christmas,ليفياثان عيد الميلاد العاشر,Leviathan10Christmas,2,5,,explosive (splash=40),40,,20,111
+109,LieYanNianShou,وحش اللهب,LieYanNianShou,2,37,,explosive (splash=50),50,,10,112
+110,HongJingDaRen,دبابة نهاية العالم نجمة المجد,HongJingDaRen,2,5,25,explosive (splash=40),40,,20,113
+111,Tianqiyaosai,حصن نهاية العالم,Tianqiyaosai,2,5,23,explosive (splash=40),40,,20,114
+112,ChristmasGoldentianqiyaosai,حصن نهاية العالم الذهبي لعيد الميلاد,ChristmasGoldentianqiyaosai,2,5,,explosive (splash=40),40,,20,115
+113,ChristmasSuperEndtianqiyaosai,حصن نهاية العالم الأخير لعيد الميلاد,ChristmasSuperEndtianqiyaosai,2,5,,explosive (splash=40),40,,20,116
+114,Goldentianqiyaosai,حصن نهاية العالم التنين الذهبي,Goldentianqiyaosai,2,5,,explosive (splash=40),40,,20,117
+115,SuperEndtianqiyaosai,حصن نهاية العالم التنين الأخير,SuperEndtianqiyaosai,2,5,,explosive (splash=40),40,,20,118
+116,PTGoldentianqiyaosai,حصن نهاية العالم الذهبي,PTGoldentianqiyaosai,2,5,,explosive (splash=40),40,,20,119
+117,PTSuperEndtianqiyaosai,حصن نهاية العالم الأخير,PTSuperEndtianqiyaosai,2,5,,explosive (splash=40),40,,20,120
+118,ChristmasGoldentianqiyaosai2024,حصن نهاية العالم الذهبي لعيد الميلاد ٢٠٢٤,ChristmasGoldentianqiyaosai2024,2,5,,explosive (splash=40),40,,20,121
+119,ChristmasSuperEndtianqiyaosai2024,حصن نهاية العالم الأخير لعيد الميلاد ٢٠٢٤,ChristmasSuperEndtianqiyaosai2024,2,5,,explosive (splash=40),40,,20,122
+120,Shenianxiandinghuangjintanke,دبابة سنة الأفعى الذهبية,Shenianxiandinghuangjintanke,2,5,,explosive (splash=40),40,,20,123
+121,Shenianxiandingmoritanke,دبابة سنة الأفعى الأخيرة,Shenianxiandingmoritanke,2,5,,explosive (splash=40),40,,20,124
+122,BossYtzw,ملك الحديد النيزكي,BossYtzw,2,32,,explosive (splash=40),40,,20,125
+123,BossYjjh,بابا السكون الأبدي,BossYjjh,2,32,,explosive (splash=40),40,,20,126
+124,BossGyts,ملتهم غايا,BossGyts,2,32,,explosive (splash=40),40,,20,127
+125,BossXkbzz,حائك الفراغ,BossXkbzz,2,32,,explosive (splash=40),40,,20,128
+126,BossXzwyy,منبع وباء الصدأ,BossXzwyy,2,32,,explosive (splash=40),40,,20,129
+127,BossBlysswz,حارس الحصن,BossBlysswz,2,32,,explosive (splash=40),40,,20,130
+128,BossSftgd,فرقة الكاميكازي,BossSftgd,2,32,,explosive (splash=40),40,,20,131
+129,BossYhjr,عملاق شعار النسر,BossYhjr,2,32,,explosive (splash=40),40,,20,132
+130,BossBlksj,العالم,BossBlksj,2,32,,explosive (splash=40),40,,20,133
+131,BossBjl,الذئب القطبي,BossBjl,2,32,,explosive (splash=40),40,,20,134
+132,BossMrswz,حارس النهاية,BossMrswz,2,32,,explosive (splash=40),40,,20,135
+133,BossHzgj,الحوت العظيم المدفون,BossHzgj,2,32,,explosive (splash=40),40,,20,136
+134,BossDmrhc,دودة نواة الأرض المنصهرة,BossDmrhc,2,32,,explosive (splash=40),40,,20,137
+135,BossSynsz,ناظر الهاوية,BossSynsz,2,32,,explosive (splash=40),40,,20,138
+136,BossQjmj,سيد الآلاف,BossQjmj,2,32,,explosive (splash=40),40,,20,139
+137,BossFcns,إلهة الانتقام,BossFcns,2,32,,explosive (splash=40),40,,20,140
+138,ChristmasGoldentianqiyaosai2025,حصن نهاية العالم الذهبي لعيد الميلاد ٢٠٢٥,ChristmasGoldentianqiyaosai2025,2,5,,explosive (splash=40),40,,20,141
+139,ChristmasSuperEndtianqiyaosai2025,حصن نهاية العالم الأخير لعيد الميلاد ٢٠٢٥,ChristmasSuperEndtianqiyaosai2025,2,5,,explosive (splash=40),40,,20,142
+140,Manianxiandinghuangjinyaosai,حصن سنة الحصان الذهبي,Manianxiandinghuangjinyaosai,2,5,,explosive (splash=40),40,,20,143
+141,Manianxiandingmoriyaosai,حصن سنة الحصان الأخير,Manianxiandingmoriyaosai,2,5,,explosive (splash=40),40,,20,144
+142,RongYaoDaRen,دبابة نجمة المجد,RongYaoDaRen,2,5,25,explosive (splash=40),40,,20,145
+143,Smilodon,دبابة سيف النمر,Smilodon,2,5,23,explosive (splash=40),40,,20,146
+144,SmilodonGold,سيف النمر الذهبي,SmilodonGold,2,5,,explosive (splash=40),40,,20,147
+145,SmilodonSuperEnd,سيف النمر الأخير,SmilodonSuperEnd,2,5,25,explosive (splash=40),40,,20,148
+1100,地狱男爵,,地狱男爵,4,27,,explosive (splash=60),60,,5,149
+1101,威震天,,威震天,5,30,,,,,,150
+1102,尤里X,,尤里X,4,31,,direct,0,,10,151
+1103,黑寡妇,,黑寡妇,4,28,,direct,0,,15,152
+1104,美国队长,,美国队长,4,29,,explosive (splash=40),40,,15,153
+1105,红骷髅,,红骷髅,4,0,,direct,0,,50,154
+1106,雷神托尔,,雷神托尔,4,0,,direct,0,,50,155
+1107,暴风女,,暴风女,5,0,,direct,0,,50,156
+1108,毁灭博士,,毁灭博士,4,0,,direct,0,,50,157
+1109,大黄蜂,,大黄蜂,4,26,,explosive (splash=40),40,,15,158
+1110,地狱男爵,,地狱男爵,4,27,,explosive (splash=60),60,,5,159
+1111,威震天,,威震天,5,30,,,,,,160
+1112,尤里X,,尤里X,4,31,,direct,0,,10,161
+1113,黑寡妇,,黑寡妇,4,28,,direct,0,,15,162
+1114,美国队长,,美国队长,4,29,,explosive (splash=40),40,,15,163
+1115,红骷髅,,红骷髅,4,0,,direct,0,,50,164
+1116,雷神托尔,,雷神托尔,4,0,,direct,0,,50,165
+1117,暴风女,,暴风女,5,0,,direct,0,,50,166
+1118,毁灭博士,,毁灭博士,4,0,,direct,0,,50,167
+1119,大黄蜂,,大黄蜂,4,26,,explosive (splash=40),40,,15,168
+1120,地狱男爵,,地狱男爵,4,27,,explosive (splash=60),60,,5,169
+1121,威震天,,威震天,5,30,,,,,,170
+1122,尤里X,,尤里X,4,31,,direct,0,,10,171
+1123,黑寡妇,,黑寡妇,4,28,,direct,0,,15,172
+1124,美国队长,,美国队长,4,29,,explosive (splash=40),40,,15,173
+1125,红骷髅,,红骷髅,4,0,,direct,0,,50,174
+1126,雷神托尔,,雷神托尔,4,0,,direct,0,,50,175
+1127,暴风女,,暴风女,5,0,,direct,0,,50,176
+1128,毁灭博士,,毁灭博士,4,0,,direct,0,,50,177
+1129,大黄蜂,,大黄蜂,4,26,,explosive (splash=40),40,,15,178
+1130,浩克,,浩克,4,32,,explosive (splash=40),40,,20,179
+1131,浩克,,浩克,4,32,,explosive (splash=40),40,,20,180
+1132,浩克,,浩克,4,32,,explosive (splash=40),40,,20,181
+1133,钢铁侠,,钢铁侠,5,33,,explosive (splash=40),40,,20,182
+1134,钢铁侠,,钢铁侠,5,33,,explosive (splash=40),40,,20,183
+1135,钢铁侠,,钢铁侠,5,33,,explosive (splash=40),40,,20,184
+1136,擎天柱,,擎天柱,4,33,,explosive (splash=40),40,,20,185
+1137,擎天柱,,擎天柱,4,33,,explosive (splash=40),40,,20,186
+1138,擎天柱,,擎天柱,4,33,,explosive (splash=40),40,,20,187
+1139,万磁王,,万磁王,4,33,,explosive (splash=40),40,,20,188
+1140,万磁王,,万磁王,4,33,,explosive (splash=40),40,,20,189
+1141,万磁王,,万磁王,4,33,,explosive (splash=40),40,,20,190
