@@ -1,0 +1,44 @@
+table,rows,cols,status,detail
+ConstTrapData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+ExplodeTrapData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+GveBuffData,2,6,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+HeroBeyong,14,12,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+HeroFusion,33,17,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+MilitarySoulBaseData,2,15,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+MilitarySoulLevelInfoData,160,11,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+MilitarySoulSkillData,240,16,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+MilitarySoulSkillLevleData,40,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+RegionCityData,16,11,مرشح — محتاج فحص,مرشح: CityData
+WCSkillData,18,8,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+WCStrategyData,24,10,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+WeaponJammerData,105,17,محسوم,محسوم — مطابق WeaponJammerCraft
+admiralBuffData,20,7,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+admiralData,133,29,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+admiralTrainUpgrade,51,6,مرشح — محتاج فحص,مرشح: AdmiralUpgrade
+armyData,188,59,محسوم,محسوم — ArmyRes (هوية واحدة، غرض مختلف)
+armyGrade,15,13,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+bookData,35,16,محسوم,محسوم
+buffData,8,7,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+buildingData,66,46,محسوم,محسوم — BuildingRes (مشفّر)
+buildingEnhance,9,10,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+buildingRemould,10,15,محسوم,محسوم — مطابق
+emblemData,135,29,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+equipmentData,144,29,محسوم,محسوم — HeroEquipment
+equipmentStrength,3,6,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+fightPoint,22,3,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+guildTech,10,9,محسوم,محسوم — BaseGuildScience (وظيفة مختلفة)
+heroData,42,42,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+heroSkillInfo,56,25,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+mineData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+npcDefArmy,291,7,محسوم,محسوم — مطابق NPCDefGift
+npcDefBase,835,88,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+npcGroupCustom,30,20,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+officerRight,17,12,مرشح — محتاج فحص,مرشح: Officer
+propertyUpgrade,20,15,محسوم,محسوم
+pveArmyPosition,2358,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+pvpNpcArenaArmy,1235,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+sArmy,127,15,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+skillInfo,217,21,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+techData,940,18,محسوم,محسوم — مطابق ScienceLimit
+weaponComponentData,88,36,محسوم,محسوم — WeaponComponentCraft (مالوش نظير)
+weaponComponentGroup,24,11,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN

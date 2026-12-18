@@ -12,7 +12,6 @@ unit6_name,unit,6,狙击手,قناص
 unit8_name,unit,8,工程师,مهندس
 unit9_name,unit,9,医生,طبيب
 unit10_name,unit,10,轻型履带车,مركبة مجنزرة خفيفة
-building11_name,building,11,间谍卫星,قمر التجسس
 unit11_name,unit,11,火箭越野车,مركبة الصاروخ
 unit12_name,unit,12,防空车,مركبة الدفاع الجوي
 building13_name,building,13,空指部,مركز التحكم
@@ -22,6 +21,7 @@ unit15_name,unit,15,犀牛坦克,دبابة وحيد القرن
 building17_name,building,17,围墙,جدران
 building21_name,building,21,机枪塔,برج المدفع
 unit21_name,unit,21,天启坦克,دبابة نهاية العالم
+building23_name,building,23,Laser Cannon,برج البلازمة
 unit23_name,unit,23,武装直升机,هليكوبتر حربية
 building24_name,building,24,地雷,منجم
 building26_name,building,26,步兵训练营,معسكر تدريب المشاة
