@@ -28,7 +28,7 @@ equipmentStrength,3,6,مالوش نظير ظاهر,صفر ملف بنفس الا
 fightPoint,22,3,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 guildTech,10,9,محسوم,محسوم — BaseGuildScience (وظيفة مختلفة)
 heroData,42,42,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-heroSkillInfo,56,25,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+heroSkillInfo,56,25,محسوم,محسوم — نفس عائلة Adviserskilldata (نفس رأس الأعمدة)؛ ٥٦ صف عندنا
 mineData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 npcDefArmy,291,7,محسوم,محسوم — مطابق NPCDefGift
 npcDefBase,835,88,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
@@ -38,7 +38,7 @@ propertyUpgrade,20,15,محسوم,محسوم
 pveArmyPosition,2358,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 pvpNpcArenaArmy,1235,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 sArmy,127,15,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-skillInfo,217,21,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
+skillInfo,217,21,محسوم,محسوم — نظير Adviserskilldata_2023090701 (نفس رأس الأعمدة: id/name/group/skillIcon/animation/description/effId/addNum)؛ سيرفر ٤ صفوف مقابل ٢١٧ عندنا
 techData,940,18,محسوم,محسوم — مطابق ScienceLimit
 weaponComponentData,88,36,محسوم,محسوم — WeaponComponentCraft (مالوش نظير)
 weaponComponentGroup,24,11,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
