@@ -1,12 +1,12 @@
 {
- "title": "حصر وحدات نداء الحرب — نسخة 3",
+ "title": "حصر وحدات نداء الحرب — نسخة فيسبوك ٢٠١٢ (كود أصلي)",
  "note": "«غير موثّق» = المصادر المتاحة ما بتغطيهاش، مش دليل على عدم وجودها. الأولوية لكلام محمد (لاعب) عند التعارض. الأعمدة المنفصلة: مساحة | مدى الهجوم | مدى الرؤية.",
- "row_count": 173,
+ "row_count": 488,
  "status_counts": {
-  "موثّق — كود": 386,
-  "مصدر عام": 145,
-  "غير موثّق": 69,
-  "موثّق — داتا": 5
+  "موثّق — كود": 384,
+  "مصدر عام": 54,
+  "غير موثّق": 49,
+  "موثّق — داتا": 1
  },
  "videos": [
   {
@@ -25,156 +25,6 @@
    "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json (meta.data_basis)",
    "status": "موثّق — كود",
    "note": "ترتيب المصادر: الكود > الداتا > المصادر العامة. «مصدر عام» = تأكيد مش مرجع."
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مصنع الدبابات",
-   "field": "مركز القيادة",
-   "value": "1",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مصنع المدمرات (مضادات الدبابات)",
-   "field": "مركز القيادة",
-   "value": "1",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مصنع المدفعية المتحركة",
-   "field": "مركز القيادة",
-   "value": "3",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مصنع الآليات الخاصة",
-   "field": "مركز القيادة",
-   "value": "5",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
-   "status": "مصدر عام",
-   "note": "نوعان: آليات تنقيب + قاذفة صواريخ [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "المطار الحربي",
-   "field": "مركز القيادة",
-   "value": "6",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
-   "status": "مصدر عام",
-   "note": "من نص قسم المباني [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مبنى سبايدر",
-   "field": "مركز القيادة",
-   "value": "10",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "تعديل الدبابات/الطائرات (مركز الخدمات اللوجستية)",
-   "field": "مركز القيادة",
-   "value": "24",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مصنع الطائرات",
-   "field": "مركز القيادة",
-   "value": "30",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
-   "status": "مصدر عام",
-   "note": "الرقم مذكور صريحًا في نص المساعدة [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "الطائرة المسيّرة",
-   "field": "مستوى المطار الحربي",
-   "value": "35",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "خانة المعادن النادرة في الواجهة",
-   "field": "مستوى اللاعب",
-   "value": "35",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/365-what-are-rare-earth-how-do-i-get-them/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "أقصى مستوى لمصفاة النفط",
-   "field": "سقف المبنى",
-   "value": "40",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1325-fuel-refinery/",
-   "status": "مصدر عام",
-   "note": "لا يتجاوز 40 حتى لو زاد مركز القيادة [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "أقصى مستوى لأوسمة الجنرالات",
-   "field": "سقف",
-   "value": "16",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "تطوير المهارات الفعّالة للجنرال",
-   "field": "مستوى الجنرال",
-   "value": "60 ثم 70",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
-   "status": "مصدر عام",
-   "note": "مستوى واحد عند 60، ومستوى إضافي عند 70 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "إنشاء تحالف",
-   "field": "مركز القيادة + ذهب",
-   "value": "2 + 200 ذهب",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/33-alliances/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "بوابة فتح",
-   "entity": "مناجم التحالف",
-   "field": "قلعة تحالف",
-   "value": "قلعة واحدة على الأقل + حد أقصى منجمين",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/33-alliances/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
    "category": "عائلة وحدة",
@@ -259,26 +109,6 @@
   {
    "category": "عائلة وحدة",
    "entity": "دبابات القتال الرئيسية (MBT)",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 1",
-   "dependency": "مصنع الدبابات",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "دبابات القتال الرئيسية (MBT)",
-   "field": "الدور القتالي",
-   "value": "الخط الثاني في التشكيلة، الدرع يمتص الضربات عن المؤخرة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1326-armor-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "دبابات القتال الرئيسية (MBT)",
    "field": "نقاط الحياة (HP)",
    "value": "دبابة غريزلي (grizzly_tank) = 2736 · دبابة وحيد القرن (rhino_tank) = 3906 · دبابة القيامة (أبوكاليبس) (apocalypse_tank) = 17188 · دبابة الماموث (mammoth_tank) = 14800",
    "dependency": "",
@@ -345,26 +175,6 @@
    "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
    "status": "موثّق — كود",
    "note": "قيم عند أقصى نجوم (٨★) مش المستوى الأول — research/units/ground-units.json"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "مدمرات / صائدات دبابات",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 1",
-   "dependency": "مصنع المدمرات",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "مدمرات / صائدات دبابات",
-   "field": "الدور القتالي",
-   "value": "الغطاء الناري وأول من يتقدم، ضرر مرتفع",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1328-the-assault-tech-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
    "category": "عائلة وحدة",
@@ -439,26 +249,6 @@
   {
    "category": "عائلة وحدة",
    "entity": "مدفعية متحركة",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 3",
-   "dependency": "مصنع المدفعية",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "مدفعية متحركة",
-   "field": "الدور القتالي",
-   "value": "وحدات مساندة بعيدة المدى",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1327-artillery-factory/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "مدفعية متحركة",
    "field": "نقاط الحياة (HP)",
    "value": "منصة صواريخ V3 (v3_launcher) = 1368 · سيارة صاروخية صحراوية (rocket_buggy) = 576",
    "dependency": "",
@@ -529,26 +319,6 @@
   {
    "category": "عائلة وحدة",
    "entity": "آليات التنقيب",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 5",
-   "dependency": "مصنع الآليات الخاصة",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
-   "status": "مصدر عام",
-   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "آليات التنقيب",
-   "field": "الدور القتالي",
-   "value": "سعة تحميل كبيرة للجمع وتتحمل الضرر",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
-   "status": "مصدر عام",
-   "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "آليات التنقيب",
    "field": "نقاط الحياة (HP)",
    "value": "غير منشور",
    "dependency": "",
@@ -615,26 +385,6 @@
    "source": "",
    "status": "غير موثّق",
    "note": "مفيش وحدة تنقيب في داتا الكود: الـ١٨ وحدة القتالية بس (٩ مشاة + ٩ مركبات). التنقيب ميكانيكا مش وحدة — mechanic مش unit."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "قاذفة الصواريخ",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 5",
-   "dependency": "مصنع الآليات الخاصة",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "قاذفة الصواريخ",
-   "field": "الدور القتالي",
-   "value": "تأثير مضاعف على أهداف المدن",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1329-special-vehicle-camp/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
    "category": "عائلة وحدة",
@@ -709,26 +459,6 @@
   {
    "category": "عائلة وحدة",
    "entity": "طائرات",
-   "field": "المبنى/البوابة",
-   "value": "مركز قيادة 30",
-   "dependency": "مصنع الطائرات",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
-   "status": "مصدر عام",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "طائرات",
-   "field": "الدور القتالي",
-   "value": "أنواع متعددة لكل منها خصائص",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/921-what-is-the-aircraft-factory/",
-   "status": "مصدر عام",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "طائرات",
    "field": "نقاط الحياة (HP)",
    "value": "Cobra (24) = 1152 · UH-60 Chopper (25) = 864 · Thunderbolt (26) = 864 · Raptor (27) = 3920 · Comanche (29) = 6500",
    "dependency": "",
@@ -795,26 +525,6 @@
    "source": "mayasser72/diefco-strategy-data: data/derived/units.csv",
    "status": "موثّق — كود",
    "note": "قيمة المستوى ٨ (المصدر فيه مصفوفة ١٠ مستويات لكل خاصية) — الأساس: أقصى نجوم ٨★"
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "طائرة مسيّرة",
-   "field": "المبنى/البوابة",
-   "value": "مطار 35",
-   "dependency": "المطار الحربي",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
-   "status": "مصدر عام",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "طائرة مسيّرة",
-   "field": "الدور القتالي",
-   "value": "ترافق الجيوش في المهام",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/177-army-and-units/",
-   "status": "مصدر عام",
-   "note": "فيه وكيل مخصص للوحدات الجوية — أرقامه هتوصل لما ناتجه يطلع. الوحدات الخمس في air-units.json كل خصائصها null (مصمّمة DESIGNED)."
   },
   {
    "category": "عائلة وحدة",
@@ -889,26 +599,6 @@
   {
    "category": "عائلة وحدة",
    "entity": "أسلحة دفاعية",
-   "field": "المبنى/البوابة",
-   "value": "غير موثّق",
-   "dependency": "مركز الدفاع + الجدار",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
-   "status": "مصدر عام",
-   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "أسلحة دفاعية",
-   "field": "الدور القتالي",
-   "value": "سعة الأسلحة الدفاعية تزيد بتطوير الجدار",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/32-buildings-and-facilities/",
-   "status": "مصدر عام",
-   "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
-  },
-  {
-   "category": "عائلة وحدة",
-   "entity": "أسلحة دفاعية",
    "field": "نقاط الحياة (HP)",
    "value": "غير منشور",
    "dependency": "",
@@ -977,276 +667,6 @@
    "note": "صحة وتكلفة الأبراج: مفيش مصدر في اللعبة نفسها (warnings في research/gameplay/defenses.json) — مش نقص عندنا."
   },
   {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 6",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "1500 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 7",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "3000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 8",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "4000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 9",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "5000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 10",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "10000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 11",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "10000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "دبابة مستوى 12",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "15000 وحدة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/456-collecting-spyder-points-from-training-troops/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي لنقاط سبايدر 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "طائرة مستوى 9",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "5000 طائرة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "طائرة مستوى 10",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "10000 طائرة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "طائرة مستوى 11",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "10000 طائرة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "سلم مستويات",
-   "entity": "طائرة مستوى 12",
-   "field": "أقل عدد للتدريب دفعة واحدة (لنقاط سبايدر)",
-   "value": "15000 طائرة",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/924-collecting-spyder-points-from-training-air-force-units/",
-   "status": "مصدر عام",
-   "note": "الحد اليومي 30000 [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "نقاط الحياة (HP)",
-   "field": "كيف تتغير",
-   "value": "تزيد بـ: مهارات جنرالات (صانعة الأرامل، شانيو)، تعديل الدبابات، مستوى VIP، بحوث الجامعة، دعائم المعدات",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1451-increasing-units-hp/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "الهجوم",
-   "field": "كيف تتغير",
-   "value": "يتأثر بـ: المعدات ودعائمها، بحوث الجامعة، مهارات الجنرالات، مستوى الفخر",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "الدفاع",
-   "field": "كيف تتغير",
-   "value": "يتأثر بنفس المصادر أعلاه",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "ضربة البراعة/الحرجة",
-   "field": "كيف تتغير",
-   "value": "أقصى ضرر يمكن للوحدة إحداثه في الهجوم",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "خصائص العدو (تقليلها)",
-   "field": "كيف تتغير",
-   "value": "طائرة الطيف AC-130 (معدات + طاقم + بحوث) ودعائم تقلل HP/هجوم/دفاع العدو + مستوى الفخر",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1449-weakening-enemy-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "سرعة الزحف العسكري",
-   "field": "كيف تتغير",
-   "value": "مهارات جنرالات مثل الكابتن ألدو",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "خانات الزحف (عدد الفيالق)",
-   "field": "كيف تتغير",
-   "value": "بحوث مثل «الحشد الشعبي»، VIP 8، طقم العاصفة 6 كامل",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1368-troops-deployment-and-how-to-increase-capacity-and-slots/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "سعة الزحف (حجم الفيلق)",
-   "field": "كيف تتغير",
-   "value": "مركز الخدمات اللوجستية، VIP، الفخر، بحوث، أصناف زيادة حجم الجيش، حرس الحماية",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1368-troops-deployment-and-how-to-increase-capacity-and-slots/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "سعة إنتاج الدبابات",
-   "field": "كيف تتغير",
-   "value": "مصانع التجميع (تطوير + بناء أكثر)، مهارات الكوماندو، «سعة التدريب I/II»، الفخر، جنرال الإسناد مونكا",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/355-how-do-i-increase-tank-production-manufacturing-capacity/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الخصائص",
-   "entity": "سعة الجرحى (ورشة الصيانة)",
-   "field": "كيف تتغير",
-   "value": "تطوير الورشة + بحوث الجامعة؛ الزيادة عن السعة = فقدان الوحدات",
-   "dependency": "",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1272-service-center/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "ترقية نوع الوحدة (مشغل تحديث الآليات)",
-   "field": "الآلية",
-   "value": "بالذهب فقط، وتستبدل الوحدات القديمة بالجديدة",
-   "dependency": "مركز قيادة 24",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "تطوير طراز الدبابات",
-   "field": "الآلية",
-   "value": "مصنع التجميع: يزيد سرعة التطوير وعدد الدبابات المطوّرة يوميًا وعدد المصنّع دفعة واحدة",
-   "dependency": "غير موثّق",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1284-assembly-plant/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "بحوث التكنولوجيا",
-   "field": "الآلية",
-   "value": "الجامعة العسكرية: موارد، تطوير، دفاع القاعدة، جيش النخبة، AC-130؛ لكل بحث شروط خاصة",
-   "dependency": "غير موثّق",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1261-research-institute/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "مستويات قلب الفولاذ",
-   "field": "الآلية",
-   "value": "رفع مصنع دبابات لمستوى قلب الفولاذ يزيد خصائص ذلك النوع",
-   "dependency": "غير موثّق",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/section/52-skills-and-attributes/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "مصنع المعدات",
-   "field": "الآلية",
-   "value": "٦ مستويات جودة، تعزيز المعدات وخصائص الارتقاء ومعلم التحسين",
-   "dependency": "غير موثّق",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/1451-increasing-units-hp/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "نظام الترقيات",
-   "entity": "وقت أم موارد؟",
-   "field": "الآلية",
-   "value": "الترقيات تستهلك موارد + وقت، والترقية النوعية (تحديث الآليات) تستهلك ذهبًا — التفصيل الرقمي غير منشور",
-   "dependency": "—",
-   "source": "https://babil-games.helpshift.com/hc/ar/6-%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-3/faq/358-when-will-the-tank-advancement-function-be-unlocked-how-can-i-upgrade-it-and-what-can-i-gain-from-it/",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
    "category": "حدود البحث",
    "entity": "أرقام الصحة/الضرر/المدى/التكلفة/زمن التدريب",
    "field": "النتيجة",
@@ -1255,46 +675,6 @@
    "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
    "status": "موثّق — كود",
    "note": "الفجوات المعلنة في الملف: tank_killer (تكلفة وزمن) · sniper (زمن) · medic/engineer (ضرر) — مسجّلة null مش صفر."
-  },
-  {
-   "category": "فيديو مرجعي",
-   "entity": "Strike of Nations: Empire of Steel | World War MMO - Android GamePlay 1080p - Walkthrough",
-   "field": "الرابط والقناة والمدة",
-   "value": "youtube.com/watch?v=ei-aOX2JQO8 | Central Gamer | 12:17",
-   "dependency": "عند 2:00 واجهة القاعدة كاملة (موارد أعلى، أزرار مهمة/دردشة/بريد/تحالف أسفل). عند 4:00 نافذة ترقية مبنى دفاعي: التكلفة 2,822 والوقت 06:13:10 — أي أن التكاليف والأزمنة موجودة داخل اللعبة وليست منشورة خارجها.",
-   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
-   "status": "موثّق — داتا",
-   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
-  },
-  {
-   "category": "فيديو مرجعي",
-   "entity": "Nida Harb 3: Alliance War Gameplay Android",
-   "field": "الرابط والقناة والمدة",
-   "value": "youtube.com/watch?v=2HghaHBHYW0 | — | —",
-   "dependency": "لم تتم مراجعته إطارًا بإطار",
-   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
-   "status": "موثّق — داتا",
-   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
-  },
-  {
-   "category": "فيديو مرجعي",
-   "entity": "STRIKE OF NATIONS EMPIRE OF STEEL (PART 1) CHAPTER 1",
-   "field": "الرابط والقناة والمدة",
-   "value": "youtube.com/watch?v=n5H4blGNbh0 | — | —",
-   "dependency": "لم تتم مراجعته إطارًا بإطار",
-   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
-   "status": "موثّق — داتا",
-   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
-  },
-  {
-   "category": "فيديو مرجعي",
-   "entity": "How Babil Scaled Nida Harb 3 to the Top Slots of the Grossing Charts in MENA",
-   "field": "الرابط والقناة والمدة",
-   "value": "youtube.com/watch?v=LLX1I-PVMiM | — | —",
-   "dependency": "محاضرة عن نمو اللعبة (سياق سوق، لا أرقام وحدات)",
-   "source": "mayasser72/diefco-strategy-data: media/video-links.md",
-   "status": "موثّق — داتا",
-   "note": "لينك/قناة/مدة متحققين في media/video-links.md — والفيديو ده **خارج نطاق ٢٠١٢** (نسخة ٣ / لعبة تانية)، فمينفعش يُستشهد بيه كدليل على ميكانيكا ٢٠١٢."
   },
   {
    "category": "حدود البحث",
@@ -1447,36 +827,6 @@
    "note": "لقطة شاشة من الفيديو عند 2:35. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
-   "category": "وحدة موثّقة",
-   "entity": "دبابة الفاتح",
-   "field": "شرط الفتح",
-   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "وحدة موثّقة",
-   "entity": "المدفعية الملكية",
-   "field": "شرط الفتح",
-   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "وحدة موثّقة",
-   "entity": "السلحفاء",
-   "field": "شرط الفتح",
-   "value": "مستوى 6 من الوحدة نفسها لقوات الجنرال",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "من صفحة الجنرالات: «قواته الخاصة» للكابتن ألدو والكابتن باسل. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
    "category": "مبنى",
    "entity": "معمل الجنود",
    "field": "الوظيفة",
@@ -1515,16 +865,6 @@
    "source": "mayasser72/diefco-strategy-data: research/units/ground-units.json",
    "status": "موثّق — كود",
    "note": "الكود فيه عمود مدى واحد لكل وحدة. مفيش مدى رؤية منفصل في الداتا — يعني اللعبة الأصلية مفيهاش تمييز مسجّل بين رؤية ومدى هجوم في الجداول."
-  },
-  {
-   "category": "مبنى/شجرة",
-   "entity": "شجرة أبحاث المطار (نداء الحرب ٣)",
-   "field": "محتوى الشجرة",
-   "value": "عقد أبحاث بعنوان «العتاد» و«النظام»: طائرة الطيف AC130 في القمة، وتحتها عقد دفاع جوي ومدافع ونظام تحديد الأهداف، وكل عقدة ليها زمن إنجاز وتكلفة.",
-   "dependency": "مستوى مبنى المطار",
-   "source": "https://www.youtube.com/watch?v=7Rj51YMw_QI",
-   "status": "مصدر عام",
-   "note": "لقطة عند 3:39 (الفيديو 4:32، قناة كاسر). الأرقام الصغيرة مش مقروءة في الدقة دي، فمسجلتهاش. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
    "category": "آلية موثّقة",
@@ -1615,246 +955,6 @@
    "source": "وصف محمد (لاعب) في المحادثة",
    "status": "غير موثّق",
    "note": "محمد قال ٣٦٠ درجة؛ ما فيش مصدر بيقول إن فيه برج بزاوية محدودة ولا لأ."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "الشكل",
-   "value": "برج بعناصر دوّارة: مدفع تسلا (ضرر مباشر) + مسرع دوراني (احتمال ضربة بلاعة/كريتيكال) + محوّل تسلا (يخفض دفاع العدو) + مولدات كهربائية (كفاءة الوقود)",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "الاسم في اللعبة",
-   "value": "برج تسلا",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "قوة",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "قوة تدميرية",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "قوة تحمّل",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "مدة (cooldown)",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "المدى",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "مستويات الترقية وشرطها",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "يضرب أرضي/جوي",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي)."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "برج تسلا",
-   "field": "ملاحظات تشغيلية",
-   "value": "بيستهلك وقود؛ ينفع توقفه/تفعّله؛ ميزتان بالذهب (خانة بحوث دائمة + خانة بناء إضافية)؛ **ما بيشاركش** في الدفاع ضد وحدات الكمبيوتر (حصار جيش الثوار، جحافل الزومبي)",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. الاسم من نسخة ٣ (NH3) ومش في داتا كود ٢٠١٢. المكافئ في الكود: برج الرشاش machine_gun_tower (مدى 300 + 5×(المستوى−1) · 2820 ضرر/ث · أرضي+جوي). [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "جدار القاعدة",
-   "field": "الشكل",
-   "value": "سور بيحيط بمركز القيادة",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "جدار القاعدة",
-   "field": "الوظيفة",
-   "value": "خط الدفاع الأول: بيحمي مركز القيادة",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "[مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "جدار القاعدة",
-   "field": "الترقية",
-   "value": "بمستويات أعلى + بحوث عسكرية عن دفاع القاعدة (بتزيد سعة الأسلحة الدفاعية وقدرة تحمّل الجدار/نقاط الدفاع)",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "أقرب حاجة موثّقة لنظام ترقية الدفاعات. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "جدار القاعدة",
-   "field": "عاقبة الانهيار",
-   "value": "لو نقاط دفاع الجدار وصلت صفر، القاعدة بتتنقل عشوائي على خريطة العالم",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "ميكانيكية مهمة للتصميم. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "الاسم في اللعبة",
-   "value": "مركز الدفاع",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "قوة",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "قوة تدميرية",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "قوة تحمّل",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "مدة (cooldown)",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "المدى",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "يضرب أرضي/جوي",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "مركز الدفاع",
-   "field": "مستويات الترقية وشرطها",
-   "value": "غير منشور",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "غير موثّق",
-   "note": "نسخة ٣ (NH3) — خارج نطاق داتا ٢٠١٢. مش في داتا الأبراج. الأبراج الستة الموثّقة في الكود: الرشاش · الباتريوت · الدشمة · مصنع الألغام · السور/أكياس الرمل · برج بريزم."
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "أسلحة دفاعية (عام)",
-   "field": "وجودها",
-   "value": "مركز المساعدة الرسمي بيقول: «قم ببناء أسلحة دفاعية لحماية قاعدتك»",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "تأكيد رسمي إن الدفاعات مبنية ومطوّرة، بدون أرقام. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
-  },
-  {
-   "category": "الدفاعات",
-   "entity": "دفاعات المطار (نداء الحرب ٣)",
-   "field": "عقد الأبحاث",
-   "value": "شجرة أبحاث المطار فيها عقد دفاع جوي ومدافع ونظام تحديد الأهداف (فيديو 7Rj51YMw_QI عند 3:39)",
-   "dependency": "",
-   "source": "https://nidaaharb3.fandom.com/ar",
-   "status": "مصدر عام",
-   "note": "العقد موجودة؛ الأسماء والأرقام مش مقروءة في الدقة دي فمسجلتهاش. [مصدر عام — تأكيد مش مرجع؛ المرجع الكود ثم الداتا]"
   },
   {
    "category": "الدفاعات",
