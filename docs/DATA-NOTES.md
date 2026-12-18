@@ -408,3 +408,10 @@ docs/              التدوينات والتحليل
 **مفيش أي عمود رقمي للإحصاءات.** العمودان `资源`/`死亡资源` فيهم **JSON لأنيميشن**: `frameWidth · frameHeight · loopLength · idlerows · moverows · firerows · cols · rows · sets · centerX · centerY · clickRect · shootY`.
 **⇒ `armyData` هو المصدر **الوحيد** لأرقام الوحدات (صحة/مدى/ضرر/سكان/تكلفة/وقت).**
 **⇒ و`ArmyRes` هو مصدر **أبعاد فريمات الوحدات** — يفيد Muse مش الموديل.**
+
+## أين توجد بيانات الفريمات (١٨ ديسمبر)
+**بحثت عن `frameWidth · loopLength · centerX · idlerows · moverows · sets` في كل ملفات السيرفر النصية:**
+**موجودين في **ملفين بس**: `ArmyRes_2026101501` (١٨٨ وحدة) و`ArtilleryUnitResData_2025092801` (١١٦ مدفعية × ٤ سكينات).**
+**⇒ مفيش أي جدول سيرفر فيه بيانات فريمات للمباني.**
+**ومفاتيح `imageData` في `BuildingRes` = `height · left · width · x · y` **بس** — مفيش `centerX`/`centerY`/`loopLength`.**
+**⇒ عدد فريمات المبنى يتطلع من عرض الـPNG ÷ عرض الفريم، مش من جدول. (`54` = ٢٤٠٠÷٧٥ = ٣٢.)**
