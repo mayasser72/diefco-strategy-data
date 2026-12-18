@@ -1,0 +1,10996 @@
+[
+ {
+  "id": "giveSend",
+  "name": "",
+  "width": "400",
+  "height": "200",
+  "x": "15",
+  "y": "20",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "give",
+  "elements": [
+   {
+    "tag": "p_send",
+    "x": "0",
+    "y": "0",
+    "src": "p_send.swf"
+   },
+   {
+    "tag": "t_title",
+    "x": "21",
+    "y": "-30.9",
+    "width": "333.95",
+    "height": "33.9",
+    "text": "战友招募",
+    "size": "18",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_tip",
+    "x": "1",
+    "y": "144.95",
+    "width": "370.95",
+    "height": "18.05",
+    "text": "注：每个好友最多可被激活10次。仅可输入同一区服的好友ID。",
+    "size": "12",
+    "color": "16777062",
+    "align": "center"
+   },
+   {
+    "tag": "i_id",
+    "x": "57",
+    "y": "57",
+    "width": "259.95",
+    "height": "19",
+    "text": "在此输入好友ID",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "max": "20",
+    "line": "false",
+    "wrap": "false"
+   },
+   {
+    "tag": "t_id",
+    "x": "18",
+    "y": "14.95",
+    "width": "332.95",
+    "height": "21.05",
+    "text": "输入好友ID激活此活动。",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "b_send",
+    "x": "139.5",
+    "y": "90",
+    "src": "b_send.swf"
+   }
+  ]
+ },
+ {
+  "id": "vipGift",
+  "name": "",
+  "width": "600",
+  "height": "420",
+  "x": "10",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "vipGift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "140.05",
+    "y": "59.3",
+    "width": "337.95",
+    "height": "27.75",
+    "text": "活动时间：1月8日至1月14日23:59",
+    "size": "18",
+    "color": "16763904",
+    "align": "left"
+   },
+   {
+    "tag": "b_vip",
+    "x": "222",
+    "y": "386.05",
+    "src": "b_vip.swf"
+   }
+  ]
+ },
+ {
+  "id": "wishSend",
+  "name": "",
+  "width": "400",
+  "height": "200",
+  "x": "15",
+  "y": "20",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "give",
+  "elements": [
+   {
+    "tag": "p_send",
+    "x": "0",
+    "y": "0",
+    "src": "p_send.swf"
+   },
+   {
+    "tag": "t_title",
+    "x": "21",
+    "y": "-30.9",
+    "width": "333.95",
+    "height": "33.9",
+    "text": "输入好友ID",
+    "size": "18",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "i_id",
+    "x": "57",
+    "y": "57",
+    "width": "259.95",
+    "height": "19",
+    "text": "在此输入好友ID",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "max": "20",
+    "line": "false",
+    "wrap": "false"
+   },
+   {
+    "tag": "b_send",
+    "x": "139.5",
+    "y": "90",
+    "src": "b_send.swf"
+   }
+  ]
+ },
+ {
+  "id": "lanternSend",
+  "name": "",
+  "width": "400",
+  "height": "200",
+  "x": "15",
+  "y": "20",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "give",
+  "elements": [
+   {
+    "tag": "p_send",
+    "x": "0",
+    "y": "0",
+    "src": "p_send.swf"
+   },
+   {
+    "tag": "t_title",
+    "x": "21",
+    "y": "-30.9",
+    "width": "333.95",
+    "height": "33.9",
+    "text": "输入好友ID",
+    "size": "18",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "i_id",
+    "x": "57",
+    "y": "57",
+    "width": "259.95",
+    "height": "19",
+    "text": "在此输入好友ID",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "max": "20",
+    "line": "false",
+    "wrap": "false"
+   },
+   {
+    "tag": "b_send",
+    "x": "139.5",
+    "y": "90",
+    "src": "b_send.swf"
+   }
+  ]
+ },
+ {
+  "id": "activity",
+  "name": "活动及公告",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qqvip",
+  "name": "会员礼包\n成为会员用户可独享以下特权：\n1、充值勋章八折优惠。\n2、10分钟内生产/建筑/升级免费加速完成\n3、会员新手礼包\n4、会员/年费会员每日礼包\n5、会员专享地雷位置",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "luckymoney",
+  "name": "公会红包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "yellow",
+  "name": "黄钻礼包\n成为黄钻用户可独享以下特权：\n1、充值勋章八折优惠。\n2、10分钟内生产/建筑/升级免费加速完成\n3、黄钻新手礼包\n4、黄钻/年费黄钻每日礼包\n5、黄钻专享地雷位置",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "blue",
+  "name": "蓝钻礼包\n成为蓝钻用户可独享以下特权：\n1、每日特权礼包。\n2、蓝钻年费每日将额外领取超级奖励。\n3、蓝钻超级新人礼包。\n4、蓝钻尊贵标志。\n5、升级奖励翻倍。\n6、所有Q点道具与充值勋章8折优惠",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "blueopen",
+  "name": "蓝钻礼包\n成为蓝钻用户可独享以下特权：\n1、每日特权礼包。\n2、蓝钻年费每日将额外领取超级奖励。\n3、蓝钻超级新人礼包。\n4、蓝钻尊贵标志。\n5、升级奖励翻倍。\n6、所有Q点道具与充值勋章8折优惠",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "yellowopen",
+  "name": "黄钻礼包\n成为黄钻用户可独享以下特权：\n1、充值勋章八折优惠。\n2、10分钟内生产/建筑/升级免费加速完成\n3、黄钻新手礼包\n4、黄钻/年费黄钻每日礼包\n5、黄钻专享地雷位置",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bluecharge",
+  "name": "蓝钻续费",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "openServerCredit",
+  "name": "QQ游戏大厅超级封测大福利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "openServerLogin",
+  "name": "QQ游戏大厅超级封测免费大礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "gift",
+  "name": "领取礼物",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "cdkey",
+  "name": "CD-KEY领取",
+  "width": "515",
+  "height": "550",
+  "x": "20",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "cdkey",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "p_link",
+    "x": "38.95",
+    "y": "47.95",
+    "src": "p_link1.png"
+   },
+   {
+    "tag": "b_link",
+    "x": "284.45",
+    "y": "483.4",
+    "src": "b_link.png"
+   },
+   {
+    "tag": "b_vip",
+    "x": "95.95",
+    "y": "483.4",
+    "src": "b_vip.png"
+   },
+   {
+    "tag": "b_getqq",
+    "x": "344.45",
+    "y": "383.4",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "344.45",
+    "y": "432.4",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "i_cdkeyqq",
+    "x": "115",
+    "y": "386.95",
+    "width": "208.95",
+    "height": "25.15",
+    "max": "20",
+    "wrap": "false",
+    "line": "false",
+    "size": "14",
+    "color": "39321",
+    "align": "center",
+    "text": "请输入腾讯平台领取的CDKey"
+   },
+   {
+    "tag": "i_cdkey",
+    "x": "115",
+    "y": "435.95",
+    "width": "208.95",
+    "height": "25.15",
+    "max": "20",
+    "wrap": "false",
+    "line": "false",
+    "size": "14",
+    "color": "39321",
+    "align": "center",
+    "text": "请输入游戏活动领取的CDKey"
+   }
+  ]
+ },
+ {
+  "id": "invite",
+  "name": "邀请好友送勋章",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "blueinvite",
+  "name": "邀请好友送礼物",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "uiAchievement",
+  "name": "图鉴成就",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "PVERanking",
+  "name": "强者挑战排行榜",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "search",
+  "name": "基地探宝",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "task",
+  "name": "每日任务",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "activeCenter",
+  "name": "活动中心",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armywar1",
+  "name": "军团歼灭战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armywar2",
+  "name": "军团通缉令",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "wheel",
+  "name": "新幸运魔盒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "wheel",
+  "name": "新幸运魔盒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "wheelBuy",
+  "name": "免费魔盒购买面板",
+  "width": "570",
+  "height": "420",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "luckWheel",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "bs_buy1",
+    "x": "167",
+    "y": "362",
+    "text": "6888勋章"
+   },
+   {
+    "tag": "bs_buy2",
+    "x": "403",
+    "y": "362",
+    "text": "3888勋章"
+   }
+  ]
+ },
+ {
+  "id": "wheelBuy",
+  "name": "免费魔盒购买面板",
+  "width": "570",
+  "height": "420",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "luckWheel",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "0",
+    "src": "p_skin2.png"
+   },
+   {
+    "tag": "bs_buy1",
+    "x": "167",
+    "y": "362",
+    "text": "6888勋章"
+   },
+   {
+    "tag": "bs_buy2",
+    "x": "403",
+    "y": "362",
+    "text": "3888勋章"
+   }
+  ]
+ },
+ {
+  "id": "pay",
+  "name": "充值返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "egg",
+  "name": "欢乐砸彩蛋",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "turkey",
+  "name": "捕猎火鸡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "firstpay",
+  "name": "幸运军需包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "enlist",
+  "name": "神将招募",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "enlist",
+  "name": "神将招募",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "superVip",
+  "name": "豪华黄钻",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "love",
+  "name": "七夕情人节",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "luckBox",
+  "name": "幸运宝箱",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "maypay",
+  "name": "全新金币大放送",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "maygift",
+  "name": "周年好友送礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dream",
+  "name": "全新大转盘",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "superStar",
+  "name": "超级星星达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "hongbao",
+  "name": "战场补给包",
+  "width": "710",
+  "height": "410",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "hongbao",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "18",
+    "y": "-46",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "303",
+    "y": "314",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "578",
+    "y": "76",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "127",
+    "y": "13",
+    "width": "458",
+    "height": "22",
+    "text": "0",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "hongbao",
+  "name": "战场补给包",
+  "width": "610",
+  "height": "410",
+  "x": "25",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "hongbao",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_buy",
+    "x": "188.2",
+    "y": "357.1",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "37",
+    "y": "55.9",
+    "width": "458.95",
+    "height": "22.45",
+    "text": "0",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "PVP0",
+  "name": "国家争霸战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "striveForHegemony",
+  "name": "争霸战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "realName",
+  "name": "实名认证",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bluelucky",
+  "name": "蓝色幸运盒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "purplelucky",
+  "name": "紫色幸运盒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "jiangxing",
+  "name": "将星招募",
+  "width": "632",
+  "height": "447",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "jiangxing",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "-45",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "346",
+    "y": "130",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "242",
+    "y": "381",
+    "src": "b_buy2.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "65.55",
+    "y": "35",
+    "width": "493.4",
+    "height": "22.45",
+    "text": "0",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "jiangxing",
+  "name": "将星招募",
+  "width": "632",
+  "height": "447",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "jiangxing",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "-45",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "346",
+    "y": "130",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "242",
+    "y": "381",
+    "src": "b_buy2.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "65.55",
+    "y": "35",
+    "width": "493.4",
+    "height": "22.45",
+    "text": "0",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "words",
+  "name": "周年献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qzone",
+  "name": "手机空间",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "sword",
+  "name": "明日之星",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "inviteAd",
+  "name": "邀请好友送好礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "WPVP",
+  "name": "世界争霸战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "ad",
+  "name": "血战令",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "hunt",
+  "name": "寻宝计划",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "hunt",
+  "name": "寻宝计划",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qgift",
+  "name": "正月送豪礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "school",
+  "name": "开学献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bossWar",
+  "name": "击败将领",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "teach",
+  "name": "将领辅助礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "login7",
+  "name": "国庆七天乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "food",
+  "name": "献礼国战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "guild",
+  "name": "公会崛起",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "vip",
+  "name": "黄钻送豪礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "link",
+  "name": "",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmas",
+  "name": "圣诞节狂欢",
+  "width": "655",
+  "height": "450",
+  "x": "25",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "christmas",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_buy",
+    "x": "235",
+    "y": "252",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "57",
+    "y": "96.2",
+    "width": "487.95",
+    "height": "22.45",
+    "text": "0",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   },
+   {
+    "tag": "t_tip",
+    "x": "27.5",
+    "y": "332.2",
+    "width": "548.45",
+    "height": "101.75",
+    "text": "0",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "id": "youli",
+  "name": "尤里特权VIP",
+  "width": "710",
+  "height": "490",
+  "x": "25",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "youli",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_link",
+    "x": "253.45",
+    "y": "401.4",
+    "src": "b_link.png"
+   }
+  ]
+ },
+ {
+  "id": "laboratory",
+  "name": "实验室的馈赠",
+  "width": "620",
+  "height": "380",
+  "x": "20",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "laboratory",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "30",
+    "y": "346",
+    "src": "b_buy1.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "135",
+    "y": "346",
+    "src": "b_buy2.png"
+   },
+   {
+    "tag": "b_buy3",
+    "x": "240",
+    "y": "346",
+    "src": "b_buy3.png"
+   },
+   {
+    "tag": "b_buy4",
+    "x": "345",
+    "y": "346",
+    "src": "b_buy4.png"
+   },
+   {
+    "tag": "b_buy5",
+    "x": "450",
+    "y": "346",
+    "src": "b_buy5.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "38",
+    "y": "90.2",
+    "width": "488.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "16763904",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "priceOff",
+  "name": "惊喜礼包",
+  "width": "630",
+  "height": "460",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "priceOff",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "-20",
+    "y": "-20",
+    "src": "p_qingSkin.png"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "40",
+    "y": "380",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "185",
+    "y": "380",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_buy3",
+    "x": "330",
+    "y": "380",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "475",
+    "y": "380",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "38",
+    "y": "66",
+    "width": "488.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "16763904",
+    "align": "center"
+   },
+   {
+    "tag": "t_t1",
+    "x": "89",
+    "y": "306.25",
+    "width": "104",
+    "height": "22.45",
+    "text": "5000Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_t2",
+    "x": "245",
+    "y": "306.25",
+    "width": "104",
+    "height": "22.45",
+    "text": "20000Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_t3",
+    "x": "403",
+    "y": "308.25",
+    "width": "104",
+    "height": "22.45",
+    "text": "28500Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_t1s",
+    "x": "89",
+    "y": "330.7",
+    "width": "104",
+    "height": "22.45",
+    "text": "3000Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_t2s",
+    "x": "245",
+    "y": "330.7",
+    "width": "104",
+    "height": "22.45",
+    "text": "12000Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_t3s",
+    "x": "403",
+    "y": "332.7",
+    "width": "104",
+    "height": "22.45",
+    "text": "20000Q点",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "seven",
+  "name": "七日目标",
+  "width": "700",
+  "height": "470",
+  "x": "20",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "seven",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_get",
+    "x": "350",
+    "y": "410",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_next",
+    "x": "470",
+    "y": "410",
+    "src": "b_next.png"
+   },
+   {
+    "tag": "g_task",
+    "x": "65",
+    "y": "150",
+    "row": "1",
+    "padx": "0",
+    "pady": "6"
+   },
+   {
+    "tag": "g_day",
+    "x": "36",
+    "y": "68",
+    "row": "7",
+    "padx": "-2.7",
+    "pady": "0"
+   },
+   {
+    "tag": "g_award",
+    "x": "318.95",
+    "y": "323.4",
+    "row": "3",
+    "padx": "36",
+    "pady": "0"
+   },
+   {
+    "tag": "t_title",
+    "x": "410.95",
+    "y": "120.55",
+    "width": "69",
+    "height": "22",
+    "text": "目标说明",
+    "size": "14",
+    "color": "0xffcc33",
+    "align": "center"
+   },
+   {
+    "tag": "t_target",
+    "x": "301.95",
+    "y": "242.25",
+    "width": "260",
+    "height": "22",
+    "text": "目标完成",
+    "size": "12",
+    "color": "0xffcc33",
+    "align": "left"
+   },
+   {
+    "tag": "t_award",
+    "x": "410.95",
+    "y": "280.25",
+    "width": "69",
+    "height": "22",
+    "text": "任务奖励",
+    "size": "14",
+    "color": "0xffcc33",
+    "align": "center"
+   },
+   {
+    "tag": "t_dec",
+    "x": "300",
+    "y": "150",
+    "width": "290",
+    "height": "85",
+    "text": "目标内容",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left"
+   },
+   {
+    "tag": "b_cost",
+    "x": "350",
+    "y": "410",
+    "src": "b_cost.png"
+   },
+   {
+    "tag": "b_done",
+    "x": "350",
+    "y": "410",
+    "src": "b_done.png"
+   },
+   {
+    "tag": "t_task",
+    "x": "77",
+    "y": "129.55",
+    "width": "154.95",
+    "height": "23.45",
+    "text": "需要完成的目标",
+    "size": "14",
+    "color": "16765440",
+    "align": "center"
+   },
+   {
+    "tag": "t_tip",
+    "x": "18",
+    "y": "461.25",
+    "width": "613.95",
+    "height": "20.7",
+    "text": "任务只有在当天24:00前完成才能领取奖励。已过期的任务可以用勋章补领。",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "id": "levelup",
+  "name": "升级礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "farmer",
+  "name": "邀请函",
+  "width": "769",
+  "height": "500",
+  "x": "25",
+  "y": "-40",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "farmer",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "i_key",
+    "x": "475",
+    "y": "125",
+    "width": "186",
+    "height": "22.45",
+    "text": "输入兑换码领取奖品",
+    "size": "14",
+    "color": "16763904",
+    "align": "center",
+    "max": "20",
+    "line": "false",
+    "wrap": "false"
+   },
+   {
+    "tag": "b_link",
+    "x": "295",
+    "y": "485",
+    "src": "b_link.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "510",
+    "y": "160",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "g_icon1",
+    "x": "527.25",
+    "y": "224.25",
+    "row": "3",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "g_icon2",
+    "x": "527.25",
+    "y": "284.25",
+    "row": "3",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "g_icon3",
+    "x": "527.25",
+    "y": "344.25",
+    "row": "3",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "g_icon4",
+    "x": "527.25",
+    "y": "404.25",
+    "row": "3",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "t_tip",
+    "x": "16",
+    "y": "465.05",
+    "width": "684.95",
+    "height": "19.55",
+    "text": "0",
+    "size": "12",
+    "color": "16763904",
+    "align": "left"
+   },
+   {
+    "tag": "t_time",
+    "x": "25",
+    "y": "67.2",
+    "width": "668.95",
+    "height": "22.45",
+    "text": "0",
+    "size": "15",
+    "color": "16763904",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "give",
+  "name": "战友招募",
+  "width": "750",
+  "height": "480",
+  "x": "15",
+  "y": "10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "give",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "p_c2",
+    "x": "37.3",
+    "y": "177.35",
+    "src": "p_c2.swf"
+   },
+   {
+    "tag": "p_c1",
+    "x": "14.45",
+    "y": "173.8",
+    "src": "p_c1.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "11",
+    "y": "125.7",
+    "width": "700.95",
+    "height": "22.45",
+    "text": "活动时间：2014年01月14日—2014年01月21日",
+    "size": "14",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_tip",
+    "x": "16.4",
+    "y": "400.9",
+    "width": "688.55",
+    "height": "19.05",
+    "text": "注：获赠奖励自动发放至背包。每个好友最多可被10个新手指挥官激活。",
+    "size": "12",
+    "color": "16777062",
+    "align": "left"
+   },
+   {
+    "tag": "g_icon",
+    "x": "43",
+    "y": "303.95",
+    "row": "7",
+    "padx": "19.95",
+    "pady": "-60"
+   },
+   {
+    "tag": "b_get",
+    "x": "304",
+    "y": "428.05",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "b_ok",
+    "x": "304",
+    "y": "428.05",
+    "src": "b_ok.swf"
+   }
+  ]
+ },
+ {
+  "id": "qianggou",
+  "name": "VIP国战大礼",
+  "width": "595",
+  "height": "390",
+  "x": "10",
+  "y": "5",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "newyear",
+  "elements": [
+   {
+    "tag": "p_qianggou",
+    "x": "0",
+    "y": "0",
+    "src": "p_qianggou.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "42",
+    "y": "75.2",
+    "width": "488.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "3394560",
+    "align": "center"
+   },
+   {
+    "tag": "b_get",
+    "x": "131.4",
+    "y": "334",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "b_vip",
+    "x": "355.9",
+    "y": "334",
+    "src": "b_vip.swf"
+   }
+  ]
+ },
+ {
+  "id": "wish",
+  "name": "新春送祝福",
+  "width": "620",
+  "height": "370",
+  "x": "10",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "newyear",
+  "elements": [
+   {
+    "tag": "p_wish",
+    "x": "0",
+    "y": "0",
+    "src": "p_wish.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "57",
+    "y": "60.2",
+    "width": "488.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "52224",
+    "align": "center"
+   },
+   {
+    "tag": "b_give",
+    "x": "235.45",
+    "y": "324",
+    "src": "b_give.swf"
+   }
+  ]
+ },
+ {
+  "id": "xiangou",
+  "name": "迎春大礼",
+  "width": "740",
+  "height": "500",
+  "x": "20",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "xiangou",
+  "elements": [
+   {
+    "tag": "p_xiangou",
+    "x": "0",
+    "y": "-30",
+    "src": "p_xiangou.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "21",
+    "y": "60.2",
+    "width": "658.95",
+    "height": "23.8",
+    "text": "活动时间",
+    "size": "15",
+    "color": "16763904",
+    "align": "center"
+   },
+   {
+    "tag": "g_day",
+    "x": "13",
+    "y": "90",
+    "row": "1",
+    "padx": "-45",
+    "pady": "0"
+   },
+   {
+    "tag": "t_cost1",
+    "x": "291.95",
+    "y": "372.15",
+    "width": "185",
+    "height": "22.45",
+    "text": "原价：10000",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center"
+   },
+   {
+    "tag": "t_cost2",
+    "x": "292.95",
+    "y": "396.7",
+    "width": "185",
+    "height": "23.8",
+    "text": "现价：10000",
+    "size": "15",
+    "color": "0xffff00",
+    "align": "center"
+   },
+   {
+    "tag": "g_icon",
+    "x": "231.95",
+    "y": "258.95",
+    "row": "2",
+    "padx": "164",
+    "pady": "-60"
+   },
+   {
+    "tag": "p_tip",
+    "x": "316.45",
+    "y": "207.45",
+    "src": "p_tip_p_buy.swf"
+   },
+   {
+    "tag": "b_buy",
+    "x": "313.45",
+    "y": "436.4",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_tip",
+    "x": "55",
+    "y": "505",
+    "width": "635.95",
+    "height": "21.95",
+    "text": "注：",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "id": "yearbox",
+  "name": "迎五一·抢红包",
+  "width": "625",
+  "height": "480",
+  "x": "20",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "newyear",
+  "elements": [
+   {
+    "tag": "p_box",
+    "x": "0",
+    "y": "0",
+    "src": "p_box.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "220",
+    "y": "430.1",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "86.05",
+    "y": "116.7",
+    "width": "395.9",
+    "height": "19.3",
+    "text": "活动时间：2月7日00：00－2月8日23:59",
+    "size": "14",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_time2",
+    "x": "56.05",
+    "y": "470.7",
+    "width": "395.9",
+    "height": "19.3",
+    "text": "温馨提示：每日仅可购买100个礼包。",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "id": "lantern",
+  "name": "好战友，好朋友",
+  "width": "740",
+  "height": "530",
+  "x": "20",
+  "y": "-35",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lantern",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "20",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_box1",
+    "x": "325.95",
+    "y": "284.4",
+    "src": "b_box1.png"
+   },
+   {
+    "tag": "b_box2",
+    "x": "57.95",
+    "y": "278.45",
+    "src": "b_box2.png"
+   },
+   {
+    "tag": "b_box3",
+    "x": "195",
+    "y": "237.45",
+    "src": "b_box3.png"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "581.95",
+    "y": "401.4",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "581.95",
+    "y": "274.95",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "7",
+    "y": "79.45",
+    "width": "691.95",
+    "height": "23.8",
+    "text": "活动时间：4月23日-4月25日23:59",
+    "size": "13",
+    "color": "52224",
+    "align": "center"
+   },
+   {
+    "tag": "b_give",
+    "x": "208",
+    "y": "382.4",
+    "src": "b_give.png"
+   },
+   {
+    "tag": "t_box2",
+    "x": "580.95",
+    "y": "305.2",
+    "width": "104",
+    "height": "21.15",
+    "text": "9999",
+    "size": "13",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_box3",
+    "x": "581.95",
+    "y": "433.35",
+    "width": "104",
+    "height": "21.15",
+    "text": "9999",
+    "size": "13",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_tip",
+    "x": "2",
+    "y": "465.2",
+    "width": "696.95",
+    "height": "94.7",
+    "text": "0",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_cnt2",
+    "x": "44",
+    "y": "391.35",
+    "width": "146",
+    "height": "21.15",
+    "text": "000",
+    "size": "13",
+    "color": "16777215",
+    "align": "center"
+   },
+   {
+    "tag": "t_cnt3",
+    "x": "178",
+    "y": "350.35",
+    "width": "147.95",
+    "height": "21.15",
+    "text": "000",
+    "size": "13",
+    "color": "16777215",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "vipAward",
+  "name": "vip大奖",
+  "width": "685",
+  "height": "450",
+  "x": "20",
+  "y": "-25",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "vipAward",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "1",
+    "y": "74.05",
+    "width": "638.95",
+    "height": "23.8",
+    "text": "活动时间：1月30日－2月2日23:59",
+    "size": "14",
+    "color": "52224",
+    "align": "center"
+   },
+   {
+    "tag": "b_link",
+    "x": "553.45",
+    "y": "77.95",
+    "src": "b_link.swf"
+   },
+   {
+    "tag": "b_hz",
+    "x": "519.95",
+    "y": "410.9",
+    "src": "b_hz.swf"
+   },
+   {
+    "tag": "b_vipm",
+    "x": "81",
+    "y": "348.9",
+    "src": "b_vipm_b_vip.swf"
+   },
+   {
+    "tag": "b_vipy",
+    "x": "378.45",
+    "y": "348.9",
+    "src": "b_vipy_b_vip.swf"
+   }
+  ]
+ },
+ {
+  "id": "vipBox",
+  "name": "每日限购",
+  "width": "710",
+  "height": "460",
+  "x": "20",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "vipAward",
+  "elements": [
+   {
+    "tag": "p_box",
+    "x": "0",
+    "y": "0",
+    "src": "p_box.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "412.45",
+    "y": "338.4",
+    "src": "btn2.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "130.45",
+    "y": "338.4",
+    "src": "btn2.png"
+   },
+   {
+    "tag": "t_t1",
+    "x": "140",
+    "y": "393",
+    "width": "123",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "0/1"
+   },
+   {
+    "tag": "t_t2",
+    "x": "422",
+    "y": "393",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "0/1"
+   },
+   {
+    "tag": "t_t3",
+    "x": "140",
+    "y": "318",
+    "width": "123",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "100Q点"
+   },
+   {
+    "tag": "t_t4",
+    "x": "422",
+    "y": "318",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "100Q点"
+   },
+   {
+    "tag": "t_t5",
+    "x": "40",
+    "y": "424",
+    "width": "350",
+    "height": "19.55",
+    "size": "13",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "温馨提示：两种限购礼包，VIP用户每日都可抢购一次。"
+   },
+   {
+    "tag": "g_group",
+    "x": "108",
+    "y": "184",
+    "row": "2",
+    "padx": "52",
+    "pady": "11"
+   },
+   {
+    "tag": "g_group2",
+    "x": "397",
+    "y": "184",
+    "row": "2",
+    "padx": "51",
+    "pady": "11"
+   }
+  ]
+ },
+ {
+  "id": "vipBox",
+  "name": "每日限购",
+  "width": "710",
+  "height": "460",
+  "x": "20",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "vipAward",
+  "elements": [
+   {
+    "tag": "p_box",
+    "x": "0",
+    "y": "0",
+    "src": "p_box.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "412.45",
+    "y": "338.4",
+    "src": "btn2.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "130.45",
+    "y": "338.4",
+    "src": "btn2.png"
+   },
+   {
+    "tag": "t_t1",
+    "x": "140",
+    "y": "393",
+    "width": "123",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "0/1"
+   },
+   {
+    "tag": "t_t2",
+    "x": "422",
+    "y": "393",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "0/1"
+   },
+   {
+    "tag": "t_t3",
+    "x": "140",
+    "y": "318",
+    "width": "123",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "100Q点"
+   },
+   {
+    "tag": "t_t4",
+    "x": "422",
+    "y": "318",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "150Q点"
+   },
+   {
+    "tag": "t_t5",
+    "x": "40",
+    "y": "424",
+    "width": "350",
+    "height": "19.55",
+    "size": "13",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "温馨提示：两种限购礼包，VIP用户每日都可抢购一次。"
+   },
+   {
+    "tag": "g_group",
+    "x": "108",
+    "y": "184",
+    "row": "2",
+    "padx": "52",
+    "pady": "11"
+   },
+   {
+    "tag": "g_group2",
+    "x": "397",
+    "y": "184",
+    "row": "2",
+    "padx": "51",
+    "pady": "11"
+   }
+  ]
+ },
+ {
+  "id": "adviserDailyAct",
+  "name": "剿灭将领",
+  "width": "",
+  "height": "",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "adComLimitedAtv",
+  "name": "改造器每日购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "vip8",
+  "name": "黄钻献豪礼",
+  "width": "685",
+  "height": "440",
+  "x": "15",
+  "y": "-40",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "vip",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_k1",
+    "x": "324.45",
+    "y": "147.95",
+    "src": "b_k1.png"
+   },
+   {
+    "tag": "b_s1",
+    "x": "324.45",
+    "y": "187.95",
+    "src": "b_s1.png"
+   },
+   {
+    "tag": "b_k3",
+    "x": "324.45",
+    "y": "250.95",
+    "src": "b_k3.png"
+   },
+   {
+    "tag": "b_s3",
+    "x": "324.45",
+    "y": "290.9",
+    "src": "b_s3.png"
+   },
+   {
+    "tag": "b_kyear",
+    "x": "323.45",
+    "y": "352.9",
+    "src": "b_kyear.png"
+   },
+   {
+    "tag": "b_syear",
+    "x": "324.45",
+    "y": "392.9",
+    "src": "b_syear.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "39.5",
+    "y": "89.2",
+    "width": "580.45",
+    "height": "23.8",
+    "text": "活动时间：",
+    "size": "15",
+    "color": "52224",
+    "align": "center"
+   },
+   {
+    "tag": "t_t1",
+    "x": "39",
+    "y": "221.8",
+    "width": "264.95",
+    "height": "19.85",
+    "text": "剩余次数",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_t2",
+    "x": "39",
+    "y": "325.15",
+    "width": "264.95",
+    "height": "22.45",
+    "text": "剩余次数",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "t_t3",
+    "x": "39",
+    "y": "425.15",
+    "width": "264.95",
+    "height": "22.45",
+    "text": "剩余次数",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   }
+  ]
+ },
+ {
+  "id": "equip",
+  "name": "强化豪礼",
+  "width": "680",
+  "height": "590",
+  "x": "15",
+  "y": "-35",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "equip",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "10",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "15",
+    "y": "83.2",
+    "width": "618.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "3394560",
+    "align": "center"
+   },
+   {
+    "tag": "t_num1",
+    "x": "110",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_num2",
+    "x": "179",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_num3",
+    "x": "251",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_num4",
+    "x": "320",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_num5",
+    "x": "390",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_num6",
+    "x": "459",
+    "y": "500",
+    "width": "50",
+    "height": "22.45",
+    "text": "",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center"
+   },
+   {
+    "tag": "t_tip",
+    "x": "12",
+    "y": "535",
+    "width": "618.95",
+    "height": "84.95",
+    "text": "",
+    "size": "12",
+    "color": "16777215",
+    "align": "left"
+   },
+   {
+    "tag": "b_equip",
+    "x": "286.9",
+    "y": "540.4",
+    "src": "b_equip.swf"
+   }
+  ]
+ },
+ {
+  "id": "CSPVP2",
+  "name": "跨服争霸战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "HeroPVP",
+  "name": "英雄争霸战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fool",
+  "name": "在线拿好礼",
+  "width": "640",
+  "height": "470",
+  "x": "15",
+  "y": "-15",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "fool",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "20",
+    "y": "20",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_free",
+    "x": "112",
+    "y": "380",
+    "src": "b_free.swf"
+   },
+   {
+    "tag": "b_free2",
+    "x": "373",
+    "y": "380",
+    "src": "b_free.swf"
+   },
+   {
+    "tag": "b_pay",
+    "x": "373",
+    "y": "380",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "58",
+    "y": "96",
+    "width": "490",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "16763955",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "popular",
+  "name": "限时活动",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "country",
+  "name": "献礼国战",
+  "width": "610",
+  "height": "400",
+  "x": "5",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "country",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_join",
+    "x": "240.9",
+    "y": "340.4",
+    "src": "b_join.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "0",
+    "y": "94.2",
+    "width": "598.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "16763955",
+    "align": "center"
+   }
+  ]
+ },
+ {
+  "id": "guozhangift",
+  "name": "国战大礼",
+  "width": "610",
+  "height": "420",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "newyear",
+  "elements": [
+   {
+    "tag": "p_guozhan",
+    "x": "0",
+    "y": "0",
+    "src": "p_guozhan.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "47",
+    "y": "68.2",
+    "width": "488.95",
+    "height": "22.45",
+    "text": "活动时间",
+    "size": "14",
+    "color": "3394560",
+    "align": "center"
+   },
+   {
+    "tag": "b_get",
+    "x": "135.4",
+    "y": "350",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "b_buyQ",
+    "x": "373.9",
+    "y": "346.95",
+    "src": "b_buyQ.swf"
+   },
+   {
+    "tag": "b_geted",
+    "x": "373.9",
+    "y": "346.95",
+    "src": "b_geted.png"
+   }
+  ]
+ },
+ {
+  "id": "recharge",
+  "name": "每日首充礼包",
+  "width": "800",
+  "height": "460",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "recharge",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "38",
+    "y": "70.2",
+    "width": "709.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "16763904",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_gold",
+    "x": "67.05",
+    "y": "369.25",
+    "width": "92.9",
+    "height": "22.45",
+    "size": "14",
+    "color": "16777215",
+    "align": "center",
+    "text": "0"
+   },
+   {
+    "tag": "g_day",
+    "x": "11",
+    "y": "187.45",
+    "row": "7",
+    "padx": "1",
+    "pady": "0"
+   },
+   {
+    "tag": "b_buy",
+    "x": "225.45",
+    "y": "415.4",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_day",
+    "x": "113.95",
+    "y": "426.95",
+    "width": "93",
+    "height": "24",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "30"
+   }
+  ]
+ },
+ {
+  "id": "lepao",
+  "name": "限时秒杀",
+  "width": "470",
+  "height": "300",
+  "x": "10",
+  "y": "-15",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "poker",
+  "elements": []
+ },
+ {
+  "id": "admiral",
+  "name": "神将兑换",
+  "width": "617",
+  "height": "440",
+  "x": "15",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "admiral",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-20",
+    "src": "p_skin2.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "43",
+    "y": "91.2",
+    "width": "488.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "3394560",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_admiral",
+    "x": "61",
+    "y": "320.4",
+    "src": "b_admiral.swf"
+   },
+   {
+    "tag": "b_get",
+    "x": "236",
+    "y": "320.4",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "b_get2",
+    "x": "409",
+    "y": "320.4",
+    "src": "b_get2.png"
+   },
+   {
+    "tag": "t_admiral",
+    "x": "68",
+    "y": "365.55",
+    "width": "222.95",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_tip",
+    "x": "34",
+    "y": "393.7",
+    "width": "582.95",
+    "height": "88.25",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_times",
+    "x": "260",
+    "y": "365.4",
+    "width": "111",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": "兑换次数："
+   },
+   {
+    "tag": "t_tip2",
+    "x": "410",
+    "y": "365.4",
+    "width": "200",
+    "height": "68.25",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "chaoshi",
+  "name": "超市礼品码",
+  "width": "625",
+  "height": "422",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "sns",
+  "elements": [
+   {
+    "tag": "p_chaoshi",
+    "x": "0",
+    "y": "0",
+    "src": "p_chaoshi.swf"
+   },
+   {
+    "tag": "b_chaoshi",
+    "x": "153",
+    "y": "257",
+    "src": "b_chaoshi.swf"
+   },
+   {
+    "tag": "t_cdkey1",
+    "x": "43",
+    "y": "157",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "asdasdsasddsadfs"
+   },
+   {
+    "tag": "bs_copy1",
+    "x": "338",
+    "y": "157",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey2",
+    "x": "43",
+    "y": "182",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy2",
+    "x": "338",
+    "y": "182",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey3",
+    "x": "43",
+    "y": "207",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy3",
+    "x": "338",
+    "y": "207",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey4",
+    "x": "43",
+    "y": "232",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy4",
+    "x": "338",
+    "y": "232",
+    "text": "复制"
+   }
+  ]
+ },
+ {
+  "id": "nongchang",
+  "name": "农场礼品码",
+  "width": "625",
+  "height": "422",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "sns",
+  "elements": [
+   {
+    "tag": "p_chaoshi",
+    "x": "0",
+    "y": "0",
+    "src": "p_nongchang.swf"
+   },
+   {
+    "tag": "b_chaoshi",
+    "x": "153",
+    "y": "257",
+    "src": "b_nongchang.swf"
+   },
+   {
+    "tag": "t_cdkey1",
+    "x": "43",
+    "y": "157",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "asdasdsasddsadfs"
+   },
+   {
+    "tag": "bs_copy1",
+    "x": "338",
+    "y": "157",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey2",
+    "x": "43",
+    "y": "182",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy2",
+    "x": "338",
+    "y": "182",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey3",
+    "x": "43",
+    "y": "207",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy3",
+    "x": "338",
+    "y": "207",
+    "text": "复制"
+   },
+   {
+    "tag": "t_cdkey4",
+    "x": "43",
+    "y": "232",
+    "width": "360",
+    "height": "21",
+    "size": "16",
+    "color": "65280",
+    "align": "center",
+    "text": "1111111111111111"
+   },
+   {
+    "tag": "bs_copy4",
+    "x": "338",
+    "y": "232",
+    "text": "复制"
+   }
+  ]
+ },
+ {
+  "id": "card",
+  "name": "卡片大决斗",
+  "width": "760",
+  "height": "470",
+  "x": "15",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "card",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "120",
+    "y": "85.2",
+    "width": "488.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "3394560",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "p_tip",
+    "x": "126.45",
+    "y": "230.9",
+    "src": "p_tip.swf"
+   },
+   {
+    "tag": "a_light",
+    "x": "90",
+    "y": "200",
+    "width": "350",
+    "height": "150",
+    "src": "a_light.swf"
+   },
+   {
+    "tag": "b_pay",
+    "x": "315.45",
+    "y": "347.9",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_cost",
+    "x": "96.5",
+    "y": "347.9",
+    "src": "b_cost.swf"
+   },
+   {
+    "tag": "p_line",
+    "x": "51",
+    "y": "442.4",
+    "src": "p_line.swf"
+   },
+   {
+    "tag": "p_mask",
+    "x": "51",
+    "y": "442.4",
+    "src": "p_line.swf"
+   },
+   {
+    "tag": "p_grid",
+    "x": "111.95",
+    "y": "441.4",
+    "src": "p_grid.swf"
+   },
+   {
+    "tag": "dt_dec",
+    "x": "627.95",
+    "y": "85.2",
+    "text": "活动说明"
+   },
+   {
+    "tag": "g_tip",
+    "x": "50.5",
+    "y": "438.95",
+    "row": "10",
+    "padx": "0",
+    "pady": "0"
+   }
+  ]
+ },
+ {
+  "id": "cardPK",
+  "name": "卡片大决斗",
+  "width": "770",
+  "height": "470",
+  "x": "20",
+  "y": "15",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "card",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_cardPK.swf"
+   },
+   {
+    "tag": "p_my",
+    "x": "31",
+    "y": "27",
+    "src": ""
+   },
+   {
+    "tag": "p_foe",
+    "x": "528.95",
+    "y": "27.45",
+    "src": ""
+   },
+   {
+    "tag": "a_my",
+    "x": "127.5",
+    "y": "89.45",
+    "width": "123",
+    "height": "172",
+    "src": "a_card.swf"
+   },
+   {
+    "tag": "a_foe",
+    "x": "477.45",
+    "y": "89.45",
+    "width": "123",
+    "height": "172",
+    "src": "a_card.swf"
+   },
+   {
+    "tag": "g_card",
+    "x": "242.95",
+    "y": "289.95",
+    "row": "3",
+    "padx": "33.5",
+    "pady": "0"
+   },
+   {
+    "tag": "b_ok",
+    "x": "330.45",
+    "y": "383.4",
+    "src": "b_ok.swf"
+   },
+   {
+    "tag": "t_myname",
+    "x": "79",
+    "y": "27.45",
+    "width": "179",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_mylv",
+    "x": "79",
+    "y": "50.7",
+    "width": "47",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_mys",
+    "x": "118",
+    "y": "50.7",
+    "width": "62",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "t_foename",
+    "x": "577.95",
+    "y": "27",
+    "width": "145",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_foelv",
+    "x": "577.95",
+    "y": "50.25",
+    "width": "47",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_foes",
+    "x": "616.95",
+    "y": "50.25",
+    "width": "62",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "t_tmp",
+    "x": "341.95",
+    "y": "35",
+    "width": "43",
+    "height": "33.45",
+    "size": "20",
+    "color": "16777215",
+    "align": "center",
+    "text": "15"
+   }
+  ]
+ },
+ {
+  "id": "cardResult",
+  "name": "卡片大决斗",
+  "width": "600",
+  "height": "415",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "card",
+  "elements": [
+   {
+    "tag": "p_result",
+    "x": "0",
+    "y": "0",
+    "src": "p_result.swf"
+   },
+   {
+    "tag": "p_icon",
+    "x": "50",
+    "y": "100",
+    "src": ""
+   },
+   {
+    "tag": "p_my",
+    "x": "40",
+    "y": "53.45",
+    "src": ""
+   },
+   {
+    "tag": "p_foe",
+    "x": "407.95",
+    "y": "52.45",
+    "src": ""
+   },
+   {
+    "tag": "b_replay",
+    "x": "249.95",
+    "y": "349.4",
+    "src": "b_replay.swf"
+   },
+   {
+    "tag": "b_ok",
+    "x": "249.95",
+    "y": "347.4",
+    "src": "b_ok.swf"
+   },
+   {
+    "tag": "p_item",
+    "x": "262.45",
+    "y": "244.4",
+    "src": "p_item.swf"
+   },
+   {
+    "tag": "p_gift",
+    "x": "265.45",
+    "y": "247.15",
+    "src": ""
+   },
+   {
+    "tag": "t_cnt",
+    "x": "298.4",
+    "y": "285.9",
+    "width": "30.05",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "x5"
+   },
+   {
+    "tag": "t_bag",
+    "x": "15",
+    "y": "287.6",
+    "width": "226.1",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_tip",
+    "x": "126.5",
+    "y": "28",
+    "width": "312.6",
+    "height": "28",
+    "size": "16",
+    "color": "16777215",
+    "align": "center",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "UniteRegionGift",
+  "name": "合区补偿",
+  "width": "649",
+  "height": "420",
+  "x": "15",
+  "y": "-8",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "UniteRegionGift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin2.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "257",
+    "y": "362",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "p_reward1",
+    "x": "48",
+    "y": "248",
+    "src": "score.png"
+   },
+   {
+    "tag": "p_reward2",
+    "x": "141",
+    "y": "248",
+    "src": "10020.png"
+   },
+   {
+    "tag": "p_reward3",
+    "x": "236",
+    "y": "248",
+    "src": "10006.png"
+   },
+   {
+    "tag": "p_reward4",
+    "x": "330",
+    "y": "248",
+    "src": "30037.png"
+   },
+   {
+    "tag": "p_reward5",
+    "x": "425",
+    "y": "250",
+    "src": "zhanluebaoxiang.png"
+   },
+   {
+    "tag": "p_reward6",
+    "x": "519",
+    "y": "248",
+    "src": "10039.png"
+   },
+   {
+    "tag": "t_desc1",
+    "x": "156",
+    "y": "106.25",
+    "width": "313",
+    "height": "28.75",
+    "size": "18",
+    "color": "52224",
+    "align": "center",
+    "text": "补偿领取时间：10月19日至10月21日"
+   },
+   {
+    "tag": "t_reward1",
+    "x": "4",
+    "y": "321",
+    "width": "149",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "争霸赛积分*500"
+   },
+   {
+    "tag": "t_reward2",
+    "x": "103",
+    "y": "321",
+    "width": "138",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "高级招募卡*5"
+   },
+   {
+    "tag": "t_reward3",
+    "x": "197",
+    "y": "321",
+    "width": "138",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "实验室探索卡*15"
+   },
+   {
+    "tag": "t_reward4",
+    "x": "292",
+    "y": "321",
+    "width": "138",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "公会战宝箱*1"
+   },
+   {
+    "tag": "t_reward5",
+    "x": "385",
+    "y": "321",
+    "width": "138",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "战略宝箱*30"
+   },
+   {
+    "tag": "t_reward6",
+    "x": "479",
+    "y": "321",
+    "width": "138",
+    "height": "45",
+    "size": "13",
+    "color": "16777215",
+    "align": "center",
+    "text": "高级补给箱钥匙*10"
+   }
+  ]
+ },
+ {
+  "id": "goalrank",
+  "name": "排行面板",
+  "width": "630",
+  "height": "500",
+  "x": "20",
+  "y": "-35",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "goal",
+  "elements": [
+   {
+    "tag": "p_rank",
+    "x": "0",
+    "y": "0",
+    "src": "p_rank.swf"
+   },
+   {
+    "tag": "g_rank",
+    "x": "18.5",
+    "y": "123.5",
+    "row": "1",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "t_score",
+    "x": "317.05",
+    "y": "67.6",
+    "width": "119.05",
+    "height": "23.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "奖励"
+   },
+   {
+    "tag": "t_top",
+    "x": "433.1",
+    "y": "67.6",
+    "width": "119.05",
+    "height": "23.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "奖励"
+   },
+   {
+    "tag": "t_page",
+    "x": "224.9",
+    "y": "483.4",
+    "width": "119.05",
+    "height": "23.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "1"
+   },
+   {
+    "tag": "b_up",
+    "x": "228.95",
+    "y": "483.4",
+    "src": "b_up.swf"
+   },
+   {
+    "tag": "b_down",
+    "x": "303.95",
+    "y": "483.4",
+    "src": "b_down.swf"
+   },
+   {
+    "tag": "b_home",
+    "x": "189.95",
+    "y": "483.4",
+    "src": "b_home.swf"
+   },
+   {
+    "tag": "b_end",
+    "x": "343.95",
+    "y": "483.4",
+    "src": "b_end.swf"
+   }
+  ]
+ },
+ {
+  "id": "RCPVP1",
+  "name": "阵营战比赛",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "drink",
+  "name": "英雄豪饮礼包",
+  "width": "672",
+  "height": "480",
+  "x": "25",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "drink",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "10",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "15",
+    "y": "60",
+    "width": "570.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_pay",
+    "x": "260",
+    "y": "435",
+    "src": "b_pay.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "348",
+    "y": "102",
+    "src": "b_get1.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "348",
+    "y": "132",
+    "src": "b_get2.png"
+   },
+   {
+    "tag": "t_annotation",
+    "x": "8",
+    "y": "406",
+    "width": "596",
+    "height": "22",
+    "size": "12",
+    "color": "0xFFFFFF",
+    "align": "left",
+    "text": "注：“免费领取”奖励需在单日完成购买可领取；活动2日，2个“免费领取”奖励，达到要求最多可各领取2次。"
+   }
+  ]
+ },
+ {
+  "id": "halfyear",
+  "name": "限时配件大赠送",
+  "width": "770",
+  "height": "530",
+  "x": "15",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "halfyear",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "5",
+    "y": "51.2",
+    "width": "727.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "3394560",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "g_item",
+    "x": "262.95",
+    "y": "215.95",
+    "row": "5",
+    "padx": "15.25",
+    "pady": "10"
+   },
+   {
+    "tag": "p_item",
+    "x": "76",
+    "y": "221",
+    "src": "p_item1.png"
+   },
+   {
+    "tag": "p_select",
+    "x": "71",
+    "y": "214",
+    "src": "p_select.png"
+   },
+   {
+    "tag": "p_icon",
+    "x": "80",
+    "y": "225",
+    "src": ""
+   },
+   {
+    "tag": "p_item2",
+    "x": "76",
+    "y": "307",
+    "src": "p_item1.png"
+   },
+   {
+    "tag": "p_select2",
+    "x": "71",
+    "y": "299",
+    "src": "p_select.png"
+   },
+   {
+    "tag": "p_icon2",
+    "x": "88",
+    "y": "317",
+    "src": ""
+   },
+   {
+    "tag": "b_get1",
+    "x": "62.5",
+    "y": "390.4",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "605",
+    "y": "390.4",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "t_cost",
+    "x": "106",
+    "y": "457",
+    "width": "126",
+    "height": "22",
+    "size": "14",
+    "color": "16777215",
+    "align": "left",
+    "text": "0"
+   },
+   {
+    "tag": "b_recharge",
+    "x": "353",
+    "y": "452",
+    "src": "b_recharge.png"
+   }
+  ]
+ },
+ {
+  "id": "RCPVP2",
+  "name": "阵营战报名",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "lvgift",
+  "name": "等级豪礼",
+  "width": "610",
+  "height": "410",
+  "x": "15",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lvgift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin35.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "3",
+    "y": "98",
+    "width": "572",
+    "height": "26",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_pay",
+    "x": "239",
+    "y": "384",
+    "src": "b_pay.swf"
+   }
+  ]
+ },
+ {
+  "id": "lvgift",
+  "name": "等级豪礼",
+  "width": "610",
+  "height": "410",
+  "x": "15",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lvgift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin25.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "3",
+    "y": "98.25",
+    "width": "572.95",
+    "height": "25.15",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_pay",
+    "x": "219.95",
+    "y": "376.4",
+    "src": "b_pay.swf"
+   }
+  ]
+ },
+ {
+  "id": "lvgift",
+  "name": "等级豪礼",
+  "width": "610",
+  "height": "410",
+  "x": "15",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lvgift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin30.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "3",
+    "y": "95.25",
+    "width": "572.95",
+    "height": "25.15",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_pay",
+    "x": "219.95",
+    "y": "376.4",
+    "src": "b_pay.swf"
+   }
+  ]
+ },
+ {
+  "id": "lvgift",
+  "name": "等级豪礼",
+  "width": "610",
+  "height": "410",
+  "x": "15",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lvgift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin15.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "3",
+    "y": "100.25",
+    "width": "572.95",
+    "height": "25.15",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_pay",
+    "x": "219.95",
+    "y": "376.4",
+    "src": "b_pay.swf"
+   }
+  ]
+ },
+ {
+  "id": "month",
+  "name": "月卡",
+  "width": "690",
+  "height": "464",
+  "x": "0",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "month",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "40",
+    "y": "-15",
+    "src": "p_skin9.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "25",
+    "y": "55",
+    "width": "640",
+    "height": "24",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_dec",
+    "x": "37",
+    "y": "244",
+    "width": "532",
+    "height": "40",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "b_pay",
+    "x": "515",
+    "y": "375",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_get",
+    "x": "515",
+    "y": "415",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "b_shop",
+    "x": "531",
+    "y": "321",
+    "src": "b_shop.png"
+   },
+   {
+    "tag": "t_cnt",
+    "x": "80",
+    "y": "418",
+    "width": "160",
+    "height": "25",
+    "size": "16",
+    "color": "11068139",
+    "align": "left",
+    "text": "返利领取剩余次数:"
+   },
+   {
+    "tag": "t_cnt2",
+    "x": "217",
+    "y": "418",
+    "width": "160",
+    "height": "25",
+    "size": "16",
+    "color": "0xff0000",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_cnt3",
+    "x": "217",
+    "y": "418",
+    "width": "160",
+    "height": "25",
+    "size": "16",
+    "color": "0xffffff",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_cntNum",
+    "x": "78",
+    "y": "461",
+    "width": "260",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "dt_dec",
+    "x": "560",
+    "y": "35",
+    "text": "红包概率公示"
+   }
+  ]
+ },
+ {
+  "id": "month",
+  "name": "月卡",
+  "width": "690",
+  "height": "464",
+  "x": "0",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "month",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "40",
+    "y": "-15",
+    "src": "p_skin6.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "25",
+    "y": "55",
+    "width": "640",
+    "height": "24",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_dec",
+    "x": "37",
+    "y": "244",
+    "width": "532",
+    "height": "40",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "b_pay",
+    "x": "465",
+    "y": "360",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_get",
+    "x": "465",
+    "y": "410",
+    "src": "b_get.swf"
+   },
+   {
+    "tag": "t_cnt",
+    "x": "106",
+    "y": "415",
+    "width": "160",
+    "height": "20",
+    "size": "16",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "dt_dec",
+    "x": "560",
+    "y": "35",
+    "text": "红包概率公示"
+   }
+  ]
+ },
+ {
+  "id": "qqgift",
+  "name": "暑期金券礼包",
+  "width": "540",
+  "height": "330",
+  "x": "15",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "qgift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_pay",
+    "x": "188.5",
+    "y": "272.5",
+    "src": "b_pay.swf"
+   }
+  ]
+ },
+ {
+  "id": "holiday",
+  "name": "爽一下",
+  "width": "660",
+  "height": "470",
+  "x": "15",
+  "y": "-50",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "holiday",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "5",
+    "src": "p_skin4.png"
+   },
+   {
+    "tag": "b_pay1",
+    "x": "488",
+    "y": "197",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay2",
+    "x": "488",
+    "y": "273",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay3",
+    "x": "488",
+    "y": "349",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay4",
+    "x": "488",
+    "y": "425",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "8",
+    "y": "99.1",
+    "width": "624.95",
+    "height": "20",
+    "size": "16",
+    "color": "6750003",
+    "align": "center",
+    "text": "活动时间"
+   }
+  ]
+ },
+ {
+  "id": "holiday1",
+  "name": "钜惠礼包",
+  "width": "665",
+  "height": "450",
+  "x": "15",
+  "y": "-50",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "holiday1",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "-10",
+    "y": "-10",
+    "src": "p_skin8.png"
+   },
+   {
+    "tag": "b_pay1",
+    "x": "60",
+    "y": "440.45",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay2",
+    "x": "205.95",
+    "y": "440.4",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay3",
+    "x": "355",
+    "y": "440.4",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "b_pay4",
+    "x": "505.95",
+    "y": "440.4",
+    "src": "b_pay.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "11",
+    "y": "78.1",
+    "width": "600.95",
+    "height": "20",
+    "size": "16",
+    "color": "6750003",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "40",
+    "y": "415",
+    "width": "123",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "1000勋章"
+   },
+   {
+    "tag": "t_t2",
+    "x": "185",
+    "y": "415",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "3000勋章"
+   },
+   {
+    "tag": "t_t3",
+    "x": "335",
+    "y": "415",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "5000勋章"
+   },
+   {
+    "tag": "t_t4",
+    "x": "485",
+    "y": "415",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "14000勋章"
+   }
+  ]
+ },
+ {
+  "id": "QQkey",
+  "name": "暑期黄钻",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": [
+   {
+    "tag": "null"
+   }
+  ]
+ },
+ {
+  "id": "qiqi",
+  "name": "情人节送礼",
+  "width": "567",
+  "height": "368",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "qiqi",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "1",
+    "y": "-10",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "-1",
+    "y": "60.2",
+    "width": "536.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "52224",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "bs_give1",
+    "x": "446.95",
+    "y": "125.2",
+    "text": "赠送"
+   },
+   {
+    "tag": "bs_give2",
+    "x": "446.95",
+    "y": "210.25",
+    "text": "赠送"
+   },
+   {
+    "tag": "bs_give3",
+    "x": "446.95",
+    "y": "298.2",
+    "text": "赠送"
+   },
+   {
+    "tag": "t_tip1",
+    "x": "384",
+    "y": "234",
+    "width": "313.5",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_tip2",
+    "x": "382",
+    "y": "322",
+    "width": "313.5",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_tip3",
+    "x": "388",
+    "y": "150",
+    "width": "313.5",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "p_1054",
+    "x": "14.5",
+    "y": "105.45",
+    "src": "1054.png"
+   },
+   {
+    "tag": "p_1055",
+    "x": "14.5",
+    "y": "191.45",
+    "src": "1055.png"
+   },
+   {
+    "tag": "p_1056",
+    "x": "14.5",
+    "y": "278.4",
+    "src": "1056.png"
+   },
+   {
+    "tag": "dt_dec",
+    "x": "453.95",
+    "y": "29.1",
+    "text": "活动说明"
+   }
+  ]
+ },
+ {
+  "id": "qiqigive",
+  "name": "好友送礼",
+  "width": "336",
+  "height": "145",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "qiqi",
+  "elements": [
+   {
+    "tag": "p_give",
+    "x": "0",
+    "y": "0",
+    "src": "p_give.swf"
+   },
+   {
+    "tag": "bs_send",
+    "x": "109",
+    "y": "108.25",
+    "text": "赠送"
+   },
+   {
+    "tag": "t_cost",
+    "x": "2.5",
+    "y": "78.25",
+    "width": "78",
+    "height": "22.45",
+    "size": "14",
+    "color": "16777215",
+    "align": "center",
+    "text": "480"
+   },
+   {
+    "tag": "i_id",
+    "x": "84.5",
+    "y": "26.25",
+    "width": "210.45",
+    "height": "22.45",
+    "max": "0",
+    "wrap": "false",
+    "line": "false",
+    "size": "14",
+    "color": "16777215",
+    "align": "center",
+    "text": "请输入好友id"
+   },
+   {
+    "tag": "p_icon",
+    "x": "12.5",
+    "y": "13.45",
+    "src": ""
+   }
+  ]
+ },
+ {
+  "id": "long",
+  "name": "龙之牧场移动版登录送豪礼",
+  "width": "875",
+  "height": "530",
+  "x": "15",
+  "y": "-40",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "long",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "b_key1",
+    "x": "483.95",
+    "y": "241.95",
+    "src": "b_key.png"
+   },
+   {
+    "tag": "b_key2",
+    "x": "484.95",
+    "y": "447.9",
+    "src": "b_key.png"
+   },
+   {
+    "tag": "i_key1",
+    "x": "194",
+    "y": "249.2",
+    "width": "277.95",
+    "height": "25.15",
+    "max": "0",
+    "wrap": "false",
+    "line": "false",
+    "size": "16",
+    "color": "0",
+    "align": "center",
+    "text": "请输入CDKEY"
+   },
+   {
+    "tag": "i_key2",
+    "x": "194",
+    "y": "456.15",
+    "width": "277.95",
+    "height": "25.15",
+    "max": "0",
+    "wrap": "false",
+    "line": "false",
+    "size": "16",
+    "color": "0",
+    "align": "center",
+    "text": "请输入CDKEY"
+   },
+   {
+    "tag": "b_link",
+    "x": "314.95",
+    "y": "507.9",
+    "src": "b_link.png"
+   },
+   {
+    "tag": "p_link",
+    "x": "686.45",
+    "y": "194.45",
+    "src": "p_apple.png"
+   },
+   {
+    "tag": "b_apple",
+    "x": "681.45",
+    "y": "325.95",
+    "src": "b_apple.png"
+   },
+   {
+    "tag": "b_360",
+    "x": "681.45",
+    "y": "363.9",
+    "src": "b_360.png"
+   },
+   {
+    "tag": "b_yyb",
+    "x": "681.45",
+    "y": "401.85",
+    "src": "b_yyb.png"
+   },
+   {
+    "tag": "b_wdj",
+    "x": "681.45",
+    "y": "439.8",
+    "src": "b_wdj.png"
+   },
+   {
+    "tag": "g_key1",
+    "x": "28.5",
+    "y": "135.45",
+    "row": "2",
+    "padx": "21.5",
+    "pady": "21.45"
+   },
+   {
+    "tag": "g_key2",
+    "x": "28.5",
+    "y": "339.85",
+    "row": "2",
+    "padx": "21.5",
+    "pady": "21.45"
+   }
+  ]
+ },
+ {
+  "id": "soul",
+  "name": "将魂大派送",
+  "width": "490",
+  "height": "383",
+  "x": "15",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "soul",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "4",
+    "y": "83.2",
+    "width": "451.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "52224",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_Tip",
+    "x": "317",
+    "y": "347",
+    "width": "147",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "免费招募次数不计入活动"
+   },
+   {
+    "tag": "t_Tip2",
+    "x": "-50",
+    "y": "365",
+    "width": "477",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "注：通过超级招募卡、紫色幸运盒等活动获取将领，将不获赠将魂。"
+   },
+   {
+    "tag": "b_soul",
+    "x": "167.95",
+    "y": "306.9",
+    "src": "b_soul.png"
+   }
+  ]
+ },
+ {
+  "id": "soul",
+  "name": "将魂大派送",
+  "width": "490",
+  "height": "383",
+  "x": "15",
+  "y": "-10",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "soul",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "4",
+    "y": "83.2",
+    "width": "451.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "52224",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_Tip",
+    "x": "317",
+    "y": "347",
+    "width": "147",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "免费招募次数不计入活动"
+   },
+   {
+    "tag": "t_Tip2",
+    "x": "-50",
+    "y": "365",
+    "width": "477",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "注：通过超级招募卡、紫色幸运盒等活动获取将领，将不获赠将魂。"
+   },
+   {
+    "tag": "b_soul",
+    "x": "167.95",
+    "y": "306.9",
+    "src": "b_soul.png"
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "name": "中秋享钜惠",
+  "width": "520",
+  "height": "370",
+  "x": "40",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "moon",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "6",
+    "y": "83.2",
+    "width": "432.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "52224",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_buy",
+    "x": "162.95",
+    "y": "332.4",
+    "src": "b_buy.swf"
+   },
+   {
+    "tag": "t_cost",
+    "x": "167.95",
+    "y": "313.15",
+    "width": "116",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "冰点价格：5000Q点"
+   },
+   {
+    "tag": "t_tip",
+    "x": "51",
+    "y": "370.4",
+    "width": "332.95",
+    "height": "22.45",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "hero",
+  "name": "英雄豪饮派对",
+  "width": "640",
+  "height": "450",
+  "x": "15",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "hero",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "21.7",
+    "y": "165",
+    "width": "564.25",
+    "height": "16",
+    "size": "12",
+    "color": "16777011",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_tip",
+    "x": "21.7",
+    "y": "422.5",
+    "width": "526",
+    "height": "20",
+    "size": "12",
+    "color": "3394560",
+    "align": "left",
+    "text": "温馨提示：连续招募次数，每日都将重置为 0。"
+   },
+   {
+    "tag": "t_cnt",
+    "x": "195",
+    "y": "320",
+    "width": "223.95",
+    "height": "20",
+    "size": "12",
+    "color": "16777011",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "b_hero",
+    "x": "227.05",
+    "y": "350.95",
+    "src": "b_hero.png"
+   }
+  ]
+ },
+ {
+  "id": "back1",
+  "name": "空间回流",
+  "width": "583",
+  "height": "425",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "back",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin1.swf"
+   },
+   {
+    "tag": "b_bag",
+    "x": "210.8",
+    "y": "372.8",
+    "src": "b_bag.swf"
+   }
+  ]
+ },
+ {
+  "id": "back2",
+  "name": "空间回流",
+  "width": "583",
+  "height": "425",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "back",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin2.swf"
+   },
+   {
+    "tag": "b_bag",
+    "x": "210.8",
+    "y": "372.8",
+    "src": "b_bag.swf"
+   }
+  ]
+ },
+ {
+  "id": "back3",
+  "name": "空间回流",
+  "width": "563",
+  "height": "405",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "back",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin3.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "205.8",
+    "y": "352.8",
+    "src": "b_get.png"
+   }
+  ]
+ },
+ {
+  "id": "back3Plus",
+  "name": "幸运大礼包",
+  "width": "604",
+  "height": "405",
+  "x": "15",
+  "y": "-77",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "back",
+  "elements": [
+   {
+    "tag": "p_back3Plus",
+    "x": "0",
+    "y": "0",
+    "src": "p_back3Plus.png"
+   },
+   {
+    "tag": "bs_gift1",
+    "x": "444.95",
+    "y": "200.7",
+    "text": "领取奖励"
+   },
+   {
+    "tag": "bs_gift2",
+    "x": "444.95",
+    "y": "299.65",
+    "text": "领取奖励"
+   },
+   {
+    "tag": "bs_gift3",
+    "x": "444.95",
+    "y": "394.65",
+    "text": "领取奖励"
+   }
+  ]
+ },
+ {
+  "id": "resource",
+  "name": "矿区争夺战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "hulk",
+  "name": "怪侠托尼限时大放送",
+  "width": "560",
+  "height": "430",
+  "x": "10",
+  "y": "-40",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "hulk",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-50",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_hero",
+    "x": "207",
+    "y": "415",
+    "src": "b_hero.swf"
+   },
+   {
+    "tag": "t_time",
+    "x": "3",
+    "y": "87",
+    "width": "539.95",
+    "height": "23.8",
+    "size": "15",
+    "color": "39168",
+    "align": "center",
+    "text": "活动时间：10月27日00:00—10月27日23:59:59"
+   }
+  ]
+ },
+ {
+  "id": "supMonth",
+  "name": "VIP月卡",
+  "width": "700",
+  "height": "540",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "month",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-35",
+    "src": "p_skin11.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "26",
+    "y": "56",
+    "width": "610",
+    "height": "24",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "p_item1",
+    "x": "245",
+    "y": "463",
+    "src": ""
+   },
+   {
+    "tag": "p_item2",
+    "x": "215",
+    "y": "430",
+    "src": ""
+   },
+   {
+    "tag": "p_item3",
+    "x": "215",
+    "y": "430",
+    "src": ""
+   },
+   {
+    "tag": "t_txt3",
+    "x": "145",
+    "y": "503",
+    "width": "160",
+    "height": "20",
+    "size": "15",
+    "color": "16777215",
+    "align": "right",
+    "text": "10"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "42",
+    "y": "395",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "额外返利："
+   },
+   {
+    "tag": "t_txt1",
+    "x": "40",
+    "y": "482",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "今日返利："
+   },
+   {
+    "tag": "t_txt4",
+    "x": "42",
+    "y": "395",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "额外返利："
+   },
+   {
+    "tag": "b_welfare",
+    "x": "127",
+    "y": "192",
+    "src": "b_welfare.png"
+   },
+   {
+    "tag": "b_wishCoin",
+    "x": "226",
+    "y": "402",
+    "src": "b_wishCoin.png"
+   },
+   {
+    "tag": "b_dailyBuy",
+    "x": "479",
+    "y": "214",
+    "src": "b_dailyBuy.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "547",
+    "y": "497",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "373",
+    "y": "454",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "b_campaign",
+    "x": "397",
+    "y": "271",
+    "src": "b_campaign.png"
+   },
+   {
+    "tag": "b_shop",
+    "x": "317",
+    "y": "298",
+    "src": "b_shop.png"
+   },
+   {
+    "tag": "t_day",
+    "x": "367",
+    "y": "497",
+    "width": "160",
+    "height": "19",
+    "size": "15",
+    "color": "11068139",
+    "align": "left",
+    "text": "返利领取剩余次数:"
+   },
+   {
+    "tag": "t_day1",
+    "x": "367",
+    "y": "515",
+    "width": "200",
+    "height": "19",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_cntNum",
+    "x": "500",
+    "y": "497",
+    "width": "160",
+    "height": "19",
+    "size": "15",
+    "color": "11068139",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "supMonth",
+  "name": "VIP月卡",
+  "width": "700",
+  "height": "520",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "month",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-7",
+    "src": "p_skin8.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "26",
+    "y": "87",
+    "width": "610",
+    "height": "24",
+    "size": "15",
+    "color": "6736896",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "p_item1",
+    "x": "80",
+    "y": "435",
+    "src": ""
+   },
+   {
+    "tag": "p_item2",
+    "x": "215",
+    "y": "435",
+    "src": ""
+   },
+   {
+    "tag": "p_item3",
+    "x": "215",
+    "y": "435",
+    "src": ""
+   },
+   {
+    "tag": "t_txt3",
+    "x": "-19",
+    "y": "475",
+    "width": "160",
+    "height": "20",
+    "size": "15",
+    "color": "16777215",
+    "align": "right",
+    "text": "10"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "39",
+    "y": "409",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "额外返利："
+   },
+   {
+    "tag": "t_txt1",
+    "x": "39",
+    "y": "382",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "今日返利："
+   },
+   {
+    "tag": "t_txt4",
+    "x": "39",
+    "y": "409",
+    "width": "277",
+    "height": "20",
+    "size": "12",
+    "color": "11068139",
+    "align": "left",
+    "text": "额外返利："
+   },
+   {
+    "tag": "b_welfare",
+    "x": "166",
+    "y": "236",
+    "src": "b_welfare.png"
+   },
+   {
+    "tag": "b_wishCoin",
+    "x": "484",
+    "y": "333",
+    "src": "b_wishCoin.png"
+   },
+   {
+    "tag": "b_dailyBuy",
+    "x": "495",
+    "y": "259",
+    "src": "b_dailyBuy.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "509",
+    "y": "463",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_buy",
+    "x": "335",
+    "y": "420",
+    "src": "b_buy.png"
+   },
+   {
+    "tag": "t_day",
+    "x": "337",
+    "y": "479",
+    "width": "160",
+    "height": "19",
+    "size": "15",
+    "color": "11068139",
+    "align": "left",
+    "text": "返利领取：30/30"
+   }
+  ]
+ },
+ {
+  "id": "lottery2015",
+  "name": "新·全民抽奖",
+  "width": "780",
+  "height": "550",
+  "x": "10",
+  "y": "-50",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "lottery2015",
+  "elements": []
+ },
+ {
+  "id": "haizhan",
+  "name": "玩战舰帝国·拿好礼",
+  "width": "645",
+  "height": "400",
+  "x": "15",
+  "y": "-85",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "haizhan",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "p_android",
+    "x": "130.95",
+    "y": "242",
+    "src": "p_android.png"
+   },
+   {
+    "tag": "p_ios",
+    "x": "385.95",
+    "y": "241",
+    "src": "p_ios.png"
+   }
+  ]
+ },
+ {
+  "id": "paygift",
+  "name": "你消费我送礼",
+  "width": "650",
+  "height": "450",
+  "x": "10",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "paygift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-20",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "438.95",
+    "y": "160.05",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "438.95",
+    "y": "232.2",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "438.95",
+    "y": "305.35",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "438.95",
+    "y": "377.5",
+    "txt": "领取"
+   },
+   {
+    "tag": "t_time",
+    "x": "56",
+    "y": "65.2",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "418",
+    "y": "191.3",
+    "width": "123",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计消费:5000勋章"
+   },
+   {
+    "tag": "t_t2",
+    "x": "418",
+    "y": "264.75",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计消费:15000勋章"
+   },
+   {
+    "tag": "t_t3",
+    "x": "418",
+    "y": "337.2",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计消费:35000勋章"
+   },
+   {
+    "tag": "t_t4",
+    "x": "418",
+    "y": "409.65",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计消费:85000勋章"
+   },
+   {
+    "tag": "t_pay",
+    "x": "76.5",
+    "y": "117.2",
+    "width": "231.45",
+    "height": "19.55",
+    "size": "14",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_cost",
+    "x": "50",
+    "y": "455",
+    "width": "500",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": "温馨提示：Q点直购消费，不计算在活动内消费"
+   },
+   {
+    "tag": "t_tip",
+    "x": "80",
+    "y": "455",
+    "width": "500",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "g_group",
+    "x": "84.5",
+    "y": "150",
+    "row": "3",
+    "padx": "51.95",
+    "pady": "13.59"
+   }
+  ]
+ },
+ {
+  "id": "login",
+  "name": "连续登录",
+  "width": "350",
+  "height": "270",
+  "x": "180",
+  "y": "140",
+  "close": "false",
+  "frame": "false",
+  "button": "false",
+  "view_src": "login",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_day",
+    "x": "115",
+    "y": "4.05",
+    "width": "104",
+    "height": "51.5",
+    "size": "36",
+    "color": "16776960",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "g_day",
+    "x": "0",
+    "y": "85",
+    "row": "4",
+    "padx": "-15",
+    "pady": "-20"
+   },
+   {
+    "tag": "b_get",
+    "x": "270.45",
+    "y": "206",
+    "src": "b_get.png"
+   }
+  ]
+ },
+ {
+  "id": "tanya",
+  "name": "红警谭雅",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "StarChallenge",
+  "name": "明星挑战赛",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailySign",
+  "name": "每日签到",
+  "width": "790",
+  "height": "590",
+  "x": "10",
+  "y": "0",
+  "close": "true",
+  "frame": "false",
+  "button": "true",
+  "view_src": "dailySign",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "-30",
+    "y": "-40",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "p_backProgress",
+    "x": "110",
+    "y": "532",
+    "src": "p_backProgress.png"
+   },
+   {
+    "tag": "p_progress",
+    "x": "116",
+    "y": "537",
+    "src": "p_progress.png"
+   },
+   {
+    "tag": "b_vip",
+    "x": "600",
+    "y": "267",
+    "src": "b_vip.png"
+   },
+   {
+    "tag": "b_close",
+    "x": "725",
+    "y": "29",
+    "src": "b_close.png"
+   },
+   {
+    "tag": "t_t1",
+    "x": "55",
+    "y": "98",
+    "width": "104",
+    "height": "24",
+    "size": "20",
+    "color": "0x00ff00",
+    "align": "center"
+   },
+   {
+    "tag": "t_t2",
+    "x": "240",
+    "y": "567",
+    "width": "400",
+    "height": "24",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left"
+   },
+   {
+    "tag": "l_lb1",
+    "x": "590",
+    "y": "392",
+    "width": "150",
+    "height": "140"
+   },
+   {
+    "tag": "l_lb2",
+    "x": "590",
+    "y": "177",
+    "width": "140",
+    "height": "40",
+    "align": "left"
+   },
+   {
+    "tag": "l_lb3",
+    "x": "590",
+    "y": "227",
+    "width": "140",
+    "height": "40",
+    "align": "left"
+   },
+   {
+    "tag": "dt_txt",
+    "x": "667",
+    "y": "100",
+    "size": "14",
+    "color": "0x00ffff",
+    "align": "center",
+    "text": "?补签说明"
+   },
+   {
+    "tag": "dt_txt1",
+    "x": "667",
+    "y": "75",
+    "size": "14",
+    "color": "0x00ffff",
+    "align": "center",
+    "text": "?签到说明"
+   }
+  ]
+ },
+ {
+  "id": "dailySign",
+  "name": "每日签到",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "false",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailySign",
+  "name": "每日签到",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "false",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "topupGift",
+  "name": "充值拿好礼",
+  "width": "670",
+  "height": "430",
+  "x": "10",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "topupGift",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "-19",
+    "y": "-50",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "p_lineMask",
+    "x": "53",
+    "y": "212",
+    "src": "line.png"
+   },
+   {
+    "tag": "p_line",
+    "x": "53",
+    "y": "212",
+    "src": "line.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "49",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "142",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get3",
+    "x": "231",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get4",
+    "x": "322",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get5",
+    "x": "413",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get6",
+    "x": "503",
+    "y": "274",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_getB1",
+    "x": "49",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "b_getB2",
+    "x": "142",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "b_getB3",
+    "x": "231",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "b_getB4",
+    "x": "322",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "b_getB5",
+    "x": "413",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "b_getB6",
+    "x": "503",
+    "y": "274",
+    "src": "b_getB.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "51",
+    "y": "53",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_annotation",
+    "x": "0",
+    "y": "410",
+    "width": "650",
+    "height": "66",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "注：【学习书/核心军备自选】，使用后可二选一“6级学习书”或“核心军备碎片*1，核心军备改造晶石碎片*2”。【核心军备碎片】集齐10个可在背包合成1个【核心军备】，【核心军备改造晶石碎片】集齐10个可在背包合成1个【核心军备改造晶石】。"
+   },
+   {
+    "tag": "p_dot1",
+    "x": "80",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "p_dot2",
+    "x": "170",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "p_dot3",
+    "x": "262",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "p_dot4",
+    "x": "352",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "p_dot5",
+    "x": "440",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "p_dot6",
+    "x": "530",
+    "y": "205",
+    "src": "dot.png"
+   },
+   {
+    "tag": "t_pay",
+    "x": "197",
+    "y": "328",
+    "width": "254.45",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "b_pay",
+    "x": "260",
+    "y": "352",
+    "src": "b_pay.png"
+   },
+   {
+    "tag": "g_group",
+    "x": "84.5",
+    "y": "170",
+    "row": "3",
+    "padx": "51.95",
+    "pady": "13.59"
+   }
+  ]
+ },
+ {
+  "id": "tanks",
+  "name": "坦克风暴来袭",
+  "width": "650",
+  "height": "450",
+  "x": "10",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "tanks",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "20",
+    "y": "-25",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "253.45",
+    "y": "400.15",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "56",
+    "y": "104",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   }
+  ]
+ },
+ {
+  "id": "back4",
+  "name": "空间回流",
+  "width": "610",
+  "height": "405",
+  "x": "15",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "back",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin4.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "240",
+    "y": "352.8",
+    "src": "b_get2.png"
+   }
+  ]
+ },
+ {
+  "id": "happyLaboratory",
+  "name": "欢乐实验室",
+  "width": "680",
+  "height": "520",
+  "x": "10",
+  "y": "-20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "happyLaboratory",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "248",
+    "y": "480",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "500",
+    "y": "169",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "500",
+    "y": "236",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "500",
+    "y": "305",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "500",
+    "y": "374",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get5",
+    "x": "500",
+    "y": "443",
+    "txt": "领取"
+   },
+   {
+    "tag": "t_time",
+    "x": "76",
+    "y": "62",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "470",
+    "y": "145",
+    "width": "130",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计探索次数:200次"
+   },
+   {
+    "tag": "t_t2",
+    "x": "470",
+    "y": "212",
+    "width": "130",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计探索次数:500次"
+   },
+   {
+    "tag": "t_t3",
+    "x": "470",
+    "y": "282",
+    "width": "130",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计探索次数:1000次"
+   },
+   {
+    "tag": "t_t4",
+    "x": "470",
+    "y": "348",
+    "width": "130",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计探索次数:3000次"
+   },
+   {
+    "tag": "t_t5",
+    "x": "470",
+    "y": "417",
+    "width": "130",
+    "height": "20",
+    "size": "12",
+    "color": "16777215",
+    "align": "center",
+    "text": "累计探索次数:5000次"
+   },
+   {
+    "tag": "t_pay",
+    "x": "20",
+    "y": "490",
+    "width": "232",
+    "height": "25",
+    "size": "14",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "happyBuy",
+  "name": "限时作战礼包",
+  "width": "680",
+  "height": "480",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "happyBuy",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "0",
+    "src": "p_skin2.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "485",
+    "y": "360",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "230",
+    "y": "175",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "530",
+    "y": "175",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "230",
+    "y": "275",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "530",
+    "y": "275",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "t_time",
+    "x": "76",
+    "y": "62",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "210",
+    "y": "205",
+    "width": "123",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "200Q点"
+   },
+   {
+    "tag": "t_t2",
+    "x": "510",
+    "y": "205",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "2300Q点"
+   },
+   {
+    "tag": "t_t3",
+    "x": "210",
+    "y": "305",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "7500Q点"
+   },
+   {
+    "tag": "t_t4",
+    "x": "510",
+    "y": "305",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "15000Q点"
+   },
+   {
+    "tag": "g_group0",
+    "x": "60.5",
+    "y": "172",
+    "row": "2",
+    "padx": "30",
+    "pady": "35"
+   },
+   {
+    "tag": "g_group1",
+    "x": "355",
+    "y": "172",
+    "row": "2",
+    "padx": "30",
+    "pady": "35"
+   },
+   {
+    "tag": "g_group2",
+    "x": "215.5",
+    "y": "378",
+    "row": "3",
+    "padx": "31",
+    "pady": "15"
+   }
+  ]
+ },
+ {
+  "id": "cdkey2",
+  "name": "黄钻贵族",
+  "width": "515",
+  "height": "550",
+  "x": "20",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "cdkey2",
+  "elements": []
+ },
+ {
+  "id": "bigRebate",
+  "name": "小充值大折扣",
+  "width": "680",
+  "height": "500",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "bigRebate",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "-10",
+    "y": "-165",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "340",
+    "y": "141",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "340",
+    "y": "207",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "340",
+    "y": "275",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "340",
+    "y": "340",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get5",
+    "x": "340",
+    "y": "405",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "b_get1",
+    "x": "505",
+    "y": "227",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "505",
+    "y": "410",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "p_alreadyGet1",
+    "x": "520",
+    "y": "220",
+    "src": "p_alreadyGet.png"
+   },
+   {
+    "tag": "p_alreadyGet2",
+    "x": "520",
+    "y": "403",
+    "src": "p_alreadyGet.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "76",
+    "y": "28",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "315",
+    "y": "165",
+    "width": "123",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "50勋章"
+   },
+   {
+    "tag": "t_t2",
+    "x": "315",
+    "y": "231",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "1280勋章"
+   },
+   {
+    "tag": "t_t3",
+    "x": "315",
+    "y": "300",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "2800勋章"
+   },
+   {
+    "tag": "t_t4",
+    "x": "315",
+    "y": "363",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "5800勋章"
+   },
+   {
+    "tag": "t_t5",
+    "x": "315",
+    "y": "430",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "13800勋章"
+   },
+   {
+    "tag": "t_pay",
+    "x": "50",
+    "y": "465",
+    "width": "600",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_pay2",
+    "x": "150",
+    "y": "100",
+    "width": "450",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "doubleElevenOfficer",
+  "name": "空降军需官",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmas2015",
+  "name": "端午狂欢",
+  "width": "753",
+  "height": "567",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "christmas2015",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "-50",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "564",
+    "y": "258",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "564",
+    "y": "329",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "564",
+    "y": "400",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "564",
+    "y": "471",
+    "txt": "立即购买"
+   },
+   {
+    "tag": "t_time",
+    "x": "106",
+    "y": "32",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_t1",
+    "x": "549",
+    "y": "241",
+    "width": "123",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "免费"
+   },
+   {
+    "tag": "t_t2",
+    "x": "544",
+    "y": "295",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "原价：2000勋章"
+   },
+   {
+    "tag": "t_t3",
+    "x": "544",
+    "y": "365",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "原价：9000勋章"
+   },
+   {
+    "tag": "t_t4",
+    "x": "544",
+    "y": "437",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "原价：17500勋章"
+   },
+   {
+    "tag": "t_t21",
+    "x": "544",
+    "y": "310",
+    "width": "127.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "2000"
+   },
+   {
+    "tag": "t_t22",
+    "x": "544",
+    "y": "380",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "9000"
+   },
+   {
+    "tag": "t_t23",
+    "x": "544",
+    "y": "452",
+    "width": "128.95",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "17500"
+   },
+   {
+    "tag": "t_pay",
+    "x": "50",
+    "y": "537",
+    "width": "600",
+    "height": "19.55",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_pay2",
+    "x": "534",
+    "y": "172",
+    "width": "160",
+    "height": "20",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "g_group",
+    "x": "124",
+    "y": "234",
+    "row": "4",
+    "padx": "65",
+    "pady": "11"
+   }
+  ]
+ },
+ {
+  "id": "flipCards",
+  "name": "超级翻翻乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "extractionAdmiral",
+  "name": "神将抽不停",
+  "width": "659",
+  "height": "454",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "extractionAdmiral",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "10",
+    "y": "-25",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "267",
+    "y": "378",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "70",
+    "y": "60",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_pay",
+    "x": "57",
+    "y": "424",
+    "width": "600",
+    "height": "19.55",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_pay2",
+    "x": "106",
+    "y": "331",
+    "width": "200",
+    "height": "20",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "openServer",
+  "name": "开服活动",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeItems",
+  "name": "探囊取物",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "helpFigthing",
+  "name": "助战礼包",
+  "width": "610",
+  "height": "444",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "helpFigthing",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "10",
+    "y": "-55",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "257",
+    "y": "392",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "257",
+    "y": "392",
+    "src": "b_geted.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "40",
+    "y": "60",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_help",
+    "x": "10",
+    "y": "392",
+    "width": "524.95",
+    "height": "22",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "openServerCredit",
+  "name": "QQ游戏大厅超级封测大福利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "openServerLogin",
+  "name": "QQ游戏大厅超级封测免费大礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "specialRight",
+  "name": "从QQ游戏大厅登陆享受以下特权：\n1.新手注册礼包\n2.每日活跃礼包\n3.游戏成长礼包\n4.大厅专属特权",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "saleVip",
+  "name": "VIP7.5折活动",
+  "width": "610",
+  "height": "444",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "openbox",
+  "name": "开箱积分换礼",
+  "width": "590",
+  "height": "440",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "openbox",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "10",
+    "y": "-80",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "95",
+    "y": "387",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "328",
+    "y": "387",
+    "src": "b_get1.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "40",
+    "y": "60",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   }
+  ]
+ },
+ {
+  "id": "regressionAward",
+  "name": "英雄回归宝箱",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "onePurchase",
+  "name": "超值一元购",
+  "width": "",
+  "height": "",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fortune",
+  "name": "招财进宝",
+  "width": "685",
+  "height": "440",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "fortune",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "10",
+    "y": "-65",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "500",
+    "y": "365",
+    "src": "b_get.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "350",
+    "y": "365",
+    "src": "b_get1.png"
+   },
+   {
+    "tag": "b_redPacket",
+    "x": "470",
+    "y": "90",
+    "src": "b_redPacket.png"
+   },
+   {
+    "tag": "p_alreadyGet",
+    "x": "510",
+    "y": "120",
+    "src": "alreadyGet.png"
+   },
+   {
+    "tag": "dt_dec",
+    "x": "560",
+    "y": "35",
+    "text": "红包概率"
+   },
+   {
+    "tag": "t_time",
+    "x": "80",
+    "y": "28",
+    "width": "524",
+    "height": "24",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_txt4",
+    "x": "210",
+    "y": "370",
+    "width": "240",
+    "height": "32",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "left",
+    "text": "0 勋章"
+   },
+   {
+    "tag": "t_txt1",
+    "x": "310",
+    "y": "410",
+    "width": "400",
+    "height": "50",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "本次招财需要花费勋章"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "320",
+    "y": "345",
+    "width": "200",
+    "height": "50",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "当前还可招财1次"
+   },
+   {
+    "tag": "t_txt3",
+    "x": "210",
+    "y": "395",
+    "width": "200",
+    "height": "50",
+    "size": "14",
+    "color": "0xffff00",
+    "align": "left",
+    "text": "当前拥有1000勋章"
+   }
+  ]
+ },
+ {
+  "id": "specialRight2",
+  "name": "从Qzone登陆享受以下特权：\n1.新手注册礼包\n2.每日活跃礼包\n3.游戏成长礼包\n4.Qzone专属特权",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "specialRight3",
+  "name": "从游戏中心登陆享受以下特权：\n1.新手注册礼包\n2.每日活跃礼包\n3.游戏成长礼包\n4.游戏中心专属特权",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "medal",
+  "name": "奖章优惠购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "creditsOnePurchase",
+  "name": "勋章一元购",
+  "width": "",
+  "height": "",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "purple",
+  "name": "紫将限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "hassleBox",
+  "name": "激战宝箱",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "energyStone",
+  "name": "能量石限时双倍大放送",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fullCut268",
+  "name": "满减268",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "nationalDay",
+  "name": "福利Go",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "twice",
+  "name": "事半功倍",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "novicePacks",
+  "name": "新用户免费礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "lootattack",
+  "name": "基地抢夺战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "superRecruitCard",
+  "name": "超级招募卡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasSnowman",
+  "name": "圣诞寻雪人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasSkin",
+  "name": "圣诞狂欢",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "happyNewYear",
+  "name": "福马迎春",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "timelimitGiving",
+  "name": "惊天柱限时大放送",
+  "width": "660",
+  "height": "470",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "timelimitGiving",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "20",
+    "y": "-75",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "104",
+    "y": "365",
+    "src": "b1.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "414",
+    "y": "365",
+    "src": "b2.png"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "417",
+    "y": "304",
+    "txt": "兑换"
+   },
+   {
+    "tag": "t_time",
+    "x": "62",
+    "y": "40",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_txt1",
+    "x": "100",
+    "y": "312",
+    "width": "400",
+    "height": "50",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "可用积分：xxx"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "360",
+    "y": "336",
+    "width": "200",
+    "height": "50",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "剩余兑换次数：xxx"
+   },
+   {
+    "tag": "t_pay",
+    "x": "50",
+    "y": "403",
+    "width": "270",
+    "height": "60",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_pay2",
+    "x": "70",
+    "y": "403",
+    "width": "270",
+    "height": "60",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "blackMarket",
+  "name": "黑市交易",
+  "width": "760",
+  "height": "581",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "blackMarket",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "-20",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "b_get1",
+    "x": "432",
+    "y": "218",
+    "src": "b2.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "591",
+    "y": "218",
+    "src": "b2.png"
+   },
+   {
+    "tag": "b_get3",
+    "x": "432",
+    "y": "383",
+    "src": "b2.png"
+   },
+   {
+    "tag": "b_get4",
+    "x": "591",
+    "y": "383",
+    "src": "b2.png"
+   },
+   {
+    "tag": "b_get5",
+    "x": "507",
+    "y": "449",
+    "src": "b1.png"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "148",
+    "y": "143",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get2",
+    "x": "148",
+    "y": "204",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get3",
+    "x": "148",
+    "y": "265",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get4",
+    "x": "148",
+    "y": "325",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get5",
+    "x": "148",
+    "y": "386",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get6",
+    "x": "307",
+    "y": "143",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get7",
+    "x": "307",
+    "y": "204",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get8",
+    "x": "307",
+    "y": "265",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get9",
+    "x": "307",
+    "y": "325",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get10",
+    "x": "307",
+    "y": "386",
+    "txt": ""
+   },
+   {
+    "tag": "bs_get11",
+    "x": "148",
+    "y": "447",
+    "txt": ""
+   },
+   {
+    "tag": "t_time",
+    "x": "120",
+    "y": "45",
+    "width": "524.95",
+    "height": "22.45",
+    "size": "14",
+    "color": "65280",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_txt5",
+    "x": "132",
+    "y": "485",
+    "width": "317",
+    "height": "50",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "拥有兑换点数："
+   },
+   {
+    "tag": "t_txt1",
+    "x": "400",
+    "y": "257",
+    "width": "150",
+    "height": "40",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "剩余兑换次数："
+   },
+   {
+    "tag": "t_txt2",
+    "x": "560",
+    "y": "257",
+    "width": "150",
+    "height": "40",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "剩余兑换次数："
+   },
+   {
+    "tag": "t_txt3",
+    "x": "400",
+    "y": "419",
+    "width": "150",
+    "height": "40",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "剩余兑换次数："
+   },
+   {
+    "tag": "t_txt4",
+    "x": "560",
+    "y": "419",
+    "width": "150",
+    "height": "40",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "剩余兑换次数："
+   },
+   {
+    "tag": "t_pay",
+    "x": "534",
+    "y": "485",
+    "width": "60",
+    "height": "60",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "g_group",
+    "x": "449",
+    "y": "147",
+    "row": "2",
+    "padx": "96",
+    "pady": "105"
+   },
+   {
+    "tag": "g_group2",
+    "x": "483",
+    "y": "180",
+    "row": "2",
+    "padx": "100",
+    "pady": "105"
+   }
+  ]
+ },
+ {
+  "id": "rotaryTable",
+  "name": "惊天柱大转盘",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fifthAnniversary",
+  "name": "九周年全民回馈",
+  "width": "660",
+  "height": "460",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "fifthAnniversary",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "-85",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "170",
+    "y": "23",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0x20BF31",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "t_time2",
+    "x": "487",
+    "y": "295",
+    "width": "140",
+    "height": "20",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "t_time3",
+    "x": "487",
+    "y": "390",
+    "width": "140",
+    "height": "20",
+    "size": "14",
+    "color": "0xffffff",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "bs_get1",
+    "x": "506",
+    "y": "168",
+    "width": "102",
+    "height": "30",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "506",
+    "y": "263",
+    "txt": "领取"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "506",
+    "y": "358",
+    "txt": "领取"
+   }
+  ]
+ },
+ {
+  "id": "fifthMakeBadge",
+  "name": "五周年共铸徽章",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailyActivities",
+  "name": "日常活动",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "luckCard",
+  "name": "好运金卡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bpExchange",
+  "name": "论军功兑好礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "zhanbeiHB",
+  "name": "战备礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "0",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "medalHonorDiscount",
+  "name": "限时授勋",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "0",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "FA_CountryBuilding",
+  "name": "五周年纪念碑",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailyRechargeTask",
+  "name": "每日充值任务",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "consumption",
+  "name": "消费达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "exploreArsenal",
+  "name": "探索藏宝库",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "consumeAP",
+  "name": "国战行动力消耗排行",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "halloween",
+  "name": "不给糖就捣蛋",
+  "width": "",
+  "height": "",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "labaFestival",
+  "name": "腊八送福",
+  "width": "",
+  "height": "",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "tanksBox",
+  "name": "坦克研究宝箱",
+  "width": "660",
+  "height": "460",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "tanksBox",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "20",
+    "y": "-25",
+    "src": "p_skin2.png"
+   },
+   {
+    "tag": "b_get",
+    "x": "397",
+    "y": "150",
+    "src": "getBtn.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "172",
+    "y": "50",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xFFFFFF",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "88",
+    "y": "378",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "283",
+    "y": "378",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "480",
+    "y": "378",
+    "txt": "购买"
+   }
+  ]
+ },
+ {
+  "id": "strategyBox",
+  "name": "战略宝箱礼上礼",
+  "width": "700",
+  "height": "480",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "strategyBox",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "23",
+    "y": "-46",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "178",
+    "y": "45",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xFFFFFF",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "bs_get1",
+    "x": "570",
+    "y": "133",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get2",
+    "x": "570",
+    "y": "191",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get3",
+    "x": "570",
+    "y": "245",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get4",
+    "x": "570",
+    "y": "305",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get5",
+    "x": "570",
+    "y": "363",
+    "txt": "购买"
+   },
+   {
+    "tag": "bs_get6",
+    "x": "570",
+    "y": "419",
+    "txt": "购买"
+   }
+  ]
+ },
+ {
+  "id": "realName2",
+  "name": "实名认证",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "magneticRotary",
+  "name": "万磁之力",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "preciseStrike",
+  "name": "精准打击",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-巴顿",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-隆美尔",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-曼施坦因",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-朱可夫",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-莫德尔",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "takeArtillery",
+  "name": "专属火炮限时抽-古德里安",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "sixthAnniversary",
+  "name": "八周年同心共建公会活动",
+  "width": "840",
+  "height": "595",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "SixthAnniversaryTwo",
+  "name": "九年同行 感恩有你",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "superBloodyBattle",
+  "name": "超级血战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dllAD",
+  "name": "推荐广告",
+  "width": "620",
+  "height": "440",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "false",
+  "view_src": "dllAD",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "10",
+    "y": "-80",
+    "src": "p_skin_chargeAll.png"
+   },
+   {
+    "tag": "t_txttop",
+    "x": "70",
+    "y": "200",
+    "width": "420",
+    "height": "22",
+    "size": "14",
+    "color": "0xFFFFFF",
+    "align": "center",
+    "text": "活动时间：5月17日~17日 23：59：59"
+   },
+   {
+    "tag": "t_txt",
+    "x": "40",
+    "y": "400",
+    "width": "580",
+    "height": "44",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "注：所有返利奖励将在活动结束后3个工作日内发送至背包，请注意查收。5月17日累充计算【加强书籍限时送】活动。"
+   }
+  ]
+ },
+ {
+  "id": "adviserVisitUp",
+  "name": "参谋招募",
+  "width": "761",
+  "height": "557",
+  "x": "0",
+  "y": "20",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "adviserVisitUp",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "33",
+    "y": "-52",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "220",
+    "y": "50",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xFFFFFF",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "95",
+    "y": "418",
+    "src": "buy.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "260",
+    "y": "418",
+    "src": "buy.png"
+   },
+   {
+    "tag": "b_buy3",
+    "x": "425",
+    "y": "418",
+    "src": "Qbuy.png"
+   },
+   {
+    "tag": "b_buy4",
+    "x": "593",
+    "y": "418",
+    "src": "Qbuy.png"
+   },
+   {
+    "tag": "b_buy5",
+    "x": "580",
+    "y": "460",
+    "src": "buyAll.png"
+   }
+  ]
+ },
+ {
+  "id": "timelimitUp",
+  "name": "招募参谋限时UP",
+  "width": "761",
+  "height": "498",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "timelimitUp",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "33",
+    "y": "-90",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "220",
+    "y": "35",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xffcc33",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "315",
+    "y": "176",
+    "src": "btn.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "167",
+    "y": "395",
+    "src": "btnGet.png"
+   },
+   {
+    "tag": "b_buy3",
+    "x": "492",
+    "y": "395",
+    "src": "btnGet.png"
+   },
+   {
+    "tag": "t_txt1",
+    "x": "338",
+    "y": "272",
+    "width": "200",
+    "height": "50",
+    "size": "16",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "0"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "350",
+    "y": "231",
+    "width": "200",
+    "height": "50",
+    "size": "16",
+    "color": "0xffcc33",
+    "align": "center",
+    "text": "0点"
+   },
+   {
+    "tag": "t_txt3",
+    "x": "85",
+    "y": "473",
+    "width": "650",
+    "height": "50",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "left",
+    "text": "提示：招募次数每日更新，请您及时兑换领取奖励。"
+   }
+  ]
+ },
+ {
+  "id": "exchangeOfficer",
+  "name": "参谋大兑换",
+  "width": "532",
+  "height": "423",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "exchangeOfficer",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "33",
+    "y": "-80",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "100",
+    "y": "35",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xffcc33",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "203",
+    "y": "239",
+    "src": "btn.png"
+   },
+   {
+    "tag": "t_txt1",
+    "x": "192",
+    "y": "282",
+    "width": "200",
+    "height": "50",
+    "size": "16",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "0"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "240",
+    "y": "323",
+    "width": "200",
+    "height": "50",
+    "size": "16",
+    "color": "0xffcc33",
+    "align": "center",
+    "text": "0点"
+   }
+  ]
+ },
+ {
+  "id": "supperzzle",
+  "name": "对对碰",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "weeklyRandomTask",
+  "name": "周目标",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "goldenPigFortune",
+  "name": "金牛贺岁",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "adviserReinforce",
+  "name": "参谋增援",
+  "width": "732",
+  "height": "550",
+  "x": "",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "adviserReinforce",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "15",
+    "y": "-50",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "217",
+    "y": "67",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xffcc33",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_btn",
+    "x": "308",
+    "y": "364",
+    "src": "btn.png"
+   },
+   {
+    "tag": "b_rankingBtn",
+    "x": "605",
+    "y": "176",
+    "src": "rankingBtn.png"
+   },
+   {
+    "tag": "p_lineBg",
+    "x": "53",
+    "y": "449",
+    "src": "lineBg.png"
+   },
+   {
+    "tag": "p_line",
+    "x": "54",
+    "y": "452",
+    "src": "line.png"
+   },
+   {
+    "tag": "b_lBox1",
+    "x": "134",
+    "y": "423",
+    "src": "lBox1.png"
+   },
+   {
+    "tag": "b_lBox2",
+    "x": "301",
+    "y": "425",
+    "src": "lBox2.png"
+   },
+   {
+    "tag": "b_lBox3",
+    "x": "464",
+    "y": "425",
+    "src": "lBox3.png"
+   },
+   {
+    "tag": "b_lBox4",
+    "x": "612",
+    "y": "423",
+    "src": "lBox4.png"
+   },
+   {
+    "tag": "b_box1",
+    "x": "134",
+    "y": "410",
+    "src": "box1.png"
+   },
+   {
+    "tag": "b_box2",
+    "x": "303",
+    "y": "419",
+    "src": "box2.png"
+   },
+   {
+    "tag": "b_box3",
+    "x": "467",
+    "y": "419",
+    "src": "box3.png"
+   },
+   {
+    "tag": "b_box4",
+    "x": "614",
+    "y": "410",
+    "src": "box4.png"
+   },
+   {
+    "tag": "t_txt1",
+    "x": "135",
+    "y": "476",
+    "width": "58",
+    "height": "20",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "第 6 次"
+   },
+   {
+    "tag": "t_txt2",
+    "x": "306",
+    "y": "476",
+    "width": "58",
+    "height": "20",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "第 20 次"
+   },
+   {
+    "tag": "t_txt3",
+    "x": "467",
+    "y": "476",
+    "width": "58",
+    "height": "20",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "第 35 次"
+   },
+   {
+    "tag": "t_txt4",
+    "x": "614",
+    "y": "476",
+    "width": "58",
+    "height": "20",
+    "size": "12",
+    "color": "0xffffff",
+    "align": "center",
+    "text": "第 50 次"
+   },
+   {
+    "tag": "t_txt5",
+    "x": "314",
+    "y": "327",
+    "width": "70",
+    "height": "20",
+    "size": "15",
+    "color": "0xffffff",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "t_txt6",
+    "x": "466",
+    "y": "327",
+    "width": "70",
+    "height": "20",
+    "size": "15",
+    "color": "0xffffff",
+    "align": "center",
+    "text": ""
+   },
+   {
+    "tag": "t_txt7",
+    "x": "23",
+    "y": "500",
+    "width": "190",
+    "height": "20",
+    "size": "12",
+    "color": "0xffff00",
+    "align": "center",
+    "text": "注：招募25次可进入排行榜"
+   }
+  ]
+ },
+ {
+  "id": "timeLimit",
+  "name": "限时抢购·新",
+  "width": "790",
+  "height": "510",
+  "x": "0",
+  "y": "0",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "timeLimit",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "18",
+    "y": "-60",
+    "src": "p_skin.png"
+   },
+   {
+    "tag": "t_time",
+    "x": "200",
+    "y": "60",
+    "width": "320",
+    "height": "22",
+    "size": "14",
+    "color": "0xFFFFFF",
+    "align": "center",
+    "text": "活动时间"
+   },
+   {
+    "tag": "b_get1",
+    "x": "67",
+    "y": "338",
+    "src": "g.png"
+   },
+   {
+    "tag": "b_get2",
+    "x": "198",
+    "y": "338",
+    "src": "g.png"
+   },
+   {
+    "tag": "b_get3",
+    "x": "333",
+    "y": "338",
+    "src": "g.png"
+   },
+   {
+    "tag": "b_get4",
+    "x": "468",
+    "y": "338",
+    "src": "g.png"
+   },
+   {
+    "tag": "b_get5",
+    "x": "603",
+    "y": "338",
+    "src": "g.png"
+   },
+   {
+    "tag": "b_buy1",
+    "x": "67",
+    "y": "338",
+    "src": "b.png"
+   },
+   {
+    "tag": "b_buy2",
+    "x": "198",
+    "y": "338",
+    "src": "b.png"
+   },
+   {
+    "tag": "b_buy3",
+    "x": "333",
+    "y": "338",
+    "src": "b.png"
+   },
+   {
+    "tag": "b_buy4",
+    "x": "468",
+    "y": "338",
+    "src": "b.png"
+   },
+   {
+    "tag": "b_buy5",
+    "x": "603",
+    "y": "338",
+    "src": "b.png"
+   },
+   {
+    "tag": "b_extraAwardBtn1",
+    "x": "424",
+    "y": "86",
+    "src": "extraAwardBtn1.png"
+   },
+   {
+    "tag": "b_extraAwardBtn2",
+    "x": "424",
+    "y": "118",
+    "src": "extraAwardBtn2.png"
+   },
+   {
+    "tag": "t_annotation",
+    "x": "32",
+    "y": "426",
+    "width": "668",
+    "height": "44",
+    "size": "12",
+    "color": "0xFFFFFF",
+    "align": "left",
+    "text": "注：每种礼包每日均可购买1次；领取的7000心愿币将累计在“领取超级刷新卡的7000心愿币内”，选择该档奖励领取，除获赠的“超级刷新卡*1”，还可在【心愿商店】页面上方领取超级刷新卡。"
+   },
+   {
+    "tag": "t_annotation2",
+    "x": "25",
+    "y": "470",
+    "width": "668",
+    "height": "44",
+    "size": "12",
+    "color": "0xFFFFFF",
+    "align": "left",
+    "text": "公会科技/高级科技研究点：用于公会会长/副会长 升级公会建筑科技使用。购买时若未加入公会，科技点将不会获得。若在公会内，科技点将直接增加至所在公会，请在公会建筑科技大厅页面查看。"
+   }
+  ]
+ },
+ {
+  "id": "giftPrecision",
+  "name": "精工礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "giftVIP",
+  "name": "VIP礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "glodenGeneralAtv",
+  "name": "神将达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "tenDrawGeneralAtv",
+  "name": "神将活动 十连抽",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "tenDrawGeneralAtv",
+  "name": "神将活动 十连抽",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "midAutumnCollectAtv",
+  "name": "中秋集“节”号",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "lanternFestival",
+  "name": "闹元宵",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "mid_autumnFestival",
+  "name": "迎中秋 共国战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bPVEBattle",
+  "name": "战役",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "battleTimesPlan",
+  "name": "征战计划",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "greatSnow",
+  "name": "论军功兑好礼-大雪",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theWinterSolstice",
+  "name": "论军功兑好礼-冬至",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armamentRemouldGoGoGo",
+  "name": "军备改造·冲冲冲",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dayOfficialBlessing",
+  "name": "金秋献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "lesserCold",
+  "name": "论军功兑好礼-小寒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "ratWealthy",
+  "name": "福享新春",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armsCompetition",
+  "name": "军备竞赛",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "bigCold",
+  "name": "论军功兑好礼-大寒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "Springcome",
+  "name": "论军功兑好礼-立春",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "Rainfall",
+  "name": "论军功兑好礼-雨水",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dragonHeadRaising",
+  "name": "龙抬头",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theWakingofInsects",
+  "name": "论军功兑好礼-惊蛰",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "brotherAReunion",
+  "name": "兄弟重聚",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theSpringEquinox",
+  "name": "论军功兑好礼-春分",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "goldBroadcast",
+  "name": "金币放送与夺宝",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theQingming",
+  "name": "论军功兑好礼-清明",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "battleToken",
+  "name": "战争令牌",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "battleToken",
+  "name": "战争令牌",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "countryWarExpert",
+  "name": "国战达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "commonCelebrateEightAnniversary",
+  "name": "共庆八周年",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theGrainRain",
+  "name": "论军功兑好礼-谷雨",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "theStartSummer",
+  "name": "论军功兑好礼-立夏",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "grainbuds",
+  "name": "论军功兑好礼-小满",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "grainInEar",
+  "name": "论军功兑好礼-芒种",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "eatingCompetition",
+  "name": "端午节大胃王考核",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "thesummersolstice",
+  "name": "论军功兑好礼-夏至",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "Slightheat",
+  "name": "论军功兑好礼-小暑",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "GreatHeat",
+  "name": "论军功兑好礼-大暑",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "autumncomes",
+  "name": "论军功兑好礼-立秋",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qixiFestivalActivity",
+  "name": "七夕限时折扣",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "StoppingofHeat",
+  "name": "论军功兑好礼-处暑",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "advBookGuide",
+  "name": "加强型书籍助力",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "whiteDew",
+  "name": "论军功兑好礼-白露",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "perfectTranscript",
+  "name": "完美成绩单",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "AutumnEquinox",
+  "name": "论军功兑好礼-秋分",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "nationalDaySeven",
+  "name": "浓情金秋 双节狂欢",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "ColdDew",
+  "name": "论军功兑好礼-寒露",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "FrostsDescent",
+  "name": "论军功兑好礼-霜降",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "WinterBegins",
+  "name": "论军功兑好礼-立冬",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "LightSnow",
+  "name": "论军功兑好礼-小雪",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "limitedTimeBookGive",
+  "name": "加强书籍限时送",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "depot",
+  "name": "指挥官补给站",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "generalGiftPlus",
+  "name": "组合礼上礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "snowmanCongratulateNewSpring",
+  "name": "雪人贺新春",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "springFestival2021",
+  "name": "新年祈福·兔飞猛进",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "monsterNianActivity",
+  "name": "全民赶年兽",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "labaFestivalActivity",
+  "name": "福满腊八",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "guessRiddles",
+  "name": "闹元宵赏花灯",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fifteenTurntable",
+  "name": "正月十五转好运",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "arboDay",
+  "name": "植树招募令",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "atv_qingtuan",
+  "name": "万圣奇妙夜",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "atv_youthDay",
+  "name": "致敬青春*五四青年节",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "saluteArmyDayGift",
+  "name": "致敬八一*建军献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armamentSupplyBag",
+  "name": "军备研究补给包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "atv_motherDay",
+  "name": "祝福母亲",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "concentricTree",
+  "name": "共筑同心树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "childrensDay",
+  "name": "重拾童趣",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "wishShop",
+  "name": "心愿商店",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "summerFruitsGame",
+  "name": "夏日缤果乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "luckyDraw",
+  "name": "幸运翻牌",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armyDayGift",
+  "name": "公会献礼*全军出击",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armyDayGift",
+  "name": "公会献礼*全军出击",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qixiFestivalMeet",
+  "name": "玫瑰礼盒限时特惠",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "yutuMonthByMonth",
+  "name": "中秋*玉兔逐月",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "gloryPresentGift",
+  "name": "荣耀红警*华诞献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "gloryPresentGift2",
+  "name": "献礼十月",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "nationalDaySevenTianle",
+  "name": "七天乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "nationalDaySevenTianle",
+  "name": "七天乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "doubleElevenActivity",
+  "name": "锦鲤限时商店",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "doubleElevenActivity2",
+  "name": "锦鲤勋章赐福",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "doubleElevenActivity3",
+  "name": "锦鲤限时商店",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "doubleElevenActivity3",
+  "name": "锦鲤限时商店",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "friendAndBrother",
+  "name": "周年感恩季*夺宝兄弟",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "turkeyIsAParty",
+  "name": "周年感恩季*火鸡派对",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "turkeyIsAParty2",
+  "name": "感恩季*火鸡派对",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "turkeyIsAParty3",
+  "name": "感恩季*火鸡派对",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "strongFossilDailyBuy",
+  "name": "强化石每日购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTrees",
+  "name": "许愿树",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasQualify",
+  "name": "圣诞限定礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "springBlessedTo",
+  "name": "春福到",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "springBlessedTo2",
+  "name": "春福到",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "associationTreePlanting",
+  "name": "植树招募令",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "TheTigerHugeBenefitsGiftBag",
+  "name": "钜惠礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "tenAnniversary",
+  "name": "十一周年献礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "wishingWell",
+  "name": "许愿池",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "advJammerGuide",
+  "name": "VIP配件助力",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "giveReinforceInterferenceUnit",
+  "name": "加强干扰器限时送",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "consumptionLT",
+  "name": "限时消费返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "mysteriousMerchant",
+  "name": "神秘商人X",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailyPurchaseLimitation",
+  "name": "每日限购礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "mysteryMerchantB",
+  "name": "神秘商人·火炮进阶礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "supplyBoxDailyPurchase",
+  "name": "补给箱每日购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "poker",
+  "name": "纸牌大亨",
+  "width": "785",
+  "height": "510",
+  "x": "30",
+  "y": "-30",
+  "close": "true",
+  "frame": "true",
+  "button": "true",
+  "view_src": "poker",
+  "elements": [
+   {
+    "tag": "p_skin",
+    "x": "0",
+    "y": "0",
+    "src": "p_skin.swf"
+   },
+   {
+    "tag": "t_poker",
+    "x": "37",
+    "y": "176.95",
+    "width": "65.6",
+    "height": "26.45",
+    "size": "17",
+    "color": "16763904",
+    "align": "right",
+    "text": "0000"
+   },
+   {
+    "tag": "t_fen",
+    "x": "519.4",
+    "y": "255",
+    "width": "67.6",
+    "height": "26.45",
+    "size": "15",
+    "color": "16776960",
+    "align": "center",
+    "text": "0000"
+   },
+   {
+    "tag": "bs_start",
+    "x": "121",
+    "y": "115",
+    "text": "发牌"
+   },
+   {
+    "tag": "bs_result",
+    "x": "224",
+    "y": "115",
+    "text": "开牌"
+   },
+   {
+    "tag": "bs_refresh",
+    "x": "619.95",
+    "y": "324.95",
+    "text": "奖励刷新"
+   },
+   {
+    "tag": "t_refreshcost",
+    "x": "615.95",
+    "y": "357",
+    "width": "86",
+    "height": "24.95",
+    "size": "14",
+    "color": "16777011",
+    "align": "center",
+    "text": "首次免费"
+   },
+   {
+    "tag": "t_type",
+    "x": "167",
+    "y": "211",
+    "width": "81",
+    "height": "18",
+    "size": "12",
+    "color": "16777215",
+    "align": "left",
+    "text": ""
+   },
+   {
+    "tag": "t_bei",
+    "x": "335",
+    "y": "211",
+    "width": "79.95",
+    "height": "18",
+    "size": "14",
+    "color": "16777215",
+    "align": "left",
+    "text": "0"
+   },
+   {
+    "tag": "dt_poker",
+    "x": "15",
+    "y": "256",
+    "text": "活动介绍"
+   },
+   {
+    "tag": "t_time",
+    "x": "162",
+    "y": "502.95",
+    "width": "416",
+    "height": "16",
+    "size": "12",
+    "color": "16777011",
+    "align": "center",
+    "text": "活动时间：即日起—2014年04月30日"
+   },
+   {
+    "tag": "g_card",
+    "x": "142",
+    "y": "150.5",
+    "row": "5",
+    "padx": "5",
+    "pady": "0"
+   },
+   {
+    "tag": "g_npc",
+    "x": "415",
+    "y": "150.5",
+    "row": "5",
+    "padx": "0",
+    "pady": "0"
+   },
+   {
+    "tag": "g_icon",
+    "x": "50",
+    "y": "290",
+    "row": "5",
+    "padx": "54",
+    "pady": "0"
+   },
+   {
+    "tag": "p_card",
+    "x": "340",
+    "y": "100",
+    "src": "p_card.png"
+   },
+   {
+    "tag": "b_card",
+    "x": "37",
+    "y": "133.95",
+    "src": "b_card.swf"
+   }
+  ]
+ },
+ {
+  "id": "artilleryDailyPurchase",
+  "name": "火炮限时补给",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "artilleryDailyPurchase",
+  "name": "火炮限时补给",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "payBack",
+  "name": "充值返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "payBackIntegration",
+  "name": "充值返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newDistrictRebate",
+  "name": "开服充值返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "countryWarMonthCard",
+  "name": "国战月卡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "countryWarMonthCard",
+  "name": "国战月卡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "QQAnniversary",
+  "name": "QQ游戏庆生礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "QQAnniversaryWeb",
+  "name": "腾讯活动",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "QQGame20Years",
+  "name": "QQ游戏20年*集字换礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "superEnergyPack",
+  "name": "能量石狂欢购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "payBack2",
+  "name": "庆生返利",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "false",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "intelligentRankingList",
+  "name": "11月荣耀达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "intelligentRankingList",
+  "name": "10月荣耀达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "yutuMonthByMonth2",
+  "name": "中秋*玉兔逐月",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "qPointChoicepPack",
+  "name": "超值自选包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "candyParty",
+  "name": "炮手宝藏",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "fairyDragonSnatchTreasure",
+  "name": "秋野露营寻宝",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "medalFruitsGame",
+  "name": "奖章缤果乐",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "debrisLimitShop",
+  "name": "碎片限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "12AnniversaryCharset",
+  "name": "金秋献礼集字换礼",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "playMonthlyCardGiftPack",
+  "name": "畅玩月卡礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "skinEncoreBuy",
+  "name": "皮肤返场限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "studyPlan",
+  "name": "精进计划",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newDistrictRankingList",
+  "name": "开服冲榜",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newDistricctCompetition",
+  "name": "开服竞赛",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "tankCruise",
+  "name": "坦克巡游",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasTreasureHunt",
+  "name": "回馈寻宝",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "medallion",
+  "name": "11月勋章达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "medallion",
+  "name": "10月勋章达人",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "cakeDecoratingEncoreBuy",
+  "name": "蛋糕装饰限时返场",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "festivalSkinEncoreBuy",
+  "name": "节日特惠皮肤返场",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "adviserExclusivePartsLimitedReinforce",
+  "name": "参谋专属配件限时增援",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "adviserExclusivePartsLimitedReinforce",
+  "name": "参谋专属配件限时增援",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "rewardPackage",
+  "name": "核心限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "nationalWarAssistant",
+  "name": "国战助手",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "VIPMedalPptionalShop",
+  "name": "VIP勋章自选购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "summerActionPlan",
+  "name": "丰收狂欢季",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "archivesCenterCapsuleToys",
+  "name": "欢乐扭蛋机",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "capsuleToysCarnival",
+  "name": "原力核心唤醒",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "christmasCelebration",
+  "name": "秋日游园会",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "yearEndSpecial",
+  "name": "金秋回馈",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newJourneyTarget",
+  "name": "新手助力礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newJourneyGiftBag",
+  "name": "新征程礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "helpGiftBagEntrance",
+  "name": "新征程助力礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "newJourneyGoals",
+  "name": "新征程目标",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "happyBuyLimit",
+  "name": "欢乐限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "returningExhibitors",
+  "name": "限时返场商店",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "dailySpecialOfferPackage",
+  "name": "每日特惠礼包",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "materialEscort",
+  "name": "物资护送",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "peakAllianceWar",
+  "name": "巅峰盟战",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "treasuresOfTheSea",
+  "name": "大海宝藏",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "premiumWeeklyPass",
+  "name": "超值周卡",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "growthFund",
+  "name": "成长基金",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "smilodonDoubleBuyLimit",
+  "name": "剑齿双雄限时购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ },
+ {
+  "id": "armamentTimeLimit",
+  "name": "限时抢购",
+  "width": "",
+  "height": "",
+  "x": "",
+  "y": "",
+  "close": "",
+  "frame": "",
+  "button": "true",
+  "view_src": "",
+  "elements": []
+ }
+]
