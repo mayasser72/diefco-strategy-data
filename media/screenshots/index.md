@@ -6,6 +6,7 @@
 |---|---|---|---|
 | `base-and-tutorial_076023ed.jpg` | https://www.arabmmo.com/gamelistar/screenshots/0/images_subdomain/076023edc9187cf1ac1f1163470e479a.jpg | ٢٠١٢-٠٩-٢٧ | القاعدة والتعليم، ٥٠٠×٢٨٠: أرض عشبية، مبانٍ صغيرة منفصلة، شريط حوار سفلي ≈٥٢px |
 | `battle-field_88a19961.jpg` | https://www.arabmmo.com/gamelistar/screenshots/8/images_subdomain/88a199611ac2b85bd3f76e8ee7e55650.jpg | ٢٠١٢-٠٩-٢٧ | ساحة اللعب: أشجار متفرقة، مساحات مفتوحة، مؤشرات صغيرة، ألوان تمييز فرق |
+| `promo-banner_nidaharb1.jpg` | https://www.arabmmo.com/www/2012/09/27/images_subdomain/nidaharb1.jpg | ٢٠١٢-٠٩-٢٧ | **بانر دعائي — لوجو اللعبة العربي «نداء الحرب» + عساكر. مش لقطة لعب.** بيفيد كمرجع لشكل اللوجو الرسمي |
 | `resources-guide_nidaharb7.jpg` | https://www.arabmmo.com/www/2012/09/27/images_subdomain/nidaharb7.jpg | ٢٠١٢-٠٩-٢٧ | دليل الموارد: «مصفى النفط» و«معمل الحديد»، عدّادات بالملايين، سعة ٢٢٬٨١٩٬٠٠٠/٢٨٬٠٠٠٬٠٠٠، علامة تعجب حمراء |
 
 ## المطلوب (لميوز)
