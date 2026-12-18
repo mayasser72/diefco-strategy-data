@@ -33,7 +33,7 @@ mineData,6,5,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو
 npcDefArmy,291,7,محسوم,محسوم — مطابق NPCDefGift
 npcDefBase,835,88,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 npcGroupCustom,30,20,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
-officerRight,17,12,مالوش نظير ظاهر,مرفوض — Officer المقصود هو GuildBtlReward4Officer (٥ صفوف، rank/officer)؛ مالوش علاقة
+officerRight,17,12,محسوم,محسوم — صلة مرجعية: Officer_2018122001.dat فيه manualPowerId/autoPowerId اللي بيشاوروا على الصلاحيات اللي officerRight بيعرّفها؛ جدول تعريف الصلاحيات نفسه مش في الـCDN
 propertyUpgrade,20,15,محسوم,محسوم
 pveArmyPosition,2358,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
 pvpNpcArenaArmy,1235,24,مالوش نظير ظاهر,صفر ملف بنفس الاسم أو قريب منه في الـCDN
