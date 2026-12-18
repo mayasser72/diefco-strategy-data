@@ -1,387 +1,389 @@
 # سجل تنزيل أصول الـCDN
 
 **التاريخ:** ٢٠٢٦-١٢-١٨ · **المصدر:** `https://redwar-cdn.sincetimes.com/100616028/res/20120522/`
-**الأصل:** `source/config.xml` — ٣٧٤ أصل معلن.
+**الأصل:** `source/config.xml` — ٣٧٤ أصل معلن (٣٧٢ مسار فريد).
 
-**النتيجة: 374 من 374 نزلوا بنجاح (HTTP ٢٠٠) · صفر فشل.**
-**إجمالي الحجم: 21,838,545 بايت (20.8 ميجا).**
+**النتيجة: ٣٧٤ من ٣٧٤ نزلوا بنجاح (HTTP ٢٠٠) · صفر فشل.**
+**إجمالي الحجم: ٢١٬٨٣٨٬٥٤٥ بايت (٢٠٫٨ ميجا).**
+
+**التشفير:** **٤٤ ملف من ٣٦٧ `.dat` مشفّرون. اتفكّوا كلهم (٤٤/٤٤ · صفر فشل)** واتحفظوا نص مقروء في `source/cdn-decrypted/` (١٫٨ ميجا).
 
 > **ملاحظة:** `storageURL` في `config.xml` بيشاور على `100616028cdn-1251006671.file.myqcloud.com` اللي بيرجّع ٤٠٣.
 > **نفس المسارات موجودة على `redwar-cdn.sincetimes.com` وشغالة.** الـCDN ده هو اللي استخدمناه.
 
-| # | الأصل | المسار | الحالة | البايت | md5 |
-|---|---|---|---|---|---|
-| 1 | `lang` | `zh_CN_2026102901.txt` | 200 | 1,113,051 | `3fab8c65a870da0f022bfd57000628a2` |
-| 2 | `fonts` | `flash/Fonts_zh_CN_2026102701.swf` | 200 | 1,046,284 | `b7cf90d6eadfb535e8b62838280d4709` |
-| 3 | `game` | `flash/RedWar_2026103001.swf` | 200 | 12,120,873 | `eb24a7ec16011824fa0fe4adf30e5df0` |
-| 4 | `dll` | `config/dll_2026103001.xml` | 200 | 398,598 | `f43dad11268ef6d9b3c1f3b4e4e7d837` |
-| 5 | `buildingRes` | `config/BuildingRes_2026102601.dat` | 200 | 145,656 | `d3ad6ce51e3fa80fe06ed38a75f430f8` |
-| 6 | `armyRes` | `config/ArmyRes_2026101501.dat` | 200 | 108,153 | `c98310d3183827d7b6e8a58a5aac3057` |
-| 7 | `giftList` | `config/FriendGift_2026073001.dat` | 200 | 29,280 | `656d02f4c26f92d5ad1221fc264ba736` |
-| 8 | `activeList` | `config/ActiveData_2013112601.dat` | 200 | 2,959 | `20284a81e962a4fefe972d7dd7d13d86` |
-| 9 | `broadcast` | `config/Broadcast_Dict_2026020701.dat` | 200 | 13,456 | `705e2f28d7fa4eea26d2da9a96cd2a7a` |
-| 10 | `sysbroadcastData` | `config/BroadcastSystem_2014040801.dat` | 200 | 134 | `35b88354584f2c798561dfa4215ef48f` |
-| 11 | `enemyData` | `config/ActivityCustomSet_2015121501.dat` | 200 | 15,199 | `b06ccc257efcad73f59a9e5d44b52546` |
-| 12 | `giftData` | `config/ActivityGift_2015121501.dat` | 200 | 975 | `46adb575b4ea8dbc91d36c8ec4bbbf2f` |
-| 13 | `giftData` | `config/ActivityGift_2015121501.dat` | 200 | 975 | `46adb575b4ea8dbc91d36c8ec4bbbf2f` |
-| 14 | `npcData` | `config/ActivityList_2024122601.dat` | 200 | 178,119 | `4fd6b737fe55977583a456444ec87e41` |
-| 15 | `rewardData` | `config/ActivityCustom_2015121501.dat` | 200 | 2,178 | `ad38af30288360cacd4f8f632543951f` |
-| 16 | `btnData` | `config/BtnData_2022082301.dat` | 200 | 2,518 | `6f46d6f14c9dc0d4e6f7b8dd92b7fd75` |
-| 17 | `newPlayer` | `config/NewComerGift_2014032501.dat` | 200 | 1,732 | `5f5542c7530657a08a368f6f2f3cf0f3` |
-| 18 | `buildingRemould` | `config/BuildingRemould_2014032501.dat` | 200 | 911 | `c1de853b0efb032da3b4ec19c461946e` |
-| 19 | `weaponDropData` | `config/WeaponDropData_2016122001.dat` | 200 | 3,456 | `4f030d9170e423184a9f16531e55a8ee` |
-| 20 | `weaponDropConfigData` | `config/WeaponDropConfig_2023090501.dat` | 200 | 2,637 | `28c41758b86bcb2d0833e36f5559ac5d` |
-| 21 | `weaponEXPData` | `config/WeaponEXPData_2024052801.dat` | 200 | 841 | `927bcb69a2dbcbddd1475aae477e464b` |
-| 22 | `weaponSearchSceneData` | `config/WeaponSearchSceneData_2014091601.dat` | 200 | 507 | `3e70a533260171ef75729e9cfb29d2e7` |
-| 23 | `moonDrop` | `config/MoonDrop_2026083101.dat` | 200 | 10,601 | `7ac7a3e87a7f06518b30ccbfca64b94d` |
-| 24 | `bagItem` | `config/Item_2026103001.dat` | 200 | 772,008 | `1eae203b2eb8fe343da7e96bbda06fce` |
-| 25 | `itemfragmentData` | `config/Itemfragment_2026081801.dat` | 200 | 2,236 | `6527607242b65942439b3ac6c582d1b0` |
-| 26 | `slaveBase` | `config/CaptureBase_2017080102.dat` | 200 | 384 | `70b2f5bb1592e89cd04b81308dd7531c` |
-| 27 | `slaveResProduce` | `config/CaptureResProduce_2012112701.dat` | 200 | 2,445 | `8ad419e2981c0503c81cb18ec0b51930` |
-| 28 | `words` | `config/words_2023082301.txt` | 200 | 217,363 | `1fc6c6ce11bca8e8d5d5afc39fd24eb9` |
-| 29 | `dailyTaskActive` | `config/DailyGift_2026062901.dat` | 200 | 1,788 | `ea572b416c90cb35cdd95d2877ba5ef1` |
-| 30 | `energyStone` | `config/EnergyStoneDrop_2018110601.dat` | 200 | 215 | `00f52f305cc1f692bc5155e292305225` |
-| 31 | `dailyTaskData` | `config/DailyTask_2020051801.dat` | 200 | 1,403 | `ea4e3acd35a67e3535e04db57bad6a75` |
-| 32 | `dailyTaskAddedData` | `config/DailyTaskAdded_2014032501.dat` | 200 | 418 | `20e0f2d51442243c13315c296bb2fbd3` |
-| 33 | `giftPacketRewardData` | `config/Item_GiftPackage_2026103001.dat` | 200 | 273,452 | `9fcbfd6a96f3b1b2e60d6e4be1adb6f1` |
-| 34 | `useItemRequireData` | `config/Item_UseLimit_2013071601.dat` | 200 | 215 | `e36a80181dc77d9d09692f1394c5c060` |
-| 35 | `bagExpasionData` | `config/Bag_Expansion_2025090201.dat` | 200 | 1,524 | `7c33329292332d3a95f62dcbabd88080` |
-| 36 | `scoreData` | `config/ScoreData_2013053002.dat` | 200 | 2,870 | `0278e98ab213550d69a44a9fb045004d` |
-| 37 | `shopData` | `config/ShopItem_2026102801.dat` | 200 | 55,088 | `d7a1990d251eb2b8fa2985dd4d742a33` |
-| 38 | `blackList` | `config/blacklist_2014032501.dat` | 200 | 367 | `aab914bc3c2c6d8a7fb0bc5d85e4330a` |
-| 39 | `scienceLimitData` | `config/ScienceLimit_2015072102.dat` | 200 | 16,545 | `326b9d105b5975d6e0ebd7e8e836d62b` |
-| 40 | `scienceRegionData` | `config/ScienceRegion_2012121701.dat` | 200 | 204 | `2ef013b951c351a4ee67d35fabe71504` |
-| 41 | `windowRes` | `config/WindowResData_2026103001.dat` | 200 | 30,401 | `7e68c4212b274d3326e739bd2822c069` |
-| 42 | `npcActive` | `config/NPC_Active_2026052001.dat` | 200 | 2,406,069 | `d627dda92b21cf737964d6d0f3b4953a` |
-| 43 | `cifuData` | `config/CountryBlessing_2017051601.dat` | 200 | 224 | `403426e705753016e6bca03989bb8c36` |
-| 44 | `admiralCount` | `config/AdmiralCount_2013010803.dat` | 200 | 70 | `324a35b1b2d7b0a9ef6699f56fb86954` |
-| 45 | `admiralSoulCost` | `config/AdmiralSoulCost_2015112301.dat` | 200 | 13,853 | `aa0f069a815b54bc3d55984f2726c016` |
-| 46 | `admiralUpgrade` | `config/AdmiralUpgrade_2025042801.dat` | 200 | 1,211 | `80e08990a2abf59e5159b0faf2010f18` |
-| 47 | `admiralVisit` | `config/AdmiralVisit_2026102801.dat` | 200 | 1,432 | `8660b302940c71f5963539c2bb710911` |
-| 48 | `countryData` | `config/CountryData_2013010803.dat` | 200 | 132 | `bd68534ce356110d9c5ea911f4cc05b4` |
-| 49 | `pveCustomSet` | `config/PVECustomSet_2026081801.dat` | 200 | 31,486 | `ae6a80cfe0507a6ab425d0e407f58a51` |
-| 50 | `pveCustomAdmiral` | `config/PVECustomAdmiral_2026081801.dat` | 200 | 43,315 | `51c4c155e70c402a50639f6c74ae3f91` |
-| 51 | `pveCustomGift` | `config/PVECustomGift_2026081801.dat` | 200 | 13,500 | `141e6c9f0ad64e6e8c455eb041ef8ab1` |
-| 52 | `gameConstantSet` | `config/GameConstantSet_2026103001.dat` | 200 | 52,232 | `6b5a1a10076cdacdf7b2d1ddca655462` |
-| 53 | `npcDefGift` | `config/NPCDefGift_2020052501.dat` | 200 | 3,629 | `396d4537877e0a3338ed85c95344683b` |
-| 54 | `box` | `config/Box_StakeItem_2026102601.dat` | 200 | 218,576 | `68adba45d96c6d029eddc86721c902eb` |
-| 55 | `secretTime` | `config/SecretTime_2017010301.dat` | 200 | 349 | `f8c2b05f21a9ab6e745523ae7aef3048` |
-| 56 | `npcGroupActive` | `config/ArmyGroupActive_2026052001.dat` | 200 | 39,136 | `831edcde6a713e5371c8a79cadbd03b6` |
-| 57 | `npcGroupSet` | `config/ArmyGroupSet_2015120101.dat` | 200 | 1,081 | `7e24a400a0889220e6d21b2c874f69da` |
-| 58 | `bookExp` | `config/WeaponBookEXPData_2025052901.dat` | 200 | 717 | `f48b2ccddbe34211b49b04ea3208ab7c` |
-| 59 | `WCUpgradeEXPAdvance` | `config/WCUpgradeEXPAdvance_2014041501.dat` | 200 | 257 | `87e3f1cba25027d579c5f019e72bfe04` |
-| 60 | `top_button` | `config/Top_Button_2014041402.dat` | 200 | 12,468 | `f10c81727b58370104a3a8ee03eaa22d` |
-| 61 | `baseExplore` | `config/BaseExplore_2014110401.dat` | 200 | 967 | `d68cec68632272ca501cebb5fcd8db1f` |
-| 62 | `award` | `config/LuckyWheel_2025021301.dat` | 200 | 2,188 | `3db044fa95d0dd620f557f66ebc60670` |
-| 63 | `countryBase` | `config/CountryBase_2015033101.dat` | 200 | 1,133 | `9dcb6344a55c8790227e297c030a1668` |
-| 64 | `countryName` | `config/CountryName_2018122001.dat` | 200 | 649 | `8a8c3d1c2090418bc307afaa595dbd73` |
-| 65 | `countryChange` | `config/CountryChange_2013042201.dat` | 200 | 157 | `455a63e57571081f311e3326ad8f97c0` |
-| 66 | `countryCity` | `config/CityData_2019091902.dat` | 200 | 4,994 | `0e7981dfd34a92321d35bef646392e96` |
-| 67 | `countryRankReward` | `config/CountryRankReward_2013042401.dat` | 200 | 112 | `05726d2cb926c47facb4a34e42b856dd` |
-| 68 | `countryNPC` | `config/CountryNPC_2019101601.dat` | 200 | 11,701 | `3121969fbc257e692b931e846b5d42d6` |
-| 69 | `countryCityBattle` | `config/CountryCityBattle_2013073001.dat` | 200 | 314 | `c36783b8c081680f933f2f8c2d6036e4` |
-| 70 | `star` | `config/StarAward_2026102801.dat` | 200 | 1,104 | `6f3d8b8b482f4e319f7f3ad9e75d6daf` |
-| 71 | `pvpRankGift` | `config/ArenaRankGift_2013052912.dat` | 200 | 5,498 | `76982b4360371f7db3e9e05c152e4b19` |
-| 72 | `pvpAchieve` | `config/ArenaAchieve_2013052701.dat` | 200 | 1,670 | `c9c8844027a03049e038e3364d1e8f9a` |
-| 73 | `pvpNpcSet` | `config/ArenaNpcSet_2014102701.dat` | 200 | 11,111 | `e842dc7aff1b30517a6827e87e426b79` |
-| 74 | `pvpNpcAdmiral` | `config/ArenaNpcAdmiral_2013052701.dat` | 200 | 12,910 | `63dbad72b8eec07cece4e06d248b78f0` |
-| 75 | `baseExploreGift` | `config/BaseExploreGift_2014110401.dat` | 200 | 403 | `002db6986b450580273af5d68366378a` |
-| 76 | `taskData` | `config/Task_2019092901.dat` | 200 | 21,706 | `123291526629f7e4b3821d24fc2f7cc1` |
-| 77 | `buyQ` | `config/QPointShopItem_2026103002.dat` | 200 | 172,280 | `cb213c61ab72387c53d5cf70c0762cb1` |
-| 78 | `equipmentItemData` | `config/ItemCompound_2025092801.dat` | 200 | 652 | `d0d296c0265a0fadcac65e30c7e158ea` |
-| 79 | `superWeapon` | `config/SuperWeaponDamage_2013071801.dat` | 200 | 418 | `1e7bc7f3abfa065b845e6bb41178b082` |
-| 80 | `buildingValue` | `config/BuildingValue_2013081301.dat` | 200 | 143 | `145c6e3ce4fbb512f1e0c1cf52210980` |
-| 81 | `worldpvpActive` | `config/WorldArenaActive_2026010501.dat` | 200 | 26,411 | `56ddac5f2ec8911c1c8eadb8e4ce7ed2` |
-| 82 | `worldpvpRankGift` | `config/WorldArenaRankGift_2013082001.dat` | 200 | 2,456 | `d1507501b0920494c093584c8391d041` |
-| 83 | `guildBase` | `config/GuildBase_2022110101.dat` | 200 | 761 | `7a7baeb39a8ca3468d373b06cc7bcfc7` |
-| 84 | `guildLevel` | `config/GuildLevel_2015102904.dat` | 200 | 360 | `9b9e856cfe84443f7353a257721d42af` |
-| 85 | `guildPermit` | `config/GuildPermit_2023062701.dat` | 200 | 399 | `08af3875d0bc519b22b3d81ec4080850` |
-| 86 | `guildContribute` | `config/GuildContribute_2016092801.dat` | 200 | 342 | `57cd2c4fd74008cc90756ed20ec4e19e` |
-| 87 | `guildBuild` | `config/GuildBuilding_2015102904.dat` | 200 | 1,774 | `c55f12644b5e382cdeed597e6db093e7` |
-| 88 | `guildReward` | `config/GuildWelfare_2015102102.dat` | 200 | 658 | `9b96d2675e0318bd33f8cea619ae507b` |
-| 89 | `login7` | `config/SevenDays_2026102801.dat` | 200 | 2,012 | `037f2646a38946ae3d44cca157663145` |
-| 90 | `guild` | `config/GuildActive_2026102001.dat` | 200 | 1,724 | `ed6c99e34a2f3e0dc1ffb51a9c0c15f8` |
-| 91 | `guildBattleBase` | `config/GuildBtlBase_2013121805.dat` | 200 | 1,130 | `23255b09287807b755624ff7710475e0` |
-| 92 | `guildBattleSetup` | `config/GuildBtlSetup_2015102904.dat` | 200 | 150 | `afd057b9a20b6092428248c06c821da7` |
-| 93 | `guildBattleReward` | `config/GuildBtlReward.dat` | 200 | 271 | `42e84d8a36bbe87434efba60a94e72f7` |
-| 94 | `guildBattleReward4Officer` | `config/GuildBtlReward4Officer.dat` | 200 | 75 | `e87f022383b8edad87239bb9df79d999` |
-| 95 | `officer` | `config/Officer_2018122001.dat` | 200 | 878 | `5faf6e92e487ecb1755097a6bff25c91` |
-| 96 | `buff` | `config/BuffLogic_2025042201.dat` | 200 | 2,140 | `a9c400c50dd7952de50edb5a96b7832b` |
-| 97 | `today` | `config/TodayAward_2026102801.dat` | 200 | 320 | `154626ea60ef2a41dd944bd4c41a78bf` |
-| 98 | `starWords` | `config/StarWord_2026102801.dat` | 200 | 1,104 | `3dfe9a407cc2bf7a7b8fac97d4f345d7` |
-| 99 | `ui_cfg` | `config/UIcfg_2014040801.dat` | 200 | 13,094 | `7dd28fb5e00a169c905d8c0d6ab0322f` |
-| 100 | `seven` | `config/SevenDaysTarget_2022082301.dat` | 200 | 6,784 | `a5d15e7b00d4a021e410db87380a0b52` |
-| 101 | `vipRight` | `config/VipRight_2025063001.dat` | 200 | 4,199 | `9e51244efd2973b8b2a185e30950f9fb` |
-| 102 | `vipCard` | `config/VipCard.dat` | 200 | 181 | `22a8c6668c2ed4a2b7fc0c0c404c7a1e` |
-| 103 | `farmer` | `config/Farmer_2013122301.dat` | 200 | 702 | `1f8c1f346fc37a62460375ddaf1a642d` |
-| 104 | `activeshop` | `config/ActiveShop_2026102801.dat` | 200 | 20,384 | `43131a522b209d6addbe2cb8a76da657` |
-| 105 | `CountryDailyGift` | `config/CountryDailyGift_2025092802.dat` | 200 | 699 | `69be22448c8197a5eefe6f209733e188` |
-| 106 | `autoCountryCityBattle` | `config/AutoCountryCityBattle_2026052001.dat` | 200 | 31,259 | `59e9253f2deb48836f54f1b9d90eee85` |
-| 107 | `itemCompound` | `config/ItemCompound_2025092801.dat` | 200 | 652 | `d0d296c0265a0fadcac65e30c7e158ea` |
-| 108 | `bookCollectionRand` | `config/BookCollectionRand_2014030407.dat` | 200 | 769 | `5831c9756aca65235243c4fd5dcc8c39` |
-| 109 | `bookCollectionData` | `config/BookCollectionData_2014030401.dat` | 200 | 198 | `be9701358bdeb607ff367840f989713d` |
-| 110 | `NPC_PveBattle` | `config/NPC_PveBattle_2018011901.dat` | 200 | 12,298 | `9032e09e14bffd7988c167e590c9d714` |
-| 111 | `PveBattleBuy` | `config/PveBattleBuy_2014041702.dat` | 200 | 136 | `50a35f6e8340b754854c70b9192cd1bb` |
-| 112 | `poker` | `config/CardReward_2014052701.dat` | 200 | 2,693 | `f4e26635984e259a301acb889d73b344` |
-| 113 | `goal` | `config/GoalCountry_2014062701.dat` | 200 | 545 | `c35abf265f9208a6c47c20c2492f520a` |
-| 114 | `heroVisitData` | `config/HeroVisit_2026102901.dat` | 200 | 832 | `b578059b85a08071d4304de546466fe2` |
-| 115 | `heroCountData` | `config/HeroCount_2014061501.dat` | 200 | 75 | `1ce234cc3e71c154f0f8168be377598e` |
-| 116 | `heroUpgradeData` | `config/HeroUpgrade_2014061501.dat` | 200 | 865 | `1c609da583d7c15566596a6e14b008a9` |
-| 117 | `heroLetterData` | `config/HeroLetter_2021091801.dat` | 200 | 1,295 | `e1dfae06fe7b75c5ca00140864c3f9a8` |
-| 118 | `heroTrainUpgradeData` | `config/HeroTrainUpgrade_2014061501.dat` | 200 | 276 | `7ef4cad04e2f9aae77b50ff9b31c8d17` |
-| 119 | `RegionCityActive` | `config/RegionCityActive_2026101401.dat` | 200 | 20,872 | `c0078297337f8feb40e84d08d3912a6d` |
-| 120 | `RegionCountryBase` | `config/RegionCountryBase_2014061701.dat` | 200 | 998 | `39d587b83eee9632bc3d78ce96742a8f` |
-| 121 | `RegionCountryName` | `config/RegionCountryName_2014061701.dat` | 200 | 329 | `e0daf479b66f37f59260d8650dbc2e4b` |
-| 122 | `RegionCountryNPC` | `config/RegionCountryNPC_2014122301.dat` | 200 | 1,351 | `d61c3e90af650f5f09c7f3e04b4a8f1e` |
-| 123 | `halfyear` | `config/MiddleYearReward_2025060301.dat` | 200 | 3,052 | `41783bf6ef4411681e10c5d199cac583` |
-| 124 | `AdmiralLetterData` | `config/AdmiralLetter_2018011901.dat` | 200 | 1,328 | `1fc5e74762f7630f779eb822e6720729` |
-| 125 | `GveCityData` | `config/GveCity_2020092101.dat` | 200 | 2,462 | `d3a96deacd6b2586de476b0b007f0d64` |
-| 126 | `GveBaseData` | `config/GveBase_2024122601.dat` | 200 | 83,476 | `8ec87ac4a1cf466a0d9216c0911e3133` |
-| 127 | `GveNPCData` | `config/GveNPC_2020092101.dat` | 200 | 13,044 | `ff19bd4f056cce4634eef9c76783b437` |
-| 128 | `GveRankData` | `config/GveRank_2015033101.dat` | 200 | 289 | `c6eeefe621605600a86f76272014c2b6` |
-| 129 | `GvePersonalBoxData` | `config/GvePersonalBox_2017102502.dat` | 200 | 537 | `0370330bc7c0bbf4779bb33028fcc64d` |
-| 130 | `heropvpActive` | `config/HeroArenaActive_2014121601.dat` | 200 | 394 | `180d88c7f5ec45ca62bd24aa44a1b263` |
-| 131 | `heropvpRankGift` | `config/HeroArenaRankGift_2014091601.dat` | 200 | 4,122 | `b1fe30e715feafcfeb41e146ef45c158` |
-| 132 | `regionArenaTwoActive` | `config/RegionArenaActive_2026092901.dat` | 200 | 19,000 | `8300c95a17b7215dc8fde97cc76af997` |
-| 133 | `regionArenaTwoRankGift` | `config/RegionArenaTwoRankGift_2025111102.dat` | 200 | 1,348 | `9d682613021ab7e6e9c04b82e630b440` |
-| 134 | `ResourceBase` | `config/ResourceBase_2014102201.dat` | 200 | 267 | `c04bbf6e883fb4c12fe5b45d95adcc58` |
-| 135 | `ResourceType` | `config/ResourceType_2016122801.dat` | 200 | 417 | `6a0c496ed3ca6cfdd6ed1846da5b661e` |
-| 136 | `Guildtask` | `config/Guildtask_2014123001.dat` | 200 | 2,568 | `d1e9afe0cfe2a294ba9a72133a72bb00` |
-| 137 | `GuildTaskBase` | `config/GuildTaskBase_2014121603.dat` | 200 | 220 | `b9b5e6712a1995f426c58ed3bdd0723f` |
-| 138 | `GvgActiveData` | `config/GvgActive_2023121901.dat` | 200 | 36,552 | `96b2752380e53d31d000739eed78e6a9` |
-| 139 | `GvgBaseData` | `config/GvgBase_2014120301.dat` | 200 | 805 | `d99d7dabf1de62fe226b20f38e60bd16` |
-| 140 | `GvgCityData` | `config/GvgCityData_2015092301.dat` | 200 | 5,286 | `0d48bfcc92385fd66f242eb968d67ee0` |
-| 141 | `GvgNPCData` | `config/GvgNPC_2014122301.dat` | 200 | 2,544 | `e20d13b7a4ee66d4097629e3e160226c` |
-| 142 | `tanbao` | `config/ActivityChrismas_2015042101.dat` | 200 | 778 | `728dbda377a10d854075bfabac55142f` |
-| 143 | `lotteryBox` | `config/ActivityAllMenBox_2021052501.dat` | 200 | 185 | `f637484ac8d7b3f77c332c95fc38f3ee` |
-| 144 | `lotteryItem` | `config/ActivityAllMenPackage_2020101901.dat` | 200 | 286 | `8f3dfc5895594a63c45ac3ed17cc13da` |
-| 145 | `uniteRegion` | `config/UniteRegion_2022112901.dat` | 200 | 454 | `373f840cc1cd887ff8ee45a37bd39241` |
-| 146 | `junhuo` | `config/ActivityEveryDay_2015122201.dat` | 200 | 600 | `198faa709041ffc04d2ad56a2de0fca4` |
-| 147 | `WCBaseData` | `config/WCBase_2020112301.dat` | 200 | 159 | `6f4ff2b34ff4610b854505125ffc43ba` |
-| 148 | `WCBuildingData` | `config/WCBuilding_2015040901.dat` | 200 | 69 | `3df390f921cc83d23d26deda1349a47c` |
-| 149 | `WCPromoteData` | `config/WCPromote_2015040901.dat` | 200 | 380 | `b0355298f2402024d01cf28682fd8c4e` |
-| 150 | `warGameBaseData` | `config/WarGameBase_2017052401.dat` | 200 | 433 | `0573aa82c3acb50672c6df18629ac8e9` |
-| 151 | `warGameExchangeData` | `config/WarGameExchange_2017052401.dat` | 200 | 163 | `a9fcdd5fe0d0f6831af9f642692d5281` |
-| 152 | `warGameSiteData` | `config/WarGameSiteData_2015052101.dat` | 200 | 13,416 | `4e582dbbf964a0a6a8b7172930b05f22` |
-| 153 | `dailyAwardData` | `config/DailyAward_2026060101.dat` | 200 | 9,031 | `b8a926e2d07ed9669e66f10b6c885e80` |
-| 154 | `dailyWeekendData` | `config/DailyWeekend_2015072802.dat` | 200 | 661 | `90b7c921cd9551b604b59f324f5df735` |
-| 155 | `leagueBattleActiveData` | `config/LeagueBattleActive_2024122601.dat` | 200 | 46,510 | `3e51c05ea545cdf0ce6dd909cdf62f63` |
-| 156 | `LeagueBattleBaseData` | `config/LeagueBattleBase_2015072001.dat` | 200 | 105 | `b643e3eb37bd2b6779d1fe6daf4e75f0` |
-| 157 | `LeagueBattleRewardData` | `config/LeagueBattleReward_2015070901.dat` | 200 | 259 | `8d868fb7daf1e240e0e8ec4d62879c78` |
-| 158 | `christmasTask` | `config/ChristmasTask_2020081001.dat` | 200 | 202 | `8c078dcf1de5b119db1624d1e0301f4e` |
-| 159 | `bossType` | `config/BossType_2025102901.dat` | 200 | 4,468 | `2b051b6e792a9bec1b3501242d103141` |
-| 160 | `bossBase` | `config/BossBtlBase_2026052001.dat` | 200 | 86,838 | `ec9b78fd0055b427c5ab0aa377c1ec8a` |
-| 161 | `bossRecord` | `config/BossBtlRecord_2016010601.dat` | 200 | 487 | `2a2a50ee60fa9f117b74dd53577383f8` |
-| 162 | `weaponJammerExp` | `config/WeaponJammerExp_2025052901.dat` | 200 | 815 | `cfe56b841363052cd22be76fa34a7d06` |
-| 163 | `happyCardsReward` | `config/HappyCardsReward_2020060101.dat` | 200 | 411 | `2a88ac4c50e8bc8727a58324c213c504` |
-| 164 | `happyCardsRewardDetail` | `config/HappyCardsRewardDetail_2020060101.dat` | 200 | 1,274 | `009ea66e8db816b59073432f9524b7f8` |
-| 165 | `dailyWeaponSearchReward` | `config/DailyWeaponSearchReward_2016051001.dat` | 200 | 147 | `7eb2772d3a52a95f6ddc264e0617832c` |
-| 166 | `QQprivilegePacks` | `config/QQPrivilegePacks_2016053001.dat` | 200 | 915 | `cf4c169b8279fb98c40726af5d1e81d4` |
-| 167 | `medalList` | `config/MedalHonorData_2025011401.dat` | 200 | 45,922 | `32656558d6da722f8a22675670008e9e` |
-| 168 | `medalExp` | `config/MedalHonorExp_2025011401.dat` | 200 | 5,435 | `60abda781c492177a369f8c6e2a7d0c5` |
-| 169 | `medalSkill` | `config/MedalHonorAchieve_2025011501.dat` | 200 | 3,600 | `fe2c7253043c9eede8e45ee75d7f690f` |
-| 170 | `medalSkillEnhanced` | `config/MedalHonorAchieveEnhanced_2025011301.dat` | 200 | 2,411 | `61fc4c22c1b3aeacf7471744f49e5ae3` |
-| 171 | `OneYuanPurchaseReward` | `config/OneYuanPurchaseReward_2016070501.dat` | 200 | 435 | `9a0e7d4ca68b6d4cf77eb787da4012a6` |
-| 172 | `zhaoCaiJinBao` | `config/ZhaoCaiJinBao_2025112701.dat` | 200 | 1,514 | `eb3443fd6775746c349dc1481c135fdb` |
-| 173 | `teleportTime` | `config/TeleportTime_2024122601.dat` | 200 | 21,728 | `f5a18aede1883c46e0f00e0aa466e662` |
-| 174 | `teleportBase` | `config/TeleportBase_2016070501.dat` | 200 | 124 | `0579c67b0b2a6f7a9b6e0f9e52b25f6c` |
-| 175 | `OneYuanCreditCfg` | `config/OneYuanCreditCfg_2016081701.dat` | 200 | 605 | `bbafabc417b5ad037e2c13a099546c7e` |
-| 176 | `AdmiralPurchase` | `config/AdmiralPurchase_2016080901.dat` | 200 | 89 | `3c9d4cc308aa00511990ee7f7f5b0cd6` |
-| 177 | `DoubleWar` | `config/DoubleWar_2022101801.dat` | 200 | 157 | `dbe4fca7d5dc218cd40f58687936de68` |
-| 178 | `NationalDay` | `config/NationalDay_2016092701.dat` | 200 | 473 | `5b4c2aa3edd05690d468fbab84edaa4c` |
-| 179 | `attbaseRecord` | `config/AttbaseRecord_2016111601.dat` | 200 | 670 | `7f27d0675adf2fb5107624357871d3b2` |
-| 180 | `attBaseTime` | `config/AttBaseTime_2026051101.dat` | 200 | 51,065 | `0a74017efebe625c34e84831fdda0d2f` |
-| 181 | `attBaseNpcInfo` | `config/AttBaseNpcInfo_2020042703.dat` | 200 | 286 | `e401febb4a107b88f060902b946db946` |
-| 182 | `attBaseNpc` | `config/AttBaseNpc_2020042701.dat` | 200 | 1,438 | `2203d90f82c5dba912523a27f9562b44` |
-| 183 | `vipColonyData` | `config/VipColony_2016120701.dat` | 200 | 150 | `bc9c3431e035b59f8b797006917de337` |
-| 184 | `weaponComponentCraft` | `config/WeaponComponentCraft_2026073001.dat` | 200 | 562 | `00fde2492fd1e3ccb118585ea36f8914` |
-| 185 | `luckybagCashing` | `config/luckybagCashing_2021042901.dat` | 200 | 654 | `0a8d5c6f93e47cb7b6764880c51e8119` |
-| 186 | `activityWeightReward` | `config/ActivityWeightReward_2026102001.dat` | 200 | 1,696 | `3a7bc6eb4101c3a57e6ecd723b221ec6` |
-| 187 | `blackBuy` | `config/BlackBuy_2024031901.dat` | 200 | 560 | `0ff44f3538f6078d62d16e3dbfe227ac` |
-| 188 | `blackSale` | `config/BlackSale_2024031201.dat` | 200 | 300 | `7aa30a0499b13fbd0047691ee9ae3157` |
-| 189 | `fierceFightingTask` | `config/FierceFightingTask.dat` | 200 | 231 | `840293805569add50d935c2dca1b9924` |
-| 190 | `fierceFightingReward` | `config/FierceFightingReward_2018090401.dat` | 200 | 350 | `b20888de14268b31472ee60511ccb6ef` |
-| 191 | `fiveYearActiveReward` | `config/FiveYearReward_2017042401.dat` | 200 | 164 | `60e2d2615645d31b8786c41159fc06be` |
-| 192 | `wCTankRemould` | `config/WCTankRemould_2026101501.dat` | 200 | 492 | `83593288ced894def907e5333bc15a51` |
-| 193 | `wCRemouldSkillInfo` | `config/WCRemouldSkillInfo_2018071101.dat` | 200 | 25,069 | `5efbaf07d2686506df8fd0b9b50449cb` |
-| 194 | `countryHonorBuildingBase` | `config/CountryHonorBuildingBase_2017081504.dat` | 200 | 351 | `bdf296f10e0def73dc9fad202510bf3e` |
-| 195 | `gameReward` | `config/GameReward_2026103001.dat` | 200 | 329,112 | `06b00cfdbaaac8e1e54d0b2d4081c19d` |
-| 196 | `consumeAPBaseReward` | `config/ThrewCostRankReward_2017092602.dat` | 200 | 471 | `80517a490715660374a821ff9ab2db53` |
-| 197 | `ExploreChouJiangReward` | `config/ExploreChouJiangReward_2023090501.dat` | 200 | 1,003 | `6841f2952f572da3a3d7c4f0a107b929` |
-| 198 | `ExploreChouJiangPointReward` | `config/ExploreChouJiangPointReward_2017091401.dat` | 200 | 137 | `7fb31d8da925eeb61a426eda74d1f132` |
-| 199 | `GuidActive` | `config/GuildAtvRwd_2022011702.dat` | 200 | 4,605 | `0e1971f391fea52fe3f82ec6dcd63b55` |
-| 200 | `GuidMission` | `config/GuildAtvQst_2017091401.dat` | 200 | 160 | `8f7bbb1d829edcda1c8776f6f0ba67e6` |
-| 201 | `guildBossBase` | `config/GuildBossBtlBase_2026052001.dat` | 200 | 137,234 | `23d079271ca0842c30275d4ce733cc44` |
-| 202 | `guildBossRewardRand` | `config/GuildBossRewardRand_2017101901.dat` | 200 | 214 | `08a6fe0a2b175b9f950c8943549f4edc` |
-| 203 | `admiralCombineLevel` | `config/AdmiralCombineLevel_2020042001.dat` | 200 | 3,618 | `7fd7ca059f81ff987fc558d6fa83d39b` |
-| 204 | `admiralCombine2Level` | `config/AdmiralCombine2Level_2025063005.dat` | 200 | 10,761 | `055d8a10f12644a096908f919eda079d` |
-| 205 | `admiralCombineProp` | `config/AdmiralCombineProp_2017112102.dat` | 200 | 1,175 | `df77b5d1cb1e969a845ac44e45f9f874` |
-| 206 | `admiralCombine2Prop` | `config/AdmiralCombine2Prop.dat` | 200 | 1,669 | `88a288941f8bd83fbe71ba2e593359a4` |
-| 207 | `admiralComData` | `config/AdmiralCom_2025063001.dat` | 200 | 1,859 | `10c272f6dd2a623d1e143331d8e09859` |
-| 208 | `ArtilleryUnitResData` | `config/ArtilleryUnitResData_2025092801.dat` | 200 | 14,382 | `f1074228bd13c3dc0fe970b2771ea1a3` |
-| 209 | `MortarGunnerData` | `config/MortarGunnerData_2024061101.dat` | 200 | 50,618 | `574d60b95b86ca7720e82bfb71387a5e` |
-| 210 | `MortarGunnerExp` | `config/MortarGunnerExp_2024052101.dat` | 200 | 4,084 | `ffd396ba9f449713b1f545a90194d374` |
-| 211 | `TrenchMortarData` | `config/TrenchMortarData_2025102801.dat` | 200 | 374,658 | `5e560845d5c604934b7d0beb5f6e0d70` |
-| 212 | `TrenchMortarEXP` | `config/TrenchMortarEXP_2023053001.dat` | 200 | 5,535 | `e4fc014658a5a638026de2c165e46ba9` |
-| 213 | `TrenchMortarVisit` | `config/TrenchMortarVisit.dat` | 200 | 216 | `b7a42576f76380e50ea270a004582b30` |
-| 214 | `activityPreciseStrikeCircleReward` | `config/ActivityPreciseStrikeCircleReward_2018020602.dat` | 200 | 114 | `208cac15516622e9bef5a4c0d366a21c` |
-| 215 | `activityPreciseStrikeReward` | `config/ActivityPreciseStrikeReward_2020121401.dat` | 200 | 194 | `ccd0f54d707ea23d104cbb84c6b7e0d4` |
-| 216 | `activityZhuanZhuanZhuan` | `config/ActivityZhuanZhuanZhuan_2024120301.dat` | 200 | 1,496 | `b1de627ddfd70216834c7b039ace8395` |
-| 217 | `trenchMortarLimitedActPoint` | `config/TrenchMortarLimitedActPoint_2023072001.dat` | 200 | 122 | `07eb8c6dd1c759a5a050eeb3a9d63fc4` |
-| 218 | `trenchMortarLimitedActRank` | `config/TrenchMortarLimitedActRank_2026102901.dat` | 200 | 2,652 | `921ec43d7bdea22999e17988eeafe697` |
-| 219 | `TrenchMortarRebirth` | `config/TrenchMortarRebirth_2025102801.dat` | 200 | 891 | `ea6940bc24429a2a9faaaf96f24a5731` |
-| 220 | `goalSet` | `config/GoalSet_2018062603.dat` | 200 | 4,663 | `4db0b18c1ebafabd9a71bafaea4894a6` |
-| 221 | `goalReward` | `config/GoalReward.dat` | 200 | 181 | `f4c64a59b5066cbe4390e72691fdfae4` |
-| 222 | `activityShenJiangZhaoMu` | `config/ActivityShenJiangZhaoMu_2018061202.dat` | 200 | 126 | `c3e14ef9843769a93b065e9a5599f476` |
-| 223 | `guildonekey` | `config/GveRushThrough_2020092101.dat` | 200 | 295 | `cd124b760060fd6affd15ec50d06ef34` |
-| 224 | `AdviserComData` | `config/AdviserComData_2025041501.dat` | 200 | 28,200 | `05f0da533d19a66915bb73bfde89500a` |
-| 225 | `AdviserComExp` | `config/AdviserComExp_2025041501.dat` | 200 | 1,940 | `033bf608e20c49a3b1100ffd909c3cfe` |
-| 226 | `AdviserData` | `config/AdviserData_2026062901.dat` | 200 | 62,431 | `d675a185bd16ef585987cf5b5d29dab7` |
-| 227 | `AdviserExp` | `config/AdviserExp_2021120701.dat` | 200 | 4,083 | `ccede3af513dd2d7b1b9967ab7708509` |
-| 228 | `AdviserSoulCost` | `config/AdviserSoulCost.dat` | 200 | 13,855 | `b01040c7e6169cdbaa8831166af388d8` |
-| 229 | `AdviserTalent` | `config/AdviserTalent_2024032601.dat` | 200 | 2,038 | `e702228becea6a0267cb4ad5105367e2` |
-| 230 | `AdviserVisit` | `config/AdviserVisit.dat` | 200 | 204 | `fc862939ab9a2409c57a6598a95751e6` |
-| 231 | `AdviserDailyInfo` | `config/AdviserDailyInfo_2018111401.dat` | 200 | 876 | `20d2a1da053fe47c31229ea700c77015` |
-| 232 | `AdviserShopInfo` | `config/AdviserShopInfo_2021051701.dat` | 200 | 304 | `a634b4abe3495a097c5677ce5978a6f0` |
-| 233 | `AdviserCom` | `config/AdviserCom.dat` | 200 | 1,467 | `078845b100ec25f8364c2e9b8a874f98` |
-| 234 | `AdviserCombineLevel` | `config/AdviserCombineLevel.dat` | 200 | 23,545 | `ad123c68cb45fc6a1ddd8fff7346775a` |
-| 235 | `AdviserCombineProp` | `config/AdviserCombineProp.dat` | 200 | 3,378 | `b49e5645236fbd953c02afb5ea42dc4e` |
-| 236 | `activityTurtleShellGame` | `config/ActivityTurtleShellGame_2018122601.dat` | 200 | 402 | `fe4a9feac810f3c0c5ada7554862229d` |
-| 237 | `weekQuestData` | `config/WeekQuestData_2020112701.dat` | 200 | 733 | `a7d619823638e1320c4dd87bf7aa8b54` |
-| 238 | `activityGoldPigAwd` | `config/ActivityGoldPigAwd_2026020701.dat` | 200 | 415 | `8c3268158bfb111bcf2f1a9383ce362e` |
-| 239 | `activityGoldPigData` | `config/ActivityGoldPigData_2026020701.dat` | 200 | 276 | `e30be9888b58b2065184fbc016bf9919` |
-| 240 | `giftSelect` | `config/ItemSelect_2026103001.dat` | 200 | 14,232 | `674a1f2570491993366d8a86153d6ece` |
-| 241 | `activeAdviserReinforce` | `config/ActiveAdviserReinforce_2022112901.dat` | 200 | 229 | `34209d491768a483f0cc4de3f727f884` |
-| 242 | `armsData` | `config/ArmsData_2026101901.dat` | 200 | 11,016 | `f2263f3b1137e8d01fcc25aca3d85bd2` |
-| 243 | `armsUpgrade` | `config/ArmsUpgrade_2026101901.dat` | 200 | 3,816 | `d33599cf27afda3bb7c41b98ffe46ef7` |
-| 244 | `armsTrainUpgrade` | `config/ArmsTrainUpgrade_2026101901.dat` | 200 | 1,576 | `9a5fcec0f167a4596621e6c47e382b93` |
-| 245 | `armsLetter` | `config/ArmsLetter_2019101602.dat` | 200 | 5,772 | `c70c65eab5d7e79d9919fb02f0b3c90a` |
-| 246 | `armsSkills` | `config/ArmsSkills_2024120901.dat` | 200 | 6,104 | `e398ca781018ca997780ea25e2e32193` |
-| 247 | `armsExplore` | `config/ArmsExplore_2019101601.dat` | 200 | 199 | `a6c1c24751bc914aa6e9c44dbb34e53e` |
-| 248 | `armsDropConfig` | `config/ArmsDropConfig_2026101901.dat` | 200 | 3,648 | `89407d1c2cb6fc1b8abd08823973a898` |
-| 249 | `armsBuilding` | `config/ArmsBuilding_2026101901.dat` | 200 | 296 | `674ed1482951d124d1dd0617e4c42377` |
-| 250 | `armsAdvanced` | `config/ArmsAdvanced_2025080402.dat` | 200 | 254 | `f1a81f321bd49f49b580015b53e9e92f` |
-| 251 | `callbackActLogReward` | `config/CallBackActLogReward_2023040701.dat` | 200 | 1,437 | `2bdda99e38ad979bf68867d19629caa9` |
-| 252 | `battlePassReward` | `config/BattlePassReward_2024060701.dat` | 200 | 1,110 | `795713c4b1cf7c9db7af884f03606478` |
-| 253 | `battlePassTask` | `config/BattlePassTask_2020051101.dat` | 200 | 1,136 | `ab568bdd78810203ed8d9be155aa273f` |
-| 254 | `weaponBookExpAdvance` | `config/WBUpgradeEXPAdvance_2025052901.dat` | 200 | 147 | `d82111b7d8f13ebce563799f6d5dbbc3` |
-| 255 | `weaponBookCraft` | `config/WeaponBookCraft_2025052901.dat` | 200 | 949 | `767aee79fb41fc67d6e1febc958f47d3` |
-| 256 | `middleYearBookReward` | `config/MiddleYearBookReward_2025060301.dat` | 200 | 1,624 | `562d24e72d04fadef2e43d079aaaa8fc` |
-| 257 | `activeRiddle` | `config/ActiveRiddle_2026030901.dat` | 200 | 2,515 | `663d9660ad75c32aad901cba20b65162` |
-| 258 | `activeQingTuan` | `config/ActiveQingTuan_2026090801.dat` | 200 | 2,056 | `f46efb562c6f0425a750dd0303f5d1d5` |
-| 259 | `callbackActTast` | `config/CallBackActTast_2023040701.dat` | 200 | 923 | `81bdf749e32b480610b683ff7ccb4a33` |
-| 260 | `Adviserskilldata` | `config/Adviserskilldata_2023090701.dat` | 200 | 685 | `a62cdc8ad1d8d95d0635ceab9d7a7112` |
-| 261 | `AdviserskillLevel` | `config/AdviserskillLevel_2023090701.dat` | 200 | 4,019 | `2bcae14057d5fad38a7d57a94131262e` |
-| 262 | `AdviserskillProp` | `config/AdviserskillProp.dat` | 200 | 128 | `410d145f04085792783bab602604ee00` |
-| 263 | `AdviserskillCollectionRand` | `config/AdviserskillCollectionRand.dat` | 200 | 759 | `9788839cbc7865fc25ee534afa822187` |
-| 264 | `AdviserskillCollection` | `config/AdviserskillCollection.dat` | 200 | 196 | `50ca633af33c32401c6355bb5a333dc9` |
-| 265 | `AdviserComAdd` | `config/AdviserComAdd_2025090201.dat` | 200 | 334 | `b14202c00fd9469476b85fee0983c1e3` |
-| 266 | `activeSixYearBuildGuild` | `config/ActiveSixYearBuildGuild_2021052601.dat` | 200 | 951 | `fce7df5c036138973044a02a8accc0da` |
-| 267 | `activechildren` | `config/Activechildren_2026052701.dat` | 200 | 341 | `3b850b449a545fac293fa3da6eb654e1` |
-| 268 | `vishshop` | `config/Vishshop_2022120601.dat` | 200 | 1,599 | `fe2829eafb6efdb3bd73809466996d86` |
-| 269 | `activebingo` | `config/Activebingo_2022122601.dat` | 200 | 1,424 | `dac66ba7f190db6b4f9bcca138ed1480` |
-| 270 | `activeAugustone` | `config/ActiveAugustone_2025102802.dat` | 200 | 2,302 | `1c38e1adea9ef3c21d137c3385ca263c` |
-| 271 | `activeAugustone2` | `config/ActiveAugustone2.dat` | 200 | 2,302 | `c228df142d3aeb425965daf5b5a3fbfd` |
-| 272 | `activeQixi` | `config/ActiveQixi_2026081802.dat` | 200 | 1,074 | `73e181fbbc844d12dd6831ab6b06150b` |
-| 273 | `activeyutu` | `config/Activeyutu_2022082901.dat` | 200 | 2,138 | `7a1ffcb150c6167293c9530e99cacbf2` |
-| 274 | `activeNational` | `config/ActiveNational_2022092601.dat` | 200 | 1,893 | `bca8ca2cf9cbdb5c8a5c7f4c5d27fdf2` |
-| 275 | `activeJinlixianshishangdian` | `config/ActiveJinlixianshishangdian_2025120401.dat` | 200 | 764 | `e012a945ca85d71ee3803ae5d69a2d7b` |
-| 276 | `callBackActWeight` | `config/CallBackActWeight.dat` | 200 | 2,526 | `65e98de49652b2a9bd63216a990c4678` |
-| 277 | `activeturkeyparty` | `config/Activeturkeyparty_2022111501.dat` | 200 | 3,190 | `a55aea5de4ae3b52d0b7835cb305c87f` |
-| 278 | `activeChristmasWishTree` | `config/ActiveChristmasWishTree_2026101901.dat` | 200 | 2,796 | `ebc4f5646e0595ca77a1c37861c676b0` |
-| 279 | `cattleYearRecharge` | `config/CattleYearRecharge_2022122001.dat` | 200 | 438 | `9d2966011247b88d6928fca95601406f` |
-| 280 | `activeSpringblessing` | `config/ActiveSpringblessing_2023011201.dat` | 200 | 1,989 | `66ee97c7e3f677328e1d93a9f63a36c4` |
-| 281 | `activeTreePlanting` | `config/ActiveTreePlanting_2025022801.dat` | 200 | 2,194 | `ed700613c0c5040965e7545c2e7186f1` |
-| 282 | `activeLuckystar` | `config/ActiveLuckystar_2023042501.dat` | 200 | 848 | `83c6c579db9fc0feb3fd03bacc49057e` |
-| 283 | `activeAnniversaryParty` | `config/ActiveAnniversaryParty_2023042501.dat` | 200 | 2,946 | `a822e7a71bdb9b3f4ace2be75aef4951` |
-| 284 | `activeFontanadiTrevi` | `config/ActiveFontanadiTrevi_2023022101.dat` | 200 | 1,051 | `f648a10beca60d0ade4d22d9dd5729a2` |
-| 285 | `timelimitJammer` | `config/TimelimitJammer_2025060902.dat` | 200 | 1,432 | `d239d5cb4a04081cd1fc0040e8391526` |
-| 286 | `weaponJammerCraft` | `config/WeaponJammerCraft_2025092801.dat` | 200 | 1,651 | `d78022ade0aed3b248dca766baef927e` |
-| 287 | `weaponJammerExpAdvance` | `config/WJUpgradeEXPAdvance_2025052901.dat` | 200 | 310 | `787e204275222453bc84ea73cd5d2691` |
-| 288 | `login7Shop` | `config/SevenDaysShop_2025060301.dat` | 200 | 400 | `6080fb60bd577fadf78ce519b8a0c34b` |
-| 289 | `addSkillInfo` | `config/AddSkillInfo_2026092201.dat` | 200 | 297 | `2a3fb35809ba3015ce4f29a21ddcef88` |
-| 290 | `heroEquip` | `config/HeroEquipment.dat` | 200 | 5,404 | `16ac8312eace4371806e101e19aa8db0` |
-| 291 | `heroEquipPrint` | `config/HeroEquipmentLetter.dat` | 200 | 1,471 | `3fe19a83975b36e05608e7bd1d2e4e59` |
-| 292 | `heroEquipSuitBuff` | `config/WearTogether.dat` | 200 | 285 | `3f908b264a0cc5e0d266e8e1bc4c4ec4` |
-| 293 | `heroRock` | `config/HeroRock.dat` | 200 | 6,503 | `f22810911495c906cf00d3edf3be5455` |
-| 294 | `heroCore` | `config/HeroCore.dat` | 200 | 10,541 | `4e67f8842975baeea4bb5b16fe9a673b` |
-| 295 | `heroCoreLevel` | `config/HeroCoreLevel.dat` | 200 | 2,370 | `acb3f4ca5dd6cca9761afd2074b3c3a9` |
-| 296 | `heroCoreGrade` | `config/HeroCoreGrade.dat` | 200 | 1,206 | `dd1940148dc282510bb6eb3aeff424fc` |
-| 297 | `countryWarMonCard` | `config/NationalWar_2024121902.dat` | 200 | 502 | `357bd4f4105abac3a49805bb014e3ca8` |
-| 298 | `baseGuildScience` | `config/BaseGuildScience.dat` | 200 | 10,073 | `0bf3a157fbf4ef4b2a0ec2487a868e54` |
-| 299 | `baseGuildTask` | `config/BaseGuildTask_2023071801.dat` | 200 | 4,158 | `a7e217899b8972491d99998e1e5a50aa` |
-| 300 | `guildConstructBase` | `config/GuildConstructBase_2023062701.dat` | 200 | 269 | `7ecba0e3d0ee97442548a1956d15753e` |
-| 301 | `ActiveQQgamegift` | `config/ActiveQQgamegift_2026020302.dat` | 200 | 703 | `a9c6e2b89683c1967e7661a9568a8e06` |
-| 302 | `activeQQgamejizi` | `config/ActiveQQgamejizi.dat` | 200 | 1,794 | `79bd966594a0f8ba5af17e70775c08e5` |
-| 303 | `activeTehuishop` | `config/ActiveTehuishop_2026101501.dat` | 200 | 19,436 | `db53d2d796997d7dc6e10f25a7dbba58` |
-| 304 | `activezhuyue` | `config/Activezhuyue_2024090201.dat` | 200 | 550 | `79d5bf45d43a0043a9f7f9b78c4d2cdc` |
-| 305 | `chaozhiZixuan` | `config/ChaozhiZixuan_2026092201.dat` | 200 | 3,996 | `1fec502cb0b08b8baf9093e58e5e495c` |
-| 306 | `chaozhiZixuan1` | `config/ChaozhiZixuan1_2024051301.dat` | 200 | 275 | `d973e93f4d083d639013163e48380fef` |
-| 307 | `mortarGunnerRank` | `config/MortarGunnerRank_2025111101.dat` | 200 | 1,089 | `77bf9580558263b651ecb21814a0b3b2` |
-| 308 | `activeHalloweenCandyParty` | `config/ActiveHalloweenCandyParty_2026061701.dat` | 200 | 3,696 | `accbea6ce2be4d04a808a18c96b1b93c` |
-| 309 | `activeShenlongSeizeTreasures` | `config/ActiveShenlongSeizeTreasures_2026092901.dat` | 200 | 1,704 | `f842910e694857d40a36db82b7cf0ead` |
-| 310 | `activeMedalBingo` | `config/ActiveMedalBingo_2025021002.dat` | 200 | 1,270 | `55d70160c6d35aa03fe06208ac2092f2` |
-| 311 | `medalUpgrade` | `config/MedalUpgrade_2025061001.dat` | 200 | 1,022 | `eb7b38619f0354ea1d276b0931927125` |
-| 312 | `activeSpringblessing1` | `config/ActiveSpringblessing1_2024013001.dat` | 200 | 950 | `fd33cd0b50387d33b5981cc1308b055a` |
-| 313 | `activeWishTree` | `config/ActiveWishTree_2026101901.dat` | 200 | 1,033 | `f7d55cd43e4bf56c2cbb9e4ee1be1294` |
-| 314 | `active12Yjizi` | `config/Active12Yjizi_2026091701.dat` | 200 | 1,044 | `9eee57b5aa87e28cc4fdaa26877d67e2` |
-| 315 | `shuXingJiaCheng` | `config/ShuXingJiaCheng_2026102601.dat` | 200 | 37,024 | `598cd9963401791ef53256f21b755695` |
-| 316 | `tuJian` | `config/TuJian_2026092201.dat` | 200 | 1,258 | `44c290bbcfa088c40f31524e93e273b7` |
-| 317 | `zhuangShiWu` | `config/ZhuangShiWu_2026102001.dat` | 200 | 5,208 | `be9f9a2d5589cf9b9cea17b5ca18b8ef` |
-| 318 | `guildMall` | `config/GuildMall.dat` | 200 | 588 | `fb8e711714a930e1f0703cc4b43cfc91` |
-| 319 | `trenchMortarSkill` | `config/TrenchMortarSkill.dat` | 200 | 349 | `5229b89e0429727c11080c173d8ca9fe` |
-| 320 | `activeStudyPlan` | `config/ActiveStudyPlan_2024120301.dat` | 200 | 640 | `815fb7cbc2f8724dff667cf19190e320` |
-| 321 | `heroLikeItem` | `config/HeroLikeItem.dat` | 200 | 423 | `805fd27ba2931b092b19a72a89010105` |
-| 322 | `heroLikeLv` | `config/HeroLikeLv.dat` | 200 | 3,476 | `883ed16f3f7ee6031d43fb6bdf5cb604` |
-| 323 | `heroLikeRank` | `config/HeroLikeRank.dat` | 200 | 1,111 | `5eb3d426962a8c8d08ce14666c17e9e9` |
-| 324 | `activeTankParade` | `config/ActiveTankParade_2025031201.dat` | 200 | 1,920 | `e91ad048d68d95bdf62beacd055861f1` |
-| 325 | `namePlayerData` | `config/namePlayerData.dat` | 200 | 11,558 | `6422af373966d9a2976fcd1ba8f6f9f2` |
-| 326 | `activeTreasureHunt` | `config/ActiveTreasureHunt_2026101301.dat` | 200 | 2,361 | `ef360809d40372e51685024d1d5a0688` |
-| 327 | `activeStaffAccessories` | `config/ActiveStaffAccessories_2026092901.dat` | 200 | 1,560 | `a7ef5262fdf865957e3c7d603b636451` |
-| 328 | `activeNationalWarAssistant` | `config/ActiveNationalWarAssistant.dat` | 200 | 899 | `6100bb0c765e77080d8b891bd5a4c26f` |
-| 329 | `activeVIPCreditDailyBuy` | `config/ActiveVIPCreditDailyBuy.dat` | 200 | 349 | `494529d957f838e2481da0e19cba21ae` |
-| 330 | `activeHappyGachaMachine` | `config/ActiveHappyGachaMachine_2025091601.dat` | 200 | 2,543 | `3d583ed01730bbb2573bf7d2a8d844dc` |
-| 331 | `saData` | `config/SaData_2026103001.dat` | 200 | 22,096 | `55fa239fba01c1ae0c534485097fa8ac` |
-| 332 | `saCombine` | `config/SaCombine_2026103001.dat` | 200 | 8,922 | `f5236b72d3e72864ba693436c5bbb22c` |
-| 333 | `saCom` | `config/SaCom_2026063001.dat` | 200 | 1,116 | `57a9b61368b2749d954c335b38c9ea15` |
-| 334 | `dailyGiftPack` | `config/DailyGiftPack.dat` | 200 | 216 | `397048602cb85f68d14a206f8d65cb59` |
-| 335 | `pveBossIdle` | `config/PVEBossIdle.dat` | 200 | 1,603 | `ba764fbbafd0c4b316922611bba63e16` |
-| 336 | `activeJinlixunzhang` | `config/ActiveJinlixunzhang.dat` | 200 | 766 | `576be069a5119cee1fac74dcaa4173e8` |
-| 337 | `activeturkeyparty1` | `config/Activeturkeyparty1_2025112001.dat` | 200 | 1,245 | `0c39bb2bd14f3d797a86c8b2ba265ad9` |
-| 338 | `activeHeroTwistEgg` | `config/ActiveHeroTwistEgg.dat` | 200 | 2,510 | `e7e19e8fedfc3891e7f3231f414de9d3` |
-| 339 | `activeChristmasCelebration` | `config/ActiveChristmasCelebration_2026092901.dat` | 200 | 2,626 | `9d31cf0b29c812fbcebc72120eb0d4d7` |
-| 340 | `activeJinlixianshishangdian1` | `config/ActiveJinlixianshishangdian1.dat` | 200 | 764 | `ee53b3c522c22e3b8fe6469df89f3351` |
-| 341 | `activeDuanWuChi` | `config/ActiveDuanWuChi.dat` | 200 | 571 | `3cab67568319f217e7f6ae873f64e54f` |
-| 342 | `assistanceGiftPack` | `config/AssistanceGiftPack.dat` | 200 | 1,331 | `91ab034e991be90b8b134362ca22d2fd` |
-| 343 | `activeNewJourneyGoals` | `config/NewJourneyGoals.dat` | 200 | 3,373 | `e1d9756e4e221fea47be4df11565b6cf` |
-| 344 | `sevenDaysCheckIn` | `config/SevenDaysCheckIn.dat` | 200 | 214 | `9a7670b4224f0a51bab05a827bdaea92` |
-| 345 | `activeEncoreMarketplace` | `config/ActiveEncoreMarketplace_2026102701.dat` | 200 | 10,113 | `30dd88544349398eabf48f567584538f` |
-| 346 | `skinCombineBuff` | `config/SkinCombineBuff_2026102601.dat` | 200 | 3,171 | `77ff10502fcc66f3a66239d5b5c28244` |
-| 347 | `activeCargoEscort` | `config/ActiveCargoEscort.dat` | 200 | 1,339 | `d3597ae556401a943d7315e270fa0ae8` |
-| 348 | `materialProbabilityDisclosure` | `config/MaterialProbabilityDisclosure_2026062901.dat` | 200 | 786 | `52e1bdbee5973917c3e23a3144094940` |
-| 349 | `active_AutoPointsReward` | `config/Active_AutoPointsReward.dat` | 200 | 332 | `5a60ddcc653327d464e8c39770275cd4` |
-| 350 | `guildDuel_StepData` | `config/GuildDuel_Step_2026063001.dat` | 200 | 393 | `ead3998a84959b15e45e3f68137af853` |
-| 351 | `active_AutoTask` | `config/Active_AutoTask_2026063001.dat` | 200 | 4,931 | `1088686b5d07845834ed6890a031e402` |
-| 352 | `active_GuildDuel` | `config/Active_GuildDuelClient.dat` | 200 | 806 | `fb1bddedbc34486a64069c109bb24e53` |
-| 353 | `active_BattlePass` | `config/Active_BattlePass_2026092201.dat` | 200 | 6,935 | `c379fe2df56fe12f7149cff79d66ae4b` |
-| 354 | `active_AutoRank` | `config/Active_AutoRank.dat` | 200 | 992 | `44f51af43bee505ed1ede99558d25902` |
-| 355 | `AdviserMedalData` | `config/AdviserMedalData_2026071501.dat` | 200 | 24,413 | `adb143720e2249e9b40046288f56de17` |
-| 356 | `AdviserMedalExp` | `config/AdviserMedalExp.dat` | 200 | 3,370 | `bca647e46e01b1ba606d729dc83fb36d` |
-| 357 | `AdviserMedalGrade` | `config/AdviserMedalGrade.dat` | 200 | 1,061 | `c81fa89896b21544100b55ebead901d2` |
-| 358 | `activeSeaTreasureData` | `config/ActiveSeaTreasureData_2026102601.dat` | 200 | 2,371 | `59503d714dadbd63fb3fc52dd2d71e57` |
-| 359 | `activeSeaTreasureTask` | `config/ActiveSeaTreasureTask_2026072701.dat` | 200 | 510 | `13ce3c12bcc8a73471144ea2ce82fa63` |
-| 360 | `pveCustomHero` | `config/PVECustomHero.dat` | 200 | 988 | `6188902355fa685221a93a4b8263e5c3` |
-| 361 | `pveCustomAdviser` | `config/PVECustomAdviser.dat` | 200 | 3,439 | `25601944f9acc3500cf4705a4b6dca36` |
-| 362 | `pveCustomTrenchMortar` | `config/PVECustomTrenchMortar.dat` | 200 | 2,591 | `ba69782faf2cd9bf9f441c3810e1dfd7` |
-| 363 | `gardenPlot` | `config/GardenPlot_2026102801.dat` | 200 | 480 | `109772885674c0721cb34542153b3419` |
-| 364 | `gardenPlotLevel` | `config/GardenPlotLevel.dat` | 200 | 15,242 | `e02a96058427c2aa31d33bf27134b973` |
-| 365 | `gardenSkin` | `config/GardenSkin_2026102601.dat` | 200 | 6,545 | `a2e6664b43f72860a8b75f565c550be2` |
-| 366 | `attributeDisplayConfig` | `config/AttributeDisplayConfig_2026102601.dat` | 200 | 1,230 | `3f525dc6fc6d78aa6c64db7d228eb526` |
-| 367 | `activeQingTuanKnockRand` | `config/ActiveQingTuanKnockRand.dat` | 200 | 399 | `35a6603bd89ab704911e5848410275bb` |
-| 368 | `activeQingTuanBase` | `config/ActiveQingTuanBase.dat` | 200 | 173 | `2934bf31992677de143e556f79b3f359` |
-| 369 | `activeQingTuanKnockReward` | `config/ActiveQingTuanKnockReward.dat` | 200 | 201 | `8a86c9eec818ea0be61ab610816b98ef` |
-| 370 | `activeQingTuanExchange` | `config/ActiveQingTuanExchange.dat` | 200 | 548 | `299c6b8b1ee80e6b3213b7c4b80573a1` |
-| 371 | `activeQingTuanTask` | `config/ActiveQingTuanTask.dat` | 200 | 244 | `555812378848a7110089b102eecdb95b` |
-| 372 | `activeQingTuanPass` | `config/ActiveQingTuanPass.dat` | 200 | 590 | `bc811389948449e813ff3385388db0b7` |
-| 373 | `activeQingTuanPointReward` | `config/ActiveQingTuanPointReward.dat` | 200 | 162 | `8dc4b2574aeb19d1fd0f432c190bb8f4` |
-| 374 | `activeQingTuanConsumeReward` | `config/ActiveQingTuanConsumeReward.dat` | 200 | 213 | `e3b56b22b51dda51584f6745ba9ce316` |
+| # | الأصل | المسار | الحالة | البايت | md5 | فك التشفير |
+|---|---|---|---|---|---|---|
+| 1 | `lang` | `zh_CN_2026102901.txt` | 200 | 1,113,051 | `3fab8c65a870da0f022bfd57000628a2` | — |
+| 2 | `fonts` | `flash/Fonts_zh_CN_2026102701.swf` | 200 | 1,046,284 | `b7cf90d6eadfb535e8b62838280d4709` | — |
+| 3 | `game` | `flash/RedWar_2026103001.swf` | 200 | 12,120,873 | `eb24a7ec16011824fa0fe4adf30e5df0` | — |
+| 4 | `dll` | `config/dll_2026103001.xml` | 200 | 398,598 | `f43dad11268ef6d9b3c1f3b4e4e7d837` | — |
+| 5 | `buildingRes` | `config/BuildingRes_2026102601.dat` | 200 | 145,656 | `d3ad6ce51e3fa80fe06ed38a75f430f8` | نجح |
+| 6 | `armyRes` | `config/ArmyRes_2026101501.dat` | 200 | 108,153 | `c98310d3183827d7b6e8a58a5aac3057` | — |
+| 7 | `giftList` | `config/FriendGift_2026073001.dat` | 200 | 29,280 | `656d02f4c26f92d5ad1221fc264ba736` | نجح |
+| 8 | `activeList` | `config/ActiveData_2013112601.dat` | 200 | 2,959 | `20284a81e962a4fefe972d7dd7d13d86` | — |
+| 9 | `broadcast` | `config/Broadcast_Dict_2026020701.dat` | 200 | 13,456 | `705e2f28d7fa4eea26d2da9a96cd2a7a` | نجح |
+| 10 | `sysbroadcastData` | `config/BroadcastSystem_2014040801.dat` | 200 | 134 | `35b88354584f2c798561dfa4215ef48f` | — |
+| 11 | `enemyData` | `config/ActivityCustomSet_2015121501.dat` | 200 | 15,199 | `b06ccc257efcad73f59a9e5d44b52546` | — |
+| 12 | `giftData` | `config/ActivityGift_2015121501.dat` | 200 | 975 | `46adb575b4ea8dbc91d36c8ec4bbbf2f` | — |
+| 13 | `giftData` | `config/ActivityGift_2015121501.dat` | 200 | 975 | `46adb575b4ea8dbc91d36c8ec4bbbf2f` | — |
+| 14 | `npcData` | `config/ActivityList_2024122601.dat` | 200 | 178,119 | `4fd6b737fe55977583a456444ec87e41` | — |
+| 15 | `rewardData` | `config/ActivityCustom_2015121501.dat` | 200 | 2,178 | `ad38af30288360cacd4f8f632543951f` | — |
+| 16 | `btnData` | `config/BtnData_2022082301.dat` | 200 | 2,518 | `6f46d6f14c9dc0d4e6f7b8dd92b7fd75` | — |
+| 17 | `newPlayer` | `config/NewComerGift_2014032501.dat` | 200 | 1,732 | `5f5542c7530657a08a368f6f2f3cf0f3` | — |
+| 18 | `buildingRemould` | `config/BuildingRemould_2014032501.dat` | 200 | 911 | `c1de853b0efb032da3b4ec19c461946e` | — |
+| 19 | `weaponDropData` | `config/WeaponDropData_2016122001.dat` | 200 | 3,456 | `4f030d9170e423184a9f16531e55a8ee` | — |
+| 20 | `weaponDropConfigData` | `config/WeaponDropConfig_2023090501.dat` | 200 | 2,637 | `28c41758b86bcb2d0833e36f5559ac5d` | — |
+| 21 | `weaponEXPData` | `config/WeaponEXPData_2024052801.dat` | 200 | 841 | `927bcb69a2dbcbddd1475aae477e464b` | — |
+| 22 | `weaponSearchSceneData` | `config/WeaponSearchSceneData_2014091601.dat` | 200 | 507 | `3e70a533260171ef75729e9cfb29d2e7` | — |
+| 23 | `moonDrop` | `config/MoonDrop_2026083101.dat` | 200 | 10,601 | `7ac7a3e87a7f06518b30ccbfca64b94d` | — |
+| 24 | `bagItem` | `config/Item_2026103001.dat` | 200 | 772,008 | `1eae203b2eb8fe343da7e96bbda06fce` | نجح |
+| 25 | `itemfragmentData` | `config/Itemfragment_2026081801.dat` | 200 | 2,236 | `6527607242b65942439b3ac6c582d1b0` | نجح |
+| 26 | `slaveBase` | `config/CaptureBase_2017080102.dat` | 200 | 384 | `70b2f5bb1592e89cd04b81308dd7531c` | — |
+| 27 | `slaveResProduce` | `config/CaptureResProduce_2012112701.dat` | 200 | 2,445 | `8ad419e2981c0503c81cb18ec0b51930` | — |
+| 28 | `words` | `config/words_2023082301.txt` | 200 | 217,363 | `1fc6c6ce11bca8e8d5d5afc39fd24eb9` | — |
+| 29 | `dailyTaskActive` | `config/DailyGift_2026062901.dat` | 200 | 1,788 | `ea572b416c90cb35cdd95d2877ba5ef1` | نجح |
+| 30 | `energyStone` | `config/EnergyStoneDrop_2018110601.dat` | 200 | 215 | `00f52f305cc1f692bc5155e292305225` | — |
+| 31 | `dailyTaskData` | `config/DailyTask_2020051801.dat` | 200 | 1,403 | `ea4e3acd35a67e3535e04db57bad6a75` | — |
+| 32 | `dailyTaskAddedData` | `config/DailyTaskAdded_2014032501.dat` | 200 | 418 | `20e0f2d51442243c13315c296bb2fbd3` | — |
+| 33 | `giftPacketRewardData` | `config/Item_GiftPackage_2026103001.dat` | 200 | 273,452 | `9fcbfd6a96f3b1b2e60d6e4be1adb6f1` | نجح |
+| 34 | `useItemRequireData` | `config/Item_UseLimit_2013071601.dat` | 200 | 215 | `e36a80181dc77d9d09692f1394c5c060` | — |
+| 35 | `bagExpasionData` | `config/Bag_Expansion_2025090201.dat` | 200 | 1,524 | `7c33329292332d3a95f62dcbabd88080` | — |
+| 36 | `scoreData` | `config/ScoreData_2013053002.dat` | 200 | 2,870 | `0278e98ab213550d69a44a9fb045004d` | — |
+| 37 | `shopData` | `config/ShopItem_2026102801.dat` | 200 | 55,088 | `d7a1990d251eb2b8fa2985dd4d742a33` | نجح |
+| 38 | `blackList` | `config/blacklist_2014032501.dat` | 200 | 367 | `aab914bc3c2c6d8a7fb0bc5d85e4330a` | — |
+| 39 | `scienceLimitData` | `config/ScienceLimit_2015072102.dat` | 200 | 16,545 | `326b9d105b5975d6e0ebd7e8e836d62b` | — |
+| 40 | `scienceRegionData` | `config/ScienceRegion_2012121701.dat` | 200 | 204 | `2ef013b951c351a4ee67d35fabe71504` | — |
+| 41 | `windowRes` | `config/WindowResData_2026103001.dat` | 200 | 30,401 | `7e68c4212b274d3326e739bd2822c069` | — |
+| 42 | `npcActive` | `config/NPC_Active_2026052001.dat` | 200 | 2,406,069 | `d627dda92b21cf737964d6d0f3b4953a` | — |
+| 43 | `cifuData` | `config/CountryBlessing_2017051601.dat` | 200 | 224 | `403426e705753016e6bca03989bb8c36` | — |
+| 44 | `admiralCount` | `config/AdmiralCount_2013010803.dat` | 200 | 70 | `324a35b1b2d7b0a9ef6699f56fb86954` | — |
+| 45 | `admiralSoulCost` | `config/AdmiralSoulCost_2015112301.dat` | 200 | 13,853 | `aa0f069a815b54bc3d55984f2726c016` | — |
+| 46 | `admiralUpgrade` | `config/AdmiralUpgrade_2025042801.dat` | 200 | 1,211 | `80e08990a2abf59e5159b0faf2010f18` | — |
+| 47 | `admiralVisit` | `config/AdmiralVisit_2026102801.dat` | 200 | 1,432 | `8660b302940c71f5963539c2bb710911` | نجح |
+| 48 | `countryData` | `config/CountryData_2013010803.dat` | 200 | 132 | `bd68534ce356110d9c5ea911f4cc05b4` | — |
+| 49 | `pveCustomSet` | `config/PVECustomSet_2026081801.dat` | 200 | 31,486 | `ae6a80cfe0507a6ab425d0e407f58a51` | — |
+| 50 | `pveCustomAdmiral` | `config/PVECustomAdmiral_2026081801.dat` | 200 | 43,315 | `51c4c155e70c402a50639f6c74ae3f91` | — |
+| 51 | `pveCustomGift` | `config/PVECustomGift_2026081801.dat` | 200 | 13,500 | `141e6c9f0ad64e6e8c455eb041ef8ab1` | — |
+| 52 | `gameConstantSet` | `config/GameConstantSet_2026103001.dat` | 200 | 52,232 | `6b5a1a10076cdacdf7b2d1ddca655462` | نجح |
+| 53 | `npcDefGift` | `config/NPCDefGift_2020052501.dat` | 200 | 3,629 | `396d4537877e0a3338ed85c95344683b` | — |
+| 54 | `box` | `config/Box_StakeItem_2026102601.dat` | 200 | 218,576 | `68adba45d96c6d029eddc86721c902eb` | نجح |
+| 55 | `secretTime` | `config/SecretTime_2017010301.dat` | 200 | 349 | `f8c2b05f21a9ab6e745523ae7aef3048` | — |
+| 56 | `npcGroupActive` | `config/ArmyGroupActive_2026052001.dat` | 200 | 39,136 | `831edcde6a713e5371c8a79cadbd03b6` | — |
+| 57 | `npcGroupSet` | `config/ArmyGroupSet_2015120101.dat` | 200 | 1,081 | `7e24a400a0889220e6d21b2c874f69da` | — |
+| 58 | `bookExp` | `config/WeaponBookEXPData_2025052901.dat` | 200 | 717 | `f48b2ccddbe34211b49b04ea3208ab7c` | — |
+| 59 | `WCUpgradeEXPAdvance` | `config/WCUpgradeEXPAdvance_2014041501.dat` | 200 | 257 | `87e3f1cba25027d579c5f019e72bfe04` | — |
+| 60 | `top_button` | `config/Top_Button_2014041402.dat` | 200 | 12,468 | `f10c81727b58370104a3a8ee03eaa22d` | — |
+| 61 | `baseExplore` | `config/BaseExplore_2014110401.dat` | 200 | 967 | `d68cec68632272ca501cebb5fcd8db1f` | — |
+| 62 | `award` | `config/LuckyWheel_2025021301.dat` | 200 | 2,188 | `3db044fa95d0dd620f557f66ebc60670` | — |
+| 63 | `countryBase` | `config/CountryBase_2015033101.dat` | 200 | 1,133 | `9dcb6344a55c8790227e297c030a1668` | — |
+| 64 | `countryName` | `config/CountryName_2018122001.dat` | 200 | 649 | `8a8c3d1c2090418bc307afaa595dbd73` | — |
+| 65 | `countryChange` | `config/CountryChange_2013042201.dat` | 200 | 157 | `455a63e57571081f311e3326ad8f97c0` | — |
+| 66 | `countryCity` | `config/CityData_2019091902.dat` | 200 | 4,994 | `0e7981dfd34a92321d35bef646392e96` | — |
+| 67 | `countryRankReward` | `config/CountryRankReward_2013042401.dat` | 200 | 112 | `05726d2cb926c47facb4a34e42b856dd` | — |
+| 68 | `countryNPC` | `config/CountryNPC_2019101601.dat` | 200 | 11,701 | `3121969fbc257e692b931e846b5d42d6` | — |
+| 69 | `countryCityBattle` | `config/CountryCityBattle_2013073001.dat` | 200 | 314 | `c36783b8c081680f933f2f8c2d6036e4` | — |
+| 70 | `star` | `config/StarAward_2026102801.dat` | 200 | 1,104 | `6f3d8b8b482f4e319f7f3ad9e75d6daf` | نجح |
+| 71 | `pvpRankGift` | `config/ArenaRankGift_2013052912.dat` | 200 | 5,498 | `76982b4360371f7db3e9e05c152e4b19` | — |
+| 72 | `pvpAchieve` | `config/ArenaAchieve_2013052701.dat` | 200 | 1,670 | `c9c8844027a03049e038e3364d1e8f9a` | — |
+| 73 | `pvpNpcSet` | `config/ArenaNpcSet_2014102701.dat` | 200 | 11,111 | `e842dc7aff1b30517a6827e87e426b79` | — |
+| 74 | `pvpNpcAdmiral` | `config/ArenaNpcAdmiral_2013052701.dat` | 200 | 12,910 | `63dbad72b8eec07cece4e06d248b78f0` | — |
+| 75 | `baseExploreGift` | `config/BaseExploreGift_2014110401.dat` | 200 | 403 | `002db6986b450580273af5d68366378a` | — |
+| 76 | `taskData` | `config/Task_2019092901.dat` | 200 | 21,706 | `123291526629f7e4b3821d24fc2f7cc1` | — |
+| 77 | `buyQ` | `config/QPointShopItem_2026103002.dat` | 200 | 172,280 | `cb213c61ab72387c53d5cf70c0762cb1` | نجح |
+| 78 | `equipmentItemData` | `config/ItemCompound_2025092801.dat` | 200 | 652 | `d0d296c0265a0fadcac65e30c7e158ea` | — |
+| 79 | `superWeapon` | `config/SuperWeaponDamage_2013071801.dat` | 200 | 418 | `1e7bc7f3abfa065b845e6bb41178b082` | — |
+| 80 | `buildingValue` | `config/BuildingValue_2013081301.dat` | 200 | 143 | `145c6e3ce4fbb512f1e0c1cf52210980` | — |
+| 81 | `worldpvpActive` | `config/WorldArenaActive_2026010501.dat` | 200 | 26,411 | `56ddac5f2ec8911c1c8eadb8e4ce7ed2` | — |
+| 82 | `worldpvpRankGift` | `config/WorldArenaRankGift_2013082001.dat` | 200 | 2,456 | `d1507501b0920494c093584c8391d041` | — |
+| 83 | `guildBase` | `config/GuildBase_2022110101.dat` | 200 | 761 | `7a7baeb39a8ca3468d373b06cc7bcfc7` | — |
+| 84 | `guildLevel` | `config/GuildLevel_2015102904.dat` | 200 | 360 | `9b9e856cfe84443f7353a257721d42af` | — |
+| 85 | `guildPermit` | `config/GuildPermit_2023062701.dat` | 200 | 399 | `08af3875d0bc519b22b3d81ec4080850` | — |
+| 86 | `guildContribute` | `config/GuildContribute_2016092801.dat` | 200 | 342 | `57cd2c4fd74008cc90756ed20ec4e19e` | — |
+| 87 | `guildBuild` | `config/GuildBuilding_2015102904.dat` | 200 | 1,774 | `c55f12644b5e382cdeed597e6db093e7` | — |
+| 88 | `guildReward` | `config/GuildWelfare_2015102102.dat` | 200 | 658 | `9b96d2675e0318bd33f8cea619ae507b` | — |
+| 89 | `login7` | `config/SevenDays_2026102801.dat` | 200 | 2,012 | `037f2646a38946ae3d44cca157663145` | نجح |
+| 90 | `guild` | `config/GuildActive_2026102001.dat` | 200 | 1,724 | `ed6c99e34a2f3e0dc1ffb51a9c0c15f8` | نجح |
+| 91 | `guildBattleBase` | `config/GuildBtlBase_2013121805.dat` | 200 | 1,130 | `23255b09287807b755624ff7710475e0` | — |
+| 92 | `guildBattleSetup` | `config/GuildBtlSetup_2015102904.dat` | 200 | 150 | `afd057b9a20b6092428248c06c821da7` | — |
+| 93 | `guildBattleReward` | `config/GuildBtlReward.dat` | 200 | 271 | `42e84d8a36bbe87434efba60a94e72f7` | — |
+| 94 | `guildBattleReward4Officer` | `config/GuildBtlReward4Officer.dat` | 200 | 75 | `e87f022383b8edad87239bb9df79d999` | — |
+| 95 | `officer` | `config/Officer_2018122001.dat` | 200 | 878 | `5faf6e92e487ecb1755097a6bff25c91` | — |
+| 96 | `buff` | `config/BuffLogic_2025042201.dat` | 200 | 2,140 | `a9c400c50dd7952de50edb5a96b7832b` | نجح |
+| 97 | `today` | `config/TodayAward_2026102801.dat` | 200 | 320 | `154626ea60ef2a41dd944bd4c41a78bf` | نجح |
+| 98 | `starWords` | `config/StarWord_2026102801.dat` | 200 | 1,104 | `3dfe9a407cc2bf7a7b8fac97d4f345d7` | نجح |
+| 99 | `ui_cfg` | `config/UIcfg_2014040801.dat` | 200 | 13,094 | `7dd28fb5e00a169c905d8c0d6ab0322f` | — |
+| 100 | `seven` | `config/SevenDaysTarget_2022082301.dat` | 200 | 6,784 | `a5d15e7b00d4a021e410db87380a0b52` | — |
+| 101 | `vipRight` | `config/VipRight_2025063001.dat` | 200 | 4,199 | `9e51244efd2973b8b2a185e30950f9fb` | — |
+| 102 | `vipCard` | `config/VipCard.dat` | 200 | 181 | `22a8c6668c2ed4a2b7fc0c0c404c7a1e` | — |
+| 103 | `farmer` | `config/Farmer_2013122301.dat` | 200 | 702 | `1f8c1f346fc37a62460375ddaf1a642d` | — |
+| 104 | `activeshop` | `config/ActiveShop_2026102801.dat` | 200 | 20,384 | `43131a522b209d6addbe2cb8a76da657` | نجح |
+| 105 | `CountryDailyGift` | `config/CountryDailyGift_2025092802.dat` | 200 | 699 | `69be22448c8197a5eefe6f209733e188` | — |
+| 106 | `autoCountryCityBattle` | `config/AutoCountryCityBattle_2026052001.dat` | 200 | 31,259 | `59e9253f2deb48836f54f1b9d90eee85` | — |
+| 107 | `itemCompound` | `config/ItemCompound_2025092801.dat` | 200 | 652 | `d0d296c0265a0fadcac65e30c7e158ea` | — |
+| 108 | `bookCollectionRand` | `config/BookCollectionRand_2014030407.dat` | 200 | 769 | `5831c9756aca65235243c4fd5dcc8c39` | — |
+| 109 | `bookCollectionData` | `config/BookCollectionData_2014030401.dat` | 200 | 198 | `be9701358bdeb607ff367840f989713d` | — |
+| 110 | `NPC_PveBattle` | `config/NPC_PveBattle_2018011901.dat` | 200 | 12,298 | `9032e09e14bffd7988c167e590c9d714` | — |
+| 111 | `PveBattleBuy` | `config/PveBattleBuy_2014041702.dat` | 200 | 136 | `50a35f6e8340b754854c70b9192cd1bb` | — |
+| 112 | `poker` | `config/CardReward_2014052701.dat` | 200 | 2,693 | `f4e26635984e259a301acb889d73b344` | — |
+| 113 | `goal` | `config/GoalCountry_2014062701.dat` | 200 | 545 | `c35abf265f9208a6c47c20c2492f520a` | — |
+| 114 | `heroVisitData` | `config/HeroVisit_2026102901.dat` | 200 | 832 | `b578059b85a08071d4304de546466fe2` | نجح |
+| 115 | `heroCountData` | `config/HeroCount_2014061501.dat` | 200 | 75 | `1ce234cc3e71c154f0f8168be377598e` | — |
+| 116 | `heroUpgradeData` | `config/HeroUpgrade_2014061501.dat` | 200 | 865 | `1c609da583d7c15566596a6e14b008a9` | — |
+| 117 | `heroLetterData` | `config/HeroLetter_2021091801.dat` | 200 | 1,295 | `e1dfae06fe7b75c5ca00140864c3f9a8` | — |
+| 118 | `heroTrainUpgradeData` | `config/HeroTrainUpgrade_2014061501.dat` | 200 | 276 | `7ef4cad04e2f9aae77b50ff9b31c8d17` | — |
+| 119 | `RegionCityActive` | `config/RegionCityActive_2026101401.dat` | 200 | 20,872 | `c0078297337f8feb40e84d08d3912a6d` | نجح |
+| 120 | `RegionCountryBase` | `config/RegionCountryBase_2014061701.dat` | 200 | 998 | `39d587b83eee9632bc3d78ce96742a8f` | — |
+| 121 | `RegionCountryName` | `config/RegionCountryName_2014061701.dat` | 200 | 329 | `e0daf479b66f37f59260d8650dbc2e4b` | — |
+| 122 | `RegionCountryNPC` | `config/RegionCountryNPC_2014122301.dat` | 200 | 1,351 | `d61c3e90af650f5f09c7f3e04b4a8f1e` | — |
+| 123 | `halfyear` | `config/MiddleYearReward_2025060301.dat` | 200 | 3,052 | `41783bf6ef4411681e10c5d199cac583` | نجح |
+| 124 | `AdmiralLetterData` | `config/AdmiralLetter_2018011901.dat` | 200 | 1,328 | `1fc5e74762f7630f779eb822e6720729` | — |
+| 125 | `GveCityData` | `config/GveCity_2020092101.dat` | 200 | 2,462 | `d3a96deacd6b2586de476b0b007f0d64` | — |
+| 126 | `GveBaseData` | `config/GveBase_2024122601.dat` | 200 | 83,476 | `8ec87ac4a1cf466a0d9216c0911e3133` | — |
+| 127 | `GveNPCData` | `config/GveNPC_2020092101.dat` | 200 | 13,044 | `ff19bd4f056cce4634eef9c76783b437` | — |
+| 128 | `GveRankData` | `config/GveRank_2015033101.dat` | 200 | 289 | `c6eeefe621605600a86f76272014c2b6` | — |
+| 129 | `GvePersonalBoxData` | `config/GvePersonalBox_2017102502.dat` | 200 | 537 | `0370330bc7c0bbf4779bb33028fcc64d` | — |
+| 130 | `heropvpActive` | `config/HeroArenaActive_2014121601.dat` | 200 | 394 | `180d88c7f5ec45ca62bd24aa44a1b263` | — |
+| 131 | `heropvpRankGift` | `config/HeroArenaRankGift_2014091601.dat` | 200 | 4,122 | `b1fe30e715feafcfeb41e146ef45c158` | — |
+| 132 | `regionArenaTwoActive` | `config/RegionArenaActive_2026092901.dat` | 200 | 19,000 | `8300c95a17b7215dc8fde97cc76af997` | نجح |
+| 133 | `regionArenaTwoRankGift` | `config/RegionArenaTwoRankGift_2025111102.dat` | 200 | 1,348 | `9d682613021ab7e6e9c04b82e630b440` | — |
+| 134 | `ResourceBase` | `config/ResourceBase_2014102201.dat` | 200 | 267 | `c04bbf6e883fb4c12fe5b45d95adcc58` | — |
+| 135 | `ResourceType` | `config/ResourceType_2016122801.dat` | 200 | 417 | `6a0c496ed3ca6cfdd6ed1846da5b661e` | — |
+| 136 | `Guildtask` | `config/Guildtask_2014123001.dat` | 200 | 2,568 | `d1e9afe0cfe2a294ba9a72133a72bb00` | — |
+| 137 | `GuildTaskBase` | `config/GuildTaskBase_2014121603.dat` | 200 | 220 | `b9b5e6712a1995f426c58ed3bdd0723f` | — |
+| 138 | `GvgActiveData` | `config/GvgActive_2023121901.dat` | 200 | 36,552 | `96b2752380e53d31d000739eed78e6a9` | — |
+| 139 | `GvgBaseData` | `config/GvgBase_2014120301.dat` | 200 | 805 | `d99d7dabf1de62fe226b20f38e60bd16` | — |
+| 140 | `GvgCityData` | `config/GvgCityData_2015092301.dat` | 200 | 5,286 | `0d48bfcc92385fd66f242eb968d67ee0` | — |
+| 141 | `GvgNPCData` | `config/GvgNPC_2014122301.dat` | 200 | 2,544 | `e20d13b7a4ee66d4097629e3e160226c` | — |
+| 142 | `tanbao` | `config/ActivityChrismas_2015042101.dat` | 200 | 778 | `728dbda377a10d854075bfabac55142f` | — |
+| 143 | `lotteryBox` | `config/ActivityAllMenBox_2021052501.dat` | 200 | 185 | `f637484ac8d7b3f77c332c95fc38f3ee` | — |
+| 144 | `lotteryItem` | `config/ActivityAllMenPackage_2020101901.dat` | 200 | 286 | `8f3dfc5895594a63c45ac3ed17cc13da` | — |
+| 145 | `uniteRegion` | `config/UniteRegion_2022112901.dat` | 200 | 454 | `373f840cc1cd887ff8ee45a37bd39241` | — |
+| 146 | `junhuo` | `config/ActivityEveryDay_2015122201.dat` | 200 | 600 | `198faa709041ffc04d2ad56a2de0fca4` | — |
+| 147 | `WCBaseData` | `config/WCBase_2020112301.dat` | 200 | 159 | `6f4ff2b34ff4610b854505125ffc43ba` | — |
+| 148 | `WCBuildingData` | `config/WCBuilding_2015040901.dat` | 200 | 69 | `3df390f921cc83d23d26deda1349a47c` | — |
+| 149 | `WCPromoteData` | `config/WCPromote_2015040901.dat` | 200 | 380 | `b0355298f2402024d01cf28682fd8c4e` | — |
+| 150 | `warGameBaseData` | `config/WarGameBase_2017052401.dat` | 200 | 433 | `0573aa82c3acb50672c6df18629ac8e9` | — |
+| 151 | `warGameExchangeData` | `config/WarGameExchange_2017052401.dat` | 200 | 163 | `a9fcdd5fe0d0f6831af9f642692d5281` | — |
+| 152 | `warGameSiteData` | `config/WarGameSiteData_2015052101.dat` | 200 | 13,416 | `4e582dbbf964a0a6a8b7172930b05f22` | — |
+| 153 | `dailyAwardData` | `config/DailyAward_2026060101.dat` | 200 | 9,031 | `b8a926e2d07ed9669e66f10b6c885e80` | — |
+| 154 | `dailyWeekendData` | `config/DailyWeekend_2015072802.dat` | 200 | 661 | `90b7c921cd9551b604b59f324f5df735` | — |
+| 155 | `leagueBattleActiveData` | `config/LeagueBattleActive_2024122601.dat` | 200 | 46,510 | `3e51c05ea545cdf0ce6dd909cdf62f63` | — |
+| 156 | `LeagueBattleBaseData` | `config/LeagueBattleBase_2015072001.dat` | 200 | 105 | `b643e3eb37bd2b6779d1fe6daf4e75f0` | — |
+| 157 | `LeagueBattleRewardData` | `config/LeagueBattleReward_2015070901.dat` | 200 | 259 | `8d868fb7daf1e240e0e8ec4d62879c78` | — |
+| 158 | `christmasTask` | `config/ChristmasTask_2020081001.dat` | 200 | 202 | `8c078dcf1de5b119db1624d1e0301f4e` | — |
+| 159 | `bossType` | `config/BossType_2025102901.dat` | 200 | 4,468 | `2b051b6e792a9bec1b3501242d103141` | — |
+| 160 | `bossBase` | `config/BossBtlBase_2026052001.dat` | 200 | 86,838 | `ec9b78fd0055b427c5ab0aa377c1ec8a` | — |
+| 161 | `bossRecord` | `config/BossBtlRecord_2016010601.dat` | 200 | 487 | `2a2a50ee60fa9f117b74dd53577383f8` | — |
+| 162 | `weaponJammerExp` | `config/WeaponJammerExp_2025052901.dat` | 200 | 815 | `cfe56b841363052cd22be76fa34a7d06` | — |
+| 163 | `happyCardsReward` | `config/HappyCardsReward_2020060101.dat` | 200 | 411 | `2a88ac4c50e8bc8727a58324c213c504` | — |
+| 164 | `happyCardsRewardDetail` | `config/HappyCardsRewardDetail_2020060101.dat` | 200 | 1,274 | `009ea66e8db816b59073432f9524b7f8` | — |
+| 165 | `dailyWeaponSearchReward` | `config/DailyWeaponSearchReward_2016051001.dat` | 200 | 147 | `7eb2772d3a52a95f6ddc264e0617832c` | — |
+| 166 | `QQprivilegePacks` | `config/QQPrivilegePacks_2016053001.dat` | 200 | 915 | `cf4c169b8279fb98c40726af5d1e81d4` | — |
+| 167 | `medalList` | `config/MedalHonorData_2025011401.dat` | 200 | 45,922 | `32656558d6da722f8a22675670008e9e` | — |
+| 168 | `medalExp` | `config/MedalHonorExp_2025011401.dat` | 200 | 5,435 | `60abda781c492177a369f8c6e2a7d0c5` | — |
+| 169 | `medalSkill` | `config/MedalHonorAchieve_2025011501.dat` | 200 | 3,600 | `fe2c7253043c9eede8e45ee75d7f690f` | نجح |
+| 170 | `medalSkillEnhanced` | `config/MedalHonorAchieveEnhanced_2025011301.dat` | 200 | 2,411 | `61fc4c22c1b3aeacf7471744f49e5ae3` | — |
+| 171 | `OneYuanPurchaseReward` | `config/OneYuanPurchaseReward_2016070501.dat` | 200 | 435 | `9a0e7d4ca68b6d4cf77eb787da4012a6` | — |
+| 172 | `zhaoCaiJinBao` | `config/ZhaoCaiJinBao_2025112701.dat` | 200 | 1,514 | `eb3443fd6775746c349dc1481c135fdb` | — |
+| 173 | `teleportTime` | `config/TeleportTime_2024122601.dat` | 200 | 21,728 | `f5a18aede1883c46e0f00e0aa466e662` | — |
+| 174 | `teleportBase` | `config/TeleportBase_2016070501.dat` | 200 | 124 | `0579c67b0b2a6f7a9b6e0f9e52b25f6c` | — |
+| 175 | `OneYuanCreditCfg` | `config/OneYuanCreditCfg_2016081701.dat` | 200 | 605 | `bbafabc417b5ad037e2c13a099546c7e` | — |
+| 176 | `AdmiralPurchase` | `config/AdmiralPurchase_2016080901.dat` | 200 | 89 | `3c9d4cc308aa00511990ee7f7f5b0cd6` | — |
+| 177 | `DoubleWar` | `config/DoubleWar_2022101801.dat` | 200 | 157 | `dbe4fca7d5dc218cd40f58687936de68` | — |
+| 178 | `NationalDay` | `config/NationalDay_2016092701.dat` | 200 | 473 | `5b4c2aa3edd05690d468fbab84edaa4c` | — |
+| 179 | `attbaseRecord` | `config/AttbaseRecord_2016111601.dat` | 200 | 670 | `7f27d0675adf2fb5107624357871d3b2` | — |
+| 180 | `attBaseTime` | `config/AttBaseTime_2026051101.dat` | 200 | 51,065 | `0a74017efebe625c34e84831fdda0d2f` | — |
+| 181 | `attBaseNpcInfo` | `config/AttBaseNpcInfo_2020042703.dat` | 200 | 286 | `e401febb4a107b88f060902b946db946` | — |
+| 182 | `attBaseNpc` | `config/AttBaseNpc_2020042701.dat` | 200 | 1,438 | `2203d90f82c5dba912523a27f9562b44` | — |
+| 183 | `vipColonyData` | `config/VipColony_2016120701.dat` | 200 | 150 | `bc9c3431e035b59f8b797006917de337` | — |
+| 184 | `weaponComponentCraft` | `config/WeaponComponentCraft_2026073001.dat` | 200 | 562 | `00fde2492fd1e3ccb118585ea36f8914` | — |
+| 185 | `luckybagCashing` | `config/luckybagCashing_2021042901.dat` | 200 | 654 | `0a8d5c6f93e47cb7b6764880c51e8119` | — |
+| 186 | `activityWeightReward` | `config/ActivityWeightReward_2026102001.dat` | 200 | 1,696 | `3a7bc6eb4101c3a57e6ecd723b221ec6` | نجح |
+| 187 | `blackBuy` | `config/BlackBuy_2024031901.dat` | 200 | 560 | `0ff44f3538f6078d62d16e3dbfe227ac` | — |
+| 188 | `blackSale` | `config/BlackSale_2024031201.dat` | 200 | 300 | `7aa30a0499b13fbd0047691ee9ae3157` | — |
+| 189 | `fierceFightingTask` | `config/FierceFightingTask.dat` | 200 | 231 | `840293805569add50d935c2dca1b9924` | — |
+| 190 | `fierceFightingReward` | `config/FierceFightingReward_2018090401.dat` | 200 | 350 | `b20888de14268b31472ee60511ccb6ef` | — |
+| 191 | `fiveYearActiveReward` | `config/FiveYearReward_2017042401.dat` | 200 | 164 | `60e2d2615645d31b8786c41159fc06be` | — |
+| 192 | `wCTankRemould` | `config/WCTankRemould_2026101501.dat` | 200 | 492 | `83593288ced894def907e5333bc15a51` | — |
+| 193 | `wCRemouldSkillInfo` | `config/WCRemouldSkillInfo_2018071101.dat` | 200 | 25,069 | `5efbaf07d2686506df8fd0b9b50449cb` | — |
+| 194 | `countryHonorBuildingBase` | `config/CountryHonorBuildingBase_2017081504.dat` | 200 | 351 | `bdf296f10e0def73dc9fad202510bf3e` | — |
+| 195 | `gameReward` | `config/GameReward_2026103001.dat` | 200 | 329,112 | `06b00cfdbaaac8e1e54d0b2d4081c19d` | نجح |
+| 196 | `consumeAPBaseReward` | `config/ThrewCostRankReward_2017092602.dat` | 200 | 471 | `80517a490715660374a821ff9ab2db53` | — |
+| 197 | `ExploreChouJiangReward` | `config/ExploreChouJiangReward_2023090501.dat` | 200 | 1,003 | `6841f2952f572da3a3d7c4f0a107b929` | — |
+| 198 | `ExploreChouJiangPointReward` | `config/ExploreChouJiangPointReward_2017091401.dat` | 200 | 137 | `7fb31d8da925eeb61a426eda74d1f132` | — |
+| 199 | `GuidActive` | `config/GuildAtvRwd_2022011702.dat` | 200 | 4,605 | `0e1971f391fea52fe3f82ec6dcd63b55` | — |
+| 200 | `GuidMission` | `config/GuildAtvQst_2017091401.dat` | 200 | 160 | `8f7bbb1d829edcda1c8776f6f0ba67e6` | — |
+| 201 | `guildBossBase` | `config/GuildBossBtlBase_2026052001.dat` | 200 | 137,234 | `23d079271ca0842c30275d4ce733cc44` | — |
+| 202 | `guildBossRewardRand` | `config/GuildBossRewardRand_2017101901.dat` | 200 | 214 | `08a6fe0a2b175b9f950c8943549f4edc` | — |
+| 203 | `admiralCombineLevel` | `config/AdmiralCombineLevel_2020042001.dat` | 200 | 3,618 | `7fd7ca059f81ff987fc558d6fa83d39b` | — |
+| 204 | `admiralCombine2Level` | `config/AdmiralCombine2Level_2025063005.dat` | 200 | 10,761 | `055d8a10f12644a096908f919eda079d` | — |
+| 205 | `admiralCombineProp` | `config/AdmiralCombineProp_2017112102.dat` | 200 | 1,175 | `df77b5d1cb1e969a845ac44e45f9f874` | — |
+| 206 | `admiralCombine2Prop` | `config/AdmiralCombine2Prop.dat` | 200 | 1,669 | `88a288941f8bd83fbe71ba2e593359a4` | — |
+| 207 | `admiralComData` | `config/AdmiralCom_2025063001.dat` | 200 | 1,859 | `10c272f6dd2a623d1e143331d8e09859` | — |
+| 208 | `ArtilleryUnitResData` | `config/ArtilleryUnitResData_2025092801.dat` | 200 | 14,382 | `f1074228bd13c3dc0fe970b2771ea1a3` | — |
+| 209 | `MortarGunnerData` | `config/MortarGunnerData_2024061101.dat` | 200 | 50,618 | `574d60b95b86ca7720e82bfb71387a5e` | — |
+| 210 | `MortarGunnerExp` | `config/MortarGunnerExp_2024052101.dat` | 200 | 4,084 | `ffd396ba9f449713b1f545a90194d374` | — |
+| 211 | `TrenchMortarData` | `config/TrenchMortarData_2025102801.dat` | 200 | 374,658 | `5e560845d5c604934b7d0beb5f6e0d70` | — |
+| 212 | `TrenchMortarEXP` | `config/TrenchMortarEXP_2023053001.dat` | 200 | 5,535 | `e4fc014658a5a638026de2c165e46ba9` | — |
+| 213 | `TrenchMortarVisit` | `config/TrenchMortarVisit.dat` | 200 | 216 | `b7a42576f76380e50ea270a004582b30` | — |
+| 214 | `activityPreciseStrikeCircleReward` | `config/ActivityPreciseStrikeCircleReward_2018020602.dat` | 200 | 114 | `208cac15516622e9bef5a4c0d366a21c` | — |
+| 215 | `activityPreciseStrikeReward` | `config/ActivityPreciseStrikeReward_2020121401.dat` | 200 | 194 | `ccd0f54d707ea23d104cbb84c6b7e0d4` | — |
+| 216 | `activityZhuanZhuanZhuan` | `config/ActivityZhuanZhuanZhuan_2024120301.dat` | 200 | 1,496 | `b1de627ddfd70216834c7b039ace8395` | نجح |
+| 217 | `trenchMortarLimitedActPoint` | `config/TrenchMortarLimitedActPoint_2023072001.dat` | 200 | 122 | `07eb8c6dd1c759a5a050eeb3a9d63fc4` | — |
+| 218 | `trenchMortarLimitedActRank` | `config/TrenchMortarLimitedActRank_2026102901.dat` | 200 | 2,652 | `921ec43d7bdea22999e17988eeafe697` | نجح |
+| 219 | `TrenchMortarRebirth` | `config/TrenchMortarRebirth_2025102801.dat` | 200 | 891 | `ea6940bc24429a2a9faaaf96f24a5731` | — |
+| 220 | `goalSet` | `config/GoalSet_2018062603.dat` | 200 | 4,663 | `4db0b18c1ebafabd9a71bafaea4894a6` | — |
+| 221 | `goalReward` | `config/GoalReward.dat` | 200 | 181 | `f4c64a59b5066cbe4390e72691fdfae4` | — |
+| 222 | `activityShenJiangZhaoMu` | `config/ActivityShenJiangZhaoMu_2018061202.dat` | 200 | 126 | `c3e14ef9843769a93b065e9a5599f476` | — |
+| 223 | `guildonekey` | `config/GveRushThrough_2020092101.dat` | 200 | 295 | `cd124b760060fd6affd15ec50d06ef34` | — |
+| 224 | `AdviserComData` | `config/AdviserComData_2025041501.dat` | 200 | 28,200 | `05f0da533d19a66915bb73bfde89500a` | — |
+| 225 | `AdviserComExp` | `config/AdviserComExp_2025041501.dat` | 200 | 1,940 | `033bf608e20c49a3b1100ffd909c3cfe` | — |
+| 226 | `AdviserData` | `config/AdviserData_2026062901.dat` | 200 | 62,431 | `d675a185bd16ef585987cf5b5d29dab7` | — |
+| 227 | `AdviserExp` | `config/AdviserExp_2021120701.dat` | 200 | 4,083 | `ccede3af513dd2d7b1b9967ab7708509` | — |
+| 228 | `AdviserSoulCost` | `config/AdviserSoulCost.dat` | 200 | 13,855 | `b01040c7e6169cdbaa8831166af388d8` | — |
+| 229 | `AdviserTalent` | `config/AdviserTalent_2024032601.dat` | 200 | 2,038 | `e702228becea6a0267cb4ad5105367e2` | — |
+| 230 | `AdviserVisit` | `config/AdviserVisit.dat` | 200 | 204 | `fc862939ab9a2409c57a6598a95751e6` | — |
+| 231 | `AdviserDailyInfo` | `config/AdviserDailyInfo_2018111401.dat` | 200 | 876 | `20d2a1da053fe47c31229ea700c77015` | — |
+| 232 | `AdviserShopInfo` | `config/AdviserShopInfo_2021051701.dat` | 200 | 304 | `a634b4abe3495a097c5677ce5978a6f0` | — |
+| 233 | `AdviserCom` | `config/AdviserCom.dat` | 200 | 1,467 | `078845b100ec25f8364c2e9b8a874f98` | — |
+| 234 | `AdviserCombineLevel` | `config/AdviserCombineLevel.dat` | 200 | 23,545 | `ad123c68cb45fc6a1ddd8fff7346775a` | — |
+| 235 | `AdviserCombineProp` | `config/AdviserCombineProp.dat` | 200 | 3,378 | `b49e5645236fbd953c02afb5ea42dc4e` | — |
+| 236 | `activityTurtleShellGame` | `config/ActivityTurtleShellGame_2018122601.dat` | 200 | 402 | `fe4a9feac810f3c0c5ada7554862229d` | — |
+| 237 | `weekQuestData` | `config/WeekQuestData_2020112701.dat` | 200 | 733 | `a7d619823638e1320c4dd87bf7aa8b54` | — |
+| 238 | `activityGoldPigAwd` | `config/ActivityGoldPigAwd_2026020701.dat` | 200 | 415 | `8c3268158bfb111bcf2f1a9383ce362e` | — |
+| 239 | `activityGoldPigData` | `config/ActivityGoldPigData_2026020701.dat` | 200 | 276 | `e30be9888b58b2065184fbc016bf9919` | — |
+| 240 | `giftSelect` | `config/ItemSelect_2026103001.dat` | 200 | 14,232 | `674a1f2570491993366d8a86153d6ece` | نجح |
+| 241 | `activeAdviserReinforce` | `config/ActiveAdviserReinforce_2022112901.dat` | 200 | 229 | `34209d491768a483f0cc4de3f727f884` | — |
+| 242 | `armsData` | `config/ArmsData_2026101901.dat` | 200 | 11,016 | `f2263f3b1137e8d01fcc25aca3d85bd2` | نجح |
+| 243 | `armsUpgrade` | `config/ArmsUpgrade_2026101901.dat` | 200 | 3,816 | `d33599cf27afda3bb7c41b98ffe46ef7` | نجح |
+| 244 | `armsTrainUpgrade` | `config/ArmsTrainUpgrade_2026101901.dat` | 200 | 1,576 | `9a5fcec0f167a4596621e6c47e382b93` | نجح |
+| 245 | `armsLetter` | `config/ArmsLetter_2019101602.dat` | 200 | 5,772 | `c70c65eab5d7e79d9919fb02f0b3c90a` | — |
+| 246 | `armsSkills` | `config/ArmsSkills_2024120901.dat` | 200 | 6,104 | `e398ca781018ca997780ea25e2e32193` | نجح |
+| 247 | `armsExplore` | `config/ArmsExplore_2019101601.dat` | 200 | 199 | `a6c1c24751bc914aa6e9c44dbb34e53e` | — |
+| 248 | `armsDropConfig` | `config/ArmsDropConfig_2026101901.dat` | 200 | 3,648 | `89407d1c2cb6fc1b8abd08823973a898` | نجح |
+| 249 | `armsBuilding` | `config/ArmsBuilding_2026101901.dat` | 200 | 296 | `674ed1482951d124d1dd0617e4c42377` | نجح |
+| 250 | `armsAdvanced` | `config/ArmsAdvanced_2025080402.dat` | 200 | 254 | `f1a81f321bd49f49b580015b53e9e92f` | — |
+| 251 | `callbackActLogReward` | `config/CallBackActLogReward_2023040701.dat` | 200 | 1,437 | `2bdda99e38ad979bf68867d19629caa9` | — |
+| 252 | `battlePassReward` | `config/BattlePassReward_2024060701.dat` | 200 | 1,110 | `795713c4b1cf7c9db7af884f03606478` | — |
+| 253 | `battlePassTask` | `config/BattlePassTask_2020051101.dat` | 200 | 1,136 | `ab568bdd78810203ed8d9be155aa273f` | — |
+| 254 | `weaponBookExpAdvance` | `config/WBUpgradeEXPAdvance_2025052901.dat` | 200 | 147 | `d82111b7d8f13ebce563799f6d5dbbc3` | — |
+| 255 | `weaponBookCraft` | `config/WeaponBookCraft_2025052901.dat` | 200 | 949 | `767aee79fb41fc67d6e1febc958f47d3` | — |
+| 256 | `middleYearBookReward` | `config/MiddleYearBookReward_2025060301.dat` | 200 | 1,624 | `562d24e72d04fadef2e43d079aaaa8fc` | نجح |
+| 257 | `activeRiddle` | `config/ActiveRiddle_2026030901.dat` | 200 | 2,515 | `663d9660ad75c32aad901cba20b65162` | — |
+| 258 | `activeQingTuan` | `config/ActiveQingTuan_2026090801.dat` | 200 | 2,056 | `f46efb562c6f0425a750dd0303f5d1d5` | — |
+| 259 | `callbackActTast` | `config/CallBackActTast_2023040701.dat` | 200 | 923 | `81bdf749e32b480610b683ff7ccb4a33` | — |
+| 260 | `Adviserskilldata` | `config/Adviserskilldata_2023090701.dat` | 200 | 685 | `a62cdc8ad1d8d95d0635ceab9d7a7112` | — |
+| 261 | `AdviserskillLevel` | `config/AdviserskillLevel_2023090701.dat` | 200 | 4,019 | `2bcae14057d5fad38a7d57a94131262e` | — |
+| 262 | `AdviserskillProp` | `config/AdviserskillProp.dat` | 200 | 128 | `410d145f04085792783bab602604ee00` | — |
+| 263 | `AdviserskillCollectionRand` | `config/AdviserskillCollectionRand.dat` | 200 | 759 | `9788839cbc7865fc25ee534afa822187` | — |
+| 264 | `AdviserskillCollection` | `config/AdviserskillCollection.dat` | 200 | 196 | `50ca633af33c32401c6355bb5a333dc9` | — |
+| 265 | `AdviserComAdd` | `config/AdviserComAdd_2025090201.dat` | 200 | 334 | `b14202c00fd9469476b85fee0983c1e3` | — |
+| 266 | `activeSixYearBuildGuild` | `config/ActiveSixYearBuildGuild_2021052601.dat` | 200 | 951 | `fce7df5c036138973044a02a8accc0da` | — |
+| 267 | `activechildren` | `config/Activechildren_2026052701.dat` | 200 | 341 | `3b850b449a545fac293fa3da6eb654e1` | — |
+| 268 | `vishshop` | `config/Vishshop_2022120601.dat` | 200 | 1,599 | `fe2829eafb6efdb3bd73809466996d86` | — |
+| 269 | `activebingo` | `config/Activebingo_2022122601.dat` | 200 | 1,424 | `dac66ba7f190db6b4f9bcca138ed1480` | — |
+| 270 | `activeAugustone` | `config/ActiveAugustone_2025102802.dat` | 200 | 2,302 | `1c38e1adea9ef3c21d137c3385ca263c` | — |
+| 271 | `activeAugustone2` | `config/ActiveAugustone2.dat` | 200 | 2,302 | `c228df142d3aeb425965daf5b5a3fbfd` | — |
+| 272 | `activeQixi` | `config/ActiveQixi_2026081802.dat` | 200 | 1,074 | `73e181fbbc844d12dd6831ab6b06150b` | — |
+| 273 | `activeyutu` | `config/Activeyutu_2022082901.dat` | 200 | 2,138 | `7a1ffcb150c6167293c9530e99cacbf2` | — |
+| 274 | `activeNational` | `config/ActiveNational_2022092601.dat` | 200 | 1,893 | `bca8ca2cf9cbdb5c8a5c7f4c5d27fdf2` | — |
+| 275 | `activeJinlixianshishangdian` | `config/ActiveJinlixianshishangdian_2025120401.dat` | 200 | 764 | `e012a945ca85d71ee3803ae5d69a2d7b` | — |
+| 276 | `callBackActWeight` | `config/CallBackActWeight.dat` | 200 | 2,526 | `65e98de49652b2a9bd63216a990c4678` | — |
+| 277 | `activeturkeyparty` | `config/Activeturkeyparty_2022111501.dat` | 200 | 3,190 | `a55aea5de4ae3b52d0b7835cb305c87f` | — |
+| 278 | `activeChristmasWishTree` | `config/ActiveChristmasWishTree_2026101901.dat` | 200 | 2,796 | `ebc4f5646e0595ca77a1c37861c676b0` | نجح |
+| 279 | `cattleYearRecharge` | `config/CattleYearRecharge_2022122001.dat` | 200 | 438 | `9d2966011247b88d6928fca95601406f` | — |
+| 280 | `activeSpringblessing` | `config/ActiveSpringblessing_2023011201.dat` | 200 | 1,989 | `66ee97c7e3f677328e1d93a9f63a36c4` | — |
+| 281 | `activeTreePlanting` | `config/ActiveTreePlanting_2025022801.dat` | 200 | 2,194 | `ed700613c0c5040965e7545c2e7186f1` | — |
+| 282 | `activeLuckystar` | `config/ActiveLuckystar_2023042501.dat` | 200 | 848 | `83c6c579db9fc0feb3fd03bacc49057e` | — |
+| 283 | `activeAnniversaryParty` | `config/ActiveAnniversaryParty_2023042501.dat` | 200 | 2,946 | `a822e7a71bdb9b3f4ace2be75aef4951` | — |
+| 284 | `activeFontanadiTrevi` | `config/ActiveFontanadiTrevi_2023022101.dat` | 200 | 1,051 | `f648a10beca60d0ade4d22d9dd5729a2` | — |
+| 285 | `timelimitJammer` | `config/TimelimitJammer_2025060902.dat` | 200 | 1,432 | `d239d5cb4a04081cd1fc0040e8391526` | — |
+| 286 | `weaponJammerCraft` | `config/WeaponJammerCraft_2025092801.dat` | 200 | 1,651 | `d78022ade0aed3b248dca766baef927e` | — |
+| 287 | `weaponJammerExpAdvance` | `config/WJUpgradeEXPAdvance_2025052901.dat` | 200 | 310 | `787e204275222453bc84ea73cd5d2691` | — |
+| 288 | `login7Shop` | `config/SevenDaysShop_2025060301.dat` | 200 | 400 | `6080fb60bd577fadf78ce519b8a0c34b` | — |
+| 289 | `addSkillInfo` | `config/AddSkillInfo_2026092201.dat` | 200 | 297 | `2a3fb35809ba3015ce4f29a21ddcef88` | — |
+| 290 | `heroEquip` | `config/HeroEquipment.dat` | 200 | 5,404 | `16ac8312eace4371806e101e19aa8db0` | — |
+| 291 | `heroEquipPrint` | `config/HeroEquipmentLetter.dat` | 200 | 1,471 | `3fe19a83975b36e05608e7bd1d2e4e59` | — |
+| 292 | `heroEquipSuitBuff` | `config/WearTogether.dat` | 200 | 285 | `3f908b264a0cc5e0d266e8e1bc4c4ec4` | — |
+| 293 | `heroRock` | `config/HeroRock.dat` | 200 | 6,503 | `f22810911495c906cf00d3edf3be5455` | — |
+| 294 | `heroCore` | `config/HeroCore.dat` | 200 | 10,541 | `4e67f8842975baeea4bb5b16fe9a673b` | — |
+| 295 | `heroCoreLevel` | `config/HeroCoreLevel.dat` | 200 | 2,370 | `acb3f4ca5dd6cca9761afd2074b3c3a9` | — |
+| 296 | `heroCoreGrade` | `config/HeroCoreGrade.dat` | 200 | 1,206 | `dd1940148dc282510bb6eb3aeff424fc` | — |
+| 297 | `countryWarMonCard` | `config/NationalWar_2024121902.dat` | 200 | 502 | `357bd4f4105abac3a49805bb014e3ca8` | — |
+| 298 | `baseGuildScience` | `config/BaseGuildScience.dat` | 200 | 10,073 | `0bf3a157fbf4ef4b2a0ec2487a868e54` | — |
+| 299 | `baseGuildTask` | `config/BaseGuildTask_2023071801.dat` | 200 | 4,158 | `a7e217899b8972491d99998e1e5a50aa` | — |
+| 300 | `guildConstructBase` | `config/GuildConstructBase_2023062701.dat` | 200 | 269 | `7ecba0e3d0ee97442548a1956d15753e` | — |
+| 301 | `ActiveQQgamegift` | `config/ActiveQQgamegift_2026020302.dat` | 200 | 703 | `a9c6e2b89683c1967e7661a9568a8e06` | — |
+| 302 | `activeQQgamejizi` | `config/ActiveQQgamejizi.dat` | 200 | 1,794 | `79bd966594a0f8ba5af17e70775c08e5` | — |
+| 303 | `activeTehuishop` | `config/ActiveTehuishop_2026101501.dat` | 200 | 19,436 | `db53d2d796997d7dc6e10f25a7dbba58` | — |
+| 304 | `activezhuyue` | `config/Activezhuyue_2024090201.dat` | 200 | 550 | `79d5bf45d43a0043a9f7f9b78c4d2cdc` | — |
+| 305 | `chaozhiZixuan` | `config/ChaozhiZixuan_2026092201.dat` | 200 | 3,996 | `1fec502cb0b08b8baf9093e58e5e495c` | نجح |
+| 306 | `chaozhiZixuan1` | `config/ChaozhiZixuan1_2024051301.dat` | 200 | 275 | `d973e93f4d083d639013163e48380fef` | — |
+| 307 | `mortarGunnerRank` | `config/MortarGunnerRank_2025111101.dat` | 200 | 1,089 | `77bf9580558263b651ecb21814a0b3b2` | — |
+| 308 | `activeHalloweenCandyParty` | `config/ActiveHalloweenCandyParty_2026061701.dat` | 200 | 3,696 | `accbea6ce2be4d04a808a18c96b1b93c` | نجح |
+| 309 | `activeShenlongSeizeTreasures` | `config/ActiveShenlongSeizeTreasures_2026092901.dat` | 200 | 1,704 | `f842910e694857d40a36db82b7cf0ead` | — |
+| 310 | `activeMedalBingo` | `config/ActiveMedalBingo_2025021002.dat` | 200 | 1,270 | `55d70160c6d35aa03fe06208ac2092f2` | — |
+| 311 | `medalUpgrade` | `config/MedalUpgrade_2025061001.dat` | 200 | 1,022 | `eb7b38619f0354ea1d276b0931927125` | — |
+| 312 | `activeSpringblessing1` | `config/ActiveSpringblessing1_2024013001.dat` | 200 | 950 | `fd33cd0b50387d33b5981cc1308b055a` | — |
+| 313 | `activeWishTree` | `config/ActiveWishTree_2026101901.dat` | 200 | 1,033 | `f7d55cd43e4bf56c2cbb9e4ee1be1294` | — |
+| 314 | `active12Yjizi` | `config/Active12Yjizi_2026091701.dat` | 200 | 1,044 | `9eee57b5aa87e28cc4fdaa26877d67e2` | — |
+| 315 | `shuXingJiaCheng` | `config/ShuXingJiaCheng_2026102601.dat` | 200 | 37,024 | `598cd9963401791ef53256f21b755695` | نجح |
+| 316 | `tuJian` | `config/TuJian_2026092201.dat` | 200 | 1,258 | `44c290bbcfa088c40f31524e93e273b7` | — |
+| 317 | `zhuangShiWu` | `config/ZhuangShiWu_2026102001.dat` | 200 | 5,208 | `be9f9a2d5589cf9b9cea17b5ca18b8ef` | نجح |
+| 318 | `guildMall` | `config/GuildMall.dat` | 200 | 588 | `fb8e711714a930e1f0703cc4b43cfc91` | نجح |
+| 319 | `trenchMortarSkill` | `config/TrenchMortarSkill.dat` | 200 | 349 | `5229b89e0429727c11080c173d8ca9fe` | — |
+| 320 | `activeStudyPlan` | `config/ActiveStudyPlan_2024120301.dat` | 200 | 640 | `815fb7cbc2f8724dff667cf19190e320` | نجح |
+| 321 | `heroLikeItem` | `config/HeroLikeItem.dat` | 200 | 423 | `805fd27ba2931b092b19a72a89010105` | — |
+| 322 | `heroLikeLv` | `config/HeroLikeLv.dat` | 200 | 3,476 | `883ed16f3f7ee6031d43fb6bdf5cb604` | — |
+| 323 | `heroLikeRank` | `config/HeroLikeRank.dat` | 200 | 1,111 | `5eb3d426962a8c8d08ce14666c17e9e9` | — |
+| 324 | `activeTankParade` | `config/ActiveTankParade_2025031201.dat` | 200 | 1,920 | `e91ad048d68d95bdf62beacd055861f1` | نجح |
+| 325 | `namePlayerData` | `config/namePlayerData.dat` | 200 | 11,558 | `6422af373966d9a2976fcd1ba8f6f9f2` | — |
+| 326 | `activeTreasureHunt` | `config/ActiveTreasureHunt_2026101301.dat` | 200 | 2,361 | `ef360809d40372e51685024d1d5a0688` | — |
+| 327 | `activeStaffAccessories` | `config/ActiveStaffAccessories_2026092901.dat` | 200 | 1,560 | `a7ef5262fdf865957e3c7d603b636451` | — |
+| 328 | `activeNationalWarAssistant` | `config/ActiveNationalWarAssistant.dat` | 200 | 899 | `6100bb0c765e77080d8b891bd5a4c26f` | — |
+| 329 | `activeVIPCreditDailyBuy` | `config/ActiveVIPCreditDailyBuy.dat` | 200 | 349 | `494529d957f838e2481da0e19cba21ae` | — |
+| 330 | `activeHappyGachaMachine` | `config/ActiveHappyGachaMachine_2025091601.dat` | 200 | 2,543 | `3d583ed01730bbb2573bf7d2a8d844dc` | — |
+| 331 | `saData` | `config/SaData_2026103001.dat` | 200 | 22,096 | `55fa239fba01c1ae0c534485097fa8ac` | — |
+| 332 | `saCombine` | `config/SaCombine_2026103001.dat` | 200 | 8,922 | `f5236b72d3e72864ba693436c5bbb22c` | — |
+| 333 | `saCom` | `config/SaCom_2026063001.dat` | 200 | 1,116 | `57a9b61368b2749d954c335b38c9ea15` | — |
+| 334 | `dailyGiftPack` | `config/DailyGiftPack.dat` | 200 | 216 | `397048602cb85f68d14a206f8d65cb59` | — |
+| 335 | `pveBossIdle` | `config/PVEBossIdle.dat` | 200 | 1,603 | `ba764fbbafd0c4b316922611bba63e16` | — |
+| 336 | `activeJinlixunzhang` | `config/ActiveJinlixunzhang.dat` | 200 | 766 | `576be069a5119cee1fac74dcaa4173e8` | — |
+| 337 | `activeturkeyparty1` | `config/Activeturkeyparty1_2025112001.dat` | 200 | 1,245 | `0c39bb2bd14f3d797a86c8b2ba265ad9` | — |
+| 338 | `activeHeroTwistEgg` | `config/ActiveHeroTwistEgg.dat` | 200 | 2,510 | `e7e19e8fedfc3891e7f3231f414de9d3` | — |
+| 339 | `activeChristmasCelebration` | `config/ActiveChristmasCelebration_2026092901.dat` | 200 | 2,626 | `9d31cf0b29c812fbcebc72120eb0d4d7` | — |
+| 340 | `activeJinlixianshishangdian1` | `config/ActiveJinlixianshishangdian1.dat` | 200 | 764 | `ee53b3c522c22e3b8fe6469df89f3351` | — |
+| 341 | `activeDuanWuChi` | `config/ActiveDuanWuChi.dat` | 200 | 571 | `3cab67568319f217e7f6ae873f64e54f` | — |
+| 342 | `assistanceGiftPack` | `config/AssistanceGiftPack.dat` | 200 | 1,331 | `91ab034e991be90b8b134362ca22d2fd` | — |
+| 343 | `activeNewJourneyGoals` | `config/NewJourneyGoals.dat` | 200 | 3,373 | `e1d9756e4e221fea47be4df11565b6cf` | — |
+| 344 | `sevenDaysCheckIn` | `config/SevenDaysCheckIn.dat` | 200 | 214 | `9a7670b4224f0a51bab05a827bdaea92` | — |
+| 345 | `activeEncoreMarketplace` | `config/ActiveEncoreMarketplace_2026102701.dat` | 200 | 10,113 | `30dd88544349398eabf48f567584538f` | — |
+| 346 | `skinCombineBuff` | `config/SkinCombineBuff_2026102601.dat` | 200 | 3,171 | `77ff10502fcc66f3a66239d5b5c28244` | — |
+| 347 | `activeCargoEscort` | `config/ActiveCargoEscort.dat` | 200 | 1,339 | `d3597ae556401a943d7315e270fa0ae8` | — |
+| 348 | `materialProbabilityDisclosure` | `config/MaterialProbabilityDisclosure_2026062901.dat` | 200 | 786 | `52e1bdbee5973917c3e23a3144094940` | — |
+| 349 | `active_AutoPointsReward` | `config/Active_AutoPointsReward.dat` | 200 | 332 | `5a60ddcc653327d464e8c39770275cd4` | — |
+| 350 | `guildDuel_StepData` | `config/GuildDuel_Step_2026063001.dat` | 200 | 393 | `ead3998a84959b15e45e3f68137af853` | — |
+| 351 | `active_AutoTask` | `config/Active_AutoTask_2026063001.dat` | 200 | 4,931 | `1088686b5d07845834ed6890a031e402` | — |
+| 352 | `active_GuildDuel` | `config/Active_GuildDuelClient.dat` | 200 | 806 | `fb1bddedbc34486a64069c109bb24e53` | — |
+| 353 | `active_BattlePass` | `config/Active_BattlePass_2026092201.dat` | 200 | 6,935 | `c379fe2df56fe12f7149cff79d66ae4b` | — |
+| 354 | `active_AutoRank` | `config/Active_AutoRank.dat` | 200 | 992 | `44f51af43bee505ed1ede99558d25902` | — |
+| 355 | `AdviserMedalData` | `config/AdviserMedalData_2026071501.dat` | 200 | 24,413 | `adb143720e2249e9b40046288f56de17` | — |
+| 356 | `AdviserMedalExp` | `config/AdviserMedalExp.dat` | 200 | 3,370 | `bca647e46e01b1ba606d729dc83fb36d` | — |
+| 357 | `AdviserMedalGrade` | `config/AdviserMedalGrade.dat` | 200 | 1,061 | `c81fa89896b21544100b55ebead901d2` | — |
+| 358 | `activeSeaTreasureData` | `config/ActiveSeaTreasureData_2026102601.dat` | 200 | 2,371 | `59503d714dadbd63fb3fc52dd2d71e57` | — |
+| 359 | `activeSeaTreasureTask` | `config/ActiveSeaTreasureTask_2026072701.dat` | 200 | 510 | `13ce3c12bcc8a73471144ea2ce82fa63` | — |
+| 360 | `pveCustomHero` | `config/PVECustomHero.dat` | 200 | 988 | `6188902355fa685221a93a4b8263e5c3` | — |
+| 361 | `pveCustomAdviser` | `config/PVECustomAdviser.dat` | 200 | 3,439 | `25601944f9acc3500cf4705a4b6dca36` | — |
+| 362 | `pveCustomTrenchMortar` | `config/PVECustomTrenchMortar.dat` | 200 | 2,591 | `ba69782faf2cd9bf9f441c3810e1dfd7` | — |
+| 363 | `gardenPlot` | `config/GardenPlot_2026102801.dat` | 200 | 480 | `109772885674c0721cb34542153b3419` | — |
+| 364 | `gardenPlotLevel` | `config/GardenPlotLevel.dat` | 200 | 15,242 | `e02a96058427c2aa31d33bf27134b973` | — |
+| 365 | `gardenSkin` | `config/GardenSkin_2026102601.dat` | 200 | 6,545 | `a2e6664b43f72860a8b75f565c550be2` | — |
+| 366 | `attributeDisplayConfig` | `config/AttributeDisplayConfig_2026102601.dat` | 200 | 1,230 | `3f525dc6fc6d78aa6c64db7d228eb526` | — |
+| 367 | `activeQingTuanKnockRand` | `config/ActiveQingTuanKnockRand.dat` | 200 | 399 | `35a6603bd89ab704911e5848410275bb` | — |
+| 368 | `activeQingTuanBase` | `config/ActiveQingTuanBase.dat` | 200 | 173 | `2934bf31992677de143e556f79b3f359` | — |
+| 369 | `activeQingTuanKnockReward` | `config/ActiveQingTuanKnockReward.dat` | 200 | 201 | `8a86c9eec818ea0be61ab610816b98ef` | — |
+| 370 | `activeQingTuanExchange` | `config/ActiveQingTuanExchange.dat` | 200 | 548 | `299c6b8b1ee80e6b3213b7c4b80573a1` | — |
+| 371 | `activeQingTuanTask` | `config/ActiveQingTuanTask.dat` | 200 | 244 | `555812378848a7110089b102eecdb95b` | — |
+| 372 | `activeQingTuanPass` | `config/ActiveQingTuanPass.dat` | 200 | 590 | `bc811389948449e813ff3385388db0b7` | — |
+| 373 | `activeQingTuanPointReward` | `config/ActiveQingTuanPointReward.dat` | 200 | 162 | `8dc4b2574aeb19d1fd0f432c190bb8f4` | — |
+| 374 | `activeQingTuanConsumeReward` | `config/ActiveQingTuanConsumeReward.dat` | 200 | 213 | `e3b56b22b51dda51584f6745ba9ce316` | — |
