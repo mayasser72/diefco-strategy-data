@@ -1,0 +1,27 @@
+unit_name,army_id,client_name,cn_name,valid,display,sheet_file,sheet_w,sheet_h,cols,rows,frame_w,frame_h,frames,grid_confidence,path
+AAGun,18,AA Gun,无效,0,NO,sheet_AAGun.png,1200,248,16,4,75.0,62.0,64,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_AAGun.png
+Challenger,16,Challenger,坦克杀手,1,YES,sheet_Challenger.png,2080,336,16,4,130.0,84.0,64,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Challenger.png
+Cobra,24,Cobra,夜莺直升机,1,YES,sheet_Cobra.png,3616,276,32,4,113.0,69.0,128,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Cobra.png
+Flamethrower,5,Flamethrower,喷火兵,1,YES,sheet_Flamethrower.png,1984,240,32,5,62.0,48.0,160,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Flamethrower.png
+HeavyGunner,3,Heavy Gunner,机枪兵,1,YES,sheet_HeavyGunner.png,1984,260,32,5,62,52,160,HIGH (projection: 32 col pitch 62 x 5 row pitch 52 = manifest),art/units/sheets/sheet_HeavyGunner.png
+Hercules,28,Hercules,恐怖机器人,1,YES,sheet_Hercules.png,2624,910,32,14,82.0,65.0,448,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Hercules.png
+Humvee,12,Humvee,防空车,1,YES,sheet_Humvee.png,1120,268,16,4,70.0,67.0,64,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Humvee.png
+Interceptor,20,Interceptor,无效,0,NO,sheet_Interceptor.png,992,192,16,4,62,48,64,MEDIUM (projection; not eye-checked),art/units/sheets/sheet_Interceptor.png
+Jammer,19,Jammer,无效,0,NO,sheet_Jammer.png,896,184,16,4,56,46,64,"HIGH (eye: 56x92 cell holds 2 units, so 56x46; 184/46=4 rows)",art/units/sheets/sheet_Jammer.png
+LaserTank1,17,Laser Tank,光棱坦克,1,YES,sheet_LaserTank1.png,1760,320,16,4,110.0,80.0,64,HIGH (manifest confirmed + components match),art/units/sheets/sheet_LaserTank1.png
+Magnet,34,Magnet,磁暴坦克,1,YES,sheet_Magnet.png,1120,280,16,4,70.0,70.0,64,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Magnet.png
+Medic.v2,9,Medic,医生,1,YES,sheet_Medic.v2.png,1344,205,32,5,42.0,41.0,160,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Medic.v2.png
+MegaTank,21,Mega Tank,天启坦克,1,YES,sheet_MegaTank.png,2256,332,16,4,141.0,83.0,64,HIGH (manifest confirmed + components match),art/units/sheets/sheet_MegaTank.png
+Paladin,15,Paladin,犀牛坦克,1,YES,sheet_Paladin.png,1440,248,16,4,90.0,62.0,64,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Paladin.png
+Raptor,27,Raptor,黑鹰战机,1,YES,sheet_Raptor.png,1224,392,8,4,153.0,98.0,32,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Raptor.png
+Razorback,13,Razorback,V3火箭车,1,YES,sheet_Razorback.png,1360,292,16,4,85.0,73.0,64,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Razorback.png
+Rhino,14,Rhino,灰熊坦克,1,YES,sheet_Rhino.png,7680,67,64,1,120.0,67.0,64,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Rhino.png
+Rifleman,2,Rifleman,步枪兵,1,YES,sheet_Rifleman.png,2560,330,32,6,80,55,192,HIGH (projection: 32 col pitch 80 x 6 row pitch 55 = manifest),art/units/sheets/sheet_Rifleman.png
+RocketBuggy,11,Rocket Buggy,火箭越野车,1,YES,sheet_RocketBuggy.png,1184,244,16,4,74.0,61.0,64,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_RocketBuggy.png
+RocketLauncher,4,Rocket Launcher,炮兵,1,YES,sheet_RocketLauncher.png,2144,378,32,6,67.0,63.0,192,HIGH (manifest confirmed + components match),art/units/sheets/sheet_RocketLauncher.png
+Sniper,6,Sniper,狙击手,1,YES,sheet_Sniper.png,2144,392,32,8,67.0,49.0,256,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Sniper.png
+SuicideBomber,7,Suicide Bomber,爆破兵,1,YES,sheet_SuicideBomber.png,1696,255,32,5,53.0,51.0,160,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_SuicideBomber.png
+Tanya,33,Tanya,谭雅特种兵,1,YES,sheet_Tanya.png,2560,330,32,6,80.0,55.0,192,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_Tanya.png
+Tech.v2,8,Tech,工程师,1,YES,sheet_Tech.v2.png,1568,235,32,5,49.0,47.0,160,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Tech.v2.png
+Thunderbolt,26,Thunderbolt,雷霆战机,1,YES,sheet_Thunderbolt.png,2240,188,16,2,140.0,94.0,32,HIGH (manifest confirmed + components match),art/units/sheets/sheet_Thunderbolt.png
+UH60Chopper,25,UH-60 Chopper,无效,0,NO,sheet_UH60Chopper.png,3680,204,32,3,115.0,68.0,96,HIGH (eye-verified first cell = one complete unit),art/units/sheets/sheet_UH60Chopper.png
