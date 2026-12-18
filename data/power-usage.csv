@@ -1,0 +1,19 @@
+building_id,class_name,power_usage,source_file:line,method,status,note
+—,Pyn,0,m_03/scripts/lon/Pyn.as:1864,التعريف الأساسي (مش override) — كل مبنى مش عامل override بيرث ده,مؤكد,كل المباني اللي مش في القائمة دي = **صفر**
+6,Building6,0,m_01/scripts/lon/Building6.as,return 0 (جسم الدالة ١٢٤ حرف),مؤكد,
+?,Coni,Math.ceil((25 + 25 * (_lvl.Get() + 1)) * (param1 ? 1 : 0.5)),out_c01/scripts/lon/Coni.as:82,المعادلة كاملة ومقروءة,مؤكد,الربط برقم مبنى غير محسوم
+?,Hawal,"Math.ceil(Math.pow(_lvl.Get() + 1, 1.5) * 15 * (param1 ? 1 : ...))",m_0*/scripts/lon/Hawal.as,المعادلة كاملة ومقروءة,مؤكد,الربط برقم مبنى غير محسوم
+30 (مرجّح),Tuza,Math.ceil(10 * (this.nyfot + _lvl.Get()) * (param1 ? 1 : 0.5)),m_0*/scripts/lon/Tuza.as,المعادلة كاملة؛ nyfot حقل داخلي,مؤكد,الربط بـ30 من building-footprint.md (وراثة Tuza)
+?,Cif,Math.ceil(_loc4_ * (param1 ? 1 : 0.5)) — و_loc4_ من بحث إعدادات (ثوابت 1.5 · 10 · 25 · 26 · 30),out_c01/scripts/lon/Cif.as,القيمة النهائية بتتضاعف/تنصّف، بس أصل _loc4_ مش مقروء,جزئي,
+3,Building3,Math.ceil(_loc4_) — و_loc4_ من §§pop(),m_0*/scripts/lon/Building3.as,return مقروء، القيمة لأ,جزئي,
+4,Building4,Math.ceil(_loc4_),m_0*/scripts/lon/Building4.as,نفس الحالة,جزئي,
+9,Building9,Math.ceil(_loc4_),m_03/scripts/lon/Building9.as,نفس الحالة,جزئي,
+11,Building11,Math.ceil(_loc4_),m_0*/scripts/lon/Building11.as,نفس الحالة,جزئي,
+14,Building14,Math.ceil(_loc4_),m_0*/scripts/lon/Building14.as,نفس الحالة (ثوابت 25),جزئي,
+19,Building19,Math.ceil(_loc4_),m_0*/scripts/lon/Building19.as,نفس الحالة,جزئي,
+27,Building27,Math.ceil(_loc4_),m_03/scripts/lon/Building27.as,نفس الحالة (ثوابت 25),جزئي,
+28,Building28,Math.ceil(_loc4_),m_03/scripts/lon/Building28.as,نفس الحالة,جزئي,
+33,Building33,Math.ceil(_loc4_),m_01/scripts/lon/Building33.as,نفس الحالة,جزئي,
+64,Building64,Math.ceil(_loc4_),m_0*/scripts/lon/Building64.as,نفس الحالة,جزئي,
+65,Building65,Math.ceil(_loc4_),m_01/scripts/lon/Building65.as,نفس الحالة,جزئي,
+—,27 كلاس مبنى,غير معروف,/tmp/missing2.txt,الكلاسات مش متفككة أصلًا,NOT_AVAILABLE,
