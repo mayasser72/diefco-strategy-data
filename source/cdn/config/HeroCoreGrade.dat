@@ -1,0 +1,14 @@
+INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT
+行ID(id)	目标阶级(targetRank)	英雄信物数量(heroTokenNum)	对应源核图纸数量(coreBlueprintNum)	共鸣晶核物品ID(resonanceCrystalItemId)	共鸣晶核数量(resonanceCrystalNum)	集团军营降低敌方坦克暴击率万分比(reduceEnemyTankCritRate)	集团军营降低敌方坦克暴击伤害万分比(reduceEnemyTankCritDamage)	征战降低敌坦克血量万分比(campaignReduceEnemyTankHp)	征战降低敌坦克攻击力万分比(campaignReduceEnemyTankAttack)	集团军营提升专属英雄光环技能万分比(exclusiveHeroAuraBonus)	集团军营提升专属英雄合作技能万分比(exclusiveHeroComboRate)	集团军营降低敌方坦克减伤万分比(reduceEnemyTankSkillRate)	战力(combatPower)
+1001	1	150	50	10450	30	100							100
+1002	2	200	55	10450	35	200							200
+1003	3	250	60	10450	40	300	100						300
+1004	4	300	65	10450	50	300	200						400
+1005	5	350	70	10450	55	400	200	100					500
+1006	6	400	75	10450	60	400	300	200					600
+1007	7	450	80	10450	65	500	300	200	100				700
+1008	8	500	85	10450	70	500	400	300	200				800
+1009	9	600	90	10450	75	600	400	300	200	100			900
+1010	10	700	100	10450	90	600	400	300	200	300			1000
+1011	11	800	105	10450	100	700	500	500	500	500	500		1100
+1012	12	900	110	10450	105	700	600	600	800	750	750	750	1200

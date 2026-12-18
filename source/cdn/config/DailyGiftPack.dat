@@ -1,0 +1,8 @@
+INT	INT	INT	INT	INT
+ID(id)	礼包类型 1：Q点 2：勋章(type)	奖励id(GameReward)	价格(price)	Q点ID(QPointShopItem)
+1	1	16243	18	1529
+2	2	16246	18	
+3	1	16244	68	1530
+4	2	16247	68	
+5	1	16245	588	1531
+6	2	16248	588	

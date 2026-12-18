@@ -1,0 +1,12 @@
+INT	INT	STRING	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT
+ID(id)	名称(name)	图片(picture)	英雄血量提升(herohp)	英雄攻击提升(heroatk)	英雄所在路坦克移动提升(tankmove)	英雄所在路部队血量提升(troopshp)	英雄所在路部队攻击提升(troopsatk)	英雄光环技能属性提升(heroaura)	英雄所在路敌方部队减伤降低(reduceDamage)	英雄所在路敌方英雄光环技能属性降低(reduceaura)	英雄所在路敌方火炮攻击降低(reduceAtk)	英雄所在路敌方坦克暴击率降低(reducetankeffExt)	英雄所在路敌方火炮暴击率降低(reduceguneffExt)
+1	缘分初见	001_likerank.png	1000										
+2	一见如故	002_likerank.png	1000	1000									
+3	相见恨晚	003_likerank.png	1000	1000	1000								
+4	意气相投	004_likerank.png	1000	1000	1000	2000							
+5	惺惺相惜	005_likerank.png	1000	1000	1000	2000	2000						
+6	推心置腹	006_likerank.png	1000	1000	1000	2000	2000	1500					
+7	赤诚相待	007_likerank.png	1000	1000	1000	2000	2000	1500	1500				
+8	肝胆相照	008_likerank.png	1000	1000	1000	2000	2000	1500	1500	1500			
+9	莫逆之交	009_likerank.png	1000	1000	1000	2000	2000	1500	1500	1500	3000		
+10	亲密无间	010_likerank.png	1000	1000	1000	2000	2000	1500	1500	1500	3000	3000	3000
