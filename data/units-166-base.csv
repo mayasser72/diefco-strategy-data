@@ -1,0 +1,167 @@
+unit_id,name_en,cn_name,name_ar,source,has_art,group
+2,Rifleman,步枪兵,حامل بندقية,official,yes,1
+3,Heavy Gunner,机枪兵,مشاة البحرية,official,yes,1
+4,Rocket Launcher,炮兵,المدفعية,official,yes,1
+5,Flamethrower,喷火兵,قاذف اللهب,official,yes,1
+6,Sniper,狙击手,قناص,official,yes,1
+7,Suicide Bomber,爆破兵,الجندي المتفجر,translated,yes,1
+8,Tech,工程师,مهندس,official,yes,1
+9,Medic,医生,طبيب,official,yes,1
+10,Jackrabbit,轻型履带车,مركبة مجنزرة خفيفة,official,no,2
+11,Rocket Buggy,火箭越野车,مركبة الصاروخ,official,yes,2
+12,Humvee,防空车,مركبة الدفاع الجوي,official,yes,2
+13,Razorback,V3火箭车,السيارة الصاروخية V3,official,yes,2
+14,Rhino,灰熊坦克,دبابات الدب,official,yes,2
+15,Paladin,犀牛坦克,دبابة وحيد القرن,official,yes,2
+16,Challenger,坦克杀手,قاتل الدبابة,official,yes,2
+17,Laser Tank,光棱坦克,دبابة المنشور الضوئي,translated,yes,2
+21,Mega Tank,天启坦克,دبابة نهاية العالم,official,yes,2
+22,Wing Drones,入侵者飞机,طائرة المعتدي,translated,no,3
+23,Copter Drones,武装直升机,هليكوبتر حربية,official,no,3
+24,Cobra,夜莺直升机,هليكوبتر العندليب,translated,yes,3
+26,Thunderbolt,雷霆战机,مقاتلة الرعد,official,yes,3
+27,Raptor,黑鹰战机,مقاتلة بلاك هوك,official,yes,3
+28,Hercules,恐怖机器人,طائرات بدون طيار,official,yes,1
+29,Comanche,虎式攻击机,طائرة هجومية نمور,translated,no,3
+30,Kirov Airship,基洛夫飞艇,منطاد كيروف,translated,no,3
+31,MineKiller,扫雷战车,مركبة إبطال ألغام,translated,no,2
+32,GoldMegaTank,黄金天启坦克,دبابة نهاية العالم الذهبية,translated,no,2
+33,Tanya,谭雅特种兵,تانيا القوات الخاصة,translated,yes,1
+34,Magnet,磁暴坦克,دبابة العاصفة المغناطيسية,translated,yes,2
+35,GoldMagnet,黄金磁暴坦克,دبابة العاصفة المغناطيسية الذهبية,translated,no,2
+36,RedXi,年兽,وحش العام,translated,no,2
+37,PurpleXi,年兽,وحش العام,translated,no,2
+38,Airdefence,中国对空特种兵,قوات خاصة صينية مضادة للطيران,translated,no,1
+39,MagnetS,精英磁暴坦克,دبابة العاصفة المغناطيسية النخبوية,translated,no,2
+40,GoldMegaTankS,精英黄金天启坦克,دبابة نهاية العالم الذهبية النخبوية,translated,no,2
+41,Laser TankS,精英光棱坦克,دبابة المنشور الضوئي النخبوية,translated,no,2
+42,SuperEndMegaTank,末日天启坦克,دبابة نهاية العالم,translated,no,2
+43,ThorMecha,雷神机甲,روبوت الرعد,translated,no,1
+44,B25Fly,空中堡垒,حصن جوي,translated,no,3
+45,Mammoth,猛犸坦克,دبابة الماموث,translated,no,2
+46,GoldenGrizzly,黄金灰熊坦克,دبابة الدب الذهبية,translated,no,2
+47,GoldenRhinoceros,黄金犀牛坦克,دبابة وحيد القرن الذهبية,translated,no,2
+48,GoldenKiller,黄金坦克杀手,قاتل الدبابات الذهبي,translated,no,2
+49,GoldenMammoth,黄金猛犸坦克,دبابة الماموث الذهبية,translated,no,2
+50,ForeverEngineer,不死工程师,المهندس الخالد,translated,no,1
+51,ChristmasMammoth,圣诞猛犸坦克,دبابة الماموث لعيد الميلاد,translated,no,2
+52,Frost Tank,冰霜坦克,دبابة الصقيع,translated,no,2
+53,Iceman,军团冷冻兵,جندي التجميد,translated,no,1
+54,Monarch,帝王坦克,دبابة الإمبراطور,translated,no,2
+55,GoldenMonarch,黄金帝王坦克,دبابة الإمبراطور الذهبية,translated,no,2
+56,SuperEndMonarch,末日帝王坦克,دبابة الإمبراطور الأخيرة,translated,no,2
+57,Frost Tank Boss,冰霜BOSS,زعيم الصقيع,translated,no,2
+58,Laser Tank,光棱BOSS,دبابة المنشور الضوئي,translated,no,2
+59,GoldMegaTank,黄金天启BOSS,زعيم نهاية العالم الذهبي,translated,no,2
+60,ThorMecha,雷神机甲BOSS,زعيم روبوت الرعد,translated,no,1
+61,Mammoth,猛犸BOSS,زعيم الماموث,translated,no,2
+62,PurpleXi,年兽BOSS,زعيم وحش العام,translated,no,2
+79,T90Tank,T-90主战坦克,دبابة T-90 القتالية,translated,no,2
+80,RedFlameTank,赤焰坦克,دبابة اللهب الأحمر,translated,no,2
+81,Frost Tank Boss,公会冰霜BOSS,زعيم الصقيع (التحالف),translated,no,2
+82,Laser Tank,公会光棱BOSS,دبابة المنشور الضوئي,translated,no,2
+83,GoldMegaTank,公会黄金天启BOSS,زعيم نهاية العالم الذهبي (التحالف),translated,no,2
+84,ThorMecha,公会雷神机甲BOSS,زعيم روبوت الرعد (التحالف),translated,no,1
+85,Mammoth,公会猛犸BOSS,زعيم الماموث (التحالف),translated,no,2
+86,PurpleXi,公会年兽BOSS,زعيم وحش العام (التحالف),translated,no,2
+87,Hercules,公会恐怖机器人boss,زعيم الروبوت المرعب (التحالف),translated,no,1
+88,Paladin,公会犀牛坦克boss,زعيم دبابة وحيد القرن (التحالف),translated,no,2
+89,Challenger,公会坦克杀手boss,زعيم قاتل الدبابات (التحالف),translated,no,2
+90,T99,T99主战坦克,دبابة T99 القتالية,translated,no,2
+91,GoldenT99,黄金T99,T99 الذهبية,translated,no,2
+92,SuperEndT99,末日T99,T99 الأخيرة,translated,no,2
+93,MechanicalGog,超级年兽,وحش العام الخارق,translated,no,2
+94,ChristT99,圣诞T99,T99 عيد الميلاد,translated,no,2
+95,NewyearT99,牛年限定T99,T99 سنة الثور,translated,no,2
+96,SpringFestivalT99,荣耀T99,T99 المجد,translated,no,2
+97,Leviathan,利维坦天启坦克,دبابة ليفياثان نهاية العالم,translated,no,2
+98,GoldenLeviathan,黄金利维坦,ليفياثان الذهبية,translated,no,2
+99,SuperEndLeviathan,末日利维坦,ليفياثان الأخيرة,translated,no,2
+100,GloriousLeviathan,光荣利维坦,ليفياثان المجيدة,translated,no,2
+101,LeviathanChristmas,圣诞利维坦,ليفياثان عيد الميلاد,translated,no,2
+102,LeviathanSpringFestival,虎力全开利维坦,ليفياثان قوة النمر,translated,no,2
+103,FearlessLeviathan,无畏利维坦,ليفياثان بلا خوف,translated,no,2
+104,Glory10YearLeviathan,荣耀10年利维坦,ليفياثان عشر سنوات المجيد,translated,no,2
+105,Golden10Year,黄金荣耀10年利维坦,ليفياثان عشر سنوات الذهبي,translated,no,2
+106,Glory10SuperEndLeviathan,荣耀10年末日利维坦,ليفياثان عشر سنوات الأخير,translated,no,2
+107,TuFenMengJin,兔飞猛进利维坦,ليفياثان قفزة الأرنب,translated,no,2
+108,Leviathan10Christmas,10周年圣诞利维坦,ليفياثان عيد الميلاد العاشر,translated,no,2
+109,LieYanNianShou,烈焰夕兽,وحش اللهب,translated,no,2
+110,HongJingDaRen,荣耀达人天启坦克,دبابة نهاية العالم نجمة المجد,translated,no,2
+111,Tianqiyaosai,天启要塞,حصن نهاية العالم,translated,no,2
+112,ChristmasGoldentianqiyaosai,圣诞黄金天启要塞,حصن نهاية العالم الذهبي لعيد الميلاد,translated,no,2
+113,ChristmasSuperEndtianqiyaosai,圣诞末日天启要塞,حصن نهاية العالم الأخير لعيد الميلاد,translated,no,2
+114,Goldentianqiyaosai,黄金神龙天启要塞,حصن نهاية العالم التنين الذهبي,translated,no,2
+115,SuperEndtianqiyaosai,末日神龙天启要塞,حصن نهاية العالم التنين الأخير,translated,no,2
+116,PTGoldentianqiyaosai,黄金天启要塞,حصن نهاية العالم الذهبي,translated,no,2
+117,PTSuperEndtianqiyaosai,末日天启要塞,حصن نهاية العالم الأخير,translated,no,2
+118,ChristmasGoldentianqiyaosai2024,2024圣诞黄金天启要塞,حصن نهاية العالم الذهبي لعيد الميلاد ٢٠٢٤,translated,no,2
+119,ChristmasSuperEndtianqiyaosai2024,2024圣诞末日天启要塞,حصن نهاية العالم الأخير لعيد الميلاد ٢٠٢٤,translated,no,2
+120,Shenianxiandinghuangjintanke,蛇年限定黄金坦克,دبابة سنة الأفعى الذهبية,translated,no,2
+121,Shenianxiandingmoritanke,蛇年限定末日坦克,دبابة سنة الأفعى الأخيرة,translated,no,2
+122,BossYtzw,陨铁之王,ملك الحديد النيزكي,translated,no,2
+123,BossYjjh,永寂教皇,بابا السكون الأبدي,translated,no,2
+124,BossGyts,盖亚吞噬者,ملتهم غايا,translated,no,2
+125,BossXkbzz,虚空编织者,حائك الفراغ,translated,no,2
+126,BossXzwyy,锈蚀瘟疫源,منبع وباء الصدأ,translated,no,2
+127,BossBlysswz,要塞守卫者,حارس الحصن,translated,no,2
+128,BossSftgd,神风特攻队,فرقة الكاميكازي,translated,no,2
+129,BossYhjr,鹰徽巨人,عملاق شعار النسر,translated,no,2
+130,BossBlksj,科学家,العالم,translated,no,2
+131,BossBjl,北极狼,الذئب القطبي,translated,no,2
+132,BossMrswz,末日守卫者,حارس النهاية,translated,no,2
+133,BossHzgj,骸葬古鲸,الحوت العظيم المدفون,translated,no,2
+134,BossDmrhc,地脉熔核虫,دودة نواة الأرض المنصهرة,translated,no,2
+135,BossSynsz,深渊凝视者,ناظر الهاوية,translated,no,2
+136,BossQjmj,千机魔君,سيد الآلاف,translated,no,2
+137,BossFcns,复仇女神,إلهة الانتقام,translated,no,2
+138,ChristmasGoldentianqiyaosai2025,2025圣诞黄金天启要塞,حصن نهاية العالم الذهبي لعيد الميلاد ٢٠٢٥,translated,no,2
+139,ChristmasSuperEndtianqiyaosai2025,2025圣诞末日天启要塞,حصن نهاية العالم الأخير لعيد الميلاد ٢٠٢٥,translated,no,2
+140,Manianxiandinghuangjinyaosai,马年限定黄金要塞,حصن سنة الحصان الذهبي,translated,no,2
+141,Manianxiandingmoriyaosai,马年限定末日要塞,حصن سنة الحصان الأخير,translated,no,2
+142,RongYaoDaRen,荣耀达人坦克,دبابة نجمة المجد,translated,no,2
+143,Smilodon,剑齿虎坦克,دبابة سيف النمر,translated,no,2
+144,SmilodonGold,黄金剑齿虎,سيف النمر الذهبي,translated,no,2
+145,SmilodonSuperEnd,末日剑齿虎,سيف النمر الأخير,translated,no,2
+1100,地狱男爵,,,unnamed in source,no,4
+1101,威震天,,,unnamed in source,no,5
+1102,尤里X,,,unnamed in source,no,4
+1103,黑寡妇,,,unnamed in source,no,4
+1104,美国队长,,,unnamed in source,no,4
+1105,红骷髅,,,unnamed in source,no,4
+1106,雷神托尔,,,unnamed in source,no,4
+1107,暴风女,,,unnamed in source,no,5
+1108,毁灭博士,,,unnamed in source,no,4
+1109,大黄蜂,,,unnamed in source,no,4
+1110,地狱男爵,,,unnamed in source,no,4
+1111,威震天,,,unnamed in source,no,5
+1112,尤里X,,,unnamed in source,no,4
+1113,黑寡妇,,,unnamed in source,no,4
+1114,美国队长,,,unnamed in source,no,4
+1115,红骷髅,,,unnamed in source,no,4
+1116,雷神托尔,,,unnamed in source,no,4
+1117,暴风女,,,unnamed in source,no,5
+1118,毁灭博士,,,unnamed in source,no,4
+1119,大黄蜂,,,unnamed in source,no,4
+1120,地狱男爵,,,unnamed in source,no,4
+1121,威震天,,,unnamed in source,no,5
+1122,尤里X,,,unnamed in source,no,4
+1123,黑寡妇,,,unnamed in source,no,4
+1124,美国队长,,,unnamed in source,no,4
+1125,红骷髅,,,unnamed in source,no,4
+1126,雷神托尔,,,unnamed in source,no,4
+1127,暴风女,,,unnamed in source,no,5
+1128,毁灭博士,,,unnamed in source,no,4
+1129,大黄蜂,,,unnamed in source,no,4
+1130,浩克,,,unnamed in source,no,4
+1131,浩克,,,unnamed in source,no,4
+1132,浩克,,,unnamed in source,no,4
+1133,钢铁侠,,,unnamed in source,no,5
+1134,钢铁侠,,,unnamed in source,no,5
+1135,钢铁侠,,,unnamed in source,no,5
+1136,擎天柱,,,unnamed in source,no,4
+1137,擎天柱,,,unnamed in source,no,4
+1138,擎天柱,,,unnamed in source,no,4
+1139,万磁王,,,unnamed in source,no,4
+1140,万磁王,,,unnamed in source,no,4
+1141,万磁王,,,unnamed in source,no,4
