@@ -5,8 +5,6 @@ terrain_tile_grass_ids,107 · 167 · 169 · 171 · 173 · 175,character id,نف�
 terrain_tile_water_ids,155 · 159 · 161,character id,نفس المصدر,متوسط أزرق (#37636C · #406D7B · #497A8A),مؤكد
 terrain_tile_sand_ids,163 · 165,character id,نفس المصدر,متوسط رملي (#978557 · #957751) — معاينة بصرية,مؤكد
 terrain_tile_geometry,عشب ٠→٧٥ · تراب ٧٦→٩٩,px,نفس المصدر,تحليل الصفوف: أعلى ٧٦ صف أخضر، آخر ٢٤ صف جرف ترابي,مؤكد
-terrain_tile_widest_row,y=21 · عرض ١٥٠ كامل,px,نفس المصدر,أوسع صف في المعيّن,مؤكد
-terrain_tile_shape,معيّن أيزومتريك (diamond) + جرف جانبي,—,نفس المصدر,معاينة بصرية للـ١١ صورة,مؤكد
 terrain_height_thresholds,90 · 100 · 105 · 120 · 175,px,m_03/scripts/hame/MapRoomCell.as أسطر 226·540·569·629·676,سلسلة if على _height,مؤكد
 terrain_water_layer,mcWater,—,m_03/scripts/hame/MapRoomCell.as سطر 696,y = -int(100 - _height),مؤكد
 terrain_height_offset,(100 - _height) × 0.6,px,m_03/scripts/hame/MapRoomCell.as سطر 928,mc.y = -int((_height-100)*0.6)+18,مؤكد
@@ -22,3 +20,10 @@ camera_zoom_default,غير موجود,—,كل المصادر,مفيش ثابت,
 camera_bounds,غير موجود,—,كل المصادر,مفيش ثابت,NOT_AVAILABLE
 base_build_area_size,غير موجود,px,كل المصادر,مفيش جدول,NOT_AVAILABLE
 terrain_tiles_in_repo,source/sprites/terrain/,—,11 PNG + terrain-index.csv + terrain-sheet.png,المقاس 150×100 مؤكد لكل ملف بـassert,مؤكد
+terrain_tile_top_edge_width,76,px,source/sprites/terrain/terrain-*.png (كل الـ١١),عدّ بكسلات alpha>200 في الصف y=0 — ٧٦ في الـ١١ كلهم، مفيش استثناء,مقيس بالبكسل
+terrain_tile_full_width_from_y,38–39,px,نفس المصدر,أول صف يوصل عرض ١٥٠: ٣٨ للماء · ٣٩ للعشب والرمل,مقيس بالبكسل
+terrain_tile_grass_bottom,75–77,px,نفس المصدر,آخر صف أخضر في العمود الأوسط x=75,مقيس بالبكسل
+terrain_tile_half_height,38,px,نفس المصدر,نصف ارتفاع سطح البلاطة = ٧٦÷٢,مقيس بالبكسل
+terrain_tiling_step,x += 75 · y += 38,px,مشتق من القياس,نص العرض ونص ارتفاع السطح — مش من ثابت في الكود,استنتاج هندسي من القياس
+terrain_shape,سداسي: حافة عليا مسطّحة ٧٦px + جوانب مايلة + جرف لأسفل,—,نفس المصدر,القياس فوق + معاينة بصرية,مقيس بالبكسل
+terrain_crop_or_offset_column,غير موجود,—,٣٧٢ ملف سيرفر + كل جداول العميل,مفيش أي عمود crop/offset/trim للأرضية — الأرضية مش في جدول أصلًا,NOT_AVAILABLE
