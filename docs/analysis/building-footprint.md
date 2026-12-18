@@ -7,7 +7,7 @@
 | دالة اختيار البصمة | `?_-6fk?/?_-3qS?.pcode` — `_-6Bp()` سطر **25665** |
 | سلسلة الشروط | نفس الملف، سطور **25710 → 25938** (12 فرع) |
 | رموز البصمات في الـSWF | `data/asset-symbols.csv` (12 صف، character id 1146–1457) |
-| عمود المقاس | `data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv` عمود `size` |
+| عمود المقاس | `data/tables/RedWar_buildingData_zh_CN.tsv` عمود `size` |
 | المخرج | `docs/analysis/building-footprint.md` |
 
 ## 1) إزاي الربط بيتحدد (من الكود)

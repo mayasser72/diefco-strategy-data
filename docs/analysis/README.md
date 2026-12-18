@@ -6,7 +6,7 @@
 |---|---|
 | الملف الخام اللي اشتغلت عليه | `source/client.swf` (12,120,873 بايت · CWS/zlib · SWF v11) |
 | ملفات مساندة | `source/config.xml` · `source/dll.xml` |
-| الجداول المستخرجة | `data/swf-tables/RedWar_<name>_zh_CN.tsv` (43 ملف) + `data/swf-tables-utf8/` (43) |
+| الجداول المستخرجة | `data/swf-tables/RedWar_<name>_zh_CN.tsv` (43 ملف) + `data/tables/` (43) |
 | المخرج | `docs/analysis/` (الفهرس ده + `game-tree.md` + الشجرة + المخطط + الاعتماد + الموارد) |
 | الأمر/السكربت | `docs/analysis/scripts/README.md` |
 | خريطة كل الداتا | **`docs/analysis/DATA-MAP.md`** |

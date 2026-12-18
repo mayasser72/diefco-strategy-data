@@ -7,7 +7,7 @@
 | كلاس الخريطة | `?_-3pZ?/MAP.pcode` (كونستراكتور سطر **253**، `MAP(param1:String)`) |
 | تحميل خريطة PvE | `?_-3pZ?/MAP.pcode` سطور **2041–2051** |
 | تحميل خريطة حرب الجيلد | `?_-3pZ?/MAP.pcode` سطور **653–660** |
-| جدول المهام | `data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv` (**835** صف × **88** عمود) |
+| جدول المهام | `data/tables/RedWar_npcDefBase_zh_CN.tsv` (**835** صف × **88** عمود) |
 | مواقع الوحدات | `RedWar_npcDefArmy_zh_CN.tsv` (x,y) · `RedWar_pveArmyPosition_zh_CN.tsv` (**2,358** صف) |
 | أمر الاستخراج | `java -jar ffdec.jar -format script:pcode -export script /tmp/pcode source/client.swf` |
 | المخرج | `docs/analysis/pve-map-source.md` |

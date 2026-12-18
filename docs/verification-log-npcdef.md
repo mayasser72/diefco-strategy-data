@@ -260,7 +260,7 @@ Hercules 32 عمود × 14 صف = 448 فريم = **4 كتل × 8 اتجاهات 
 
 | الرقم | من فين بالظبط | نتيجة عدّي | الحكم |
 |---|---|---|---|
-| **`npcDefBase` = ٨٣٥ صف** | `data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv` — **٨٣٧ سطر − ٢ هيدر** | **٨٣٥ صف · ٨٣٥ `id` فريد · ١٠٠١→١٨٣٥ متواصلة بلا فراغ** | **متحقق** |
+| **`npcDefBase` = ٨٣٥ صف** | `data/tables/RedWar_npcDefBase_zh_CN.tsv` — **٨٣٧ سطر − ٢ هيدر** | **٨٣٥ صف · ٨٣٥ `id` فريد · ١٠٠١→١٨٣٥ متواصلة بلا فراغ** | **متحقق** |
 | **`npcGroupCustom` = ٣٠ صف · ٢٧ `npcID` · ٤٠٠٩→٤٠٨١** | نفس المجلد · العمود `NPCID(npcID)` | **٣٠ صف · ٢٧ قيمة فريدة · ٤٠٠٩→٤٠٨١** | **متحقق** |
 | **`deployCap` = عمود ٢٥ (0-based) = ٢٦ (1-based)** | `RedWar_buildingData_zh_CN.tsv` · الهيدر `地面可部署兵力(deployCap)` | **Command Center: ٣١ قيمة ٢٥٠→٢٢٠٠ · Group camp: ١٥ قيمة ٣٠٠٠→٢٢٠٠٠** | **متحقق** |
 
@@ -792,7 +792,7 @@ public function _-4VJ(param1:String, param2:int, param3:int, param4:int, param5:
 
 ### ٥٠.٥) `RegionCityData` — خريطة عالم بـ١٦ مدينة و٣ دول
 
-**`data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv` — ١٦ صف · ١١ عمود.**
+**`data/tables/RedWar_RegionCityData_zh_CN.tsv` — ١٦ صف · ١١ عمود.**
 عدّيت `countryId` بنفسي: **1 → ٧** · **2 → ٧** · **3 → ٢**.
 
 | الدولة | المدن |
@@ -886,7 +886,7 @@ public function _-4VJ(param1:String, param2:int, param3:int, param4:int, param5:
 
 ## ٥٢) جداول الوحدات: `sArmy` · `armyGrade` · `mineData` (2026-12-17 · 14:0x)
 
-> **الرقم ٤١ كان محجوز، فاتسجلت ٥٢ — المحتوى زي ما اتطلب.** **وكل رقم تحت عدّيته على الملف نفسه في `data/swf-tables-utf8/`، مش منقول.**
+> **الرقم ٤١ كان محجوز، فاتسجلت ٥٢ — المحتوى زي ما اتطلب.** **وكل رقم تحت عدّيته على الملف نفسه في `data/tables/`، مش منقول.**
 
 ### ٥٢.١) `sArmy` — ١٢٧ صف · ١٢٧ نوع · ١٥ عمود
 

@@ -89,7 +89,7 @@ abe97a134fd28b4779aa609e789d1a93458e99d5d2f33669e025217eb7f9f425  source/config.
 | المسار | الحجم | إيه ده | من فين (المصدر الخام) | اتحلل في | حالته |
 |---|---|---|---|---|---|
 | `data/swf-tables/` (٤٣) | — | **المرجع القانوني** — الـ٤٣ جدول بايتات أصلية من الـSWF | `DefineBinaryData` ids **5168–5212** داخل `client.swf` | `docs/analysis/tables-schema.md` · `docs/diff-vs-swf.md` | **متفكك** |
-| `data/swf-tables-utf8/` (٤٣) | — | نفس الـ٤٣ محوّلين UTF-8 (نسخة مشتقة معلّمة) | `data/swf-tables/` | `docs/analysis/tables-schema.md` | **متحلل** |
+| `data/tables/` (٤٣) | — | نفس الـ٤٣ محوّلين UTF-8 (نسخة مشتقة معلّمة) | `data/swf-tables/` | `docs/analysis/tables-schema.md` | **متحلل** |
 | `data/building_data.json` | 122,544 بايت | داتا المباني مهيكلة (مشتق) | `data/swf-tables/RedWar_buildingData_zh_CN.tsv` | `docs/column-mapping.md` | **متحلل** |
 | `data/derived/building_levels.csv` | 39,445 بايت | كل مبنى × كل مستوى (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` · `docs/diff-vs-swf.md` | **مشتق** |
 | `data/derived/units.csv` | 87,889 بايت | الوحدات (مشتق) | `data/swf-tables/` | `docs/column-mapping.md` | **مشتق** |

@@ -3,7 +3,7 @@ MODEL EVIDENCE [7] — maxCount · no attempt cost · locale text availability
 ==================================================================
 
 ## 1. npcDefBase column 3 (每天最大次数 / maxCount)
-table: data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv
+table: data/tables/RedWar_npcDefBase_zh_CN.tsv
 rows: 835 | distinct maxCount values: 1
    maxCount = 3   -> ALL 835 rows
    reqLevel = 12  -> ALL 835 rows  (column 4)

@@ -58,6 +58,6 @@
 - **المستوى:** اللي `maxHealth` بتاعه = `hp` الكارت — طلع **٨** في الـ١٧ كلهم
 - **الربط:** الاسم الصيني من ملف اللغة (`unit<id>_name`) ← `type_id` ← صف `armyData`. **مفيش ربط بالتخمين ولا بالاسم الإنجليزي.**
 
-**المصادر:** `data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv` · `data/lang/zh_CN_2026102901.txt` · `research/gameplay/units-8star.json` · `media/sources/src_8star_*.jpg`
+**المصادر:** `data/tables/RedWar_armyData_zh_CN.tsv` · `data/lang/zh_CN_2026102901.txt` · `research/gameplay/units-8star.json` · `media/sources/src_8star_*.jpg`
 
 **الخام:** `data/roster-vs-engine.csv` (17 صف).

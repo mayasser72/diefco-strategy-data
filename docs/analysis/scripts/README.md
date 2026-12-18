@@ -11,7 +11,7 @@ java -jar ffdec.jar -export binaryData /tmp/out_bin source/client.swf
 ```
 
 - الملف الناتج **نفس بايتات الـSWF**: أول 4 بايت `00 00 00 00` + سطر أنواع + سطر أسماء الأعمدة + البيانات، بترميز **GBK** وفواصل **tabs**.
-- للتوزيع في `data/swf-tables/` (خام) و`data/swf-tables-utf8/` (UTF-8): انسخ الـpayload زي ما هو، وشيل بادئة `RedWar_` مش مطلوبة (الاسم في `data/swf-tables/` بيبدأ بـ`RedWar_` زي الـSymbolClass بالظبط).
+- للتوزيع في `data/swf-tables/` (خام) و`data/tables/` (UTF-8): انسخ الـpayload زي ما هو، وشيل بادئة `RedWar_` مش مطلوبة (الاسم في `data/swf-tables/` بيبدأ بـ`RedWar_` زي الـSymbolClass بالظبط).
 
 ## 2) قايمة الـclasses بترتيب التعريف
 

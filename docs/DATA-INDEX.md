@@ -10,7 +10,7 @@
 3. **لو محتاج تتأكد:** الأمر مكتوب في `docs/analysis/numbers-ledger.md`.
 
 > **قرار الـTSV (2026-12-17):** الـ129 مدخل = **٣ نسخ من نفس الـ٤٣ جدول، وكل واحدة ليها دور — التلاتة بتفضل:**
-> **`data/swf-tables-utf8/` = المرجع الوحيد للقراءة** · **`data/swf-tables/` = أرشيف البايتات الأصلية، ميتقراش منه وميتشالش** · **`research/origin/data/` = أرشيف نسخة أقدم، متتقراش منه.** العمود `role` في `data-index.csv` بيقول دور كل نسخة.
+> **`data/tables/` = المرجع الوحيد للقراءة** · **`data/swf-tables/` = أرشيف البايتات الأصلية، ميتقراش منه وميتشالش** · **`research/origin/data/` = أرشيف نسخة أقدم، متتقراش منه.** العمود `role` في `data-index.csv` بيقول دور كل نسخة.
 
 ---
 
@@ -22,7 +22,7 @@
 | **اسم أي وحدة** | `data/lang-units.csv` | `zh` · مفتاح `unit<id>_name` |
 | **أسماء الواجهة** | `data/lang-ui.csv` | `zh` |
 | **أرقام مبنى** (صحة · تكلفة · وقت · إنتاج · سعة) | `data/building_data.json` | `hp` · `costs` · `repair_time` · `produce` · `capacity` |
-| **أرقام برج** (ضرر · مدى · معدل) | `data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv` | **العمود ٢٩ `战斗相关(stats)`** |
+| **أرقام برج** (ضرر · مدى · معدل) | `data/tables/RedWar_buildingData_zh_CN.tsv` | **العمود ٢٩ `战斗相关(stats)`** |
 | **ضرر/ثانية لبرج** | محسوب | `dps = damage × 40 ÷ rate` |
 | **أرقام وحدة** | `data/units-full.csv` | **٣٢ عمود** — `maxHealth` · `damage` · `attackRange` مصفوفات |
 | **`clipSize` · `fireRate` · `reloadTime`** | `data/units-full.csv` | سكالار لكل وحدة |
@@ -40,49 +40,49 @@
 ## ٢) الجداول الخام — ٤٣ جدول جوّه `client.swf`
 | الملف | النوع | صفوف | أعمدة | العمود/العنوان |
 |---|---|---|---|---|
-| `data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
-| `data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
-| `data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv` | TSV | 2 | 6 | ID(id) · 类型 1:会长使用 2:排行第一使用(type) · 持续时间 单位秒(cdTime) · 增加攻击力 百分比(attPe |
-| `data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv` | TSV | 14 | 12 | ID(id) · 英雄名称(name) · 信物id(letterId) · 超越最大等级(maxLevel) · 超越需要信物数量(lig |
-| `data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv` | TSV | 33 | 17 | ID(id) · 技能名称(name) · 描述(description) · 最大等级(maxLevel) · 所在技能栏阶数(step) |
-| `data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv` | TSV | 2 | 15 | ID(ID) · 军魂名称(name) · 军魂描述(description) · 军魂最高等级(SoulLevMax) · 技能最大等级( |
-| `data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv` | TSV | 160 | 11 | ID(ID) · 对应军魂ID(soulID) · 军魂等级(lev) · 升级消耗的军魂点(levCost) · 该等级增加勇气值(Cou |
-| `data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv` | TSV | 240 | 16 | id(id) · 技能名称(name) · 技能描述(desc) · 品质(quality) · 作用部队对象(effGroup)[1-步兵 |
-| `data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv` | TSV | 40 | 5 | id(id) · 品质1(Quality1) · 品质2(Quality2) · 品质3(Quality3) · 品质4(Quality4) |
-| `data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv` | TSV | 16 | 11 | 城市ID(id) · 城市名称(cityName) · 所属国家ID(countryId) · 级别[0:都城1:大城2:小城](cityL |
-| `data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv` | TSV | 18 | 8 | ID(id) · 类型(type)1护盾 2伤害 3连击 · 等级(level)数组形式同战略对齐 · 加成千分比(bonusPer) ·  |
-| `data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv` | TSV | 24 | 10 | ID(id) · 类型(type)1攻击 2暴击 3生命 4加速  · 加成千分比(bonusPer) · 等级一级指挥官等级影响的所有战略 |
-| `data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv` | TSV | 105 | 17 | ID(id) · 配件名称(name) · 描述(description) · 图片(url) · 组别(group) · 品质[1白2绿3 |
-| `data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv` | TSV | 20 | 7 | 将领ID(id) · 名称(name) · 描述(description) · 名将buff类型[1：攻击，2：护盾](buff · buf |
-| `data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv` | TSV | 133 | 29 | 将领ID(id) · 名称(name) · 国家(country) · 军衔(militaryRank) · 描述(description) |
-| `data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv` | TSV | 51 | 6 | 等级(level) · 下一培养等级需要将魂数(maxCount) · 每级增加属性(add) · 每阶段增加属性() · 每阶段增加的属性 |
-| `data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv` | TSV | 188 | 59 | 单位类型(type) · 是否有效(useable) · 组类型(group)【1为步兵、2为坦克、3为飞 · 名字(name) · 注释( |
-| `data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv` | TSV | 15 | 13 | 流水ID(id) · 突破兵种(type) · 突破等阶(grade) · 需要道具ID(itemid) · 突破需要道具数量(itemco |
-| `data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv` | TSV | 35 | 16 | ID(id) · 书籍名称(name) · 描述(description) · 图片(url) · 品质[1白2绿3蓝4紫5橙6红](qua |
-| `data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv` | TSV | 8 | 7 | 编号(ID) · 建筑类型(TypeId) · 建筑名称(Name) · 建筑效果(BuffTf) · 所有效果等级加成(BuffData) |
-| `data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv` | TSV | 66 | 46 | 编号(id) · (cycle)_客户端 · 不明(sale)_客户端 · 注释(unuse) · 名字(name) · 修复时间(repa |
-| `data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv` | TSV | 9 | 10 | ID(id) · 类型(type) · 强化类型[1 初级,2中级,3高级](boost · 勋章消耗(credit) · 等级限制(lev |
-| `data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv` | TSV | 10 | 15 | ID[建筑ID*100+改造等级](id) · 建筑ID(buildId) · 改造等级(level) · 建筑需要达到星级(reqBuil |
-| `data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv` | TSV | 135 | 29 | ID(id) · 徽记名称(name) · 描述(description) · 图片(url) · 组别(group) · 等级(level |
-| `data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv` | TSV | 144 | 29 | id(id) · 装备名称(name) · 图片(pic) · 品质(quality) · 类型(type) · 勇气(atk) · 魅力( |
-| `data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv` | TSV | 3 | 6 | 流水ID(id) · 强化等级(strengthLv) · 增加属性(abilityAdd) · 增加相性(toAbilityAdd) ·  |
-| `data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv` | TSV | 22 | 3 | ID(id) · 说明(desc) · 属性价值(value) |
-| `data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv` | TSV | 10 | 9 | 科技ID(id) · 科技名称(name) · 科技图标(icon) · 说明(desc) · 等级类型[1:15级2:80级](maxLe |
-| `data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv` | TSV | 42 | 42 | 英雄ID(id) · 名称(name) · 描述(description) · 头像(url_small) · 头像(url_circle) |
-| `data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv` | TSV | 56 | 25 | 技能ID(id) · 技能名称(name) · 技能类型(type)1英雄技能 2被动合作技能  · 合作技能需要的协作英雄(assisHe |
-| `data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
-| `data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv` | TSV | 291 | 7 | ID(id) · 所属NPC(npc) · 兵种/建筑ID(enemyId) · 数量(count) · 起始位置x(x) · 起始位置y( |
-| `data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv` | TSV | 835 | 88 | 活动ID(id) · 名字(name) · 每天最大次数(maxCount) · 最低等级(reqLevel) · 开启时间(startDa |
-| `data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv` | TSV | 30 | 20 | 流水ID(id) · 军团ID(groupID) · NPCID(npcID) · 描述(description) · 等级(level)  |
-| `data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv` | TSV | 17 | 12 | 权限ID(id) · 获取方式(getMethod) · 描述(desc) · 权限类型[0被动1主动](actuateType · 恢复国 |
-| `data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv` | TSV | 20 | 15 | id(id) · 改造名称(name) · 改造描述(desc) · 作用对象(effGroup)[1-步兵2-坦克3 · 作用组别(abi |
-| `data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv` | TSV | 2358 | 24 | ID(snid) · ID(id) · 兵种ID(type) · 兵种数量(num) · 等级(level) · 星级(grade) · 增 |
-| `data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv` | TSV | 1235 | 24 | ID(snid) · ID(id) · 兵种ID(type) · 兵种数量(num) · 等级(level) · 星级(grade) · 增 |
-| `data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv` | TSV | 127 | 15 | ID(id) · 兵种ID(type) · 注释(unuse) · 是否能放入战略兵营(canEnterBarrac · 兵是否满血才能放入 |
-| `data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv` | TSV | 222 | 21 | ID(id) · 技能名称(name) · 组别(group) · 技能品质(quality) · 技能等级(level) · 技能图标[1 |
-| `data/swf-tables-utf8/RedWar_techData_zh_CN.tsv` | TSV | 940 | 18 | idx(id) · 科技ID(techId) · 科技等级(level) · 荣誉值(costHonor) · 勋章(costCredit) |
-| `data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv` | TSV | 88 | 36 | ID(id) · 配件名称(name) · 描述(description) · 图片(url) · 品质[1白2绿3蓝4紫5橙6红7核心]( |
-| `data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv` | TSV | 24 | 11 | ID(id) · 组别(group)[1-步兵2-坦克3-飞机4- · 配件等级(componentLv) · 作用类型(effType)[ |
+| `data/tables/RedWar_ConstTrapData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
+| `data/tables/RedWar_ExplodeTrapData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
+| `data/tables/RedWar_GveBuffData_zh_CN.tsv` | TSV | 2 | 6 | ID(id) · 类型 1:会长使用 2:排行第一使用(type) · 持续时间 单位秒(cdTime) · 增加攻击力 百分比(attPe |
+| `data/tables/RedWar_HeroBeyong_zh_CN.tsv` | TSV | 14 | 12 | ID(id) · 英雄名称(name) · 信物id(letterId) · 超越最大等级(maxLevel) · 超越需要信物数量(lig |
+| `data/tables/RedWar_HeroFusion_zh_CN.tsv` | TSV | 33 | 17 | ID(id) · 技能名称(name) · 描述(description) · 最大等级(maxLevel) · 所在技能栏阶数(step) |
+| `data/tables/RedWar_MilitarySoulBaseData_zh_CN.tsv` | TSV | 2 | 15 | ID(ID) · 军魂名称(name) · 军魂描述(description) · 军魂最高等级(SoulLevMax) · 技能最大等级( |
+| `data/tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv` | TSV | 160 | 11 | ID(ID) · 对应军魂ID(soulID) · 军魂等级(lev) · 升级消耗的军魂点(levCost) · 该等级增加勇气值(Cou |
+| `data/tables/RedWar_MilitarySoulSkillData_zh_CN.tsv` | TSV | 240 | 16 | id(id) · 技能名称(name) · 技能描述(desc) · 品质(quality) · 作用部队对象(effGroup)[1-步兵 |
+| `data/tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv` | TSV | 40 | 5 | id(id) · 品质1(Quality1) · 品质2(Quality2) · 品质3(Quality3) · 品质4(Quality4) |
+| `data/tables/RedWar_RegionCityData_zh_CN.tsv` | TSV | 16 | 11 | 城市ID(id) · 城市名称(cityName) · 所属国家ID(countryId) · 级别[0:都城1:大城2:小城](cityL |
+| `data/tables/RedWar_WCSkillData_zh_CN.tsv` | TSV | 18 | 8 | ID(id) · 类型(type)1护盾 2伤害 3连击 · 等级(level)数组形式同战略对齐 · 加成千分比(bonusPer) ·  |
+| `data/tables/RedWar_WCStrategyData_zh_CN.tsv` | TSV | 24 | 10 | ID(id) · 类型(type)1攻击 2暴击 3生命 4加速  · 加成千分比(bonusPer) · 等级一级指挥官等级影响的所有战略 |
+| `data/tables/RedWar_WeaponJammerData_zh_CN.tsv` | TSV | 105 | 17 | ID(id) · 配件名称(name) · 描述(description) · 图片(url) · 组别(group) · 品质[1白2绿3 |
+| `data/tables/RedWar_admiralBuffData_zh_CN.tsv` | TSV | 20 | 7 | 将领ID(id) · 名称(name) · 描述(description) · 名将buff类型[1：攻击，2：护盾](buff · buf |
+| `data/tables/RedWar_admiralData_zh_CN.tsv` | TSV | 133 | 29 | 将领ID(id) · 名称(name) · 国家(country) · 军衔(militaryRank) · 描述(description) |
+| `data/tables/RedWar_admiralTrainUpgrade_zh_CN.tsv` | TSV | 51 | 6 | 等级(level) · 下一培养等级需要将魂数(maxCount) · 每级增加属性(add) · 每阶段增加属性() · 每阶段增加的属性 |
+| `data/tables/RedWar_armyData_zh_CN.tsv` | TSV | 188 | 59 | 单位类型(type) · 是否有效(useable) · 组类型(group)【1为步兵、2为坦克、3为飞 · 名字(name) · 注释( |
+| `data/tables/RedWar_armyGrade_zh_CN.tsv` | TSV | 15 | 13 | 流水ID(id) · 突破兵种(type) · 突破等阶(grade) · 需要道具ID(itemid) · 突破需要道具数量(itemco |
+| `data/tables/RedWar_bookData_zh_CN.tsv` | TSV | 35 | 16 | ID(id) · 书籍名称(name) · 描述(description) · 图片(url) · 品质[1白2绿3蓝4紫5橙6红](qua |
+| `data/tables/RedWar_buffData_zh_CN.tsv` | TSV | 8 | 7 | 编号(ID) · 建筑类型(TypeId) · 建筑名称(Name) · 建筑效果(BuffTf) · 所有效果等级加成(BuffData) |
+| `data/tables/RedWar_buildingData_zh_CN.tsv` | TSV | 66 | 46 | 编号(id) · (cycle)_客户端 · 不明(sale)_客户端 · 注释(unuse) · 名字(name) · 修复时间(repa |
+| `data/tables/RedWar_buildingEnhance_zh_CN.tsv` | TSV | 9 | 10 | ID(id) · 类型(type) · 强化类型[1 初级,2中级,3高级](boost · 勋章消耗(credit) · 等级限制(lev |
+| `data/tables/RedWar_buildingRemould_zh_CN.tsv` | TSV | 10 | 15 | ID[建筑ID*100+改造等级](id) · 建筑ID(buildId) · 改造等级(level) · 建筑需要达到星级(reqBuil |
+| `data/tables/RedWar_emblemData_zh_CN.tsv` | TSV | 135 | 29 | ID(id) · 徽记名称(name) · 描述(description) · 图片(url) · 组别(group) · 等级(level |
+| `data/tables/RedWar_equipmentData_zh_CN.tsv` | TSV | 144 | 29 | id(id) · 装备名称(name) · 图片(pic) · 品质(quality) · 类型(type) · 勇气(atk) · 魅力( |
+| `data/tables/RedWar_equipmentStrength_zh_CN.tsv` | TSV | 3 | 6 | 流水ID(id) · 强化等级(strengthLv) · 增加属性(abilityAdd) · 增加相性(toAbilityAdd) ·  |
+| `data/tables/RedWar_fightPoint_zh_CN.tsv` | TSV | 22 | 3 | ID(id) · 说明(desc) · 属性价值(value) |
+| `data/tables/RedWar_guildTech_zh_CN.tsv` | TSV | 10 | 9 | 科技ID(id) · 科技名称(name) · 科技图标(icon) · 说明(desc) · 等级类型[1:15级2:80级](maxLe |
+| `data/tables/RedWar_heroData_zh_CN.tsv` | TSV | 42 | 42 | 英雄ID(id) · 名称(name) · 描述(description) · 头像(url_small) · 头像(url_circle) |
+| `data/tables/RedWar_heroSkillInfo_zh_CN.tsv` | TSV | 56 | 25 | 技能ID(id) · 技能名称(name) · 技能类型(type)1英雄技能 2被动合作技能  · 合作技能需要的协作英雄(assisHe |
+| `data/tables/RedWar_mineData_zh_CN.tsv` | TSV | 6 | 5 | 等级Level(lv) · 名称(name) · 说明(description) · 升级所需条件(upgrade) · 制造所需条件(co |
+| `data/tables/RedWar_npcDefArmy_zh_CN.tsv` | TSV | 291 | 7 | ID(id) · 所属NPC(npc) · 兵种/建筑ID(enemyId) · 数量(count) · 起始位置x(x) · 起始位置y( |
+| `data/tables/RedWar_npcDefBase_zh_CN.tsv` | TSV | 835 | 88 | 活动ID(id) · 名字(name) · 每天最大次数(maxCount) · 最低等级(reqLevel) · 开启时间(startDa |
+| `data/tables/RedWar_npcGroupCustom_zh_CN.tsv` | TSV | 30 | 20 | 流水ID(id) · 军团ID(groupID) · NPCID(npcID) · 描述(description) · 等级(level)  |
+| `data/tables/RedWar_officerRight_zh_CN.tsv` | TSV | 17 | 12 | 权限ID(id) · 获取方式(getMethod) · 描述(desc) · 权限类型[0被动1主动](actuateType · 恢复国 |
+| `data/tables/RedWar_propertyUpgrade_zh_CN.tsv` | TSV | 20 | 15 | id(id) · 改造名称(name) · 改造描述(desc) · 作用对象(effGroup)[1-步兵2-坦克3 · 作用组别(abi |
+| `data/tables/RedWar_pveArmyPosition_zh_CN.tsv` | TSV | 2358 | 24 | ID(snid) · ID(id) · 兵种ID(type) · 兵种数量(num) · 等级(level) · 星级(grade) · 增 |
+| `data/tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv` | TSV | 1235 | 24 | ID(snid) · ID(id) · 兵种ID(type) · 兵种数量(num) · 等级(level) · 星级(grade) · 增 |
+| `data/tables/RedWar_sArmy_zh_CN.tsv` | TSV | 127 | 15 | ID(id) · 兵种ID(type) · 注释(unuse) · 是否能放入战略兵营(canEnterBarrac · 兵是否满血才能放入 |
+| `data/tables/RedWar_skillInfo_zh_CN.tsv` | TSV | 222 | 21 | ID(id) · 技能名称(name) · 组别(group) · 技能品质(quality) · 技能等级(level) · 技能图标[1 |
+| `data/tables/RedWar_techData_zh_CN.tsv` | TSV | 940 | 18 | idx(id) · 科技ID(techId) · 科技等级(level) · 荣誉值(costHonor) · 勋章(costCredit) |
+| `data/tables/RedWar_weaponComponentData_zh_CN.tsv` | TSV | 88 | 36 | ID(id) · 配件名称(name) · 描述(description) · 图片(url) · 品质[1白2绿3蓝4紫5橙6红7核心]( |
+| `data/tables/RedWar_weaponComponentGroup_zh_CN.tsv` | TSV | 24 | 11 | ID(id) · 组别(group)[1-步兵2-坦克3-飞机4- · 配件等级(componentLv) · 作用类型(effType)[ |
 
 **الأعمدة الكاملة:** `docs/analysis/tables-schema.md`
 

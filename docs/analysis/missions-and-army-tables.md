@@ -12,7 +12,7 @@
 | `storageURL` | `http://100616028cdn-1251006671.file.myqcloud.com/100616028/res/20120522/` |
 | قارئ الجيوش | `?-lF?/PVEArmyPositionReader.pcode:10 · 100 · 367` |
 | المستهلك | `?-lF?/PVECustomSetReader.pcode:1128–1135 · :1497` |
-| الجدول | `data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv` (2358 صف) |
+| الجدول | `data/tables/RedWar_pveArmyPosition_zh_CN.tsv` (2358 صف) |
 | مخرج التحليل (هذا الملف) | `docs/analysis/missions-and-army-tables.md` |
 | دليل خام | `evidence/missions-table-and-pvearmyposition.txt` (**113** سطر) |
 

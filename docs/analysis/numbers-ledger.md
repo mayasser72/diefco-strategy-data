@@ -50,7 +50,7 @@
 | French Cannon | damage 1750 · rate 40 | 1750×40÷40 | **١٧٥٠** |
 | LaserTower | damage 569 · rate 30 | 569×40÷30 | **٧٥٨٫٦٧ → ٧٥٩** |
 
-**الأمر:** `python3 -c "import json,csv;rows=list(csv.reader(open('data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv',encoding='utf-8'),delimiter='\t'));[print(r[0],r[4],json.loads(r[28])[0]) for r in rows[2:] if r[0] in ('20','21','53','60')]"`
+**الأمر:** `python3 -c "import json,csv;rows=list(csv.reader(open('data/tables/RedWar_buildingData_zh_CN.tsv',encoding='utf-8'),delimiter='\t'));[print(r[0],r[4],json.loads(r[28])[0]) for r in rows[2:] if r[0] in ('20','21','53','60')]"`
 
 ---
 

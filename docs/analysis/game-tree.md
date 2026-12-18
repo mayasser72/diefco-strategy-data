@@ -7,7 +7,7 @@
 | الملف الخام اللي اشتغلت عليه | `source/client.swf` (12,120,873 بايت · CWS/zlib · SWF v11) |
 | ملفات مساندة | `source/config.xml` · `source/dll.xml` |
 | الجداول المستخرجة | `data/swf-tables/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس بايتات الـSWF: هيدر 4 بايت + GBK + tabs) |
-| نسخة UTF-8 | `data/swf-tables-utf8/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس المحتوى بترميز UTF-8) |
+| نسخة UTF-8 | `data/tables/RedWar_<name>_zh_CN.tsv` (43 ملف · نفس المحتوى بترميز UTF-8) |
 | المخرج | `docs/analysis/game-tree.md` |
 | الأمر/السكربت | `docs/analysis/scripts/README.md` (FFDec: `-dumpAS3` و`-export binaryData` + Python لتحليل الـABC والجداول) |
 | ملفات اتولدت من التحليل ده | `docs/analysis/classes-tree.txt` · `tables-schema.md` · `building-deps.txt` · `resource-list.txt` · `docs/column-mapping.md` · `docs/diff-vs-swf.md` · `docs/spare-rows.md` · `docs/defenses-sources.md` · `docs/server-tables.md` |

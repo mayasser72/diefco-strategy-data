@@ -624,49 +624,49 @@ data/derived/building_levels.csv,39445,جدول مشتق (csv),data/swf-tables/,
 data/derived/defenses.csv,11225,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
 data/derived/units.csv,87889,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
 data/derived/units_levels.csv,105525,جدول مشتق (csv),data/swf-tables/,docs/column-mapping.md · docs/diff-vs-swf.md,مشتق
-data/swf-tables-utf8/RedWar_ConstTrapData_zh_CN.tsv,1094,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_ExplodeTrapData_zh_CN.tsv,1187,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_GveBuffData_zh_CN.tsv,233,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_HeroBeyong_zh_CN.tsv,15221,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_HeroFusion_zh_CN.tsv,8792,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_MilitarySoulBaseData_zh_CN.tsv,1155,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5586,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_MilitarySoulSkillData_zh_CN.tsv,27717,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,651,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_RegionCityData_zh_CN.tsv,1300,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_WCSkillData_zh_CN.tsv,4001,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_WCStrategyData_zh_CN.tsv,10080,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_WeaponJammerData_zh_CN.tsv,19050,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_admiralBuffData_zh_CN.tsv,6757,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_admiralData_zh_CN.tsv,23159,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_admiralTrainUpgrade_zh_CN.tsv,2182,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,127386,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_armyGrade_zh_CN.tsv,1047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_bookData_zh_CN.tsv,6766,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_buffData_zh_CN.tsv,803,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,75047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_buildingEnhance_zh_CN.tsv,587,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_buildingRemould_zh_CN.tsv,1038,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_emblemData_zh_CN.tsv,19112,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_equipmentData_zh_CN.tsv,29488,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_equipmentStrength_zh_CN.tsv,232,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_fightPoint_zh_CN.tsv,703,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_guildTech_zh_CN.tsv,10966,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_heroData_zh_CN.tsv,10323,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_heroSkillInfo_zh_CN.tsv,13647,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_mineData_zh_CN.tsv,1070,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_npcDefArmy_zh_CN.tsv,8435,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,369649,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_npcGroupCustom_zh_CN.tsv,2886,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_officerRight_zh_CN.tsv,2338,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_propertyUpgrade_zh_CN.tsv,27307,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_pveArmyPosition_zh_CN.tsv,147921,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58449,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_sArmy_zh_CN.tsv,13686,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_skillInfo_zh_CN.tsv,29388,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_techData_zh_CN.tsv,134069,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_weaponComponentData_zh_CN.tsv,20892,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
-data/swf-tables-utf8/RedWar_weaponComponentGroup_zh_CN.tsv,3523,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_ConstTrapData_zh_CN.tsv,1094,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_ExplodeTrapData_zh_CN.tsv,1187,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_GveBuffData_zh_CN.tsv,233,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_HeroBeyong_zh_CN.tsv,15221,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_HeroFusion_zh_CN.tsv,8792,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_MilitarySoulBaseData_zh_CN.tsv,1155,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_MilitarySoulLevelInfoData_zh_CN.tsv,5586,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_MilitarySoulSkillData_zh_CN.tsv,27717,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_MilitarySoulSkillLevleData_zh_CN.tsv,651,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_RegionCityData_zh_CN.tsv,1300,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_WCSkillData_zh_CN.tsv,4001,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_WCStrategyData_zh_CN.tsv,10080,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_WeaponJammerData_zh_CN.tsv,19050,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_admiralBuffData_zh_CN.tsv,6757,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_admiralData_zh_CN.tsv,23159,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_admiralTrainUpgrade_zh_CN.tsv,2182,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_armyData_zh_CN.tsv,127386,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_armyGrade_zh_CN.tsv,1047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_bookData_zh_CN.tsv,6766,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_buffData_zh_CN.tsv,803,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_buildingData_zh_CN.tsv,75047,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_buildingEnhance_zh_CN.tsv,587,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_buildingRemould_zh_CN.tsv,1038,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_emblemData_zh_CN.tsv,19112,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_equipmentData_zh_CN.tsv,29488,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_equipmentStrength_zh_CN.tsv,232,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_fightPoint_zh_CN.tsv,703,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_guildTech_zh_CN.tsv,10966,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_heroData_zh_CN.tsv,10323,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_heroSkillInfo_zh_CN.tsv,13647,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_mineData_zh_CN.tsv,1070,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_npcDefArmy_zh_CN.tsv,8435,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_npcDefBase_zh_CN.tsv,369649,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_npcGroupCustom_zh_CN.tsv,2886,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_officerRight_zh_CN.tsv,2338,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_propertyUpgrade_zh_CN.tsv,27307,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_pveArmyPosition_zh_CN.tsv,147921,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_pvpNpcArenaArmy_zh_CN.tsv,58449,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_sArmy_zh_CN.tsv,13686,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_skillInfo_zh_CN.tsv,29388,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_techData_zh_CN.tsv,134069,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_weaponComponentData_zh_CN.tsv,20892,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
+data/tables/RedWar_weaponComponentGroup_zh_CN.tsv,3523,نفس الجدول محوّل UTF-8,data/swf-tables/,docs/analysis/tables-schema.md,مشتق
 data/swf-tables/RedWar_ConstTrapData_zh_CN.tsv,921,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
 data/swf-tables/RedWar_ExplodeTrapData_zh_CN.tsv,984,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
 data/swf-tables/RedWar_GveBuffData_zh_CN.tsv,200,جدول أصلي من الـSWF (المرجع القانوني),DefineBinaryData ids 5168–5212,docs/analysis/tables-schema.md,متفكك
@@ -1352,7 +1352,7 @@ docs/analysis/id-links.md,10933,مستند الربط: <id> بـ type_id (نسخ
 data/deps-building-to-building.csv,15085,تبعيات مبنى→مبنى,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/deps-research-to-building.csv,47271,تبعيات بحث→مبنى,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 data/unit-sounds.csv,3892,أصوات الوحدات,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
-data/units-full.csv,101779,جدول الوحدات الكامل — ٣٢ عمود × ١٨٨ صف · عمود damage لسه المصفوفة الخام ١٠ قيم (المستوى ١ = الخانة الأولى بعد الفراغ) · عمود clipSize مضموم من armyData باسمه في الهيدر (fill-in تعداد clipSize) مش برقم,data/swf-tables-utf8/RedWar_armyData_zh_CN.tsv,docs/analysis/DATA-MAP.md · docs/analysis/tables-schema.md,متحلل · sha256=2e299b39b8e288fdb2522fb766016db98e424ae2caacc2ce34d5508d46ea0fb8
+data/units-full.csv,101779,جدول الوحدات الكامل — ٣٢ عمود × ١٨٨ صف · عمود damage لسه المصفوفة الخام ١٠ قيم (المستوى ١ = الخانة الأولى بعد الفراغ) · عمود clipSize مضموم من armyData باسمه في الهيدر (fill-in تعداد clipSize) مش برقم,data/tables/RedWar_armyData_zh_CN.tsv,docs/analysis/DATA-MAP.md · docs/analysis/tables-schema.md,متحلل · sha256=2e299b39b8e288fdb2522fb766016db98e424ae2caacc2ce34d5508d46ea0fb8
 data/unit-type-ids.csv,24849,معرّفات أنواع الوحدات (١٨٨ صف),شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 docs/analysis/asset-map.md,3657,خريطة الأصول,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
 docs/analysis/ui-panels.md,2686,لوحات الواجهة,شغل المشروع (محلل الشجرة),docs/analysis/id-links.md,متحلل
@@ -1419,7 +1419,7 @@ data/building-sprite-status.csv,3809,حالة كل سبرايت مبنى: sprite
 data/lang-buildings.csv,11608,١٣٣ مفتاح مباني (١٣ وصف فاضي في المصدر — موسوم),source/lang/zh_CN_2026102901.txt,docs/analysis/name-conflicts.md,متحلل · sha256=72d1d1c32d3ec07e03a7924295ae5a360b572864e1ac18ad02ede93decf3b450
 data/lang-units.csv,14987,٢٢٧ مفتاح وحدات (٣٤ وصف فاضي في المصدر — موسوم),source/lang/zh_CN_2026102901.txt,docs/analysis/name-conflicts.md,متحلل · sha256=10ce7b5e94da23ae6bdcf7b51e136117274daec7e3f7a8e6cf2968d2f78a59c5
 data/unit-dps-by-level.csv,72672,ضرر/ثانية لكل وحدة لكل مستوى — ١٢ عمود × 1422 صف · dps = damage×clipSize×40÷cycle_frames (٤٠ fps من هيدر الـSWF),شغل المحلل (المستلم 2026-12-17 12:18) + data/units-full.csv,docs/analysis/combat-formula.md,متحلل · sha256=8f9a89444e60e33104c12cc10fe6e3f8cbd9aacf098e9a89f39fd6bff36632f1
-docs/nidaa-plan-v3.4.pdf,1926529,وثيقة التخطيط نسخة ٣٫٤ (النهائية) — ١٢ صفحة · المرجع ٢٨ بيشاور على v3.3,ملف من المحلل (المستلم 2026-12-17 12:24),docs/analysis/DATA-MAP.md · data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,متحلل · sha256=eeee1cf15e0142a0b7b98857e18022af77abd56bccb06eaa25e8fea7baf08cd8
+docs/nidaa-plan-v3.4.pdf,1926529,وثيقة التخطيط نسخة ٣٫٤ (النهائية) — ١٢ صفحة · المرجع ٢٨ بيشاور على v3.3,ملف من المحلل (المستلم 2026-12-17 12:24),docs/analysis/DATA-MAP.md · data/tables/RedWar_buildingData_zh_CN.tsv,متحلل · sha256=eeee1cf15e0142a0b7b98857e18022af77abd56bccb06eaa25e8fea7baf08cd8
 data/building-reencode-check.csv,1163,مقارنة بكسل ببكسل للـ١١ ملف غير المطابق بالـSHA — ١١/١١ مطابقة (فرق ترميز P مقابل RGBA),art/buildings/ + assets/buildings/buildings/ (نسخة البناء),docs/analysis/building-art-gap.md,متحلل
 docs/analysis/md-audit.md,7442,تدقيق ٣١٨ ملف MD — التوزيع · ٧ متجاوَز بالدليل · أزواج ui مكمّلة · سجل العملية · اقرأ من هنا,git ls-files *.md,docs/DATA-INDEX.md,متحلل
 docs/DATA-INDEX.md,20801,فهرس الداتا الواحد + قرار نسخ TSV,data/data-index.csv,docs/README.md,متحلل
@@ -1428,10 +1428,10 @@ docs/analysis/DATA-MAP.md,402,إشارة قديمة بتوصّل لـdocs/DATA-M
 docs/analysis/game-states.md,3832,حالات اللعبة والعدّادات (GLOBAL._mode ٩ قيم),كود AS3 (pcode),docs/verification-log.md,متحلل
 docs/analysis/ai-and-waves.md,13042,الذكاء الاصطناعي والموجات + §2.5 الحركة والمسار (خط مستقيم · صفر A*),كود AS3 + npcDefArmy,docs/verification-log.md,متحلل
 data/class-coverage.csv,12891,تغطية الكلاسات لكل باقة (583 صف × 5 أعمدة: package · classes · decompiled · missing · pct),فك AS3 (ffdec),docs/verification-log.md,متحلل
-data/building-production.csv,944,إنتاج المباني — 24 صف × 7 أعمدة · مبنيين بس (Metal Factory · Oil Pump) · produce ÷ cycle × 3600,data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/DATA-INDEX.md,متحلل
+data/building-production.csv,944,إنتاج المباني — 24 صف × 7 أعمدة · مبنيين بس (Metal Factory · Oil Pump) · produce ÷ cycle × 3600,data/tables/RedWar_buildingData_zh_CN.tsv,docs/DATA-INDEX.md,متحلل
 data/unit-type-ids-named.csv,1488,٦٠ ثابت نوع وحدة مسمّى من الكود — 60/60 موجودين في units-full,كود AS3 (pcode),data/units-full.csv,متحلل
-data/building-costs.csv,31610,تكاليف المباني — 569×8 · 51 مبنى · مستويات 1..45 (أقصى 45 مش 27),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/verification-log.md,متحلل
-data/building-stats.csv,6303,إحصائيات المبانى القتالية — 181×8 · 11 مبنى · مستويات 1..45 · buildingData عمود stats (1-based 29 / 0-based 28),data/swf-tables-utf8/RedWar_buildingData_zh_CN.tsv,docs/analysis/numbers-ledger.md,متحلل
+data/building-costs.csv,31610,تكاليف المباني — 569×8 · 51 مبنى · مستويات 1..45 (أقصى 45 مش 27),data/tables/RedWar_buildingData_zh_CN.tsv,docs/verification-log.md,متحلل
+data/building-stats.csv,6303,إحصائيات المبانى القتالية — 181×8 · 11 مبنى · مستويات 1..45 · buildingData عمود stats (1-based 29 / 0-based 28),data/tables/RedWar_buildingData_zh_CN.tsv,docs/analysis/numbers-ledger.md,متحلل
 data/building-fire-buildings.csv,624,المبانى الـ11 اللي بتضرب — أرقامها وكلاسها وسطر Fire,كود AS3 + buildingData,data/building-stats.csv,متحلل
 docs/analysis/building-combat.md,4380,قتال المبانى — Fire→fire2→super.Fire · فوهة +35,+35 · الضرر في نظام المقذوفات · مؤشر المدى بيضاوي (×2 · ÷0.707),كود AS3 (pcode) + data/building-stats.csv,data/building-fire-buildings.csv,متحلل
 data/tutorial-base-layout.csv,928,القاعدة الابتدائية — 26×10 · 6 مبانى + 20 حيط · إحداثيات و rally,TUTORIAL.pcode:665,docs/analysis/tutorial-and-starting-base.md,متحلل
@@ -1446,18 +1446,18 @@ evidence/sprite-direction-summary.md,2827,الخلاصة: ١٩ وحدة · cols=
 docs/unit-directions-report.md,4093,اتجاهات الشيتات — القياس والاستثناءات,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 docs/unit-sheets-direction-count.csv,1007,٢٦ شيت × ٧ أعمدة — اتجاهات مقيسة بالـFFT,الباني (fc5a294) / المحلل,docs/README.md,متحلل
 data/data-index.csv,85922,الفهرس الآلي الكامل + عمود role,git ls-files,docs/DATA-INDEX.md,متحلل
-docs/origin-ledger.csv,134083,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
-docs/origin-ledger.md,129489,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
+docs/origin-ledger.csv,133813,132 صف × 6 أعمدة — المرجع الوحيد (139 اسم ميزة · 8 حالات),الباني + وكيل الداتا,docs/origin-ledger.md,متحلل
+docs/origin-ledger.md,129219,المرجع الوحيد للـledger — 132 صف = 139 اسم,docs/origin-ledger.csv,docs/README.md,متحلل
 docs/analysis/numbers-ledger.md,17463,سجل الأرقام + الكروت (16/24) + القاعدة الابتدائية (26) + الاصطلاحات + الأسئلة المفتوحة,data/data-index.csv,docs/DATA-INDEX.md,متحلل
 docs/README.md,5037,ابدأ من هنا — الترتيب + بصمة DATA-MAP (271 سطر · sha256) عشان أي نسخة جاية تتقارن,docs/DATA-MAP.md,README.md,متحلل
 evidence/model-evidence.txt,22199,٥ مقاطع pcode خام بأرقام سطور حقيقية — FightingData · ?_-41g? · deployCap · NPCDefActivePanel · FightRecFrom,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-4b-count-tf.txt,2797,سطور ١٤٤٠–١٥٣٠ — كتابة count_tf/leftTime_tf بـhtmlText · Math.min(_-1rw(),maxWave) → setlocal 6,client-42f5b7f9.swf,docs/verification-log.md,دليل
 evidence/model-constants.txt,9090,٨ أقسام ثوابت مسماة بقيمها وأسطر تعريفها — أنواع المعارك · _-1rw · فئات الوحدات · مبانى · وقت · مانيفست · ٦٠ ثابت وحدة · قاعدة الكتابة,client-42f5b7f9.swf,docs/verification-log.md,دليل
-docs/DATA-MAP.md,65183,خريطة الداتا — 468 سطر · §8.1–§8.23 (نطاق المرحلة + وضع الهجوم),docs/analysis/protection-circle.md,docs/README.md,متحلل
+docs/DATA-MAP.md,65156,خريطة الداتا — 468 سطر · §8.1–§8.23 (نطاق المرحلة + وضع الهجوم),docs/analysis/protection-circle.md,docs/README.md,متحلل
 evidence/model-4c-enclosing-method.txt,3152,توقيع _-4VJ @1406 (local2=param2) + مسار min→local6→local4→best_tf + NPC_TOTAL_AMOUNT + أرجومنت timer,client-42f5b7f9.swf,docs/verification-log.md,دليل
 docs/verification-log.md,27475,الجزء ١ من سجل التحقق — الأقسام ١→٢٠ (الأساسيات والقواعد) · مالك الملف وكيل الداتا,docs/verification-log-npcdef.md,docs/README.md,متحلل
 evidence/model-6-panel-args-and-timer.txt,2930,أرچومنت البانل + timer:int + count_tf=maxCount−_-3eG + المدة من السيرفر,client-42f5b7f9.swf,docs/verification-log.md,دليل
-evidence/model-7-maxcount-and-locale.txt,2343,maxCount=3 و reqLevel=12 في ٨٣٥ صف · مفيش تكلفة محاولة · ملف اللغة 403,data/swf-tables-utf8/RedWar_npcDefBase_zh_CN.tsv,docs/verification-log.md,دليل
+evidence/model-7-maxcount-and-locale.txt,2343,maxCount=3 و reqLevel=12 في ٨٣٥ صف · مفيش تكلفة محاولة · ملف اللغة 403,data/tables/RedWar_npcDefBase_zh_CN.tsv,docs/verification-log.md,دليل
 data/lang/zh_CN_2026102901.txt,1113051,ملف اللغة الكامل (١٠٬١٣٤ مفتاح) من redwar-cdn.sincetimes.com — مصدر نصوص اللعبة,https://redwar-cdn.sincetimes.com/100616028/res/20120522/zh_CN_2026102901.txt,docs/verification-log.md,خام
 data/lang-npcdef-keys.csv,3574,٣٨ مفتاح npcDef بنصوصهم الكاملة,data/lang/zh_CN_2026102901.txt,docs/verification-log.md,مستخرج
 docs/verification-log-npcdef.md,94973,الجزء ٢ — الأقسام ٢١→٥٣ (فصائل · تناقضات · جداول وحدات · دايرة الحماية),docs/verification-log.md,docs/README.md,متحلل
