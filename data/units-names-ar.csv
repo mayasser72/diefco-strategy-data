@@ -1,0 +1,27 @@
+unit_name,army_id,client_name_en,cn_name_verified,name_ar,source,valid,display
+AAGun,18,AA Gun,无效,,no name (无效 in armyData),0,NO
+Challenger,16,Challenger,坦克杀手,قاتل الدبابة,official (17-lang unit16_name),1,YES
+Cobra,24,Cobra,夜莺直升机,هليكوبتر العندليب,translated,1,YES
+Flamethrower,5,Flamethrower,喷火兵,قاذف اللهب,official (17-lang unit5_name),1,YES
+HeavyGunner,3,Heavy Gunner,机枪兵,مشاة البحرية,official (17-lang unit3_name),1,YES
+Hercules,28,Hercules,恐怖机器人,طائرات بدون طيار,official (17-lang unit28_name),1,YES
+Humvee,12,Humvee,防空车,مركبة الدفاع الجوي,official (17-lang unit12_name),1,YES
+Interceptor,20,Interceptor,无效,,no name (无效 in armyData),0,NO
+Jammer,19,Jammer,无效,,no name (无效 in armyData),0,NO
+LaserTank1,17,Laser Tank,光棱坦克,دبابة المنشور الضوئي,translated,1,YES
+Magnet,34,Magnet,磁暴坦克,دبابة العاصفة المغناطيسية,translated,1,YES
+Medic.v2,9,Medic,医生,طبيب,official (17-lang unit9_name),1,YES
+MegaTank,21,Mega Tank,天启坦克,دبابة نهاية العالم,official (17-lang unit21_name),1,YES
+Paladin,15,Paladin,犀牛坦克,دبابة وحيد القرن,official (17-lang unit15_name),1,YES
+Raptor,27,Raptor,黑鹰战机,مقاتلة بلاك هوك,official (17-lang unit27_name),1,YES
+Razorback,13,Razorback,V3火箭车,السيارة الصاروخية V3,official (17-lang unit13_name),1,YES
+Rhino,14,Rhino,灰熊坦克,دبابات الدب,official (17-lang unit14_name),1,YES
+Rifleman,2,Rifleman,步枪兵,حامل بندقية,official (17-lang unit2_name),1,YES
+RocketBuggy,11,Rocket Buggy,火箭越野车,مركبة الصاروخ,official (17-lang unit11_name),1,YES
+RocketLauncher,4,Rocket Launcher,炮兵,المدفعية,official (17-lang unit4_name),1,YES
+Sniper,6,Sniper,狙击手,قناص,official (17-lang unit6_name),1,YES
+SuicideBomber,7,Suicide Bomber,爆破兵,الجندي المتفجر,translated,1,YES
+Tanya,33,Tanya,谭雅特种兵,تانيا القوات الخاصة,translated,1,YES
+Tech.v2,8,Tech,工程师,مهندس,official (17-lang unit8_name),1,YES
+Thunderbolt,26,Thunderbolt,雷霆战机,مقاتلة الرعد,official (17-lang unit26_name),1,YES
+UH60Chopper,25,UH-60 Chopper,无效,,no name (无效 in armyData),0,NO
