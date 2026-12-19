@@ -1,10 +1,10 @@
-display_rank,unit_id,name,order,storage_pop,requires_unit_id,upgrade_academy_levels,blocked,shows_in_barracks_grid,source
-1,2,Rifleman,0,10,0,",1,1,1,2,2,2,3,3,3,3",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-2,3,Heavy Gunner,1,20,2,",1,1,2,2,3,3,4,4,4,4",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-3,4,Rocket Launcher,2,25,3,",1,2,2,3,3,4,4,5,5,5",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-4,5,Flamethrower,3,30,4,",2,2,3,3,4,4,5,5,5,5",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-5,7,Suicide Bomber,4,20,5,",3,3,4,4,5,5,6,6,6,6",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-6,9,Medic,5,120,7,",3,4,4,5,5,6,6,7,7,7",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-7,8,Tech,7,120,9,",5,5,6,6,7,7,8,8,8,8",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-8,6,Sniper,8,80,8,",5,6,6,7,8,8,9,10,10,10",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
-9,28,Hercules,9,80,6,",6,6,7,7,8,8,9,9,9,9",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+display_rank,unit_id,name_internal,name_zh,name_en,name_ar,name_source,order,storage_pop,requires_unit_id,upgrade_academy_levels,blocked,shows_in_barracks_grid,source
+1,2,Rifleman,步枪兵,Rifleman,حامل بندقية,source/lang-2017/language-17lang-2017.csv · key unit2_name · عمود ar,0,10,0,",1,1,1,2,2,2,3,3,3,3",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+2,3,Heavy Gunner,机枪兵,Marine,مشاة البحرية,source/lang-2017/language-17lang-2017.csv · key unit3_name · عمود ar,1,20,2,",1,1,2,2,3,3,4,4,4,4",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+3,4,Rocket Launcher,炮兵,Artillery,المدفعية,source/lang-2017/language-17lang-2017.csv · key unit4_name · عمود ar,2,25,3,",1,2,2,3,3,4,4,5,5,5",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+4,5,Flamethrower,喷火兵,Flame Thrower,قاذف اللهب,source/lang-2017/language-17lang-2017.csv · key unit5_name · عمود ar,3,30,4,",2,2,3,3,4,4,5,5,5,5",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+5,7,Suicide Bomber,恐怖分子,Terrorist,إرهابي,source/lang-2017/language-17lang-2017.csv · key unit7_name · عمود ar,4,20,5,",3,3,4,4,5,5,6,6,6,6",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+6,9,Medic,医生,Medic,طبيب,source/lang-2017/language-17lang-2017.csv · key unit9_name · عمود ar,5,120,7,",3,4,4,5,5,6,6,7,7,7",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+7,8,Tech,工程师,Engineer,مهندس,source/lang-2017/language-17lang-2017.csv · key unit8_name · عمود ar,7,120,9,",5,5,6,6,7,7,8,8,8,8",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+8,6,Sniper,狙击手,Sniper,قناص,source/lang-2017/language-17lang-2017.csv · key unit6_name · عمود ar,8,80,8,",5,6,6,7,8,8,9,10,10,10",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
+9,28,Hercules,恐怖机器人,Terror Drone,طائرات بدون طيار,source/lang-2017/language-17lang-2017.csv · key unit28_name · عمود ar,9,80,6,",6,6,7,7,8,8,9,9,9,9",,yes,data/tables/RedWar_armyData_zh_CN.tsv — group=1 (步兵) & useable=1 & 生产屏蔽 != 1
