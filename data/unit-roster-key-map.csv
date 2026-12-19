@@ -1,0 +1,10 @@
+unit_id,roster_key,match_basis,name_internal,name_zh_armyData,name_zh_lang,name_ar,maxSpeed_raw,storage,note
+2,rifleman,roster.zh = lang unit2_name zh-CN,Rifleman,步枪兵,步枪兵,حامل بندقية,100,10,
+3,mg,roster.zh = lang unit3_name zh-CN,Heavy Gunner,机枪兵,机枪兵,مشاة البحرية,90,20,
+4,artillery,roster.zh = lang unit4_name zh-CN,Rocket Launcher,炮兵,炮兵,المدفعية,80,25,
+5,flamer,roster.zh = lang unit5_name zh-CN,Flamethrower,喷火兵,喷火兵,قاذف اللهب,150,30,
+6,sniper,roster.zh = lang unit6_name zh-CN,Sniper,狙击手,狙击手,قناص,60,80,
+7,suicidebomber,roster.unit_id,Suicide Bomber,爆破兵,恐怖分子,إرهابي,",150,150,160,160,160,170,170,170,170,170",20,armyData 注释 ≠ lang zh — راجع قبل الربط
+8,engineer,roster.zh = lang unit8_name zh-CN,Tech,工程师,工程师,مهندس,120,120,
+9,medic,roster.zh = lang unit9_name zh-CN,Medic,医生,医生,طبيب,120,120,
+28,robot,roster.zh = lang unit28_name zh-CN,Hercules,恐怖机器人,恐怖机器人,طائرات بدون طيار,100,80,
