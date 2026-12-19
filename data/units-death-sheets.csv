@@ -1,139 +1,189 @@
-unit_id,name_zh,live_sheet,dead_sheet,frames,loopLength,frameWidth,frameHeight,cols,rows,source
-2,步枪兵,units/sheets/Rifleman.png,units/sheets/Rifleman.dead1.png,16,16,77,43,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-3,机枪兵,units/sheets/HeavyGunner.png,units/sheets/HeavyGunner.dead1.png,16,16,47,31,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-4,炮兵,units/sheets/RocketLauncher.png,units/sheets/RocketLauncher.dead1.png,16,16,72,45,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-5,喷火兵,units/sheets/Flamethrower.png,units/sheets/Flamethrower.dead1.png,16,16,63,35,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-6,狙击手,units/sheets/Sniper.png,units/sheets/Sniper.dead1.png,16,16,49,31,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-8,工程师,units/sheets/Tech.v2.png,units/sheets/Tech.v2.dead1.png,16,16,54,38,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-10,轻型履带车,units/sheets/Jackrabbit.png,units/sheets/Jackrabbit.dead.png,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-11,火箭越野车,units/sheets/RocketBuggy.png,units/sheets/RocketBuggy.dead.png,16,16,84,79,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-12,防空车,units/sheets/Humvee.png,units/sheets/Humvee.dead.png,16,16,70,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-13,V3火箭车,units/sheets/Razorback.png,units/sheets/Razorback.dead.png,16,16,85,60,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-14,灰熊坦克,units/sheets/Rhino.png,units/sheets/Rhino.dead.png,16,16,120,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-15,犀牛坦克,units/sheets/Paladin.png,units/sheets/Paladin.dead.png,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-16,坦克杀手,units/sheets/Challenger.png,units/sheets/Challenger.dead.png,16,16,102,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-17,光棱坦克,units/sheets/LaserTank1.png,units/sheets/LaserTank1.dead.png,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-19,无效,units/sheets/Jammer.png,units/sheets/Jammer.dead.png,16,16,69,52,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-21,天启坦克,units/sheets/MegaTank.png,units/sheets/MegaTank.dead.png,16,16,124,72,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-28,恐怖机器人,units/sheets/Hercules.png,units/sheets/Hercules.dead.png,16,16,87,65,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-31,扫雷战车,units/sheets/MineKiller.png,units/sheets/MineKiller.dead.png,32,32,100,78,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-32,黄金天启坦克,units/sheets/GoldMegaTank.png,units/sheets/GoldMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-33,谭雅特种兵,units/sheets/Tanya.png,units/sheets/Tanya.dead1.png,16,16,80,55,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-34,磁暴坦克,units/sheets/Magnet.png,units/sheets/Magnet.dead.png,16,16,70,70,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-35,黄金磁暴坦克,units/sheets/GoldMagnet.png,units/sheets/GoldMagnet.dead.png,16,16,90,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-36,年兽,units/sheets/RedXi.png,units/sheets/RedXi.dead1.png,16,16,120,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-37,年兽,units/sheets/PurpleXi.png,units/sheets/PurpleXi.dead.png,16,16,120,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-38,中国对空特种兵,units/sheets/Airdefence.png,units/sheets/Airdefence.dead.png,32,32,100,80,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-39,精英磁暴坦克,units/sheets/SuperMagnet.png,units/sheets/SuperMagnet.dead.png,16,16,70,70,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-40,精英黄金天启坦克,units/sheets/SuperGoldMegaTank.png,units/sheets/SuperGoldMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-41,精英光棱坦克,units/sheets/SuperLaserTank.png,units/sheets/SuperLaserTank.dead.png,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-42,末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-43,雷神机甲,units/sheets/Thor.png,units/sheets/Thor.dead1.png,16,16,85,68,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-45,猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-46,黄金灰熊坦克,units/sheets/GoldenGrizzly.png,units/sheets/GoldenGrizzly.dead.png,16,16,120,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-47,黄金犀牛坦克,units/sheets/GoldenRhinoceros.png,units/sheets/GoldenRhinoceros.dead.png,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-48,黄金坦克杀手,units/sheets/GoldenKiller.png,units/sheets/GoldenKiller.dead.png,16,16,102,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-49,黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-50,不死工程师,units/sheets/ForeverEngineer.png,units/sheets/Tech.v2.dead1.png,16,16,54,38,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-51,圣诞猛犸,units/sheets/ChristmasMammoth.png,units/sheets/ChristmasMammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-52,冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-53,冷冻兵,units/sheets/Iceman.png,units/sheets/Iceman.dead.png,32,32,105,79,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-54,帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-55,黄金帝王坦克,units/sheets/GoldMonarch.png,units/sheets/GoldMonarch.dead.png,32,16,180,130,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-56,末日帝王坦克,units/sheets/DoomMonarch.png,units/sheets/DoomMonarch.dead.png,32,16,180,130,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-65,精英末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-66,精英猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-67,精英黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-68,精英冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-69,精英帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-72,超级末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-73,超级猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-74,超级黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-75,超级冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-76,超级帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-77,超级光棱坦克,units/sheets/LaserTank1.png,units/sheets/LaserTank1.dead.png,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-78,超级黄金天启,units/sheets/GoldMegaTank.png,units/sheets/GoldMegaTank.dead.png,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-79,T90主战坦克,units/sheets/T90Tank.png,units/sheets/T90.dead.png,16,16,185,139,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-80,赤炎坦克,units/sheets/RedFlameTank.png,units/sheets/RedFlame.dead.png,16,16,250,188,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-90,99主战坦克,units/sheets/99Tank.png,units/sheets/99Tank.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-91,黄金T99坦克,units/sheets/99TankGolden.png,units/sheets/99TankGolden.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-92,末日T99坦克,units/sheets/99TankRed.png,units/sheets/99TankRed.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-93,机械狗,units/sheets/mechanicalGog.png,units/sheets/mechanicalGog.dead.png,16,16,160,128,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-94,圣诞T99,units/sheets/ChristT99.png,units/sheets/ChristT99.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-95,牛年限定T99,units/sheets/NewyearT99.png,units/sheets/NewyearT99.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-96,至尊T99,units/sheets/SpringFestivalT99.png,units/sheets/SpringFestivalT99.dead.png,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-97,利维坦天启,units/sheets/LeviathanMegaTank.png,units/sheets/LeviathanMegaTank.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-98,黄金利维坦天启,units/sheets/LeviathanMegaTankGold.png,units/sheets/LeviathanMegaTankGold.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-99,末日利维坦天启,units/sheets/LeviathanMegaTankSuperEnd.png,units/sheets/LeviathanMegaTankSuperEnd.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-100,光荣利维坦,units/sheets/LeviathanMegaTankGlorious.png,units/sheets/LeviathanMegaTankGlorious.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-101,圣诞利维坦,units/sheets/LeviathanChristmas.png,units/sheets/LeviathanChristmas.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-102,虎年限定利维坦,units/sheets/LeviathanSpringFestival.png,units/sheets/LeviathanSpringFestival.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-103,无畏利维坦,units/sheets/LeviathanFearless.png,units/sheets/LeviathanFearless.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-104,荣耀十年利维坦,units/sheets/Leviathan10th.png,units/sheets/Leviathan10th.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-105,黄金荣耀十年利维坦,units/sheets/Leviathan10thGold.png,units/sheets/Leviathan10thGold.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-106,荣耀10年末日利维坦,units/sheets/unit106.png,units/sheets/unit106.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-107,兔飞猛进利维坦,units/sheets/unit107.png,units/sheets/unit107.dead.png,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-108,10周年圣诞利维坦,units/sheets/unit108.png,units/sheets/unit108.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-109,烈焰年兽,units/sheets/unit109.png,units/sheets/unit109.dead.png,16,16,236,151,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-110,红警达人坦克,units/sheets/unit110.png,units/sheets/unit110.dead.png,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-111,天启要塞,units/sheets/unit111.png,units/sheets/unit111.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-112,圣诞黄金天启要塞,units/sheets/unit112.png,units/sheets/unit112.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-113,圣诞末日天启要塞,units/sheets/unit113.png,units/sheets/unit113.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-114,黄金神龙天启要塞,units/sheets/unit114.png,units/sheets/unit114.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-115,末日神龙天启要塞,units/sheets/unit115.png,units/sheets/unit115.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-116,黄金天启要塞,units/sheets/unit116.png,units/sheets/unit116.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-117,末日天启要塞,units/sheets/unit117.png,units/sheets/unit117.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-118,圣诞黄金天启要塞2024,units/sheets/unit118.png,units/sheets/unit118.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-119,圣诞末日天启要塞2024,units/sheets/unit119.png,units/sheets/unit119.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-120,蛇年限定黄金坦克,units/sheets/unit120.png,units/sheets/unit120.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-121,蛇年限定末日坦克,units/sheets/unit121.png,units/sheets/unit121.dead.png,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-138,2025圣诞黄金天启要塞,units/sheets/unit138.png,units/sheets/unit138.dead.png,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-139,2025圣诞末日天启要塞,units/sheets/unit139.png,units/sheets/unit139.dead.png,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-140,2025圣诞黄金天启要塞,units/sheets/unit140.png,units/sheets/unit140.dead.png,16,16,256,192,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-141,2025圣诞末日天启要塞,units/sheets/unit141.png,units/sheets/unit141.dead.png,16,16,256,192,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-142,荣耀达人天启坦克,units/sheets/RongYaoDaRen.png,units/sheets/RongYaoDaRen.dead.png,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-143,剑齿虎坦克,units/sheets/Smilodon.png,units/sheets/Smilodon.dead.png,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-144,黄金剑齿虎,units/sheets/SmilodonGold.png,units/sheets/SmilodonGold.dead.png,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-145,末日剑齿虎,units/sheets/SmilodonSuperEnd.png,units/sheets/SmilodonSuperEnd.dead.png,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1100,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1101,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1102,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1103,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1104,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1105,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1106,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1107,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1108,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1109,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1110,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1111,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1112,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1113,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1114,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1115,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1116,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1117,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1118,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1119,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1120,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1121,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1122,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1123,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1124,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1125,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1126,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1127,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1128,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1129,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1130,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1131,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1132,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1133,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1134,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1135,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1136,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1137,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1138,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1139,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1140,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
-1141,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5+6
+unit_id,name_zh,live_sheet,dead_sheet,dead_status,frames,loopLength,frameWidth,frameHeight,cols,rows,source
+0,装饰工程车,units/sheets/Drone.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1,装饰工程车,units/sheets/Worker.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+2,步枪兵,units/sheets/Rifleman.png,units/sheets/Rifleman.dead1.png,has_sheet,16,16,77,43,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+3,机枪兵,units/sheets/HeavyGunner.png,units/sheets/HeavyGunner.dead1.png,has_sheet,16,16,47,31,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+4,炮兵,units/sheets/RocketLauncher.png,units/sheets/RocketLauncher.dead1.png,has_sheet,16,16,72,45,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+5,喷火兵,units/sheets/Flamethrower.png,units/sheets/Flamethrower.dead1.png,has_sheet,16,16,63,35,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+6,狙击手,units/sheets/Sniper.png,units/sheets/Sniper.dead1.png,has_sheet,16,16,49,31,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+7,恐怖分子,units/sheets/SuicideBomber.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+8,工程师,units/sheets/Tech.v2.png,units/sheets/Tech.v2.dead1.png,has_sheet,16,16,54,38,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+9,医生,units/sheets/Medic.v2.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+10,轻型履带车,units/sheets/Jackrabbit.png,units/sheets/Jackrabbit.dead.png,has_sheet,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+11,火箭越野车,units/sheets/RocketBuggy.png,units/sheets/RocketBuggy.dead.png,has_sheet,16,16,84,79,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+12,防空车,units/sheets/Humvee.png,units/sheets/Humvee.dead.png,has_sheet,16,16,70,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+13,V3火箭车,units/sheets/Razorback.png,units/sheets/Razorback.dead.png,has_sheet,16,16,85,60,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+14,灰熊坦克,units/sheets/Rhino.png,units/sheets/Rhino.dead.png,has_sheet,16,16,120,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+15,犀牛坦克,units/sheets/Paladin.png,units/sheets/Paladin.dead.png,has_sheet,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+16,坦克杀手,units/sheets/Challenger.png,units/sheets/Challenger.dead.png,has_sheet,16,16,102,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+17,光棱坦克,units/sheets/LaserTank1.png,units/sheets/LaserTank1.dead.png,has_sheet,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+18,无效,units/sheets/AAGun.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+19,无效,units/sheets/Jammer.png,units/sheets/Jammer.dead.png,has_sheet,16,16,69,52,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+20,无效,units/sheets/Interceptor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+21,天启坦克,units/sheets/MegaTank.png,units/sheets/MegaTank.dead.png,has_sheet,16,16,124,72,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+22,入侵者飞机,units/sheets/WingDrones.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+23,武装直升机,units/sheets/CopterDrones.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+24,夜莺直升机,units/sheets/Cobra.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+25,无效,units/sheets/UH60Chopper.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+26,雷霆战机,units/sheets/Thunderbolt.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+27,黑鹰战机,units/sheets/Raptor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+28,恐怖机器人,units/sheets/Hercules.png,units/sheets/Hercules.dead.png,has_sheet,16,16,87,65,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+29,虎式攻击机,units/sheets/Comanche.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+30,基洛夫飞艇,units/sheets/Airship.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+31,扫雷战车,units/sheets/MineKiller.png,units/sheets/MineKiller.dead.png,has_sheet,32,32,100,78,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+32,黄金天启坦克,units/sheets/GoldMegaTank.png,units/sheets/GoldMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+33,谭雅特种兵,units/sheets/Tanya.png,units/sheets/Tanya.dead1.png,has_sheet,16,16,80,55,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+34,磁暴坦克,units/sheets/Magnet.png,units/sheets/Magnet.dead.png,has_sheet,16,16,70,70,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+35,黄金磁暴坦克,units/sheets/GoldMagnet.png,units/sheets/GoldMagnet.dead.png,has_sheet,16,16,90,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+36,年兽,units/sheets/RedXi.png,units/sheets/RedXi.dead1.png,has_sheet,16,16,120,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+37,年兽,units/sheets/PurpleXi.png,units/sheets/PurpleXi.dead.png,missing_404,16,16,120,90,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+38,中国对空特种兵,units/sheets/Airdefence.png,units/sheets/Airdefence.dead.png,has_sheet,32,32,100,80,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+39,精英磁暴坦克,units/sheets/SuperMagnet.png,units/sheets/SuperMagnet.dead.png,has_sheet,16,16,70,70,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+40,精英黄金天启坦克,units/sheets/SuperGoldMegaTank.png,units/sheets/SuperGoldMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+41,精英光棱坦克,units/sheets/SuperLaserTank.png,units/sheets/SuperLaserTank.dead.png,has_sheet,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+42,末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+43,雷神机甲,units/sheets/Thor.png,units/sheets/Thor.dead1.png,has_sheet,16,16,85,68,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+44,空中堡垒,units/sheets/B52.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+45,猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+46,黄金灰熊坦克,units/sheets/GoldenGrizzly.png,units/sheets/GoldenGrizzly.dead.png,has_sheet,16,16,120,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+47,黄金犀牛坦克,units/sheets/GoldenRhinoceros.png,units/sheets/GoldenRhinoceros.dead.png,has_sheet,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+48,黄金坦克杀手,units/sheets/GoldenKiller.png,units/sheets/GoldenKiller.dead.png,has_sheet,16,16,102,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+49,黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+50,不死工程师,units/sheets/ForeverEngineer.png,units/sheets/Tech.v2.dead1.png,has_sheet,16,16,54,38,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+51,圣诞猛犸,units/sheets/ChristmasMammoth.png,units/sheets/ChristmasMammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+52,冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,has_sheet,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+53,冷冻兵,units/sheets/Iceman.png,units/sheets/Iceman.dead.png,has_sheet,32,32,105,79,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+54,帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,has_sheet,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+55,黄金帝王坦克,units/sheets/GoldMonarch.png,units/sheets/GoldMonarch.dead.png,has_sheet,32,16,180,130,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+56,末日帝王坦克,units/sheets/DoomMonarch.png,units/sheets/DoomMonarch.dead.png,has_sheet,32,16,180,130,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+57,Boss_Frost,units/sheets/Boss_Frost.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+58,Boss_Laser,units/sheets/Boss_Laser.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+59,Boss_Mega,units/sheets/Boss_Mega.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+60,Boss_Thor,units/sheets/Boss_Thor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+61,Boss_Mammoth,units/sheets/Boss_Mammoth.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+62,Boss_Xi,units/sheets/Boss_Xi.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+63,精英黑鹰战机,units/sheets/Raptor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+64,精英基洛夫飞艇,units/sheets/Airship.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+65,精英末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+66,精英猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+67,精英黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+68,精英冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,has_sheet,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+69,精英帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,has_sheet,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+70,超级黑鹰战机,units/sheets/Raptor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+71,超级基洛夫飞艇,units/sheets/Airship.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+72,超级末日天启坦克,units/sheets/SuperEndMegaTank.png,units/sheets/SuperEndMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+73,超级猛犸坦克,units/sheets/Mammoth.png,units/sheets/Mammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+74,超级黄金猛犸坦克,units/sheets/GoldenMammoth.png,units/sheets/GoldenMammoth.dead.png,has_sheet,32,32,184,134,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+75,超级冰霜坦克,units/sheets/FrostTank.png,units/sheets/FrostTank.dead.png,has_sheet,16,16,125,125,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+76,超级帝王坦克,units/sheets/Monarch.png,units/sheets/Monarch.dead.png,has_sheet,32,16,170,123,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+77,超级光棱坦克,units/sheets/LaserTank1.png,units/sheets/LaserTank1.dead.png,has_sheet,16,16,110,80,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+78,超级黄金天启,units/sheets/GoldMegaTank.png,units/sheets/GoldMegaTank.dead.png,has_sheet,16,16,120,53,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+79,T90主战坦克,units/sheets/T90Tank.png,units/sheets/T90.dead.png,has_sheet,16,16,185,139,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+80,赤炎坦克,units/sheets/RedFlameTank.png,units/sheets/RedFlame.dead.png,has_sheet,16,16,250,188,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+81,公会冰霜BOSS,units/sheets/GBoss_Frost.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+82,公会光棱BOSS,units/sheets/GBoss_Laser.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+83,公会黄金天启BOSS,units/sheets/GBoss_Mammoth.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+84,公会雷神机甲BOSS,units/sheets/GBoss_Mega.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+85,公会猛犸BOSS,units/sheets/GBoss_Thor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+86,公会年兽BOSS,units/sheets/GBoss_Xi.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+87,公会恐怖机器人boss,units/sheets/GBoss_Roadrunner.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+88,公会犀牛坦克boss,units/sheets/GBoss_Grendel.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+89,公会坦克杀手boss,units/sheets/GBoss_Armadillo.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+90,99主战坦克,units/sheets/99Tank.png,units/sheets/99Tank.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+91,黄金T99坦克,units/sheets/99TankGolden.png,units/sheets/99TankGolden.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+92,末日T99坦克,units/sheets/99TankRed.png,units/sheets/99TankRed.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+93,机械狗,units/sheets/mechanicalGog.png,units/sheets/mechanicalGog.dead.png,has_sheet,16,16,160,128,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+94,圣诞T99,units/sheets/ChristT99.png,units/sheets/ChristT99.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+95,牛年限定T99,units/sheets/NewyearT99.png,units/sheets/NewyearT99.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+96,至尊T99,units/sheets/SpringFestivalT99.png,units/sheets/SpringFestivalT99.dead.png,has_sheet,16,16,240,140,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+97,利维坦天启,units/sheets/LeviathanMegaTank.png,units/sheets/LeviathanMegaTank.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+98,黄金利维坦天启,units/sheets/LeviathanMegaTankGold.png,units/sheets/LeviathanMegaTankGold.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+99,末日利维坦天启,units/sheets/LeviathanMegaTankSuperEnd.png,units/sheets/LeviathanMegaTankSuperEnd.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+100,光荣利维坦,units/sheets/LeviathanMegaTankGlorious.png,units/sheets/LeviathanMegaTankGlorious.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+101,圣诞利维坦,units/sheets/LeviathanChristmas.png,units/sheets/LeviathanChristmas.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+102,虎年限定利维坦,units/sheets/LeviathanSpringFestival.png,units/sheets/LeviathanSpringFestival.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+103,无畏利维坦,units/sheets/LeviathanFearless.png,units/sheets/LeviathanFearless.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+104,荣耀十年利维坦,units/sheets/Leviathan10th.png,units/sheets/Leviathan10th.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+105,黄金荣耀十年利维坦,units/sheets/Leviathan10thGold.png,units/sheets/Leviathan10thGold.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+106,荣耀10年末日利维坦,units/sheets/unit106.png,units/sheets/unit106.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+107,兔飞猛进利维坦,units/sheets/unit107.png,units/sheets/unit107.dead.png,has_sheet,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+108,10周年圣诞利维坦,units/sheets/unit108.png,units/sheets/unit108.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+109,烈焰年兽,units/sheets/unit109.png,units/sheets/unit109.dead.png,has_sheet,16,16,236,151,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+110,红警达人坦克,units/sheets/unit110.png,units/sheets/unit110.dead.png,has_sheet,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+111,天启要塞,units/sheets/unit111.png,units/sheets/unit111.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+112,圣诞黄金天启要塞,units/sheets/unit112.png,units/sheets/unit112.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+113,圣诞末日天启要塞,units/sheets/unit113.png,units/sheets/unit113.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+114,黄金神龙天启要塞,units/sheets/unit114.png,units/sheets/unit114.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+115,末日神龙天启要塞,units/sheets/unit115.png,units/sheets/unit115.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+116,黄金天启要塞,units/sheets/unit116.png,units/sheets/unit116.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+117,末日天启要塞,units/sheets/unit117.png,units/sheets/unit117.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+118,圣诞黄金天启要塞2024,units/sheets/unit118.png,units/sheets/unit118.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+119,圣诞末日天启要塞2024,units/sheets/unit119.png,units/sheets/unit119.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+120,蛇年限定黄金坦克,units/sheets/unit120.png,units/sheets/unit120.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+121,蛇年限定末日坦克,units/sheets/unit121.png,units/sheets/unit121.dead.png,has_sheet,16,16,240,140,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+122,陨铁之王,units/sheets/Boss_Mega.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+123,永寂教皇,units/sheets/Boss_Mammoth.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+124,盖亚吞噬者,units/sheets/Boss_Mega.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+125,虚空编织者,units/sheets/Boss_Mega.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+126,锈蚀瘟疫源,units/sheets/Boss_Mammoth.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+127,要塞守卫者,units/sheets/Boss_Frost.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+128,神风特攻队,units/sheets/GBoss_Xi.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+129,鹰徽巨人,units/sheets/GBoss_Laser.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+130,科学家,units/sheets/Boss_Frost.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+131,北极狼,units/sheets/GBoss_Roadrunner.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+132,末日守卫者,units/sheets/GBoss_Xi.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+133,骸葬古鲸,units/sheets/GBoss_Laser.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+134,地脉熔核虫,units/sheets/GBoss_Roadrunner.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+135,深渊凝视者,units/sheets/Boss_Thor.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+136,千机魔君,units/sheets/Boss_Frost.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+137,复仇女神,units/sheets/GBoss_Roadrunner.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+138,2025圣诞黄金天启要塞,units/sheets/unit138.png,units/sheets/unit138.dead.png,has_sheet,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+139,2025圣诞末日天启要塞,units/sheets/unit139.png,units/sheets/unit139.dead.png,has_sheet,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+140,2025圣诞黄金天启要塞,units/sheets/unit140.png,units/sheets/unit140.dead.png,has_sheet,16,16,256,192,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+141,2025圣诞末日天启要塞,units/sheets/unit141.png,units/sheets/unit141.dead.png,has_sheet,16,16,256,192,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+142,荣耀达人天启坦克,units/sheets/RongYaoDaRen.png,units/sheets/RongYaoDaRen.dead.png,has_sheet,16,16,240,150,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+143,剑齿虎坦克,units/sheets/Smilodon.png,units/sheets/Smilodon.dead.png,has_sheet,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+144,黄金剑齿虎,units/sheets/SmilodonGold.png,units/sheets/SmilodonGold.dead.png,has_sheet,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+145,末日剑齿虎,units/sheets/SmilodonSuperEnd.png,units/sheets/SmilodonSuperEnd.dead.png,has_sheet,16,16,256,176,16,4,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1100,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,has_sheet,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1101,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,has_sheet,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1102,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,has_sheet,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1103,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,has_sheet,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1104,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,has_sheet,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1105,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,has_sheet,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1106,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,has_sheet,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1107,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,has_sheet,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1108,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,has_sheet,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1109,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,has_sheet,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1110,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,has_sheet,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1111,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,has_sheet,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1112,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,has_sheet,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1113,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,has_sheet,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1114,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,has_sheet,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1115,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,has_sheet,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1116,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,has_sheet,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1117,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,has_sheet,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1118,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,has_sheet,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1119,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,has_sheet,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1120,地狱男爵,units/sheets/Hellboy.zip,units/sheets/Hellboy.dead1.png,has_sheet,32,32,133,135,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1121,威震天,units/sheets/Megatron.zip,units/sheets/Megatron.dead.png,has_sheet,32,32,180,192,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1122,尤里X,units/sheets/yuli.zip,units/sheets/yuli.dead1.png,has_sheet,32,32,172,167,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1123,黑寡妇,units/sheets/Natasha.zip,units/sheets/Natasha.dead1.png,has_sheet,32,32,88,98,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1124,美国队长,units/sheets/Rogers.zip,units/sheets/Rogers.dead1.png,has_sheet,32,32,145,129,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1125,红骷髅,units/sheets/RedSkull.zip,units/sheets/RedSkull.dead1.png,has_sheet,32,32,102,104,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1126,雷神托尔,units/sheets/Thor1.zip,units/sheets/Thor1.dead.png,has_sheet,32,32,147,124,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1127,暴风女,units/sheets/OroroMunroe.zip,units/sheets/OroroMunroe.dead1.png,has_sheet,32,32,92,114,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1128,毁灭博士,units/sheets/DoctorDoom.zip,units/sheets/DoctorDoom.dead1.png,has_sheet,32,32,182,139,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1129,大黄蜂,units/sheets/Bumblebee.zip,units/sheets/Bumblebee.dead.png,has_sheet,32,32,187,190,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1130,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,has_sheet,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1131,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,has_sheet,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1132,浩克,units/sheets/Hulk.zip,units/sheets/Hulk.dead.png,has_sheet,32,32,180,180,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1133,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,has_sheet,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1134,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,has_sheet,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1135,钢铁侠,units/sheets/Ironman.zip,units/sheets/Ironman.dead.png,has_sheet,32,32,160,137,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1136,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,has_sheet,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1137,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,has_sheet,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1138,擎天柱,units/sheets/Optimus.zip,units/sheets/Optimus.dead.png,has_sheet,32,32,245,245,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1139,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,has_sheet,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1140,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,has_sheet,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+1141,万磁王,units/sheets/Magneto.zip,units/sheets/Magneto.dead1.png,has_sheet,32,32,144,93,32,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
