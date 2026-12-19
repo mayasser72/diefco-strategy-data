@@ -1,0 +1,14 @@
+unit_id,roster_key,name_ar,name_zh,speed_l1,health_l1,range_l1,storage_l1,cost_metal_l1,cost_oil_l1,production_time,exp,source
+2,rifleman,حامل بندقية,步枪兵,1.0,360,200,10,100,200,10,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+3,mg,مشاة البحرية,机枪兵,0.9,440,180,20,350,600,60,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+4,artillery,المدفعية,炮兵,0.8,300,240,25,450,800,150,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+5,flamer,قاذف اللهب,喷火兵,1.5,480,110,30,650,2000,360,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+6,sniper,قناص,狙击手,0.6,360,350,80,800,2000,1800,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+7,suicidebomber,إرهابي,恐怖分子,1.5,800,40,20,5000,8000,1200,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+8,engineer,مهندس,工程师,1.2,400,50,120,5000,8000,7200,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+9,medic,طبيب,医生,1.2,360,50,120,5000,8000,1500,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+28,robot,طائرات بدون طيار,恐怖机器人,1.0,2000,260,80,8000,10000,5400,runtime,data/tables/RedWar_armyData_zh_CN.tsv — cols 12 maxSpeed/100 · 13 maxHealth[1] · 14 attackRange[1] · 8 storage · 20 productionCostR1[1] · 21 productionCostR2[1] · 22 productionTime (أول قيمة لو مصفوفة) · exp=runtime (not in any table)
+# ACCEPTANCE TEST (must all pass):
+#   flamer   : health_l1=480  range_l1=110
+#   rifleman : health_l1=360  range_l1=200
+#   robot    : health_l1=2000 range_l1=260
