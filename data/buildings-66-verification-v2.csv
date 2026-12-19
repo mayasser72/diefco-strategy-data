@@ -1,0 +1,67 @@
+﻿id,display_name,source,source_key,zh_2026,verdict,why
+1,مصهر المعادن,official_2017,building1_name,金属冶炼厂,✅,نفس الـid
+2,آبار النفط,official_2017,building2_name,油井,✅,نفس الـid
+3,مستودع المعادن,official_2017,building3_name,金属仓库,✅,نفس الـid
+4,مستودع النفط,official_2017,building4_name,石油仓库,✅,نفس الـid
+5,مصنع الألغام,official_2017,building5_name,地雷工厂,✅,نفس الـid
+6,محطة الكهرباء,official_2017,building6_name,发电厂,✅,نفس الـid
+7,منجم,official_2017,building24_name,地雷,✅,نفس الصيني، مفتاح تاني
+8,تجنيب,official_2017,building8_name,SPARE,✅,نفس الـid
+9,عربة سلة المحذوفات,official_2017,building9_name,战车回收站,✅,نفس الـid
+10,Blueprints,en_from_zh_2026,,Blueprints,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+11,قمر التجسس,official_2017,building11_name,间谍卫星,✅,نفس الـid
+12,تجنيب,official_2017,building15_name,SPARE,✅,نفس الصيني، مفتاح تاني
+13,مركز التحكم,official_2017,building13_name,空指部,✅,نفس الـid
+14,مركز القيادة,official_2017,building14_name,指挥中心,✅,نفس الـid
+15,تجنيب,official_2017,building15_name,SPARE,✅,نفس الـid
+16,تجنيب,official_2017,building16_name,SPARE,✅,نفس الـid
+17,جدران,official_2017,building17_name,围墙,✅,نفس الـid
+18,وقت الفراغ,official_2017,building18_name,空位,✅,نفس الـid
+19,غرفة المكافحة,official_2017,building19_name,作战演习室,✅,نفس الـid
+20,—,none,,爱国者对地导弹,⚠️,مفيش أي مصدر
+21,برج المدفع,official_2017,building21_name,机枪塔,✅,نفس الـid
+22,مخبئ المدفع,official_2017,building22_name,机枪碉堡,✅,نفس الـid
+23,Laser Cannon,en_from_zh_2026,,Laser Cannon,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+24,منجم,official_2017,building24_name,地雷,✅,نفس الـid
+25,Tesla Coil,en_from_zh_2026,,Tesla Coil,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+26,معسكر تدريب المشاة,official_2017,building26_name,步兵训练营,✅,نفس الـid
+27,Outpost Command Center,en_from_zh_2026,,Outpost Command Center,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+28,جهاز إستقبال,official_2017,building28_name,无线电接收器,✅,نفس الـid
+29,ثكنة,official_2017,building29_name,兵营,✅,نفس الـid
+30,مصنع الحرب,official_2017,building30_name,战车工厂,✅,نفس الـid
+31,مختبر المعركة,official_2017,building31_name,作战实验室,✅,نفس الـid
+32,تجنيب,official_2017,building15_name,SPARE,✅,نفس الصيني، مفتاح تاني
+33,Long Range Strike,en_from_zh_2026,,Long Range Strike,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+34,Repair Shop,en_from_zh_2026,,Repair Shop,🟡,الصيني في ٢٠٢٦ إنجليزي أصلًا
+35,تجنيب,official_2017,building35_name,SPARE,✅,نفس الـid
+36,تجنيب,official_2017,building36_name,SPARE,✅,نفس الـid
+37,تجنيب,official_2017,building37_name,SPARE,✅,نفس الـid
+38,تجنيب,official_2017,building38_name,SPARE,✅,نفس الـid
+39,تجنيب,official_2017,building39_name,SPARE,✅,نفس الـid
+40,—,none,,报废汽车,⚠️,مفيش أي مصدر
+41,—,none,,VIP机枪塔,⚠️,مفيش أي مصدر
+42,—,none,,配件中心,⚠️,مفيش أي مصدر
+43,—,none,,佯攻对地导弹,⚠️,مفيش أي مصدر
+44,—,none,,佯攻机枪塔,⚠️,مفيش أي مصدر
+45,—,none,,战俘营,⚠️,مفيش أي مصدر
+46,—,none,,集团军营,⚠️,مفيش أي مصدر
+47,—,none,,比萨斜塔,⚠️,مفيش أي مصدر
+48,—,none,,埃菲尔铁塔,⚠️,مفيش أي مصدر
+49,—,none,,大本钟,⚠️,مفيش أي مصدر
+50,—,none,,女神像,⚠️,مفيش أي مصدر
+51,—,none,,红场,⚠️,مفيش أي مصدر
+52,—,none,,帝国大厦,⚠️,مفيش أي مصدر
+53,برج البﻻزمة,official_2017,building23_name,光棱塔,✅,نفس الصيني، مفتاح تاني
+54,—,none,,VIP导弹塔,⚠️,مفيش أي مصدر
+55,—,none,,战车控制器,⚠️,مفيش أي مصدر
+56,—,none,,英雄中心,⚠️,مفيش أي مصدر
+57,—,none,,万磁陀螺,⚠️,مفيش أي مصدر
+58,—,none,,英雄徽章雕塑,⚠️,مفيش أي مصدر
+59,—,none,,战争学院,⚠️,مفيش أي مصدر
+60,—,none,,法国巨炮,⚠️,مفيش أي مصدر
+61,—,none,,陷阱制造厂,⚠️,مفيش أي مصدر
+62,—,none,,静止陷阱,⚠️,مفيش أي مصدر
+63,—,none,,爆炸陷阱,⚠️,مفيش أي مصدر
+64,—,none,,军备研究所,⚠️,مفيش أي مصدر
+65,—,none,,公会建筑,⚠️,مفيش أي مصدر
+66,—,none,,实景树,⚠️,مفيش أي مصدر

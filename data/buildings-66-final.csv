@@ -1,0 +1,67 @@
+﻿id,display_name,display_source,name_ar_official,ar_source_key,name_en_2017,name_zh_2026,en_from_zh_2026,ar_internal,internal_name,data_unuse_zh,match,verdict
+1,مصهر المعادن,official_2017,مصهر المعادن,building1_name,Metal Smelter,金属冶炼厂,,,Metal Factory,金属工厂,same_id,✅
+2,آبار النفط,official_2017,آبار النفط,building2_name,Oil Pump,油井,,,Oil Pump,油井,same_id,✅
+3,مستودع المعادن,official_2017,مستودع المعادن,building3_name,Metal Storage,金属仓库,,,Metal Storage,金属仓库,same_id,✅
+4,مستودع النفط,official_2017,مستودع النفط,building4_name,Oil Storage,石油仓库,,,Oil Storage,石油仓库,same_id,✅
+5,مصنع الألغام,official_2017,مصنع الألغام,building5_name,Mine Factory,地雷工厂,,,Mine Factory,地雷工厂,same_id,✅
+6,محطة الكهرباء,official_2017,محطة الكهرباء,building6_name,Power Plant,发电厂,,,Power Plant,发电厂,same_id,✅
+7,منجم,official_2017,منجم,building24_name,Mine,地雷,,,MINE,无效,same_zh_other_key,✅
+8,تجنيب,official_2017,تجنيب,building8_name,SPARE,SPARE,SPARE,,SPARE,无效,same_id,✅
+9,عربة سلة المحذوفات,official_2017,عربة سلة المحذوفات,building9_name,Recycling Center,战车回收站,,,Junkyard,回收工厂,same_id,✅
+10,Blueprints,en_from_zh_2026,,,,Blueprints,Blueprints,,Blueprints,无效,latin_only,🟡
+11,قمر التجسس,official_2017,قمر التجسس,building11_name,Spy Satellite,间谍卫星,,,War Room,间谍卫星,same_id,✅
+12,تجنيب,official_2017,تجنيب,building15_name,SPARE,SPARE,SPARE,,SPARE,无效,same_zh_other_key,✅
+13,مركز التحكم,official_2017,مركز التحكم,building13_name,Airforce Center,空指部,,,Airfield,空指部,same_id,✅
+14,مركز القيادة,official_2017,مركز القيادة,building14_name,Command Center,指挥中心,,,Command Center,指挥中心,same_id,✅
+15,تجنيب,official_2017,تجنيب,building15_name,SPARE,SPARE,SPARE,,SPARE,无效,same_id,✅
+16,تجنيب,official_2017,تجنيب,building16_name,SPARE,SPARE,SPARE,,SPARE,无效,same_id,✅
+17,جدران,official_2017,جدران,building17_name,Wall,围墙,,,Wall,墙,same_id,✅
+18,وقت الفراغ,official_2017,وقت الفراغ,building18_name,Space,空位,,,SPARE,无效,same_id,✅
+19,غرفة المكافحة,official_2017,غرفة المكافحة,building19_name,Drill Room,作战演习室,,,Go-Go Bar,作战演习室,same_id,✅
+20,—,none,,,,爱国者对地导弹,,صواريخ أرض-أرض,Mortar Tower,防空炮台,none,⚠️
+21,برج المدفع,official_2017,برج المدفع,building21_name,Gun Turret,机枪塔,,,Gun Turret,机枪塔,same_id,✅
+22,مخبئ المدفع,official_2017,مخبئ المدفع,building22_name,Bunker,机枪碉堡,,,Bunker,堡垒,same_id,✅
+23,Laser Cannon,en_from_zh_2026,,,,Laser Cannon,Laser Cannon,,Laser Cannon,无效,latin_only,🟡
+24,منجم,official_2017,منجم,building24_name,Mine,地雷,,,Light Mine,地雷,same_id,✅
+25,Tesla Coil,en_from_zh_2026,,,,Tesla Coil,Tesla Coil,,Tesla Coil,无效,latin_only,🟡
+26,معسكر تدريب المشاة,official_2017,معسكر تدريب المشاة,building26_name,Academy,步兵训练营,,,Academy,步兵训练营,same_id,✅
+27,Outpost Command Center,en_from_zh_2026,,,,Outpost Command Center,Outpost Command Center,,Outpost Command Center,无效,latin_only,🟡
+28,جهاز إستقبال,official_2017,جهاز إستقبال,building28_name,Radio Receiver,无线电接收器,,,Radio Tower,无效,same_id,✅
+29,ثكنة,official_2017,ثكنة,building29_name,Barrack,兵营,,,Barracks,兵工厂,same_id,✅
+30,مصنع الحرب,official_2017,مصنع الحرب,building30_name,War Factory,战车工厂,,,War Factory,战车工厂,same_id,✅
+31,مختبر المعركة,official_2017,مختبر المعركة,building31_name,Battle Lab,作战实验室,,,Tech Center,作战实验室,same_id,✅
+32,تجنيب,official_2017,تجنيب,building15_name,SPARE,SPARE,SPARE,,,无效,same_zh_other_key,✅
+33,Long Range Strike,en_from_zh_2026,,,,Long Range Strike,Long Range Strike,,,无效,latin_only,🟡
+34,Repair Shop,en_from_zh_2026,,,,Repair Shop,Repair Shop,,,无效,latin_only,🟡
+35,تجنيب,official_2017,تجنيب,building35_name,SPARE,SPARE,SPARE,,,无效,same_id,✅
+36,تجنيب,official_2017,تجنيب,building36_name,SPARE,SPARE,SPARE,,,无效,same_id,✅
+37,تجنيب,official_2017,تجنيب,building37_name,SPARE,SPARE,SPARE,,,无效,same_id,✅
+38,تجنيب,official_2017,تجنيب,building38_name,SPARE,SPARE,SPARE,,,无效,same_id,✅
+39,تجنيب,official_2017,تجنيب,building39_name,SPARE,SPARE,SPARE,,,无效,same_id,✅
+40,—,none,,,,报废汽车,,,Scrap Metal,报废汽车,none,⚠️
+41,—,none,,,,VIP机枪塔,,,Yellow_Gnu,黄钻机枪塔,none,⚠️
+42,—,none,,,,配件中心,,,War Room,武器中心,none,⚠️
+43,—,none,,,,佯攻对地导弹,,,Mortar Tower,佯攻对地导弹,none,⚠️
+44,—,none,,,,佯攻机枪塔,,,Gun Turret,佯攻机枪塔,none,⚠️
+45,—,none,,,,战俘营,,معسكر الأسرى,SlaveRoom,战俘营,none,⚠️
+46,—,none,,,,集团军营,,,Group camp,集团军营,none,⚠️
+47,—,none,,,,比萨斜塔,,,Tower of Pisa,比萨斜塔,none,⚠️
+48,—,none,,,,埃菲尔铁塔,,,Eiffel,埃菲尔铁塔,none,⚠️
+49,—,none,,,,大本钟,,,BigBen,大本钟,none,⚠️
+50,—,none,,,,女神像,,,Liberty,自由女神像,none,⚠️
+51,—,none,,,,红场,,,RedSquare,红场,none,⚠️
+52,—,none,,,,帝国大厦,,,StateBuilding,帝国大厦,none,⚠️
+53,برج البﻻزمة,official_2017,برج البﻻزمة,building23_name,Prism Tower,光棱塔,,,LaserTower,光棱塔,same_zh_other_key,✅
+54,—,none,,,,VIP导弹塔,,,Mortar Tower,VIP爱国者导弹塔,none,⚠️
+55,—,none,,,,战车控制器,,وحدة تحكم المركبات,Trap,战车控制器,none,⚠️
+56,—,none,,,,英雄中心,,مركز الأبطال,Heroes Center,英雄中心,none,⚠️
+57,—,none,,,,万磁陀螺,,,RedSquare,万磁陀螺,none,⚠️
+58,—,none,,,,英雄徽章雕塑,,,StateBuilding,英雄徽章雕塑,none,⚠️
+59,—,none,,,,战争学院,,كلية الحرب,War College,战争学院,none,⚠️
+60,—,none,,,,法国巨炮,,,French Cannon,法国巨炮,none,⚠️
+61,—,none,,,,陷阱制造厂,,مصنع الفخاخ,Trap Factory,陷阱制造厂,none,⚠️
+62,—,none,,,,静止陷阱,,,Standstill Trap,静止陷阱,none,⚠️
+63,—,none,,,,爆炸陷阱,,,Blast Trap,爆炸陷阱,none,⚠️
+64,—,none,,,,军备研究所,,,Arms Center,军备科技中心,none,⚠️
+65,—,none,,,,公会建筑,,,Guild,公会,none,⚠️
+66,—,none,,,,实景树,,,The tree,植树招募令,none,⚠️
