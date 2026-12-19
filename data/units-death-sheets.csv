@@ -6,9 +6,9 @@ unit_id,name_zh,live_sheet,dead_sheet,dead_status,frames,loopLength,frameWidth,f
 4,炮兵,units/sheets/RocketLauncher.png,units/sheets/RocketLauncher.dead1.png,has_sheet,16,16,72,45,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
 5,喷火兵,units/sheets/Flamethrower.png,units/sheets/Flamethrower.dead1.png,has_sheet,16,16,63,35,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
 6,狙击手,units/sheets/Sniper.png,units/sheets/Sniper.dead1.png,has_sheet,16,16,49,31,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
-7,恐怖分子,units/sheets/SuicideBomber.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+7,恐怖分子,units/sheets/SuicideBomber.png,units/sheets/SuicideBomber.dead.png,has_sheet_server_only,,,,,,,source/cdn/config/ArmyRes_2026101501.dat (dead=null) + السيرفر: ملف موجود 200 — مصدر أرقام الفريمات غير معلن في الجدول
 8,工程师,units/sheets/Tech.v2.png,units/sheets/Tech.v2.dead1.png,has_sheet,16,16,54,38,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
-9,医生,units/sheets/Medic.v2.png,,null_in_source,,,,,,,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
+9,医生,units/sheets/Medic.v2.png,units/sheets/Medic.v2.dead.png,has_sheet_server_only,,,,,,,source/cdn/config/ArmyRes_2026101501.dat (dead=null) + السيرفر: ملف موجود 200 — مصدر أرقام الفريمات غير معلن في الجدول
 10,轻型履带车,units/sheets/Jackrabbit.png,units/sheets/Jackrabbit.dead.png,has_sheet,16,16,90,62,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
 11,火箭越野车,units/sheets/RocketBuggy.png,units/sheets/RocketBuggy.dead.png,has_sheet,16,16,84,79,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
 12,防空车,units/sheets/Humvee.png,units/sheets/Humvee.dead.png,has_sheet,16,16,70,67,16,1,source/cdn/config/ArmyRes_2026101501.dat cols 5 死亡资源路径 + 6 死亡资源
